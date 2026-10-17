@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010517868893",
+      "title": "Daily Wear Language on the Volas Posture Strap",
+      "handle": "posture-corrector-daily-wear",
+      "isPublished": true,
+      "tags": [
+        "adjustable fit",
+        "breathable corrector",
+        "buying guide",
+        "daily wear posture strap",
+        "default variant",
+        "how-to",
+        "lightweight strap",
+        "listed comfort",
+        "product guide",
+        "Volas posture corrector"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0012_70d75dec-15fd-430c-81d4-3263bc4d3d19.jpg?v=1789313996",
+        "altText": "Pink X-shaped back strap with a small round control at the crossing"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

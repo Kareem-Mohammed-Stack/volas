@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010515280221",
+      "title": "What 360° Surround Means on the Volas Karaoke Listing",
+      "handle": "what-360-surround-karaoke-means",
+      "isPublished": true,
+      "tags": [
+        "360 surround speaker",
+        "Bluetooth speaker",
+        "buying guide",
+        "Electrics",
+        "honest listing",
+        "immersive karaoke",
+        "listed audio",
+        "portable sound",
+        "product guide",
+        "Volas karaoke"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0048_b049a8a4-72fd-4206-9be2-0a828c495674.jpg?v=1789312942",
+        "altText": "Small cream speaker with a tan handle beside a matching microphone"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

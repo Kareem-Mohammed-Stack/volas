@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010522095965",
+      "title": "What the Animal Night Light Photo Shows",
+      "handle": "what-animal-night-light-photos-show",
+      "isPublished": true,
+      "tags": [
+        "buying visual",
+        "default variant",
+        "dog-shaped lamp",
+        "Electrics",
+        "honest photo",
+        "New Arrivals",
+        "night light photo",
+        "product guide",
+        "Volas night light",
+        "what the light looks like"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0071_Vostara_Animal_Shape_Rechargeable_Night_Light_748aa7d8-da82-404d-8b7a-c78ab98ae70f.jpg?v=1789315739",
+        "altText": "Cream dog-shaped night light lying down with closed eyes"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010526355805",
+      "title": "Portable and Lightweight on the Folding Stool",
+      "handle": "portable-lightweight-folding-stool",
+      "isPublished": true,
+      "tags": [
+        "buying guide",
+        "carry strap",
+        "default variant",
+        "honest listing",
+        "lightweight stool",
+        "listed weight",
+        "portable folding stool",
+        "product guide",
+        "telescopic stool",
+        "Volas stool"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0000s_0014_281d1cfbc36899fdd93f70c019a10f4d_97a3cfc1-5bb8-431a-8503-af4a1c7b7321.jpg?v=1789317427",
+        "altText": "Cream telescopic folding stool with a black carry strap"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

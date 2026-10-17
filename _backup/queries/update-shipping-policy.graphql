@@ -1,0 +1,13 @@
+mutation UpdateShippingPolicy($body: String!) {
+  shopPolicyUpdate(shopPolicy: { type: SHIPPING_POLICY, body: $body }) {
+    shopPolicy {
+      id
+      title
+      body
+    }
+    userErrors {
+      field
+      message
+    }
+  }
+}

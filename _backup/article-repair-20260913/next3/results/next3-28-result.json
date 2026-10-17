@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010514854237",
+      "title": "How to Use the Volas Bluetooth Karaoke Speaker",
+      "handle": "how-to-use-bluetooth-karaoke-speaker",
+      "isPublished": true,
+      "tags": [
+        "Bluetooth speaker",
+        "buying guide",
+        "Electrics",
+        "how to use a karaoke speaker",
+        "IPX7 speaker",
+        "karaoke speaker",
+        "portable karaoke",
+        "rechargeable speaker",
+        "Volas karaoke",
+        "wireless microphone"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0048_d27a10ca-ecd9-402a-b515-d6fcd676abfe.jpg?v=1789312918",
+        "altText": "Small cream speaker with a tan handle beside a matching microphone"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

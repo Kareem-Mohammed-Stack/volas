@@ -1,0 +1,43 @@
+query ProductsColorAudit($cursor: String) {
+  products(first: 50, after: $cursor) {
+    pageInfo {
+      hasNextPage
+      endCursor
+    }
+    nodes {
+      id
+      title
+      handle
+      options {
+        name
+        values
+      }
+      media(first: 50) {
+        nodes {
+          id
+          mediaContentType
+          preview {
+            image {
+              url
+            }
+          }
+        }
+      }
+      variants(first: 100) {
+        nodes {
+          id
+          title
+          availableForSale
+          selectedOptions {
+            name
+            value
+          }
+          image {
+            id
+            url
+          }
+        }
+      }
+    }
+  }
+}

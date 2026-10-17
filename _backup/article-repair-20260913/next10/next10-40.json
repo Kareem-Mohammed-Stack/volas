@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "Woven Cotton Construction on the Basket",
+    "handle": "handwoven-basket-cotton-construction",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "The listing says handcrafted woven cotton construction. A weave weight is not published.",
+    "tags": [
+      "woven cotton basket",
+      "handcrafted basket listing",
+      "Volas storage basket",
+      "Best sellers",
+      "listed cotton",
+      "buying guide",
+      "default variant",
+      "honest listing",
+      "two-tone",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0000s_0008_db6d6d2c456b4520cd2735f1bb750bb5.jpg?v=1788454099",
+      "altText": "Two-tone woven basket with handles and a striped lining"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/handwoven-storage-basket-with-removable-compartments\">Volas Handwoven Storage Basket with Removable Compartments</a> listing includes handcrafted woven cotton construction.</p>\n<p>Handcrafted is listing copy. Cotton is the listed fibre. This article will not invent a gram weight or a wash icon.</p>\n<p>Read the <a href=\"https://www.volas.net/products/handwoven-storage-basket-with-removable-compartments\">Volas basket listing</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492633850205"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "handwoven-storage-basket-with-removable-compartments"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "3"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "woven cotton storage basket"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-010"
+      }
+    ]
+  }
+}

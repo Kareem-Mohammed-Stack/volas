@@ -1,0 +1,68 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "How to Pack Travel-Friendly PVC Shoe Covers",
+    "handle": "how-to-pack-travel-shoe-covers",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "Fold the lightweight Volas PVC shoe covers into a bag so you can add a waterproof outdoor layer without packing a second pair of shoes.",
+    "tags": [
+      "Volas Waterproof Non-Slip PVC Shoe Covers",
+      "Travel shoe covers",
+      "Packing list",
+      "Lightweight gear",
+      "Waterproof travel",
+      "Blue or White",
+      "Outdoor adventures",
+      "Volas",
+      "Footwear",
+      "How-to guide",
+      "PVC"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/b1b40a3a-c9b9-43c5-984a-cf6d78380f5f_6b20b72f-20e3-4249-af65-092f499c382b.webp?v=1788354425",
+      "altText": "Lightweight PVC shoe covers packed as travel gear"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/waterproof-non-slip-pvc-shoe-covers\">Volas Waterproof Non-Slip PVC Shoe Covers</a> listing calls the product lightweight and travel-friendly. That is the reason to pack them: they cover shoes you already brought instead of adding another pair.</p>\n<h2>What to pack</h2>\n<ul>\n<li>One pair in Blue or White</li>\n<li>The shoes you will wear under them</li>\n</ul>\n<p>The listing does not include a carry pouch or a packed size. Fold the covers so they lie flat in a side pocket. Keep them away from sharp objects that could stress a PVC cover.</p>\n<h2>When to take them out</h2>\n<p>Take them out when you reach outdoor ground where you want the listed waterproof and anti-slip layer. Put them away again when that stretch is done so the rest of the bag stays cleaner.</p>\n<h2>Travel notes that stay inside the listing</h2>\n<ol>\n<li>They are designed for outdoor adventures, not as indoor slippers.</li>\n<li>Reinforced construction is listed, but no thickness number is given.</li>\n<li>Color is the only option, so pack the color you chose.</li>\n</ol>\n<p>If you have not chosen a color yet, <a href=\"https://www.volas.net/products/waterproof-non-slip-pvc-shoe-covers\">pick Blue or White on the Volas shoe cover page</a> before you build the packing list.</p>\n<h2>FAQ</h2>\n<h3>Do I pack a second pair of shoes instead?</h3>\n<p>You can, but the listing presents these covers as the lightweight alternative for outdoor conditions.</p>\n<h3>Is there a listed packed weight?</h3>\n<p>No. The page says lightweight without a number.</p>\n<h2>Conclusion</h2>\n<p>Pack the covers as a small outdoor layer, not as a replacement wardrobe. Use the <a href=\"https://www.volas.net/products/waterproof-non-slip-pvc-shoe-covers\">Volas Waterproof Non-Slip PVC Shoe Covers</a> in the color you already selected.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492626477405"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "waterproof-non-slip-pvc-shoe-covers"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "4"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "how to pack travel shoe covers"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-001"
+      }
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010526749021",
+      "title": "Safe Materials Wording on the Toy Set",
+      "handle": "maltose-set-safe-materials",
+      "isPublished": true,
+      "tags": [
+        "8 toys",
+        "buying guide",
+        "default variant",
+        "durable squishy set",
+        "honest listing",
+        "listed materials",
+        "Pets",
+        "product guide",
+        "safe material toys",
+        "Volas stress toys"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0049_Vostara_Piece_Maltose_Stress_Relief_Toys_Set_3505c53d-1570-4e52-953d-4ebfae52e159.jpg?v=1789317480",
+        "altText": "Purple gift box labelled squishy giftbox with eight food-shaped toys on the lid"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

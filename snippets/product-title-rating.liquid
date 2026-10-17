@@ -1,0 +1,20 @@
+{% doc %}
+Renders a static 4.8 star rating row above the product title.
+@example
+{% render 'product-title-rating' %}
+{% enddoc %}
+
+<div
+  class="product__title-rating"
+  role="img"
+  aria-label="Rated 4.8 out of 5 from 1356 reviews"
+>
+  <span class="rating">
+    <span
+      aria-hidden="true"
+      class="rating-star"
+      style="--rating: 4.8; --rating-max: 5; --rating-decimal: 0;"
+    ></span>
+  </span>
+  <span class="product__title-rating-label" aria-hidden="true">4.8 - 1356 Reviews</span>
+</div>

@@ -1,0 +1,16 @@
+query ArticleById($id: ID!) {
+  article(id: $id) {
+    id
+    title
+    handle
+    isPublished
+    tags
+    image {
+      url
+      altText
+    }
+    blog {
+      handle
+    }
+  }
+}

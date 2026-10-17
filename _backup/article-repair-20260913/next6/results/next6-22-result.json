@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010522194269",
+      "title": "Eye-Safe Wording on the Volas Night Light",
+      "handle": "animal-night-light-eye-safe-wording",
+      "isPublished": true,
+      "tags": [
+        "buying guide",
+        "default variant",
+        "Electrics",
+        "eye-safe listing",
+        "gentle night light",
+        "honest listing",
+        "kids room",
+        "New Arrivals",
+        "product guide",
+        "Volas night light"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0071_Vostara_Animal_Shape_Rechargeable_Night_Light_c508706f-b231-481b-9b29-47e2bc59d054.jpg?v=1789315753",
+        "altText": "Cream dog-shaped night light lying down with closed eyes"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

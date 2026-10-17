@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010522325341",
+      "title": "What the Night Light Listing Does Not Specify",
+      "handle": "what-animal-night-light-listing-omits",
+      "isPublished": true,
+      "tags": [
+        "buying checklist",
+        "default variant",
+        "Electrics",
+        "honest listing",
+        "missing lamp size",
+        "New Arrivals",
+        "night light specifications",
+        "product guide",
+        "USB rechargeable",
+        "Volas night light"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0071_Vostara_Animal_Shape_Rechargeable_Night_Light_112bad58-f76d-4680-b4b3-d024f1a7696d.jpg?v=1789315766",
+        "altText": "Cream dog-shaped night light lying down with closed eyes"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010511970653",
+      "title": "What the Volas Synthetic Claw-Clip Ponytail Is",
+      "handle": "what-synthetic-claw-clip-ponytail-is",
+      "isPublished": true,
+      "tags": [
+        "buying guide",
+        "claw clip hairpiece",
+        "default variant",
+        "hair extension clip",
+        "heat-resistant synthetic",
+        "instant volume",
+        "ponytail piece",
+        "synthetic ponytail",
+        "Volas ponytail",
+        "wavy ponytail"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0037_Vostara_Synthetic_Hair_Ponytail_with_Claw_Clip_2e6e88b1-a725-490c-bf13-dba2b4f7073f.jpg?v=1789310868",
+        "altText": "Dark wavy ponytail hairpiece with a clip at the top"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

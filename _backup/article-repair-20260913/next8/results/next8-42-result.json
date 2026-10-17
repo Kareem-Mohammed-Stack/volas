@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010527699293",
+      "title": "Gentle Glow Wording on the Star Lamp",
+      "handle": "usb-star-lamp-gentle-glow",
+      "isPublished": true,
+      "tags": [
+        "ambient star lamp",
+        "bedroom",
+        "buying guide",
+        "default variant",
+        "gentle glow lamp",
+        "honest listing",
+        "listed glow",
+        "product guide",
+        "USB lamp",
+        "Volas star lamp"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0033_Vostara_USB_Star_Projection_Lamp_7c83ab34-7805-4c23-809b-a6e35516d9e5.jpg?v=1789317610",
+        "altText": "White USB lamp with a hook stem and a perforated top"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

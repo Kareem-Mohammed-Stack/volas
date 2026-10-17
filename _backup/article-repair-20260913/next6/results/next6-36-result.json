@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010522685789",
+      "title": "How to Start the Volas Starry Sky Light",
+      "handle": "how-to-start-starry-sky-night-light",
+      "isPublished": true,
+      "tags": [
+        "buying guide",
+        "default variant",
+        "Electrics",
+        "how to use star projector",
+        "how-to",
+        "New Arrivals",
+        "product guide",
+        "start starry sky light",
+        "USB projector",
+        "Volas projector"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0027_Vostara_Rotating_Starry_Sky_Projection_Night_Light_a877f9aa-c3db-4e2b-abb9-df4b1b75adc2.jpg?v=1789315816",
+        "altText": "Two cream round projectors with perforated tops on short legs"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

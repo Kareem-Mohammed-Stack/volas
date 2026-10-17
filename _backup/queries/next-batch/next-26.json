@@ -1,0 +1,68 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "How to Put On a Poncho-Style Nursing Cover",
+    "handle": "how-to-put-on-nursing-poncho-cover",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "The Volas breastfeeding photos show a poncho-style cover. Slip it over your head, settle the neckline, and spread the fabric for listed full coverage.",
+    "tags": [
+      "Volas Breastfeeding",
+      "Nursing poncho",
+      "How to put on",
+      "Breastfeeding cover",
+      "Full coverage",
+      "Muslin",
+      "Beige Black Gray",
+      "Volas",
+      "New parents",
+      "How-to guide",
+      "Best sellers"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/6666_1a0a0602-58ba-4193-bb4e-f9605ae38eaf.jpg?v=1788354428",
+      "altText": "Poncho-style breastfeeding cover with a round neckline ready to pull on"
+    },
+    "body": "<p>Product photos for <a href=\"https://www.volas.net/products/grabora-breastfeeding\">Volas Breastfeeding</a> show a poncho: round neck, wide body, no listed buttons. Putting it on follows that shape.</p>\n<h2>Step-by-step</h2>\n<ol>\n<li>Hold the neckline open.</li>\n<li>Lower it over your head.</li>\n<li>Let the fabric drop over both shoulders.</li>\n<li>Check that the front panel gives the listed full coverage.</li>\n</ol>\n<h2>What you will not find on the page</h2>\n<ul>\n<li>Snaps</li>\n<li>A waist tie</li>\n<li>A numeric neck measurement</li>\n</ul>\n<p>If those extras matter to you, they are not listed. The cover still includes muslin language, light carry, machine-wash care, and three colors.</p>\n<p>Practice the over-the-head step at home so it is familiar when you need coverage. Then <a href=\"https://www.volas.net/products/grabora-breastfeeding\">choose a Volas Breastfeeding color</a> if you have not already.</p>\n<h2>FAQ</h2>\n<h3>Does it open at the front?</h3>\n<p>The photos show a closed poncho you put on over the head, not a wrap with a listed opening system.</p>\n<h3>Can someone help me put it on?</h3>\n<p>Yes, but the shape is a simple pull-over based on the images.</p>\n<h2>Conclusion</h2>\n<p>Treat it as a poncho-style cover. Put it on over the head and spread the fabric. The <a href=\"https://www.volas.net/products/grabora-breastfeeding\">Volas Breastfeeding</a> listing matches that method.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492626641245"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "grabora-breastfeeding"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "9"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "how to put on a nursing poncho cover"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-001"
+      }
+    ]
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "Portable and Lightweight on the Folding Stool",
+    "handle": "portable-lightweight-folding-stool",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "The listing says a portable and lightweight design. No weight in grams is published.",
+    "tags": [
+      "portable folding stool",
+      "lightweight stool",
+      "Volas stool",
+      "listed weight",
+      "buying guide",
+      "default variant",
+      "telescopic stool",
+      "carry strap",
+      "honest listing",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0000s_0014_281d1cfbc36899fdd93f70c019a10f4d.jpg?v=1788454099",
+      "altText": "Cream telescopic folding stool with a black carry strap"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/medieval-style-rabbit-family-figurine\">Volas Portable Adjustable Telescopic Folding Stool</a> listing includes a portable and lightweight design.</p>\n<p>Lightweight is listing copy. No gram weight is published. The first photo shows a black strap on the cream seat. The page URL handle still reads like a figurine; the product is the stool.</p>\n<p>See the <a href=\"https://www.volas.net/products/medieval-style-rabbit-family-figurine\">Volas folding stool details</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492630212957"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "medieval-style-rabbit-family-figurine"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "4"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "portable lightweight folding stool"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-008"
+      }
+    ]
+  }
+}

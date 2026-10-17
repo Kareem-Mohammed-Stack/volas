@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010522947933",
+      "title": "Vibration on the Volas Ankle Wrap",
+      "handle": "vibration-massage-ankle-wrap",
+      "isPublished": true,
+      "tags": [
+        "Best sellers",
+        "buying guide",
+        "default variant",
+        "electric wrap",
+        "gentle vibration",
+        "honest listing",
+        "listed massage wrap",
+        "product guide",
+        "vibration ankle wrap",
+        "Volas ankle wrap"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0065_Vostara_Electric_Heating_Ankle_Protector_with_Vibration_Massage_and_Graphene_Technology_21c0b87c-7b66-400d-aa1a-cd76c18bf681.jpg?v=1789315838",
+        "altText": "Dark grey wrap with a black control panel showing 38"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

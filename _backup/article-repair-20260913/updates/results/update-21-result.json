@@ -1,0 +1,31 @@
+{
+  "articleUpdate": {
+    "article": {
+      "id": "gid://shopify/Article/1010507383133",
+      "title": "How to Wear the Volas Breastfeeding Cover",
+      "handle": "how-to-wear-a-breastfeeding-cover",
+      "isPublished": true,
+      "tags": [
+        "Beige Black Grey",
+        "best sellers",
+        "breastfeeding cover",
+        "feeding cover",
+        "full coverage",
+        "how to wear a nursing cover",
+        "muslin cover",
+        "nursing cover",
+        "poncho nursing cover",
+        "Volas Breastfeeding"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/2_a224763b-05dc-4d4e-9b42-4a23a577315a.jpg?v=1789309758",
+        "altText": "Beige poncho-style nursing cover on a stand and worn over a top"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides"
+      }
+    },
+    "userErrors": []
+  }
+}

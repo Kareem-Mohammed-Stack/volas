@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "Using the Volas Harness on Everyday Walks",
+    "handle": "dog-harness-for-everyday-walks",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "The listing says comfortable support for everyday walks. It does not replace a lead or a vet’s advice.",
+    "tags": [
+      "dog harness walks",
+      "everyday dog support",
+      "Volas dog harness",
+      "Pets collection",
+      "mobility walks",
+      "how-to",
+      "adjustable harness",
+      "buying guide",
+      "pet walking",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0051_Vostara_Pet_Dog_Rear_Leg_Injury_Recovery_Support_Harness.jpg?v=1788444525",
+      "altText": "Golden retriever standing with a wide grey band around its midsection"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/sollora-pet-dog-rear-leg-injury-recovery-support-harness\">Volas Pet Dog Rear Leg Injury Recovery Support Harness</a> listing includes comfortable support for everyday walks.</p>\n<p>If you use it on a walk, check the fit, stay with your dog and use a lead as you normally would. The page does not say the harness replaces a collar or treats an injury. Comfortable is listing copy.</p>\n<p>Read the <a href=\"https://www.volas.net/products/sollora-pet-dog-rear-leg-injury-recovery-support-harness\">Volas harness listing</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492628017501"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "sollora-pet-dog-rear-leg-injury-recovery-support-harness"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "4"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "dog support harness for walks"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-003"
+      }
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010526945629",
+      "title": "What the Balance Board Photo Shows",
+      "handle": "what-ankle-balance-board-photos-show",
+      "isPublished": true,
+      "tags": [
+        "balance board photo",
+        "buying visual",
+        "default variant",
+        "Electrics",
+        "folding board",
+        "honest photo",
+        "product guide",
+        "two pads",
+        "Volas board",
+        "what the board looks like"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0000s_0016_1_9586857e-d381-4884-b7d9-a491e2816422.jpg?v=1789317507",
+        "altText": "Folding light-wood board with two black rectangular pads"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

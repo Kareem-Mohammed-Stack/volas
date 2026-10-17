@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010519081309",
+      "title": "What 18,000 RPM Means on the Volas Juicer Cup",
+      "handle": "what-18000-rpm-juicer-cup-means",
+      "isPublished": true,
+      "tags": [
+        "18000 RPM blender",
+        "400ml blender",
+        "6-blade juicer cup",
+        "buying guide",
+        "default variant",
+        "listed speed",
+        "portable blender",
+        "product guide",
+        "USB cup",
+        "Volas juicer"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0057_Vostara_Mini_USB_Rechargeable_Portable_Juicer_Cup_66dd90ac-d9cd-472f-b62c-63f2d8ab0f89.jpg?v=1789314854",
+        "altText": "Portable bottle blender with a cream base, loop lid and orange drink"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

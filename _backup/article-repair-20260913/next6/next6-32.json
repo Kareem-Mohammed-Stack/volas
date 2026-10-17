@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "Adjustable Brightness on the Star Projector",
+    "handle": "starry-sky-adjustable-brightness",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "The listing says adjustable brightness for customised ambience. A lumen figure is not published.",
+    "tags": [
+      "adjustable star projector",
+      "projector brightness",
+      "Volas projector",
+      "New Arrivals",
+      "listed brightness",
+      "buying guide",
+      "default variant",
+      "Electrics",
+      "starry sky",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0027_Vostara_Rotating_Starry_Sky_Projection_Night_Light.jpg?v=1788443390",
+      "altText": "Two cream round projectors with perforated tops on short legs"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/sollorarotating-starry-sky-projection-night-light\">Volas starry sky night light</a> listing includes adjustable brightness for customised ambience.</p>\n<p>Ambience is listing copy. No lumen or a mode count is published. Dim it as any booklet describes.</p>\n<p>See the <a href=\"https://www.volas.net/products/sollorarotating-starry-sky-projection-night-light\">Volas projector details</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492629262685"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "sollorarotating-starry-sky-projection-night-light"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "5"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "adjustable star projector"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-006"
+      }
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010520162653",
+      "title": "What the Volas Inflatable Lumbar Support Listing Says",
+      "handle": "what-inflatable-lumbar-listing-says",
+      "isPublished": true,
+      "tags": [
+        "adjustable air bag",
+        "air bag waist plate",
+        "Best sellers",
+        "buying guide",
+        "Gray or Blue",
+        "honest listing",
+        "inflatable lumbar support",
+        "product guide",
+        "seated support",
+        "Volas lumbar"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/115009e8-ca3b-400c-bdb9-08117c0cc9ba_e94b85d3-9842-47c6-bc49-87923c276690.jpg?v=1789314979",
+        "altText": "White arched back plate with a raised centre and small nubs on the surface"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

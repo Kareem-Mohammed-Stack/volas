@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010517213533",
+      "title": "The Listed Fabric on the Volas Walking Pillow",
+      "handle": "walking-pillow-listed-fabric",
+      "isPublished": true,
+      "tags": [
+        "airy fabric listing",
+        "buying guide",
+        "cartoon pillow",
+        "comfortable pad",
+        "default variant",
+        "lightweight walking pillow",
+        "listed material",
+        "product guide",
+        "toddler wearable",
+        "Volas walking pillow"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0061_Vostara_Infant_Anti-Fall_Head_Protection_Pillow_438337c3-6182-4b23-bf9d-f4c44f704c83.jpg?v=1789313909",
+        "altText": "White and green turtle-shaped wearable pad with a ring head and a shell back"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

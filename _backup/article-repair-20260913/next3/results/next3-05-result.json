@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010513412445",
+      "title": "Using the Volas Figurine as Room Decoration",
+      "handle": "figurine-for-room-decoration",
+      "isPublished": true,
+      "tags": [
+        "animal family decoration",
+        "any room listing",
+        "buying guide",
+        "home styling",
+        "indoor decor",
+        "product guide",
+        "resin display",
+        "room decoration figurine",
+        "shelf ornament",
+        "Volas figurine"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0058_Vostara_Medieval_Style_Rabbit_Family_Figurine_0c8f8a9a-89a0-41af-9ebb-a70f2cd54b9f.jpg?v=1789312203",
+        "altText": "Three small brown animal figurines on a studio stand"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

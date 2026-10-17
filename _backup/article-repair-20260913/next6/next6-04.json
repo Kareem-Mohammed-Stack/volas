@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "Healthier Cooking Wording on the Oil Dispenser",
+    "handle": "healthier-cooking-oil-dispenser-wording",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "Ideal for healthier everyday cooking is listing copy, not a nutrition result.",
+    "tags": [
+      "healthier cooking listing",
+      "oil spray wording",
+      "Volas oil bottle",
+      "Best sellers",
+      "honest listing",
+      "buying guide",
+      "default variant",
+      "glass dispenser",
+      "kitchen bottle",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0020_Gemini_Generated_Image_zbo9clzbo9clzbo9.jpg?v=1788443737",
+      "altText": "Clear glass bottle with a cream spray cap and a small handle"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/sollora-glass-oil-dispenser-bottle\">Volas Glass Oil Dispenser Bottle</a> listing says it is ideal for healthier everyday cooking.</p>\n<p>That line is merchant copy. A spray can change how much oil you put on a pan. This article will not claim a calorie or diet result.</p>\n<p>See the <a href=\"https://www.volas.net/products/sollora-glass-oil-dispenser-bottle\">Volas oil dispenser</a> in Best sellers.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492628935005"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "sollora-glass-oil-dispenser-bottle"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "7"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "oil dispenser healthier cooking"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-006"
+      }
+    ]
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "Garden and Patio Use on the Solar Light",
+    "handle": "solar-lantern-garden-and-patio-use",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "The listing says it is ideal for gardens, patios and outdoor spaces. A hang height is not published.",
+    "tags": [
+      "garden solar light",
+      "patio hanging lantern",
+      "Volas garden light",
+      "listed outdoor use",
+      "buying guide",
+      "default variant",
+      "solar powered",
+      "weatherproof listing",
+      "honest listing",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0039_Vostara_Solar_Powered_Outdoor_Garden_Hanging_Light.jpg?v=1788438318",
+      "altText": "Copper hanging lantern with cut-out flowers and a thin handle"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/solar-powered-outdoor-garden-hanging-light\">Volas Solar Powered Outdoor Garden Hanging Light</a> listing says it is ideal for gardens, patios and outdoor spaces.</p>\n<p>Those rooms are listing copy, not a wind rating. Pick a hook that can hold the lantern. A hang height is not published.</p>\n<p>Open the <a href=\"https://www.volas.net/products/solar-powered-outdoor-garden-hanging-light\">Volas solar light page</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492632244573"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "solar-powered-outdoor-garden-hanging-light"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "7"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "solar patio hanging light"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-010"
+      }
+    ]
+  }
+}

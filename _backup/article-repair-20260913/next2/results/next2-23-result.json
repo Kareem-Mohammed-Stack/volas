@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010511380829",
+      "title": "Who the Volas Silicone Lick Pad Is For",
+      "handle": "who-the-silicone-lick-pad-is-for",
+      "isPublished": true,
+      "tags": [
+        "buying guide",
+        "default variant",
+        "pet feeding",
+        "Pets collection",
+        "reusable pad",
+        "silicone feeder",
+        "slow feeder pad",
+        "treat enrichment",
+        "Volas lick pad",
+        "who needs a lick mat"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0040_Vostara_Silicone_Pet_Licking_Slow_Feeder_Pad_b561e5de-7a67-4531-a9d8-758386e0cea7.jpg?v=1789310746",
+        "altText": "Blue square silicone lick pad with textured sections on a studio stand"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "TV Backlight Lengths from 3 to 7 Metres",
+    "handle": "tv-backlight-length-options",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "Size options are 3 Metres, 3.8 Metres, 5 Metres, 6 Metres and 7 Metres. Measure the TV before you pick.",
+    "tags": [
+      "TV backlight length",
+      "LED strip metres",
+      "Volas TV light",
+      "New Arrivals",
+      "3 metres",
+      "7 metres",
+      "buying guide",
+      "Size option",
+      "Electrics",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0006_Gemini_Generated_Image_jo1jgdjo1jgdjo1j.jpg?v=1788440238",
+      "altText": "LED strip reel, USB cable, clip sensor and a black box labelled immersion TV backlight"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/vostora-cinema-immersion-tv-backlight\">Volas Cinema Immersion TV Backlight</a> Size option lists 3 Metres, 3.8 Metres, 5 Metres, 6 Metres and 7 Metres.</p>\n<p>Those are the published lengths. The page does not map a length to a screen size. Measure the back edge of the TV, then pick the Size on the page.</p>\n<p>Read the <a href=\"https://www.volas.net/products/vostora-cinema-immersion-tv-backlight\">Volas backlight listing</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492629754205"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "vostora-cinema-immersion-tv-backlight"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "3"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "TV backlight 3 to 7 metres"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-007"
+      }
+    ]
+  }
+}

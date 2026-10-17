@@ -1,0 +1,11 @@
+query GetShopPolicies {
+  shop {
+    shopPolicies {
+      id
+      title
+      body
+      type
+      url
+    }
+  }
+}

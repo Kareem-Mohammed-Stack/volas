@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010519998813",
+      "title": "Ocean-Themed Play on the Volas Fishing Game Listing",
+      "handle": "ocean-themed-fishing-game",
+      "isPublished": true,
+      "tags": [
+        "buying guide",
+        "colourful playset",
+        "default variant",
+        "educational listing",
+        "kids game",
+        "listed theme",
+        "ocean fishing game",
+        "product guide",
+        "tub photo",
+        "Volas fishing game"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0002_a9d22a61-c895-4396-9a45-944fcb1413ed.jpg?v=1789314960",
+        "altText": "Round blue tub with a white handle labelled fishing game"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

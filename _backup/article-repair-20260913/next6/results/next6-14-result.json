@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010521932125",
+      "title": "Home, Office and Desk Use on the Lamp Listing",
+      "handle": "led-desk-lamp-home-office",
+      "isPublished": true,
+      "tags": [
+        "buying guide",
+        "default variant",
+        "desk setup lamp",
+        "Electrics",
+        "home office lamp",
+        "LED lamp",
+        "listed rooms",
+        "product guide",
+        "RGB glow",
+        "Volas desk lamp"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0000s_0005_Gemini_Generated_Image_utwjiutwjiutwjiu_9cad60fa-77b4-4c9d-b34d-1158b4df534e.jpg?v=1789315717",
+        "altText": "Dark spiral stand with a glowing blue sphere between two discs"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

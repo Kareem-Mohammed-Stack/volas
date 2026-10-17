@@ -1,0 +1,10 @@
+{
+  "after_batch": "FULL-012",
+  "status": "complete",
+  "live_published": 580,
+  "eligible_products": 58,
+  "required_for_eligible": 580,
+  "remaining_eligible": 0,
+  "blocked_not_to_retry_count": 22,
+  "next_resume": null
+}

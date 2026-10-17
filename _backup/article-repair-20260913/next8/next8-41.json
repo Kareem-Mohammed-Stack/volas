@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "USB Power on the Star Projection Lamp",
+    "handle": "usb-power-star-projection-lamp",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "The listing says convenient USB power with easy smart controls. Cable type is not published.",
+    "tags": [
+      "USB star projector",
+      "USB powered lamp",
+      "Volas star lamp",
+      "listed power",
+      "buying guide",
+      "default variant",
+      "smart controls",
+      "hook lamp",
+      "honest listing",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0033_Vostara_USB_Star_Projection_Lamp.jpg?v=1788439221",
+      "altText": "White USB lamp with a hook stem and a perforated top"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/usb-star-projection-lamp\">Volas USB Star Projection Lamp</a> listing says convenient USB power with easy smart controls.</p>\n<p>The page does not name USB-A, USB-C or a remote. The first photo shows a button on the body. Use the cable described in the box.</p>\n<p>Open the <a href=\"https://www.volas.net/products/usb-star-projection-lamp\">Volas star lamp</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492630835549"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "usb-star-projection-lamp"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "4"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "USB powered star lamp"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-008"
+      }
+    ]
+  }
+}

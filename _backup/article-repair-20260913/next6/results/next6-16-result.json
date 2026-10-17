@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010521997661",
+      "title": "What the Desk Lamp Listing Does Not Specify",
+      "handle": "what-led-desk-lamp-listing-omits",
+      "isPublished": true,
+      "tags": [
+        "15W listed",
+        "buying checklist",
+        "default variant",
+        "desk lamp specifications",
+        "Electrics",
+        "honest listing",
+        "missing lamp size",
+        "product guide",
+        "RGB lamp",
+        "Volas desk lamp"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0000s_0005_Gemini_Generated_Image_utwjiutwjiutwjiu_6420841d-7dc0-498e-bec4-ec445ab4fb16.jpg?v=1789315726",
+        "altText": "Dark spiral stand with a glowing blue sphere between two discs"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

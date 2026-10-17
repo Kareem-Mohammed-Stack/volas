@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "What the Animal Night Light Listing Says",
+    "handle": "what-animal-night-light-listing-says",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "The listing says eye-safe illumination, USB rechargeable power, three brightness modes and an animal-inspired design.",
+    "tags": [
+      "animal night light",
+      "rechargeable night light",
+      "Volas night light",
+      "New Arrivals",
+      "Electrics",
+      "USB night light",
+      "three brightness modes",
+      "buying guide",
+      "default variant",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0071_Vostara_Animal_Shape_Rechargeable_Night_Light.jpg?v=1788443557",
+      "altText": "Cream dog-shaped night light lying down with closed eyes"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/sollora-animal-shape-rechargeable-night-light\">Volas Animal Shape Rechargeable Night Light</a> listing says gentle and comfortable eye-safe illumination, convenient USB rechargeable power, three customisable brightness modes, a cute animal-inspired design, and use for bedrooms, nurseries and kids' rooms. It is in New Arrivals and Electrics.</p>\n<p>The first photo is a cream dog-shaped light lying down with closed eyes.</p>\n<p>See the <a href=\"https://www.volas.net/products/sollora-animal-shape-rechargeable-night-light\">Volas animal night light page</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492629131613"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "sollora-animal-shape-rechargeable-night-light"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "1"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "animal shape night light"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-006"
+      }
+    ]
+  }
+}

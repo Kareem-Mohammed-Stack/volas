@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010524160349",
+      "title": "What the Nail Lamp Listing Does Not Specify",
+      "handle": "what-led-nail-lamp-listing-omits",
+      "isPublished": true,
+      "tags": [
+        "66 LEDs",
+        "buying checklist",
+        "default variant",
+        "Electrics",
+        "honest listing",
+        "missing lamp watts",
+        "nail lamp specifications",
+        "product guide",
+        "timer listing",
+        "Volas nail lamp"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0059_Vostara_LED_Nail_Lamp_with_Red_Light_Technology_4e673e61-9f1c-48b4-9b4c-450d9f96a861.jpg?v=1789316496",
+        "altText": "Pink dome nail lamp with a digital display and lights under the rim"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

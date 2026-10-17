@@ -1,0 +1,33 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010507022685",
+      "title": "How to Keep a Mattress Topper From Shifting on the Bed",
+      "handle": "how-to-keep-mattress-topper-in-place",
+      "isPublished": true,
+      "tags": [
+        "Bedding",
+        "Bedroom setup",
+        "Fitted sheet",
+        "Home",
+        "How-to guide",
+        "Keep topper in place",
+        "Mattress toppers",
+        "Quilted topper",
+        "Twin to California King",
+        "Volas",
+        "Volas Mattress Topper"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Untitleddesign_29_7a6df082-0a58-42e4-8a78-67d5d4c3f25c.png?v=1789307837",
+        "altText": "Quilted mattress topper centered on a mattress before the fitted sheet is added"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

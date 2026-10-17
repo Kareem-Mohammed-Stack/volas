@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "What the USB Star Projection Lamp Listing Says",
+    "handle": "what-usb-star-lamp-listing-says",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "The listing says a starry atmosphere, multiple themes, a gentle glow, USB power with smart controls and use for bedrooms, parties and gifts.",
+    "tags": [
+      "USB star lamp",
+      "star projection lamp",
+      "Volas star lamp",
+      "USB projector",
+      "listed themes",
+      "buying guide",
+      "default variant",
+      "bedroom lamp",
+      "smart controls",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0033_Vostara_USB_Star_Projection_Lamp.jpg?v=1788439221",
+      "altText": "White USB lamp with a hook stem and a perforated top"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/usb-star-projection-lamp\">Volas USB Star Projection Lamp</a> listing says create a magical starry atmosphere anywhere, choose from multiple dreamy projection themes, a gentle ambient glow, convenient USB power with easy smart controls, and use for bedrooms, parties and special gifts.</p>\n<p>Magical is listing copy. The first photo is a white hook lamp with a perforated top. Stars are not in that still.</p>\n<p>See the <a href=\"https://www.volas.net/products/usb-star-projection-lamp\">Volas star lamp page</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492630835549"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "usb-star-projection-lamp"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "1"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "USB star projection lamp"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-008"
+      }
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010524324189",
+      "title": "What 10-in-1 Means on This Cleaning Brush",
+      "handle": "what-10-in-1-cleaning-brush-means",
+      "isPublished": true,
+      "tags": [
+        "10-in-1 cleaning brush",
+        "buying guide",
+        "default variant",
+        "Electrics",
+        "honest listing",
+        "listed kit",
+        "multi-head scrubber",
+        "product guide",
+        "rotating brush",
+        "Volas cleaning brush"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0014_a942b6a3-b082-428a-b463-18e68c399985.jpg?v=1789316519",
+        "altText": "White electric cleaning brush with pole attachments and a row of brush heads"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

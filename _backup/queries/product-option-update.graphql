@@ -1,0 +1,25 @@
+mutation productOptionUpdate(
+  $productId: ID!
+  $option: OptionUpdateInput!
+  $optionValuesToUpdate: [OptionValueUpdateInput!]
+) {
+  productOptionUpdate(
+    productId: $productId
+    option: $option
+    optionValuesToUpdate: $optionValuesToUpdate
+  ) {
+    product {
+      id
+      options {
+        name
+        optionValues {
+          name
+        }
+      }
+    }
+    userErrors {
+      field
+      message
+    }
+  }
+}

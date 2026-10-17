@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010526716253",
+      "title": "Children, Teens and Adults on the Set",
+      "handle": "maltose-set-for-children-teens-adults",
+      "isPublished": true,
+      "tags": [
+        "adult fidget",
+        "buying guide",
+        "default variant",
+        "honest listing",
+        "kids squishy set",
+        "listed ages",
+        "Pets",
+        "product guide",
+        "teen fidget set",
+        "Volas stress toys"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0049_Vostara_Piece_Maltose_Stress_Relief_Toys_Set_8fc30876-57e2-4fc5-a933-39d67024396e.jpg?v=1789317475",
+        "altText": "Purple gift box labelled squishy giftbox with eight food-shaped toys on the lid"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010508300637",
+      "title": "How to Choose White, Green, or Pink for a Mini Fan",
+      "handle": "how-to-choose-mini-fan-color",
+      "isPublished": true,
+      "tags": [
+        "Bladeless fan",
+        "Buying guide",
+        "Electrics",
+        "Green fan",
+        "Mini fan colors",
+        "Personal cooling",
+        "Pink fan",
+        "Travel fan",
+        "Volas",
+        "Volas Portable USB Rechargeable Bladeless Mini Fan",
+        "White fan"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_-_Copy_0015_Vostara_Portable_USB_Rechargeable_Bladeless_Mini_Fan.jpg?v=1789308102",
+        "altText": "Color options for the portable bladeless mini fan"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

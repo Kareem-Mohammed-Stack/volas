@@ -1,0 +1,10 @@
+query MarketsAudit {
+  markets(first: 50) {
+    nodes {
+      id
+      name
+      handle
+      status
+    }
+  }
+}

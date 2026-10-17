@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010602639709",
+      "title": "Flexible Silicone on the Ice Mould",
+      "handle": "silicone-ice-mold-flexible-silicone",
+      "isPublished": true,
+      "tags": [
+        "buying guide",
+        "default variant",
+        "flexible ice mould",
+        "honest listing",
+        "how-to",
+        "listed silicone",
+        "mint mould",
+        "product guide",
+        "quick release ice tray",
+        "Volas ice mould"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0041_Vostara_Silicone_Ice_Cube_Mold_628f35e1-734f-4d79-bd7d-6931c6a20f7f.jpg?v=1789384217",
+        "altText": "Mint cylindrical silicone ice mould with inner compartments"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

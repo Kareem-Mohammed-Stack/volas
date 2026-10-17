@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "How to Take Off and Store the Volas Ponytail",
+    "handle": "how-to-store-claw-clip-ponytail",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "Open the clip, lift the piece off, and store it so the wave is not crushed. No wash method is listed.",
+    "tags": [
+      "store ponytail extension",
+      "take off claw clip ponytail",
+      "Volas ponytail",
+      "hairpiece care",
+      "synthetic storage",
+      "claw clip",
+      "wavy ponytail",
+      "how-to",
+      "default variant",
+      "hair accessory"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0037_Vostara_Synthetic_Hair_Ponytail_with_Claw_Clip.jpg?v=1788445930",
+      "altText": "Dark wavy ponytail hairpiece with a clip at the top"
+    },
+    "body": "<p>To remove the <a href=\"https://www.volas.net/products/sollora-synthetic-hair-ponytail-with-claw-clip\">Volas Synthetic Hair Ponytail with Claw Clip</a>, open the claw clip and lift it off your own hair.</p>\n<p>Store it so the clip is closed on air or a stand and the wave is not flattened. The listing does not include a wash or conditioner method. Do not invent one.</p>\n<p>Return to the <a href=\"https://www.volas.net/products/sollora-synthetic-hair-ponytail-with-claw-clip\">Volas ponytail listing</a> if you need the photos again.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492627525981"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "sollora-synthetic-hair-ponytail-with-claw-clip"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "6"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "how to store a claw clip ponytail"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-002"
+      }
+    ]
+  }
+}

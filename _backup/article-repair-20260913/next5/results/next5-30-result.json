@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010520260957",
+      "title": "What Customisable Air-Filled Support Means",
+      "handle": "what-air-filled-lumbar-support-means",
+      "isPublished": true,
+      "tags": [
+        "adjustable air bag",
+        "air-filled lumbar",
+        "Best sellers",
+        "buying guide",
+        "customisable support",
+        "Gray Blue",
+        "honest listing",
+        "listed air bag",
+        "product guide",
+        "Volas lumbar"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/115009e8-ca3b-400c-bdb9-08117c0cc9ba_d889bf21-aa12-4f4d-9060-8f2122081805.jpg?v=1789314988",
+        "altText": "White arched back plate with a raised centre and small nubs on the surface"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

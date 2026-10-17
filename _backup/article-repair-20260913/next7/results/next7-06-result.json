@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010524193117",
+      "title": "How to Use the Volas LED Nail Lamp",
+      "handle": "how-to-use-led-nail-lamp",
+      "isPublished": true,
+      "tags": [
+        "buying guide",
+        "cure gel at home",
+        "default variant",
+        "Electrics",
+        "how to use nail lamp",
+        "how-to",
+        "pink dome",
+        "product guide",
+        "timer lamp",
+        "Volas nail lamp"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0059_Vostara_LED_Nail_Lamp_with_Red_Light_Technology_ac6aa6f1-4a94-4eac-80e4-89205798f17d.jpg?v=1789316501",
+        "altText": "Pink dome nail lamp with a digital display and lights under the rim"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

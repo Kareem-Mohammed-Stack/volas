@@ -1,0 +1,33 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010508005725",
+      "title": "When to Use a Compact Neck Comfort Device at Home",
+      "handle": "when-to-use-a-neck-comfort-device",
+      "isPublished": true,
+      "tags": [
+        "Buying guide",
+        "Compact neck device",
+        "Everyday use",
+        "Home comfort",
+        "How-to guide",
+        "MagicPro",
+        "Rest time",
+        "Volas",
+        "Volas Vitality MagicPro 2.0",
+        "Wearable device",
+        "When to use"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0003_Gemini_Generated_Image_swqmcfswqmcfswqm_fa9f1db5-43e3-4207-aefd-ac66a0d9f838.jpg?v=1789308061",
+        "altText": "Compact Vitality MagicPro 2.0 intended for everyday home comfort"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

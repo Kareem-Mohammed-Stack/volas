@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010520424797",
+      "title": "What the Volas Lumbar Photos Show",
+      "handle": "what-lumbar-plate-photos-show",
+      "isPublished": true,
+      "tags": [
+        "air bag photo",
+        "arched plate",
+        "Best sellers",
+        "buying visual",
+        "Gray Blue",
+        "honest photo",
+        "lumbar plate photo",
+        "product guide",
+        "Volas lumbar",
+        "what the support looks like"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/115009e8-ca3b-400c-bdb9-08117c0cc9ba_60e4e886-cf0c-435a-a756-6ce4fa3a87e4.jpg?v=1789315011",
+        "altText": "White arched back plate with a raised centre and small nubs on the surface"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

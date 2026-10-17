@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "Black or Gold: Choosing a Volas Smart Ring Colour",
+    "handle": "how-to-choose-smart-ring-colour",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "Colour is the only option. Both colours share the same listed battery, Bluetooth and water-resistance lines.",
+    "tags": [
+      "smart ring colour",
+      "black smart ring",
+      "gold smart ring",
+      "Volas Smart Ring",
+      "choose ring colour",
+      "wearable colour",
+      "Electrics",
+      "everyday ring",
+      "Black or Gold",
+      "buying guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0011_Gemini_Generated_Image_lgrmadlgrmadlgrm.jpg?v=1788446100",
+      "altText": "Black and metallic smart rings standing on a studio podium"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/smart-ring\">Volas Smart Ring</a> comes in Black and Gold only. No size selector is listed.</p>\n<p>Colour changes the look. It does not change the listed 7–9 day battery, Bluetooth 5.3 or 5ATM line. If you need a ring size, that measurement is not on the page.</p>\n<p>Choose a colour on the <a href=\"https://www.volas.net/products/smart-ring\">Volas Smart Ring colour options</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492627263837"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "smart-ring"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "2"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "how to choose smart ring colour"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-002"
+      }
+    ]
+  }
+}

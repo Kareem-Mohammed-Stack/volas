@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010520752477",
+      "title": "What the Drawing Board Listing Does Not Specify",
+      "handle": "what-drawing-board-listing-omits",
+      "isPublished": true,
+      "tags": [
+        "acrylic",
+        "buying checklist",
+        "default variant",
+        "drawing board specifications",
+        "glow listing",
+        "honest listing",
+        "kids art",
+        "missing board size",
+        "product guide",
+        "Volas drawing board"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0000s_0004_1353333e-0363-4102-af3e-5db083495e1d.jpg?v=1789315058",
+        "altText": "Dark square drawing board with a mermaid scene and a fan of marker pens"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

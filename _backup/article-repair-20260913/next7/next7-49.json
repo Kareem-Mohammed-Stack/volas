@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "What the Folding Stool Photo Shows",
+    "handle": "what-folding-stool-photos-show",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "The first photo is a cream telescopic stool with a round seat and a black carry strap.",
+    "tags": [
+      "folding stool photo",
+      "what the stool looks like",
+      "Volas stool",
+      "telescopic seat",
+      "buying visual",
+      "default variant",
+      "carry strap",
+      "honest photo",
+      "portable stool",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0000s_0014_281d1cfbc36899fdd93f70c019a10f4d.jpg?v=1788454099",
+      "altText": "Cream telescopic folding stool with a black carry strap"
+    },
+    "body": "<p>The first <a href=\"https://www.volas.net/products/medieval-style-rabbit-family-figurine\">Volas Portable Adjustable Telescopic Folding Stool</a> photo shows a cream round seat, a stacked lattice column and a black strap on the rim.</p>\n<p>That matches a telescopic folding stool. There is one default variant. The URL handle still reads like a figurine; the picture is the stool.</p>\n<p>Look at the <a href=\"https://www.volas.net/products/medieval-style-rabbit-family-figurine\">Volas stool images</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492630212957"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "medieval-style-rabbit-family-figurine"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "2"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "telescopic stool product photo"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-007"
+      }
+    ]
+  }
+}

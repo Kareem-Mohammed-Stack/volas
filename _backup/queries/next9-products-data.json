@@ -1,0 +1,1049 @@
+{
+  "p1": {
+    "id": "gid://shopify/Product/16492631163229",
+    "title": "Volas Advanced Joint Support Formula",
+    "handle": "advanced-joint-support-formula",
+    "status": "ACTIVE",
+    "publishedAt": "2026-09-02T13:08:09Z",
+    "onlineStoreUrl": "https://www.volas.net/products/advanced-joint-support-formula",
+    "vendor": "Sollora",
+    "productType": "",
+    "tags": [],
+    "description": ". Encourages Comfortable Joint Movement & Mobility . Helps Support Natural Flexibility . Promotes Everyday Joint Health & Wellness . Enriched with Botanical & Probiotic Ingredients . Ideal for Maintaining an Active Lifestyle",
+    "descriptionHtml": "<h3>. Encourages Comfortable Joint Movement &amp; Mobility</h3>\n<h3>. Helps Support Natural Flexibility</h3>\n<h3>. Promotes Everyday Joint Health &amp; Wellness</h3>\n<h3>. Enriched with Botanical &amp; Probiotic Ingredients</h3>\n<h3>. Ideal for Maintaining an Active Lifestyle</h3>",
+    "options": [
+      {
+        "name": "Title",
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "collections": {
+      "nodes": [
+        {
+          "title": "New Arrivals",
+          "handle": "new-arrivals"
+        },
+        {
+          "title": "Nutritionals",
+          "handle": "cosmetics"
+        }
+      ]
+    },
+    "variants": {
+      "nodes": [
+        {
+          "title": "Default Title",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Title",
+              "value": "Default Title"
+            }
+          ]
+        }
+      ]
+    },
+    "metafields": {
+      "nodes": [
+        {
+          "namespace": "mc-facebook",
+          "key": "google_product_category",
+          "type": "string",
+          "value": "525"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "data",
+          "type": "json",
+          "value": "{\"reviews\":[],\"hasPre\":false,\"hasNext\":false,\"reviewSummary\":{\"id\":\"s1gdHoLOn0G8jxhP3Pen\",\"shopId\":\"a7r3ctOx65BF4bo09V9f\",\"productId\":16492631163229,\"createdAt\":\"2026-09-02T13:08:11.383Z\",\"five_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"four_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"three_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"two_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"one_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0}}}"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "review_avg",
+          "type": "single_line_text_field",
+          "value": "0.0"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "review_count",
+          "type": "number_integer",
+          "value": "0"
+        },
+        {
+          "namespace": "reviews",
+          "key": "rating_count",
+          "type": "number_integer",
+          "value": "0"
+        },
+        {
+          "namespace": "custom",
+          "key": "landing_images",
+          "type": "list.file_reference",
+          "value": "[\"gid://shopify/MediaImage/77000739881309\",\"gid://shopify/MediaImage/77000739914077\",\"gid://shopify/MediaImage/77000739946845\",\"gid://shopify/MediaImage/77000740045149\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "route-of-administration",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1892903158109\"]"
+        }
+      ]
+    },
+    "featuredMedia": {
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0069_Vostara_Advanced_Joint_Support_Formula.jpg?v=1788443145",
+        "altText": "",
+        "width": 1080,
+        "height": 1080
+      }
+    },
+    "media": {
+      "nodes": [
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0069_Vostara_Advanced_Joint_Support_Formula.jpg?v=1788443145",
+            "altText": "",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_-_Copy_0014_Vostara_Advanced_Joint_Support_Formula.jpg?v=1788354492",
+            "altText": "",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/O1CN01sKv87f2EsSWLjAmvZ__2222192108800-0-cib.jpg?v=1788354492",
+            "altText": "",
+            "width": 760,
+            "height": 760
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/IMG-20260602-WA0018.jpg?v=1788354492",
+            "altText": "",
+            "width": 1033,
+            "height": 1280
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/O1CN01Gp5TUS2EsSWNNiBam__2222192108800-0-cib_1.jpg?v=1788354492",
+            "altText": "",
+            "width": 1080,
+            "height": 1080
+          }
+        }
+      ]
+    }
+  },
+  "p2": {
+    "id": "gid://shopify/Product/16492631261533",
+    "title": "Volas Best Nature's Cosmetics Organic Soursop Oil",
+    "handle": "best-natures-cosmetics-organic-soursop-oil",
+    "status": "ACTIVE",
+    "publishedAt": "2026-09-02T13:08:10Z",
+    "onlineStoreUrl": "https://www.volas.net/products/best-natures-cosmetics-organic-soursop-oil",
+    "vendor": "Sollora",
+    "productType": "",
+    "tags": [],
+    "description": ". Pure & Naturally Sourced Formula . Cold-Pressed to Preserve Natural Quality . Deep Moisture for Skin & Hair Care . Versatile Oil for Everyday Beauty Use . Naturally Rich in Nourishing Fatty Acids",
+    "descriptionHtml": "<h3>. Pure &amp; Naturally Sourced Formula</h3>\n<h3>. Cold-Pressed to Preserve Natural Quality</h3>\n<h3>. Deep Moisture for Skin &amp; Hair Care</h3>\n<h3>. Versatile Oil for Everyday Beauty Use</h3>\n<h3>. Naturally Rich in Nourishing Fatty Acids</h3>",
+    "options": [
+      {
+        "name": "Title",
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "collections": {
+      "nodes": [
+        {
+          "title": "New Arrivals",
+          "handle": "new-arrivals"
+        },
+        {
+          "title": "Nutritionals",
+          "handle": "cosmetics"
+        }
+      ]
+    },
+    "variants": {
+      "nodes": [
+        {
+          "title": "Default Title",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Title",
+              "value": "Default Title"
+            }
+          ]
+        }
+      ]
+    },
+    "metafields": {
+      "nodes": [
+        {
+          "namespace": "shopify",
+          "key": "material",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1886387765597\",\"gid://shopify/Metaobject/1886387929437\"]"
+        },
+        {
+          "namespace": "mc-facebook",
+          "key": "google_product_category",
+          "type": "string",
+          "value": "6104"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "data",
+          "type": "json",
+          "value": "{\"reviews\":[],\"hasPre\":false,\"hasNext\":false,\"reviewSummary\":{\"id\":\"cXZgJqCO9zNML0t2mOTi\",\"shopId\":\"a7r3ctOx65BF4bo09V9f\",\"productId\":16492631261533,\"createdAt\":\"2026-09-02T13:08:12.708Z\",\"five_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"four_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"three_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"two_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"one_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0}}}"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "review_avg",
+          "type": "single_line_text_field",
+          "value": "0.0"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "review_count",
+          "type": "number_integer",
+          "value": "0"
+        },
+        {
+          "namespace": "reviews",
+          "key": "rating_count",
+          "type": "number_integer",
+          "value": "0"
+        },
+        {
+          "namespace": "custom",
+          "key": "landing_images",
+          "type": "list.file_reference",
+          "value": "[\"gid://shopify/MediaImage/77000928461149\",\"gid://shopify/MediaImage/77000928493917\",\"gid://shopify/MediaImage/77000928559453\",\"gid://shopify/MediaImage/77000928526685\"]"
+        }
+      ]
+    },
+    "featuredMedia": {
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0067_Vostara_Best_Nature_s_Cosmetics_Organic_Soursop_Oil.jpg?v=1788438932",
+        "altText": "",
+        "width": 1080,
+        "height": 1080
+      }
+    },
+    "media": {
+      "nodes": [
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0067_Vostara_Best_Nature_s_Cosmetics_Organic_Soursop_Oil.jpg?v=1788438932",
+            "altText": "",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_-_Copy_0012_Vostara_Best_Nature_s_Cosmetics_Organic_Soursop_Oil.jpg?v=1788354493",
+            "altText": "",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/IMG-20260602-WA0022.jpg?v=1788354493",
+            "altText": "",
+            "width": 1033,
+            "height": 1280
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/IMG-20260602-WA0020.jpg?v=1788354493",
+            "altText": "",
+            "width": 1033,
+            "height": 1280
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/IMG-20260602-WA0021.jpg?v=1788354493",
+            "altText": "",
+            "width": 1033,
+            "height": 1280
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/O1CN01AErb0E1yBpfu4cDZJ__2218846956541-0-cib.jpg?v=1788354493",
+            "altText": "",
+            "width": 800,
+            "height": 800
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/O1CN01SNNxgY1yBpftywN8p__2218846956541-0-cib.jpg?v=1788354493",
+            "altText": "",
+            "width": 800,
+            "height": 800
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/O1CN0120EFVx1yBpfvpwKdR__2218846956541-0-cib.jpg?v=1788354493",
+            "altText": "",
+            "width": 800,
+            "height": 800
+          }
+        }
+      ]
+    }
+  },
+  "p3": {
+    "id": "gid://shopify/Product/16492631392605",
+    "title": "Volas Remote Control Color Changing Jellyfish USB Night Light",
+    "handle": "remote-control-color-changing-jellyfish-usb-night-light",
+    "status": "ACTIVE",
+    "publishedAt": "2026-09-02T13:08:11Z",
+    "onlineStoreUrl": "https://www.volas.net/products/remote-control-color-changing-jellyfish-usb-night-light",
+    "vendor": "Sollora",
+    "productType": "",
+    "tags": [],
+    "description": ". Mesmerizing Floating Jellyfish Illusion . 16 Colorful Lighting Effects to Choose From . Easy Wireless Remote Control . Calming Ambient Glow for Any Space . USB Powered with Energy-Saving Performance",
+    "descriptionHtml": "<ul>\n<li>\n<h3>. Mesmerizing Floating Jellyfish Illusion</h3>\n<h3>. 16 Colorful Lighting Effects to Choose From</h3>\n<h3>. Easy Wireless Remote Control</h3>\n<h3>. Calming Ambient Glow for Any Space</h3>\n<h3>. USB Powered with Energy-Saving Performance</h3>\n</li>\n</ul>",
+    "options": [
+      {
+        "name": "Title",
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "collections": {
+      "nodes": [
+        {
+          "title": "Electrics",
+          "handle": "electrics"
+        }
+      ]
+    },
+    "variants": {
+      "nodes": [
+        {
+          "title": "Default Title",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Title",
+              "value": "Default Title"
+            }
+          ]
+        }
+      ]
+    },
+    "metafields": {
+      "nodes": [
+        {
+          "namespace": "shopify",
+          "key": "color-pattern",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1863532183901\",\"gid://shopify/Metaobject/1886386913629\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "material",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1886387929437\"]"
+        },
+        {
+          "namespace": "mc-facebook",
+          "key": "google_product_category",
+          "type": "string",
+          "value": "505826"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "data",
+          "type": "json",
+          "value": "{\"reviews\":[],\"hasPre\":false,\"hasNext\":false,\"reviewSummary\":{\"id\":\"LSkf6U0zjWZfTTG7LbNY\",\"shopId\":\"a7r3ctOx65BF4bo09V9f\",\"productId\":16492631392605,\"createdAt\":\"2026-09-02T13:08:14.011Z\",\"five_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"four_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"three_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"two_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"one_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0}}}"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "review_avg",
+          "type": "single_line_text_field",
+          "value": "0.0"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "review_count",
+          "type": "number_integer",
+          "value": "0"
+        },
+        {
+          "namespace": "reviews",
+          "key": "rating_count",
+          "type": "number_integer",
+          "value": "0"
+        },
+        {
+          "namespace": "custom",
+          "key": "landing_images",
+          "type": "list.file_reference",
+          "value": "[\"gid://shopify/MediaImage/77027735011677\",\"gid://shopify/MediaImage/77027735044445\",\"gid://shopify/MediaImage/77027735077213\",\"gid://shopify/MediaImage/77027734946141\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "switch-control-type",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1892950376797\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "lighting-features",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1894483362141\",\"gid://shopify/Metaobject/1892908990813\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "mounting-type",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1892902273373\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "power-source",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1892902175069\"]"
+        }
+      ]
+    },
+    "featuredMedia": {
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0044_Vostara_Remote_Control_Color_Changing_Jellyfish_USB_Night_Light.jpg?v=1788438857",
+        "altText": "",
+        "width": 1080,
+        "height": 1080
+      }
+    },
+    "media": {
+      "nodes": [
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0044_Vostara_Remote_Control_Color_Changing_Jellyfish_USB_Night_Light.jpg?v=1788438857",
+            "altText": "",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_-_Copy_0031_Vostara_Remote_Control_Color_Changing_Jellyfish_USB_Night_Light.jpg?v=1788354494",
+            "altText": "",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/4c0776608e5f8b6c054003e53ac102fe.jpg?v=1788354494",
+            "altText": "",
+            "width": 1254,
+            "height": 1254
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/8dcaeaa7-3c27-4249-b077-d838a630e469.webp?v=1788354494",
+            "altText": "",
+            "width": 800,
+            "height": 800
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/4734314d-39a2-43f8-8134-6dae5ed361e5_1.webp?v=1788354494",
+            "altText": "",
+            "width": 800,
+            "height": 800
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/523a35b2-c1af-4926-ad4b-72a2ac2b99fc.webp?v=1788354494",
+            "altText": "",
+            "width": 800,
+            "height": 800
+          }
+        }
+      ]
+    }
+  },
+  "p4": {
+    "id": "gid://shopify/Product/16492631589213",
+    "title": "Volas Cordless Turbo Jet Leaf Blower",
+    "handle": "cordless-turbo-jet-leaf-blower",
+    "status": "ACTIVE",
+    "publishedAt": "2026-09-02T13:08:12Z",
+    "onlineStoreUrl": "https://www.volas.net/products/cordless-turbo-jet-leaf-blower",
+    "vendor": "Sollora",
+    "productType": "",
+    "tags": [],
+    "description": ". Ultra-Strong 300,000 RPM Airflow Power . Wireless & Portable for Convenient Use . Dual Rechargeable Battery Setup Included . Lightweight Design for Effortless Handling . Rapid Removal of Leaves, Dust & Debris",
+    "descriptionHtml": "<h3>. Ultra-Strong 300,000 RPM Airflow Power</h3>\n<h3>. Wireless &amp; Portable for Convenient Use</h3>\n<h3>. Dual Rechargeable Battery Setup Included</h3>\n<h3>. Lightweight Design for Effortless Handling</h3>\n<h3>. Rapid Removal of Leaves, Dust &amp; Debris</h3>",
+    "options": [
+      {
+        "name": "Title",
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "collections": {
+      "nodes": [
+        {
+          "title": "New Arrivals",
+          "handle": "new-arrivals"
+        },
+        {
+          "title": "Electrics",
+          "handle": "electrics"
+        }
+      ]
+    },
+    "variants": {
+      "nodes": [
+        {
+          "title": "Default Title",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Title",
+              "value": "Default Title"
+            }
+          ]
+        }
+      ]
+    },
+    "metafields": {
+      "nodes": [
+        {
+          "namespace": "shopify",
+          "key": "color-pattern",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1863532183901\"]"
+        },
+        {
+          "namespace": "mc-facebook",
+          "key": "google_product_category",
+          "type": "string",
+          "value": "3340"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "data",
+          "type": "json",
+          "value": "{\"reviews\":[],\"hasPre\":false,\"hasNext\":false,\"reviewSummary\":{\"id\":\"INGQ7CsYYBt5kLqr4ItC\",\"shopId\":\"a7r3ctOx65BF4bo09V9f\",\"productId\":16492631589213,\"createdAt\":\"2026-09-02T13:08:15.342Z\",\"five_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"four_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"three_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"two_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"one_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0}}}"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "review_avg",
+          "type": "single_line_text_field",
+          "value": "0.0"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "review_count",
+          "type": "number_integer",
+          "value": "0"
+        },
+        {
+          "namespace": "reviews",
+          "key": "rating_count",
+          "type": "number_integer",
+          "value": "0"
+        },
+        {
+          "namespace": "custom",
+          "key": "landing_images",
+          "type": "list.file_reference",
+          "value": "[\"gid://shopify/MediaImage/77000680112477\",\"gid://shopify/MediaImage/77000680178013\",\"gid://shopify/MediaImage/77000680210781\",\"gid://shopify/MediaImage/77000680243549\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "power-source",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1892901224797\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "battery-type",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1892901257565\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "compatible-leaf-blower-style",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1892901192029\"]"
+        }
+      ]
+    },
+    "featuredMedia": {
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0000_Gemini_Generated_Image_r1zx3lr1zx3lr1zx.jpg?v=1788438754",
+        "altText": "",
+        "width": 1080,
+        "height": 1080
+      }
+    },
+    "media": {
+      "nodes": [
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0000_Gemini_Generated_Image_r1zx3lr1zx3lr1zx.jpg?v=1788438754",
+            "altText": "",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_-_Copy_0000_Gemini_Generated_Image_r1zx3lr1zx3lr1zx.jpg?v=1788354496",
+            "altText": "",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/IMG-20260602-WA0038_1.jpg?v=1788354496",
+            "altText": "",
+            "width": 1033,
+            "height": 1280
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/IMG-20260602-WA0035.jpg?v=1788354496",
+            "altText": "",
+            "width": 1033,
+            "height": 1280
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/IMG-20260602-WA0036.jpg?v=1788354496",
+            "altText": "",
+            "width": 1033,
+            "height": 1280
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/O1CN01IJsNbi1ybTyTwtKAr__2219445036597-0-cib.jpg?v=1788354496",
+            "altText": "",
+            "width": 800,
+            "height": 800
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/O1CN018bKT2Z2FY8SFf44tE__2217743988891-0-cib.jpg?v=1788354496",
+            "altText": "",
+            "width": 800,
+            "height": 800
+          }
+        }
+      ]
+    }
+  },
+  "p5": {
+    "id": "gid://shopify/Product/16492631720285",
+    "title": "Volas Haisstronica 340PCS Solder",
+    "handle": "haisstronica-340pcs-solder",
+    "status": "ACTIVE",
+    "publishedAt": "2026-09-02T13:08:14Z",
+    "onlineStoreUrl": "https://www.volas.net/products/haisstronica-340pcs-solder",
+    "vendor": "Sollora",
+    "productType": "",
+    "tags": [],
+    "description": "• Waterproof & All-Weather Protection • Built-In Solder Ring for Reliable Connections • Strong & Corrosion-Resistant Design • Complete 340-Piece Variety Pack • Quick & Secure Wire Connections",
+    "descriptionHtml": "<h3>• Waterproof &amp; All-Weather Protection</h3>\n<h3>• Built-In Solder Ring for Reliable Connections</h3>\n<h3>• Strong &amp; Corrosion-Resistant Design</h3>\n<h3>• Complete 340-Piece Variety Pack</h3>\n<h3>• Quick &amp; Secure Wire Connections</h3>",
+    "options": [
+      {
+        "name": "Title",
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "collections": {
+      "nodes": [
+        {
+          "title": "Best sellers",
+          "handle": "best-sellers"
+        }
+      ]
+    },
+    "variants": {
+      "nodes": [
+        {
+          "title": "Default Title",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Title",
+              "value": "Default Title"
+            }
+          ]
+        }
+      ]
+    },
+    "metafields": {
+      "nodes": [
+        {
+          "namespace": "shopify",
+          "key": "color-pattern",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1886386946397\",\"gid://shopify/Metaobject/1863532183901\",\"gid://shopify/Metaobject/1886386913629\",\"gid://shopify/Metaobject/1886387405149\",\"gid://shopify/Metaobject/1863532249437\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "material",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1886387929437\",\"gid://shopify/Metaobject/1886387863901\"]"
+        },
+        {
+          "namespace": "mc-facebook",
+          "key": "google_product_category",
+          "type": "string",
+          "value": "503729"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "data",
+          "type": "json",
+          "value": "{\"reviews\":[],\"hasPre\":false,\"hasNext\":false,\"reviewSummary\":{\"id\":\"zXBn2FxDu83zuS3NCNu0\",\"shopId\":\"a7r3ctOx65BF4bo09V9f\",\"productId\":16492631720285,\"createdAt\":\"2026-09-02T13:08:16.750Z\",\"five_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"four_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"three_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"two_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"one_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0}}}"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "review_avg",
+          "type": "single_line_text_field",
+          "value": "0.0"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "review_count",
+          "type": "number_integer",
+          "value": "0"
+        },
+        {
+          "namespace": "reviews",
+          "key": "rating_count",
+          "type": "number_integer",
+          "value": "0"
+        },
+        {
+          "namespace": "custom",
+          "key": "landing_images",
+          "type": "list.file_reference",
+          "value": "[\"gid://shopify/MediaImage/77000956805469\",\"gid://shopify/MediaImage/77000956772701\",\"gid://shopify/MediaImage/77000956871005\",\"gid://shopify/MediaImage/77000956838237\"]"
+        }
+      ]
+    },
+    "featuredMedia": {
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0019_Gemini_Generated_Image_ptnzvlptnzvlptnz.jpg?v=1788438655",
+        "altText": "",
+        "width": 1080,
+        "height": 1080
+      }
+    },
+    "media": {
+      "nodes": [
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0019_Gemini_Generated_Image_ptnzvlptnzvlptnz.jpg?v=1788438655",
+            "altText": "",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_-_Copy_0053_Gemini_Generated_Image_ptnzvlptnzvlptnz_ee597a96-34c3-4ba2-a10a-5d36bb38edd8.jpg?v=1788354497",
+            "altText": "",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/IMG-20260602-WA0052.jpg?v=1788354497",
+            "altText": "",
+            "width": 1033,
+            "height": 1280
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/IMG-20260602-WA0051.jpg?v=1788354497",
+            "altText": "",
+            "width": 1033,
+            "height": 1280
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/IMG-20260602-WA0053.jpg?v=1788354497",
+            "altText": "",
+            "width": 1033,
+            "height": 1280
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/O1CN01br9rcG1wyio2a8l0e__991426377-0-cib.jpg?v=1788354497",
+            "altText": "",
+            "width": 1500,
+            "height": 1500
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/O1CN0132Lf651wyio3lsZEA__991426377-0-cib.jpg?v=1788354497",
+            "altText": "",
+            "width": 1500,
+            "height": 1500
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/O1CN01YRnptN1wyio3xl2yF__991426377-0-cib.jpg?v=1788354497",
+            "altText": "",
+            "width": 1500,
+            "height": 1500
+          }
+        }
+      ]
+    }
+  },
+  "p6": {
+    "id": "gid://shopify/Product/16492631851357",
+    "title": "Volas Electric Toothbrush",
+    "handle": "electric-toothbrush",
+    "status": "ACTIVE",
+    "publishedAt": "2026-09-02T13:08:15Z",
+    "onlineStoreUrl": "https://www.volas.net/products/electric-toothbrush",
+    "vendor": "Sollora",
+    "productType": "",
+    "tags": [],
+    "description": ". Powerful 32,000 Sonic Vibrations Per Minute . Smart Pressure Sensor for Gentle Brushing . Sleek Ultra-Slim Aluminum Body . Long-Lasting Battery Up to 45 Days . Wireless USB Charging with Travel Case",
+    "descriptionHtml": "<h3>. Powerful 32,000 Sonic Vibrations Per Minute</h3>\n<h3>. Smart Pressure Sensor for Gentle Brushing</h3>\n<h3>. Sleek Ultra-Slim Aluminum Body</h3>\n<h3>. Long-Lasting Battery Up to 45 Days</h3>\n<h3>. Wireless USB Charging with Travel Case</h3>",
+    "options": [
+      {
+        "name": "Title",
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "collections": {
+      "nodes": [
+        {
+          "title": "Electrics",
+          "handle": "electrics"
+        }
+      ]
+    },
+    "variants": {
+      "nodes": [
+        {
+          "title": "Default Title",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Title",
+              "value": "Default Title"
+            }
+          ]
+        }
+      ]
+    },
+    "metafields": {
+      "nodes": [
+        {
+          "namespace": "shopify",
+          "key": "color-pattern",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1863532183901\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "material",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1886387929437\",\"gid://shopify/Metaobject/1886387667293\"]"
+        },
+        {
+          "namespace": "mc-facebook",
+          "key": "google_product_category",
+          "type": "string",
+          "value": "527"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "data",
+          "type": "json",
+          "value": "{\"reviews\":[],\"hasPre\":false,\"hasNext\":false,\"reviewSummary\":{\"id\":\"l1pwwoHbJD90imWCEKM8\",\"shopId\":\"a7r3ctOx65BF4bo09V9f\",\"productId\":16492631851357,\"createdAt\":\"2026-09-02T13:08:17.846Z\",\"five_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"four_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"three_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"two_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"one_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0}}}"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "review_avg",
+          "type": "single_line_text_field",
+          "value": "0.0"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "review_count",
+          "type": "number_integer",
+          "value": "0"
+        },
+        {
+          "namespace": "reviews",
+          "key": "rating_count",
+          "type": "number_integer",
+          "value": "0"
+        },
+        {
+          "namespace": "custom",
+          "key": "landing_images",
+          "type": "list.file_reference",
+          "value": "[\"gid://shopify/MediaImage/77000935702877\",\"gid://shopify/MediaImage/77000935801181\",\"gid://shopify/MediaImage/77000935833949\",\"gid://shopify/MediaImage/77000935866717\"]"
+        }
+      ]
+    },
+    "featuredMedia": {
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0023_Gemini_Generated_Image_fc3p5sfc3p5sfc3p.jpg?v=1788438637",
+        "altText": "",
+        "width": 1080,
+        "height": 1080
+      }
+    },
+    "media": {
+      "nodes": [
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0023_Gemini_Generated_Image_fc3p5sfc3p5sfc3p.jpg?v=1788438637",
+            "altText": "",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_-_Copy_0057_Gemini_Generated_Image_fc3p5sfc3p5sfc3p.jpg?v=1788354498",
+            "altText": "",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/IMG-20260602-WA0042.jpg?v=1788354498",
+            "altText": "",
+            "width": 1033,
+            "height": 1280
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/556ad435-894e-47ae-90bd-de830f94866e.webp?v=1788354498",
+            "altText": "",
+            "width": 800,
+            "height": 800
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/IMG-20260602-WA0043.jpg?v=1788354497",
+            "altText": "",
+            "width": 1033,
+            "height": 1280
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/a2f6b7a8-0df6-41d7-9eb1-141f6776f6a0.webp?v=1788354498",
+            "altText": "",
+            "width": 800,
+            "height": 800
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/a7b35982-0c63-41c1-8d1b-444112ba34fb.webp?v=1788354498",
+            "altText": "",
+            "width": 800,
+            "height": 800
+          }
+        }
+      ]
+    }
+  }
+}

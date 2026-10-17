@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "How to Use the Volas Pants Hanger",
+    "handle": "how-to-use-folding-pants-hanger",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "Hang the listed bar on a rail and use the holes for hangers. A weight limit is not published.",
+    "tags": [
+      "how to use pants hanger",
+      "hang folding closet bar",
+      "Volas pants hanger",
+      "Best sellers",
+      "how-to",
+      "default variant",
+      "buying guide",
+      "round holes",
+      "foldable",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0000s_0011_483766f2-bc2d-42cd-b39f-d1e76d0af23a_1.jpg?v=1788454059",
+      "altText": "Gold folding bar hanger with two hooks and round holes"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/aluminum-alloy-folding-pants-hanger\">Volas Aluminum Alloy Folding Pants Hanger</a> is listed as a foldable closet hanger. One default variant is listed.</p>\n<p>Hook one or both ends on a rail. Put other hangers through the holes if that is how you use it. Do not overload the bar.</p>\n<p>Read the <a href=\"https://www.volas.net/products/aluminum-alloy-folding-pants-hanger\">Volas hanger</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492633981277"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "aluminum-alloy-folding-pants-hanger"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "9"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "how to use a folding pants hanger"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-011"
+      }
+    ]
+  }
+}

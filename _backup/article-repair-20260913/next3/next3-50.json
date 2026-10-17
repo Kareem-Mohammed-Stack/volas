@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "Who the Volas EMS Foot Massage Pad Is For",
+    "handle": "who-the-ems-foot-pad-is-for",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "It suits someone who wants a listed one-touch foot pad and will treat pulse and therapy wording as consumer copy, not treatment.",
+    "tags": [
+      "who needs a foot pad",
+      "EMS foot massager",
+      "Volas foot pad",
+      "buying guide",
+      "home foot pad",
+      "one-touch operation",
+      "default variant",
+      "pulse listing",
+      "honest listing",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0068_Vostara_Ankle_Balance_Board.jpg?v=1788444448",
+      "altText": "Black square foot pad with two outlined foot shapes and a top button"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/sollora-ems-foot-massage-pad-with-pulse-technology\">Volas EMS Foot Massage Pad with Pulse Technology</a> may suit you if you want a portable foot pad with the listed one-touch and pulse lines, and the photo pad is what you expect.</p>\n<p>It is a weaker fit if you need a published programme list, a medical-device statement or a size in centimetres. Those are not on the page. Skip it if a clinician has told you not to use electrical foot pads.</p>\n<p>Open the <a href=\"https://www.volas.net/products/sollora-ems-foot-massage-pad-with-pulse-technology\">Volas EMS foot pad page</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492628083037"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "sollora-ems-foot-massage-pad-with-pulse-technology"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "3"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "who an EMS foot pad is for"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-003"
+      }
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+query LookupHandle($query: String!) {
+  articles(first: 5, query: $query) {
+    nodes {
+      id
+      title
+      handle
+      isPublished
+      tags
+      image { url altText }
+      blog { id handle title }
+    }
+  }
+}

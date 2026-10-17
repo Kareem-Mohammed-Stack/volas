@@ -1,0 +1,17 @@
+{
+  "productId": "gid://shopify/Product/16492628902237",
+  "option": {
+    "id": "gid://shopify/ProductOption/19427831906653",
+    "name": "Color"
+  },
+  "optionValuesToUpdate": [
+    {
+      "id": "gid://shopify/ProductOptionValue/16160720650589",
+      "name": "White"
+    },
+    {
+      "id": "gid://shopify/ProductOptionValue/16160720683357",
+      "name": "Orange"
+    }
+  ]
+}

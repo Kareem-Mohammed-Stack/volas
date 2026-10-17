@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010517016925",
+      "title": "How the Adjustable Straps Are Listed on the Walking Pillow",
+      "handle": "walking-pillow-adjustable-straps",
+      "isPublished": true,
+      "tags": [
+        "adjustable walking pillow",
+        "buying guide",
+        "default variant",
+        "how-to",
+        "listed straps",
+        "product guide",
+        "snug fit straps",
+        "toddler pad",
+        "Volas walking pillow",
+        "wearable pillow"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0061_Vostara_Infant_Anti-Fall_Head_Protection_Pillow_60d73957-6f41-4d53-808d-b455497273a7.jpg?v=1789313883",
+        "altText": "White and green turtle-shaped wearable pad with a ring head and a shell back"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "Compact Lightweight Wording on the Tiller",
+    "handle": "garden-tiller-compact-lightweight",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "Compact, lightweight and easy to manoeuvre is listing copy. A kilogram weight is not published.",
+    "tags": [
+      "lightweight tiller",
+      "compact garden tiller",
+      "Volas garden tiller",
+      "Electrics",
+      "listed weight wording",
+      "buying guide",
+      "default variant",
+      "honest listing",
+      "handheld",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0015_Gemini_Generated_Image_y16pfhy16pfhy16p.jpg?v=1788433953",
+      "altText": "Three orange cordless garden tools including a tiller head and a long pole"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/handheld-electric-garden-tiller-and-weeder\">Volas Handheld Electric Garden Tiller and Weeder</a> listing says compact, lightweight and easy to manoeuvre.</p>\n<p>Those words are merchant copy. No kilogram figure is published. The long pole in the first photo is a different reach than the short handle.</p>\n<p>See the <a href=\"https://www.volas.net/products/handheld-electric-garden-tiller-and-weeder\">Volas tiller details</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492633588061"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "handheld-electric-garden-tiller-and-weeder"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "5"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "lightweight handheld tiller"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-011"
+      }
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010515673437",
+      "title": "Mobility Support Is Not a Treatment on This Listing",
+      "handle": "harness-mobility-support-not-treatment",
+      "isPublished": true,
+      "tags": [
+        "buying guide",
+        "dog mobility support",
+        "hind leg wording",
+        "honest listing",
+        "not a treatment",
+        "Pets collection",
+        "product guide",
+        "support harness",
+        "vet advice",
+        "Volas dog harness"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0051_Vostara_Pet_Dog_Rear_Leg_Injury_Recovery_Support_Harness_c2913ede-bf19-447b-8c70-611803612bf7.jpg?v=1789313003",
+        "altText": "Golden retriever standing with a wide grey band around its midsection"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

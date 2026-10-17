@@ -1,0 +1,33 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010507350365",
+      "title": "How to Store PVC Shoe Covers After Outdoor Use",
+      "handle": "how-to-store-pvc-shoe-covers",
+      "isPublished": true,
+      "tags": [
+        "After outdoor use",
+        "Blue or White",
+        "Footwear",
+        "How-to guide",
+        "Outdoor",
+        "PVC care",
+        "Store shoe covers",
+        "Travel packing",
+        "Volas",
+        "Volas Waterproof Non-Slip PVC Shoe Covers",
+        "Waterproof gear"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/b1b40a3a-c9b9-43c5-984a-cf6d78380f5f_601eb097-f4cf-4c74-bcf6-614bf84515bc.webp?v=1789307972",
+        "altText": "PVC shoe covers stored as a pair after outdoor use"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

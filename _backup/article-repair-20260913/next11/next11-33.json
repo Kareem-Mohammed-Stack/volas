@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "Walks and Trips Wording on the Carrier",
+    "handle": "pet-carrier-walks-and-trips",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "Great for walks, trips and everyday adventures is listing copy. Airline rules are not published.",
+    "tags": [
+      "walks pet carrier",
+      "travel dog carrier listing",
+      "Volas pet carrier",
+      "Pets",
+      "listed trips",
+      "buying guide",
+      "default variant",
+      "honest listing",
+      "everyday use",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0054_Vostara_pet_Carrier_Backpack_for_Small_Dogs.jpg?v=1788432253",
+      "altText": "Cream and brown front-carry pet bag with a bear pocket and leg holes"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/pet-carrier-backpack-for-small-dogps\">Volas pet Carrier Backpack for Small Dogs</a> listing says it is great for walks, trips and everyday adventures.</p>\n<p>Great is listing copy. This page does not name airline cabin rules. Check your own travel rules before you pack a pet.</p>\n<p>Look at the <a href=\"https://www.volas.net/products/pet-carrier-backpack-for-small-dogps\">Volas carrier page</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492634308957"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "pet-carrier-backpack-for-small-dogps"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "6"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "pet carrier for walks and trips"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-011"
+      }
+    ]
+  }
+}

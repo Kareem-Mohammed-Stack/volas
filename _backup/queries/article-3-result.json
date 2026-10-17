@@ -1,0 +1,33 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010505580893",
+      "title": "What a Mattress Topper Changes If You Keep Your Current Mattress",
+      "handle": "what-a-mattress-topper-changes",
+      "isPublished": true,
+      "tags": [
+        "Bedding",
+        "Bedroom shoppers",
+        "Home",
+        "Keep existing mattress",
+        "Mattress toppers",
+        "Product benefits",
+        "Quilted topper",
+        "Sleep surface",
+        "Volas",
+        "Volas Mattress Topper",
+        "White and Black options"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Untitleddesign_29.png?v=1789306271",
+        "altText": "White quilted mattress topper on a made bed"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

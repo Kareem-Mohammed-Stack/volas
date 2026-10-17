@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "Check the Photos Before You Buy the Volas Woven Bag",
+    "handle": "check-photos-before-buying-woven-bag",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "Because the listing mentions both a handmade bag and a DIY kit, the photos are the best check before checkout.",
+    "tags": [
+      "woven bag photos",
+      "product photo check",
+      "Volas woven bag",
+      "DIY or finished",
+      "accessories",
+      "buying caution",
+      "four colours",
+      "handmade listing",
+      "crossbody photos",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0062_Vostara_Handmade_Woven_Crossbody_Bag.jpg?v=1788445975",
+      "altText": "Small black crocheted handbag with a top handle on a studio stand"
+    },
+    "body": "<p>If you are considering the <a href=\"https://www.volas.net/products/sollora-handmade-woven-crossbody-bag\">Volas Handmade Woven Crossbody Bag</a>, look at every product image as well as the bullets.</p>\n<p>Handmade bag copy and DIY crochet kit copy both appear. The first photo is a finished black top-handle bag. Photos decide whether you are comfortable ordering. Colour still has to be chosen from White, Black, Yellow and Navy.</p>\n<p>Compare the <a href=\"https://www.volas.net/products/sollora-handmade-woven-crossbody-bag\">Volas woven bag images and options</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492627460445"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "sollora-handmade-woven-crossbody-bag"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "10"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "check woven bag photos"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-002"
+      }
+    ]
+  }
+}

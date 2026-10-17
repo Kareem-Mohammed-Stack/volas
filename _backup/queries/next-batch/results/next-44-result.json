@@ -1,0 +1,33 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010508464477",
+      "title": "Who a Personal USB Mini Fan Is For",
+      "handle": "who-a-personal-mini-fan-is-for",
+      "isPublished": true,
+      "tags": [
+        "Bladeless",
+        "Buying guide",
+        "Desk fan",
+        "Electrics",
+        "Personal cooling",
+        "Quiet fan",
+        "Travel shoppers",
+        "USB rechargeable",
+        "Volas",
+        "Volas Portable USB Rechargeable Bladeless Mini Fan",
+        "Who it is for"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/WhatsApp_Image_2026-06-25_at_11.51.30_PM_fd2fbc41-fdee-416a-bdef-8c21d7dee841.jpg?v=1789308134",
+        "altText": "Personal USB mini fan for compact everyday cooling"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

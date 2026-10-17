@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010521866589",
+      "title": "Hand Gesture Operation on the Volas Lamp",
+      "handle": "hand-gesture-led-desk-lamp",
+      "isPublished": true,
+      "tags": [
+        "buying guide",
+        "default variant",
+        "Electrics",
+        "gesture desk lamp",
+        "hand wave lamp",
+        "how-to",
+        "listed controls",
+        "product guide",
+        "RGB lamp",
+        "Volas desk lamp"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0000s_0005_Gemini_Generated_Image_utwjiutwjiutwjiu_40bb5101-2a5e-49bf-aaa8-ada0db6ac8a2.jpg?v=1789315708",
+        "altText": "Dark spiral stand with a glowing blue sphere between two discs"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

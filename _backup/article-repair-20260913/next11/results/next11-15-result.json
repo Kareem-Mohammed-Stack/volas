@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010599690589",
+      "title": "What the Tiller Listing Does Not Specify",
+      "handle": "what-garden-tiller-listing-omits",
+      "isPublished": true,
+      "tags": [
+        "buying checklist",
+        "cordless",
+        "default variant",
+        "Electrics",
+        "honest listing",
+        "missing tiller size",
+        "product guide",
+        "rechargeable",
+        "tiller specifications",
+        "Volas garden tiller"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0015_Gemini_Generated_Image_y16pfhy16pfhy16p_32828ca7-de82-4dca-a9d2-d300fa1444dd.jpg?v=1789383210",
+        "altText": "Three orange cordless garden tools including a tiller head and a long pole"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

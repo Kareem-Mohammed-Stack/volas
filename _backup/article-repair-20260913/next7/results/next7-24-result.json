@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010524782941",
+      "title": "Every Hair Type Wording on the Brush",
+      "handle": "hair-washing-brush-every-hair-type",
+      "isPublished": true,
+      "tags": [
+        "Best sellers",
+        "Best sellers brush",
+        "buying guide",
+        "default variant",
+        "every hair type listing",
+        "honest listing",
+        "product guide",
+        "shampoo brush wording",
+        "silicone scalp",
+        "Volas shampoo brush"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0022_watermarked_img_4800252094613985457_67ece7f4-b167-4c28-8baa-fd83d6003f19.jpg?v=1789316587",
+        "altText": "Three round silicone scalp brushes in yellow, beige and dark green"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

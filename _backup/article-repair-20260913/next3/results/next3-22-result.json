@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010514362717",
+      "title": "Using the Volas Water Gun for Outdoor Summer Play",
+      "handle": "water-gun-for-outdoor-summer-play",
+      "isPublished": true,
+      "tags": [
+        "Best sellers",
+        "buying guide",
+        "electric water toy",
+        "garden play",
+        "how-to",
+        "LED blaster",
+        "outdoor water gun",
+        "summer water blaster",
+        "Volas water gun",
+        "water play"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0024_132d4fd5-9e7d-40c7-870c-26944fabe5e8.jpg?v=1789312654",
+        "altText": "Clear and black pistol-shaped water blaster with a round tank in the grip"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

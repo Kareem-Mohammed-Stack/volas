@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "Black and White Colour Options on the Comb",
+    "handle": "wireless-straightening-comb-color-options",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "The Color option lists Black and White. The first photo is black.",
+    "tags": [
+      "comb Color options",
+      "Black White heated brush",
+      "Volas hair comb",
+      "listed Color",
+      "buying guide",
+      "cordless",
+      "honest photo",
+      "LCD",
+      "wireless",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0004_d5be04db-c42c-4f96-94a9-fffb9b9214fe.jpg?v=1788431848",
+      "altText": "Black cordless heated brush with a small display and a purple button"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/vostara-wireless-hair-straightening-comb-with-negative-ion-technology-1\">Volas Wireless Hair Straightening Comb with Negative Ion Technology</a> Color option lists Black and White.</p>\n<p>Those are the names as stored. The first photo is Black. This article will not invent how White looks in daylight.</p>\n<p>Read the <a href=\"https://www.volas.net/products/vostara-wireless-hair-straightening-comb-with-negative-ion-technology-1\">Volas comb options</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492634964317"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "vostara-wireless-hair-straightening-comb-with-negative-ion-technology-1"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "3"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "straightening comb colour options"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "FULL-012"
+      }
+    ]
+  }
+}

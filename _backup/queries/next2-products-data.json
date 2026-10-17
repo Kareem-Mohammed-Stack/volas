@@ -1,0 +1,1017 @@
+{
+  "p1": {
+    "id": "gid://shopify/Product/16492627034461",
+    "title": "Volas Pet Chew Toy with Food Dispenser",
+    "handle": "pet-chew-toy-with-food-dispenser",
+    "status": "ACTIVE",
+    "publishedAt": "2026-09-02T13:07:11Z",
+    "onlineStoreUrl": "https://www.volas.net/products/pet-chew-toy-with-food-dispenser",
+    "vendor": "Sollora",
+    "productType": "",
+    "tags": [],
+    "description": "Fun Treat Dispensing Toy Supports Dental Health Durable Bite-Resistant Material Reduces Boredom & Anxiety Interactive & Easy to Use",
+    "descriptionHtml": "<div class=\"flex max-w-full flex-col gap-4 grow\">\n<div dir=\"auto\" class=\"min-h-8 text-message relative flex w-full flex-col items-end gap-2 text-start break-words whitespace-normal outline-none keyboard-focused:focus-ring [.text-message+&amp;]:mt-1\" tabindex=\"0\">\n<div class=\"flex w-full flex-col gap-1 empty:hidden\">\n<div class=\"markdown prose dark:prose-invert wrap-break-word w-full light markdown-new-styling\">\n<h3> Fun Treat Dispensing Toy</h3>\n<h3> Supports Dental Health</h3>\n<h3> Durable Bite-Resistant Material</h3>\n<h3> Reduces Boredom &amp; Anxiety</h3>\n<p> <strong>Interactive &amp; Easy to Use</strong></p>\n</div>\n</div>\n</div>\n</div>\n<div class=\"z-0 flex min-h-[46px] justify-start\"></div>",
+    "options": [
+      {
+        "name": "Color",
+        "values": [
+          "Red",
+          "Green"
+        ]
+      }
+    ],
+    "collections": {
+      "nodes": [
+        {
+          "title": "Pets",
+          "handle": "pets"
+        }
+      ]
+    },
+    "variants": {
+      "nodes": [
+        {
+          "title": "Red",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Color",
+              "value": "Red"
+            }
+          ]
+        },
+        {
+          "title": "Green",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Color",
+              "value": "Green"
+            }
+          ]
+        }
+      ]
+    },
+    "metafields": {
+      "nodes": [
+        {
+          "namespace": "shopify",
+          "key": "color-pattern",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1886387306845\",\"gid://shopify/Metaobject/1886387077469\"]"
+        },
+        {
+          "namespace": "mc-facebook",
+          "key": "google_product_category",
+          "type": "string",
+          "value": "5010"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "data",
+          "type": "json",
+          "value": "{\"reviews\":[],\"hasPre\":false,\"hasNext\":false,\"reviewSummary\":{\"id\":\"M3gHR6DQ9BrsJ8o1hXf9\",\"shopId\":\"a7r3ctOx65BF4bo09V9f\",\"productId\":16492627034461,\"createdAt\":\"2026-09-02T13:07:14.040Z\",\"five_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"four_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"three_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"two_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"one_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0}}}"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "review_avg",
+          "type": "single_line_text_field",
+          "value": "0.0"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "review_count",
+          "type": "number_integer",
+          "value": "0"
+        },
+        {
+          "namespace": "reviews",
+          "key": "rating_count",
+          "type": "number_integer",
+          "value": "0"
+        },
+        {
+          "namespace": "custom",
+          "key": "landing_images",
+          "type": "list.file_reference",
+          "value": "[\"gid://shopify/MediaImage/77028994056541\",\"gid://shopify/MediaImage/77028993991005\",\"gid://shopify/MediaImage/77028994023773\",\"gid://shopify/MediaImage/77028994089309\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "dog-toy-type",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1894559121757\",\"gid://shopify/Metaobject/1894559154525\"]"
+        }
+      ]
+    },
+    "featuredMedia": {
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0053_Vostara_Pet_Chew_Toy_with_Food_Dispenser.jpg?v=1788446308",
+        "altText": "",
+        "width": 1080,
+        "height": 1080
+      }
+    },
+    "media": {
+      "nodes": [
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0053_Vostara_Pet_Chew_Toy_with_Food_Dispenser.jpg?v=1788446308",
+            "altText": "",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_-_Copy_0027_Vostara_Pet_Chew_Toy_with_Food_Dispenser.jpg?v=1788354434",
+            "altText": "",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/ChatGPTImageJun23_2026_12_58_04AM_13bd3657-dc5a-44b3-95e1-dc29678d4a5c.png?v=1788354436",
+            "altText": "",
+            "width": 1254,
+            "height": 1254
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/k_c83991cc-b9ac-457f-be7f-44c7df3b529e.webp?v=1788354434",
+            "altText": "",
+            "width": 800,
+            "height": 800
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/969a0fd3-28bc-40f1-b706-9b272dc87cbc_b339339e-04c4-4c87-8e28-f15b41f630d9.webp?v=1788354434",
+            "altText": "",
+            "width": 800,
+            "height": 800
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/6e25a17f-f823-4230-9741-26b0b85e75f5_3533617c-54fc-4602-8ad3-be0481291f40.webp?v=1788354434",
+            "altText": "",
+            "width": 800,
+            "height": 800
+          }
+        }
+      ]
+    }
+  },
+  "p2": {
+    "id": "gid://shopify/Product/16492627263837",
+    "title": "Volas Smart Ring",
+    "handle": "smart-ring",
+    "status": "ACTIVE",
+    "publishedAt": "2026-09-02T13:07:12Z",
+    "onlineStoreUrl": "https://www.volas.net/products/smart-ring",
+    "vendor": "Sollora",
+    "productType": "",
+    "tags": [],
+    "description": "• Monitors Heart Rate, Blood Oxygen & Wellness Data • Diverse Sports Modes for Active Everyday Use • Fast Bluetooth 5.3 Wireless Connectivity • Long-Lasting 7–9 Day Battery Performance • 5ATM Water-Resistant for Everyday Activities",
+    "descriptionHtml": "<h4>• Monitors Heart Rate, Blood Oxygen &amp; Wellness Data</h4>\n<h4>• Diverse Sports Modes for Active Everyday Use</h4>\n<h4>• Fast Bluetooth 5.3 Wireless Connectivity</h4>\n<h4>• Long-Lasting 7–9 Day Battery Performance</h4>\n<h4>• 5ATM Water-Resistant for Everyday Activities</h4>",
+    "options": [
+      {
+        "name": "Color",
+        "values": [
+          "Black",
+          "Gold"
+        ]
+      }
+    ],
+    "collections": {
+      "nodes": [
+        {
+          "title": "accessories",
+          "handle": "accessories"
+        },
+        {
+          "title": "Electrics",
+          "handle": "electrics"
+        }
+      ]
+    },
+    "variants": {
+      "nodes": [
+        {
+          "title": "Black",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Color",
+              "value": "Black"
+            }
+          ]
+        },
+        {
+          "title": "Gold",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Color",
+              "value": "Gold"
+            }
+          ]
+        }
+      ]
+    },
+    "metafields": {
+      "nodes": [
+        {
+          "namespace": "shopify",
+          "key": "material",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1886387863901\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "color-pattern",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1863532183901\",\"gid://shopify/Metaobject/1886387044701\"]"
+        },
+        {
+          "namespace": "mc-facebook",
+          "key": "google_product_category",
+          "type": "string",
+          "value": "500009"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "data",
+          "type": "json",
+          "value": "{\"reviews\":[],\"hasPre\":false,\"hasNext\":false,\"reviewSummary\":{\"id\":\"Mu14LSculWYNjNHQvya0\",\"shopId\":\"a7r3ctOx65BF4bo09V9f\",\"productId\":16492627263837,\"createdAt\":\"2026-09-02T13:07:15.378Z\",\"five_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"four_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"three_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"two_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"one_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0}}}"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "review_avg",
+          "type": "single_line_text_field",
+          "value": "0.0"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "review_count",
+          "type": "number_integer",
+          "value": "0"
+        },
+        {
+          "namespace": "reviews",
+          "key": "rating_count",
+          "type": "number_integer",
+          "value": "0"
+        },
+        {
+          "namespace": "custom",
+          "key": "landing_images",
+          "type": "list.file_reference",
+          "value": "[\"gid://shopify/MediaImage/77001043935581\",\"gid://shopify/MediaImage/77001043902813\",\"gid://shopify/MediaImage/77001044001117\",\"gid://shopify/MediaImage/77001044033885\"]"
+        }
+      ]
+    },
+    "featuredMedia": {
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0011_Gemini_Generated_Image_lgrmadlgrmadlgrm.jpg?v=1788446100",
+        "altText": "",
+        "width": 1080,
+        "height": 1080
+      }
+    },
+    "media": {
+      "nodes": [
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0011_Gemini_Generated_Image_lgrmadlgrmadlgrm.jpg?v=1788446100",
+            "altText": "",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_-_Copy_0069_Gemini_Generated_Image_lgrmadlgrmadlgrm.jpg?v=1788354436",
+            "altText": "",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Smart_Ring_b4b22011-3a90-48cb-b71b-a863d5ec94e4.webp?v=1788354435",
+            "altText": "",
+            "width": 1000,
+            "height": 1000
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/3333_47055fb8-a71d-47a9-afbd-425385e8cf72.jpg?v=1788354435",
+            "altText": "",
+            "width": 1033,
+            "height": 1280
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/ostara_Smart_Ring_3fcc9661-2cb2-438d-942e-bc6c08d725e1.webp?v=1788354435",
+            "altText": "",
+            "width": 1920,
+            "height": 1920
+          }
+        }
+      ]
+    }
+  },
+  "p3": {
+    "id": "gid://shopify/Product/16492627362141",
+    "title": "Volas Silicone Pet Licking Slow Feeder Pad",
+    "handle": "sollora-silicone-pet-licking-slow-feeder-pad",
+    "status": "ACTIVE",
+    "publishedAt": "2026-09-02T13:07:14Z",
+    "onlineStoreUrl": "https://www.volas.net/products/sollora-silicone-pet-licking-slow-feeder-pad",
+    "vendor": "Sollora",
+    "productType": "",
+    "tags": [],
+    "description": ". Encourages Healthier Eating Habits . Premium Food-Grade Silicone Material . Strong & Secure Suction Base . Ideal for Treats & Mealtime Enrichment . Easy to Clean & Reusable Design",
+    "descriptionHtml": "<div class=\"\">\n<section class=\"text-token-text-primary w-full focus:outline-none has-data-writing-block:pointer-events-none [&amp;:has([data-writing-block])&gt;*]:pointer-events-auto R6Vx5W_threadScrollVars scroll-mb-[calc(var(--scroll-root-safe-area-inset-bottom,0px)+var(--thread-response-height))] scroll-mt-[calc(var(--header-height)+min(200px,max(70px,20svh)))]\" dir=\"auto\">\n<div class=\"text-base my-auto mx-auto pb-10 [--thread-content-margin:var(--thread-content-margin-xs,calc(var(--spacing)*4))] @w-sm/main:[--thread-content-margin:var(--thread-content-margin-sm,calc(var(--spacing)*6))] @w-lg/main:[--thread-content-margin:var(--thread-content-margin-lg,calc(var(--spacing)*16))] px-(--thread-content-margin)\">\n<div class=\"[--thread-content-max-width:40rem] @w-lg/main:[--thread-content-max-width:48rem] mx-auto max-w-(--thread-content-max-width) flex-1 group/turn-messages focus-visible:outline-hidden relative flex w-full min-w-0 flex-col agent-turn\">\n<div class=\"flex max-w-full flex-col gap-4 grow\">\n<div dir=\"auto\" class=\"min-h-8 text-message relative flex w-full flex-col items-end gap-2 text-start break-words whitespace-normal outline-none keyboard-focused:focus-ring [.text-message+&amp;]:mt-1\" tabindex=\"0\">\n<div class=\"flex w-full flex-col gap-1 empty:hidden\">\n<div class=\"markdown prose dark:prose-invert wrap-break-word w-full light markdown-new-styling\">\n<h3>. Encourages Healthier Eating Habits</h3>\n<h3>. Premium Food-Grade Silicone Material</h3>\n<h3>. Strong &amp; Secure Suction Base</h3>\n<h3>. Ideal for Treats &amp; Mealtime Enrichment</h3>\n<h3>. Easy to Clean &amp; Reusable Design</h3>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</section>\n</div>",
+    "options": [
+      {
+        "name": "Title",
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "collections": {
+      "nodes": [
+        {
+          "title": "Pets",
+          "handle": "pets"
+        }
+      ]
+    },
+    "variants": {
+      "nodes": [
+        {
+          "title": "Default Title",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Title",
+              "value": "Default Title"
+            }
+          ]
+        }
+      ]
+    },
+    "metafields": {
+      "nodes": [
+        {
+          "namespace": "shopify",
+          "key": "color-pattern",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1886387241309\",\"gid://shopify/Metaobject/1886387011933\",\"gid://shopify/Metaobject/1886387208541\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "material",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1886388126045\"]"
+        },
+        {
+          "namespace": "mc-facebook",
+          "key": "google_product_category",
+          "type": "string",
+          "value": "6252"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "data",
+          "type": "json",
+          "value": "{\"reviews\":[],\"hasPre\":false,\"hasNext\":false,\"reviewSummary\":{\"id\":\"YYbLA64SzfdWIywk3PI9\",\"shopId\":\"a7r3ctOx65BF4bo09V9f\",\"productId\":16492627362141,\"createdAt\":\"2026-09-02T13:07:16.693Z\",\"five_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"four_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"three_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"two_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"one_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0}}}"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "review_avg",
+          "type": "single_line_text_field",
+          "value": "0.0"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "review_count",
+          "type": "number_integer",
+          "value": "0"
+        },
+        {
+          "namespace": "reviews",
+          "key": "rating_count",
+          "type": "number_integer",
+          "value": "0"
+        },
+        {
+          "namespace": "custom",
+          "key": "landing_images",
+          "type": "list.file_reference",
+          "value": "[\"gid://shopify/MediaImage/77027232842077\",\"gid://shopify/MediaImage/77027232907613\",\"gid://shopify/MediaImage/77027233038685\",\"gid://shopify/MediaImage/77027232874845\"]"
+        }
+      ]
+    },
+    "featuredMedia": {
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0040_Vostara_Silicone_Pet_Licking_Slow_Feeder_Pad.jpg?v=1788446014",
+        "altText": "",
+        "width": 1080,
+        "height": 1080
+      }
+    },
+    "media": {
+      "nodes": [
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0040_Vostara_Silicone_Pet_Licking_Slow_Feeder_Pad.jpg?v=1788446014",
+            "altText": "",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_-_Copy_0041_Vostara_Silicone_Pet_Licking_Slow_Feeder_Pad.jpg?v=1788354437",
+            "altText": "",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/328a45f6cf18d528764cb205922380bb.webp?v=1788354436",
+            "altText": "",
+            "width": 800,
+            "height": 800
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/4cb6fc68ce602452fdffad23aba42638_3ef78d3b-ca56-4c37-8220-028f007ec769.webp?v=1788354437",
+            "altText": "",
+            "width": 1000,
+            "height": 1000
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/ad3341039739a14a6bc0d78623c53421.webp?v=1788354437",
+            "altText": "",
+            "width": 800,
+            "height": 800
+          }
+        }
+      ]
+    }
+  },
+  "p4": {
+    "id": "gid://shopify/Product/16492627460445",
+    "title": "Volas Handmade Woven Crossbody Bag",
+    "handle": "sollora-handmade-woven-crossbody-bag",
+    "status": "ACTIVE",
+    "publishedAt": "2026-09-02T13:07:15Z",
+    "onlineStoreUrl": "https://www.volas.net/products/sollora-handmade-woven-crossbody-bag",
+    "vendor": "Sollora",
+    "productType": "",
+    "tags": [],
+    "description": ". Beautiful Handmade Craftsmanship . Complete DIY Crochet Kit Included . Stylish & Elegant Crossbody Design . Lightweight & Convenient for Everyday Use . Perfect for Every Occasion",
+    "descriptionHtml": "<div class=\"flex max-w-full flex-col gap-4 grow\">\n<div dir=\"auto\" class=\"min-h-8 text-message relative flex w-full flex-col items-end gap-2 text-start break-words whitespace-normal outline-none keyboard-focused:focus-ring [.text-message+&amp;]:mt-1\" tabindex=\"0\">\n<div class=\"flex w-full flex-col gap-1 empty:hidden\">\n<div class=\"markdown prose dark:prose-invert wrap-break-word w-full light markdown-new-styling\">\n<ul>\n<li>\n<h3>. Beautiful Handmade Craftsmanship</h3>\n<h3>. Complete DIY Crochet Kit Included</h3>\n<h3>. Stylish &amp; Elegant Crossbody Design</h3>\n<h3>. Lightweight &amp; Convenient for Everyday Use</h3>\n<h3>. Perfect for Every Occasion</h3>\n</li>\n</ul>\n</div>\n</div>\n</div>\n</div>",
+    "options": [
+      {
+        "name": "Color",
+        "values": [
+          "White",
+          "Black",
+          "Yellow",
+          "Navy"
+        ]
+      }
+    ],
+    "collections": {
+      "nodes": [
+        {
+          "title": "accessories",
+          "handle": "accessories"
+        }
+      ]
+    },
+    "variants": {
+      "nodes": [
+        {
+          "title": "White",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Color",
+              "value": "White"
+            }
+          ]
+        },
+        {
+          "title": "Black",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Color",
+              "value": "Black"
+            }
+          ]
+        },
+        {
+          "title": "Yellow",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Color",
+              "value": "Yellow"
+            }
+          ]
+        },
+        {
+          "title": "Navy",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Color",
+              "value": "Navy"
+            }
+          ]
+        }
+      ]
+    },
+    "metafields": {
+      "nodes": [
+        {
+          "namespace": "shopify",
+          "key": "color-pattern",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1863532249437\",\"gid://shopify/Metaobject/1863532183901\",\"gid://shopify/Metaobject/1886387405149\",\"gid://shopify/Metaobject/1886387143005\"]"
+        },
+        {
+          "namespace": "mc-facebook",
+          "key": "google_product_category",
+          "type": "string",
+          "value": "3032"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "data",
+          "type": "json",
+          "value": "{\"reviews\":[],\"hasPre\":false,\"hasNext\":false,\"reviewSummary\":{\"id\":\"TYiHS9vXTtWdqyZXjR4U\",\"shopId\":\"a7r3ctOx65BF4bo09V9f\",\"productId\":16492627460445,\"createdAt\":\"2026-09-02T13:07:17.750Z\",\"five_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"four_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"three_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"two_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"one_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0}}}"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "review_avg",
+          "type": "single_line_text_field",
+          "value": "0.0"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "review_count",
+          "type": "number_integer",
+          "value": "0"
+        },
+        {
+          "namespace": "reviews",
+          "key": "rating_count",
+          "type": "number_integer",
+          "value": "0"
+        },
+        {
+          "namespace": "custom",
+          "key": "landing_images",
+          "type": "list.file_reference",
+          "value": "[\"gid://shopify/MediaImage/77025855865181\",\"gid://shopify/MediaImage/77025855897949\",\"gid://shopify/MediaImage/77025856127325\",\"gid://shopify/MediaImage/77025856291165\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "carry-options",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1894383812957\",\"gid://shopify/Metaobject/1894383845725\",\"gid://shopify/Metaobject/1894383878493\"]"
+        }
+      ]
+    },
+    "featuredMedia": {
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0062_Vostara_Handmade_Woven_Crossbody_Bag.jpg?v=1788445975",
+        "altText": "",
+        "width": 1080,
+        "height": 1080
+      }
+    },
+    "media": {
+      "nodes": [
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0062_Vostara_Handmade_Woven_Crossbody_Bag.jpg?v=1788445975",
+            "altText": "",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_-_Copy_0007_Vostara_Handmade_Woven_Crossbody_Bag.jpg?v=1788354438",
+            "altText": "",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "alt": "Black woven handbag with a gold clasp on a white background",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/77e61de4-77cb-4343-816b-593e243a3393_caf388ad-9ac5-4c0c-9ade-62ce6959171e.webp?v=1788354438",
+            "altText": "Black woven handbag with a gold clasp on a white background",
+            "width": 800,
+            "height": 800
+          }
+        },
+        {
+          "alt": "Yellow woven handbag held by a hand on a white background",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/01bca008-2b6c-4888-a11b-b788396a7b08_2426cd31-4494-4866-b94f-7662cef14154.webp?v=1788354438",
+            "altText": "Yellow woven handbag held by a hand on a white background",
+            "width": 800,
+            "height": 800
+          }
+        },
+        {
+          "alt": "Blue woven handbag with a gold clasp held by a hand on a white background",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/e6b6117b-c38b-4797-bd6b-b03a9725c966_50fa8d52-8452-432c-9543-898daf1e7e84.webp?v=1788354438",
+            "altText": "Blue woven handbag with a gold clasp held by a hand on a white background",
+            "width": 800,
+            "height": 800
+          }
+        },
+        {
+          "alt": "White braided handbag with gold accents held by a hand against a white background",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/f010fbb8-d278-43c2-a101-6416aa7eec96_0b183816-d711-48ac-91e6-0d290d0df52c.webp?v=1788354438",
+            "altText": "White braided handbag with gold accents held by a hand against a white background",
+            "width": 800,
+            "height": 800
+          }
+        }
+      ]
+    }
+  },
+  "p5": {
+    "id": "gid://shopify/Product/16492627525981",
+    "title": "Volas Synthetic Hair Ponytail with Claw Clip",
+    "handle": "sollora-synthetic-hair-ponytail-with-claw-clip",
+    "status": "ACTIVE",
+    "publishedAt": "2026-09-02T13:07:16Z",
+    "onlineStoreUrl": "https://www.volas.net/products/sollora-synthetic-hair-ponytail-with-claw-clip",
+    "vendor": "Sollora",
+    "productType": "",
+    "tags": [],
+    "description": "Instantly Boost Hair Length & Volume Secure & Easy Claw Clip Attachment Natural-Looking Wavy Hair Texture Heat-Resistant Synthetic Hair Perfect for Every Occasion",
+    "descriptionHtml": "<h3>Instantly Boost Hair Length &amp; Volume</h3>\n<h3>Secure &amp; Easy Claw Clip Attachment</h3>\n<h3>Natural-Looking Wavy Hair Texture</h3>\n<h3>Heat-Resistant Synthetic Hair</h3>\n<h3>Perfect for Every Occasion</h3>",
+    "options": [
+      {
+        "name": "Title",
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "collections": {
+      "nodes": []
+    },
+    "variants": {
+      "nodes": [
+        {
+          "title": "Default Title",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Title",
+              "value": "Default Title"
+            }
+          ]
+        }
+      ]
+    },
+    "metafields": {
+      "nodes": [
+        {
+          "namespace": "shopify",
+          "key": "color-pattern",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1863532183901\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "fabric",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1886387601757\"]"
+        },
+        {
+          "namespace": "mc-facebook",
+          "key": "google_product_category",
+          "type": "string",
+          "value": "4057"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "data",
+          "type": "json",
+          "value": "{\"reviews\":[],\"hasPre\":false,\"hasNext\":false,\"reviewSummary\":{\"id\":\"X2QuY6ohEUXdzUz29dN7\",\"shopId\":\"a7r3ctOx65BF4bo09V9f\",\"productId\":16492627525981,\"createdAt\":\"2026-09-02T13:07:19.139Z\",\"five_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"four_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"three_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"two_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"one_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0}}}"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "review_avg",
+          "type": "single_line_text_field",
+          "value": "0.0"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "review_count",
+          "type": "number_integer",
+          "value": "0"
+        },
+        {
+          "namespace": "reviews",
+          "key": "rating_count",
+          "type": "number_integer",
+          "value": "0"
+        },
+        {
+          "namespace": "custom",
+          "key": "landing_images",
+          "type": "list.file_reference",
+          "value": "[\"gid://shopify/MediaImage/77027153740125\",\"gid://shopify/MediaImage/77027153838429\",\"gid://shopify/MediaImage/77027153772893\",\"gid://shopify/MediaImage/77027153805661\"]"
+        }
+      ]
+    },
+    "featuredMedia": {
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0037_Vostara_Synthetic_Hair_Ponytail_with_Claw_Clip.jpg?v=1788445930",
+        "altText": "",
+        "width": 1080,
+        "height": 1080
+      }
+    },
+    "media": {
+      "nodes": [
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0037_Vostara_Synthetic_Hair_Ponytail_with_Claw_Clip.jpg?v=1788445930",
+            "altText": "",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_-_Copy_0038_Vostara_Synthetic_Hair_Ponytail_with_Claw_Clip.jpg?v=1788354440",
+            "altText": "",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/WhatsAppImage2026-06-23at1.42.34PM_1_1.jpg?v=1788354440",
+            "altText": "",
+            "width": 1254,
+            "height": 1254
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/l.webp?v=1788354440",
+            "altText": "",
+            "width": 1200,
+            "height": 1200
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/d85d9d6f-98db-423b-b422-712d78666c68.webp?v=1788354440",
+            "altText": "",
+            "width": 1200,
+            "height": 1200
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/7d1ba818-c1fb-4b38-ba0e-2ab7d2239c41.webp?v=1788354440",
+            "altText": "",
+            "width": 1200,
+            "height": 1200
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/0c42a0d8-326f-40d3-9c97-03d0fa6cd443.webp?v=1788354440",
+            "altText": "",
+            "width": 1200,
+            "height": 1200
+          }
+        }
+      ]
+    }
+  },
+  "p6": {
+    "id": "gid://shopify/Product/16492627624285",
+    "title": "Volas Medieval Style Rabbit Family Figurine",
+    "handle": "sollora-medieval-style-rabbit-family-figurine",
+    "status": "ACTIVE",
+    "publishedAt": "2026-09-02T13:07:18Z",
+    "onlineStoreUrl": "https://www.volas.net/products/sollora-medieval-style-rabbit-family-figurine",
+    "vendor": "Sollora",
+    "productType": "",
+    "tags": [],
+    "description": "Classic Vintage Medieval Style High-Quality Resin Craftsmanship Charming Animal Family Decoration Perfect Addition to Any Room Wonderful Gift Choice",
+    "descriptionHtml": "<h3>Classic Vintage Medieval Style</h3>\n<h3>High-Quality Resin Craftsmanship</h3>\n<h3>Charming Animal Family Decoration</h3>\n<h3>Perfect Addition to Any Room</h3>\n<h3>Wonderful Gift Choice</h3>",
+    "options": [
+      {
+        "name": "Title",
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "collections": {
+      "nodes": []
+    },
+    "variants": {
+      "nodes": [
+        {
+          "title": "Default Title",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Title",
+              "value": "Default Title"
+            }
+          ]
+        }
+      ]
+    },
+    "metafields": {
+      "nodes": [
+        {
+          "namespace": "shopify",
+          "key": "color-pattern",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1863532216669\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "material",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1886388093277\"]"
+        },
+        {
+          "namespace": "mc-facebook",
+          "key": "google_product_category",
+          "type": "string",
+          "value": "5609"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "data",
+          "type": "json",
+          "value": "{\"reviews\":[],\"hasPre\":false,\"hasNext\":false,\"reviewSummary\":{\"id\":\"39n396xOs1ZqaiJ2l4QE\",\"shopId\":\"a7r3ctOx65BF4bo09V9f\",\"productId\":16492627624285,\"createdAt\":\"2026-09-02T13:07:20.997Z\",\"five_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"four_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"three_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"two_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"one_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0}}}"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "review_avg",
+          "type": "single_line_text_field",
+          "value": "0.0"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "review_count",
+          "type": "number_integer",
+          "value": "0"
+        },
+        {
+          "namespace": "reviews",
+          "key": "rating_count",
+          "type": "number_integer",
+          "value": "0"
+        },
+        {
+          "namespace": "custom",
+          "key": "landing_images",
+          "type": "list.file_reference",
+          "value": "[\"gid://shopify/MediaImage/77028980162909\",\"gid://shopify/MediaImage/77028980097373\",\"gid://shopify/MediaImage/77028980130141\",\"gid://shopify/MediaImage/77028980195677\"]"
+        }
+      ]
+    },
+    "featuredMedia": {
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0058_Vostara_Medieval_Style_Rabbit_Family_Figurine.jpg?v=1788445873",
+        "altText": "",
+        "width": 1080,
+        "height": 1080
+      }
+    },
+    "media": {
+      "nodes": [
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0058_Vostara_Medieval_Style_Rabbit_Family_Figurine.jpg?v=1788445873",
+            "altText": "",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_-_Copy_0023_Vostara_Medieval_Style_Rabbit_Family_Figurine.jpg?v=1788354441",
+            "altText": "",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/a97b06bc-f16d-4ea8-9202-4cff9e1476db.webp?v=1788354441",
+            "altText": "",
+            "width": 1024,
+            "height": 1024
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/b062e596-0c1f-43a4-a8f6-c55d6b2f58d9.webp?v=1788354441",
+            "altText": "",
+            "width": 1024,
+            "height": 1024
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/04dc5de2-1a27-44a5-99ab-149d06aca7f1.webp?v=1788354440",
+            "altText": "",
+            "width": 819,
+            "height": 819
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/cb030c3f-1b8d-423b-93b4-62ed105e488d.webp?v=1788354441",
+            "altText": "",
+            "width": 1024,
+            "height": 1024
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/6721ff20-540f-4326-803b-5fb3177892f6.webp?v=1788354441",
+            "altText": "",
+            "width": 1024,
+            "height": 1024
+          }
+        }
+      ]
+    }
+  }
+}

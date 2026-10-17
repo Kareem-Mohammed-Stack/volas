@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010522816861",
+      "title": "What the Heating Ankle Protector Listing Says",
+      "handle": "what-heating-ankle-protector-listing-says",
+      "isPublished": true,
+      "tags": [
+        "Best sellers",
+        "buying guide",
+        "default variant",
+        "electric wrap",
+        "graphene heat listing",
+        "heating ankle wrap",
+        "honest listing",
+        "product guide",
+        "vibration ankle protector",
+        "Volas ankle wrap"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0065_Vostara_Electric_Heating_Ankle_Protector_with_Vibration_Massage_and_Graphene_Technology.jpg?v=1789315825",
+        "altText": "Dark grey wrap with a black control panel showing 38"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

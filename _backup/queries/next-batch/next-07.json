@@ -1,0 +1,68 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "How to Keep a Mattress Topper From Shifting on the Bed",
+    "handle": "how-to-keep-mattress-topper-in-place",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "Center the Volas Mattress Topper on the matching mattress size, then use the fitted sheet over both layers so the quilted surface stays put.",
+    "tags": [
+      "Volas Mattress Topper",
+      "Mattress toppers",
+      "Keep topper in place",
+      "Fitted sheet",
+      "Bedroom setup",
+      "Quilted topper",
+      "How-to guide",
+      "Home",
+      "Volas",
+      "Bedding",
+      "Twin to California King"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Untitleddesign_29.png?v=1786969586",
+      "altText": "Quilted mattress topper centered on a mattress before the fitted sheet is added"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/bamboo-mattress-topper\">Volas Mattress Topper</a> listing does not name straps, grippers, or corner anchors. The reliable method is still the one you can do with a normal bed: correct size, centered placement, and a fitted sheet over both layers.</p>\n<h2>Start with a matching size</h2>\n<p>A topper that is smaller than the mattress will wander toward the middle. A topper that is larger will hang and pull. Use Twin, Twin XL, Full, Queen, King, or California King exactly as labeled on the mattress.</p>\n<h2>Center, then sheet</h2>\n<ol>\n<li>Place the topper on the bare mattress.</li>\n<li>Line up the head, foot, and sides.</li>\n<li>Smooth the quilted surface.</li>\n<li>Pull the fitted sheet over the topper and the mattress together.</li>\n</ol>\n<p>The sheet is what holds the layer in daily use. White or Black does not change that step.</p>\n<h2>If it still moves</h2>\n<ul>\n<li>Confirm the variant matches the mattress, including Twin vs Twin XL and King vs California King.</li>\n<li>Remake the bed so the sheet corners are fully on.</li>\n<li>Do not stretch a too-small topper. Order the listed size instead.</li>\n</ul>\n<h2>What not to assume</h2>\n<p>The listing does not include adhesive, non-slip dots, or a stated weight. This guide does not add those. It also does not use medical claims as a reason the topper should stay still.</p>\n<p>If you still need the right size, <a href=\"https://www.volas.net/products/bamboo-mattress-topper\">choose the matching Volas Mattress Topper variant</a> before you try to force the fit.</p>\n<h2>FAQ</h2>\n<h3>Does the product include straps?</h3>\n<p>The written listing does not mention straps.</p>\n<h3>Should the topper go above the fitted sheet?</h3>\n<p>No. Place it on the mattress, then add the sheet so the sheet can hold it.</p>\n<h2>Conclusion</h2>\n<p>Match the size, center the quilted layer, and make the bed over it. That is how to keep the <a href=\"https://www.volas.net/products/bamboo-mattress-topper\">Volas Mattress Topper</a> in place with the details the listing actually gives.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16426739499357"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "bamboo-mattress-topper"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "10"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "how to keep a mattress topper in place"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-001"
+      }
+    ]
+  }
+}

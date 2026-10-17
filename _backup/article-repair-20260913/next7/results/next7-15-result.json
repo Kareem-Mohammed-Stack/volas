@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010524488029",
+      "title": "Who the Electric Cleaning Brush Is For",
+      "handle": "who-the-electric-cleaning-brush-is-for",
+      "isPublished": true,
+      "tags": [
+        "10-in-1",
+        "buying guide",
+        "cordless brush",
+        "default variant",
+        "Electrics",
+        "extendable pole",
+        "honest listing",
+        "product guide",
+        "Volas cleaning brush",
+        "who needs a scrubber"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0014_55463224-cb5d-41cc-856c-381b33407b39.jpg?v=1789316543",
+        "altText": "White electric cleaning brush with pole attachments and a row of brush heads"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

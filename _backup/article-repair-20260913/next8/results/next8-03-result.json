@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010526421341",
+      "title": "Sturdy Construction Wording on the Stool",
+      "handle": "sturdy-folding-stool-listing",
+      "isPublished": true,
+      "tags": [
+        "buying guide",
+        "default variant",
+        "honest listing",
+        "portable stool",
+        "product guide",
+        "strong stool listing",
+        "sturdy folding stool",
+        "telescopic",
+        "Volas stool",
+        "weight limit missing"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0000s_0014_281d1cfbc36899fdd93f70c019a10f4d_f751a5ef-0027-40d5-aa96-fa4e5e93e3f4.jpg?v=1789317436",
+        "altText": "Cream telescopic folding stool with a black carry strap"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

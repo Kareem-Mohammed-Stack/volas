@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "Plush Surface Wording on the Pet Bed",
+    "handle": "round-pet-bed-plush-wording",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "Ultra-soft plush surface for cozy rest is listing copy. A fibre name is not published.",
+    "tags": [
+      "ultra-soft pet bed",
+      "plush cat bed",
+      "Volas pet bed",
+      "Pets",
+      "listed plush",
+      "buying guide",
+      "Color option",
+      "honest listing",
+      "round bed",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0042_Vostara_Round_Fluffy_Plush_Pet_Bed.jpg?v=1788432185",
+      "altText": "Round grey plush pet bed with a cat lying in it"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/vostara-round-fluffy-plush-pet-bed\">Volas Round Fluffy Plush Pet Bed</a> listing includes an ultra-soft plush surface for cozy rest.</p>\n<p>Cozy is listing copy. No polyester name or a wash icon is published. Follow any care label in the box.</p>\n<p>Open the <a href=\"https://www.volas.net/products/vostara-round-fluffy-plush-pet-bed\">Volas pet bed</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492634440029"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "vostara-round-fluffy-plush-pet-bed"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "4"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "ultra soft plush pet bed"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-011"
+      }
+    ]
+  }
+}

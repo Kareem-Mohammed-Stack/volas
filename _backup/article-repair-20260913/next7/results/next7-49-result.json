@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010525667677",
+      "title": "What the Folding Stool Photo Shows",
+      "handle": "what-folding-stool-photos-show",
+      "isPublished": true,
+      "tags": [
+        "buying visual",
+        "carry strap",
+        "default variant",
+        "folding stool photo",
+        "honest photo",
+        "portable stool",
+        "product guide",
+        "telescopic seat",
+        "Volas stool",
+        "what the stool looks like"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0000s_0014_281d1cfbc36899fdd93f70c019a10f4d_ab650336-2a6d-4f0b-aa2a-e8deff1e8327.jpg?v=1789316703",
+        "altText": "Cream telescopic folding stool with a black carry strap"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

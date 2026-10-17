@@ -1,0 +1,33 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010506826077",
+      "title": "Mattress Topper Size Comparison: Twin Through California King",
+      "handle": "mattress-topper-size-comparison",
+      "isPublished": true,
+      "tags": [
+        "Bedding sizes",
+        "Bedroom shoppers",
+        "Buying guide",
+        "Home",
+        "King vs California King",
+        "Mattress toppers",
+        "Queen mattress",
+        "Size comparison",
+        "Twin XL vs Twin",
+        "Volas",
+        "Volas Mattress Topper"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/ChatGPT_Image_May_14_2026_04_38_14_PM.png?v=1789307744",
+        "altText": "Mattress topper product photo used to compare listed bed sizes"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

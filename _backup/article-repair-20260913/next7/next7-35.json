@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "Who the Volas TV Backlight Is For",
+    "handle": "who-the-tv-backlight-is-for",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "It may suit someone who can pick a listed length and plug and can accept a short description.",
+    "tags": [
+      "who needs TV backlight",
+      "Volas TV light",
+      "New Arrivals",
+      "buying guide",
+      "UK plug",
+      "Size option",
+      "Electrics",
+      "honest listing",
+      "LED strip",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0006_Gemini_Generated_Image_jo1jgdjo1jgdjo1j.jpg?v=1788440238",
+      "altText": "LED strip reel, USB cable, clip sensor and a black box labelled immersion TV backlight"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/vostora-cinema-immersion-tv-backlight\">Volas Cinema Immersion TV Backlight</a> may suit you if you want a listed LED strip and the photo kit looks complete enough.</p>\n<p>It is a weaker fit if you need a published screen-size chart or a named tape type. Measure first, then pick Size, Plug and Color.</p>\n<p>See the <a href=\"https://www.volas.net/products/vostora-cinema-immersion-tv-backlight\">Volas backlight</a> in Electrics.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492629754205"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "vostora-cinema-immersion-tv-backlight"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "8"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "who a cinema TV backlight is for"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-007"
+      }
+    ]
+  }
+}

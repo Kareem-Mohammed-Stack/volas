@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "What the USB Star Lamp Photo Shows",
+    "handle": "what-usb-star-lamp-photos-show",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "The first photo is a white hook-shaped lamp with a power button and a perforated top.",
+    "tags": [
+      "star lamp photo",
+      "what the lamp looks like",
+      "Volas star lamp",
+      "hook lamp",
+      "buying visual",
+      "default variant",
+      "USB lamp",
+      "honest photo",
+      "perforated top",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0033_Vostara_USB_Star_Projection_Lamp.jpg?v=1788439221",
+      "altText": "White USB lamp with a hook stem and a perforated top"
+    },
+    "body": "<p>The first <a href=\"https://www.volas.net/products/usb-star-projection-lamp\">Volas USB Star Projection Lamp</a> photo shows a small white body, a hook stem, a round button and holes in the top cap.</p>\n<p>That looks like a hang-or-stand projector. A ceiling sky is not in this frame. There is one default variant.</p>\n<p>Look at the <a href=\"https://www.volas.net/products/usb-star-projection-lamp\">Volas lamp images</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492630835549"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "usb-star-projection-lamp"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "2"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "USB star lamp product photo"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-008"
+      }
+    ]
+  }
+}

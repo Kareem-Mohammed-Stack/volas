@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010601230685",
+      "title": "Who the Solar System Necklace Is For",
+      "handle": "who-the-solar-system-necklace-is-for",
+      "isPublished": true,
+      "tags": [
+        "accessories",
+        "buying guide",
+        "Design option",
+        "everyday pendant",
+        "glass globe",
+        "honest listing",
+        "product guide",
+        "space fans listing",
+        "Volas necklace",
+        "who needs a planet necklace"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0010_Gemini_Generated_Image_r8rnl6r8rnl6r8rn_bb8bf95a-eb99-485f-a799-04258854bcfd.jpg?v=1789383562",
+        "altText": "Round glass planet pendant on a silver chain"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1011501859165",
+      "title": "Listed choices for Volas Westmore Beauty Body Coverage",
+      "handle": "westmore-beauty-body-coverage-guide-9",
+      "isPublished": true,
+      "tags": [
+        "Volas",
+        "Volas Westmore Beauty Body Coverage",
+        "westmore beauty body coverage"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/05-bronze-radiance.png?v=1790600100",
+        "altText": "Volas Westmore Beauty Body Coverage"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

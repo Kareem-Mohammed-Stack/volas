@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "What the Jewellery Box Listing Says",
+    "handle": "what-jewelry-box-listing-says",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "The listing says organised dual-layer storage, a compact travel design, dust and tarnish wording and a chic everyday look.",
+    "tags": [
+      "jewellery storage box",
+      "dual layer jewellery case",
+      "Volas jewellery box",
+      "accessories",
+      "travel jewellery",
+      "buying guide",
+      "default variant",
+      "portable case",
+      "listed layers",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0013_Gemini_Generated_Image_7rpisl7rpisl7rpi.jpg?v=1788439103",
+      "altText": "Open black jewellery case with a cream lining, earring holes and ring slots"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/portable-dual-layer-jewelry-storage-box\">Volas Portable Dual Layer Jewelry Storage Box</a> listing says sophisticated and neatly organised jewellery storage, a compact design for travel, a double-layer interior for protection, help keeping jewellery free from dust and tarnishing, and a chic look for everyday use. It is in the accessories collection as spelled on the shop.</p>\n<p>The first photo is an open black case with a cream lining, earring holes and ring slots. Jewellery in the photo is styling.</p>\n<p>See the <a href=\"https://www.volas.net/products/portable-dual-layer-jewelry-storage-box\">Volas jewellery box page</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492630966621"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "portable-dual-layer-jewelry-storage-box"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "1"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "portable dual layer jewelry box"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-008"
+      }
+    ]
+  }
+}

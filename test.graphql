@@ -1,0 +1,1 @@
+query { blogs(first: 10) { edges { node { id handle } } } }

@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010527895901",
+      "title": "How to Start the USB Star Lamp",
+      "handle": "how-to-start-usb-star-lamp",
+      "isPublished": true,
+      "tags": [
+        "bedroom",
+        "buying guide",
+        "default variant",
+        "hook lamp",
+        "how to use star lamp",
+        "how-to",
+        "product guide",
+        "start USB projector",
+        "USB power",
+        "Volas star lamp"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0033_Vostara_USB_Star_Projection_Lamp_2b0ffdad-a6d0-49af-85eb-c4577ccf1911.jpg?v=1789317629",
+        "altText": "White USB lamp with a hook stem and a perforated top"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

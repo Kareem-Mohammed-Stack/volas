@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "What Cartoon Styles Means on the Volas Walking Pillow",
+    "handle": "walking-pillow-cartoon-styles",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "The listing says adorable cartoon styles. There is one default variant. The first photo is a turtle.",
+    "tags": [
+      "cartoon walking pillow",
+      "turtle pillow",
+      "Volas walking pillow",
+      "listed styles",
+      "default variant",
+      "buying guide",
+      "toddler pad",
+      "honest listing",
+      "wearable pillow",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0061_Vostara_Infant_Anti-Fall_Head_Protection_Pillow.jpg?v=1788444230",
+      "altText": "White and green turtle-shaped wearable pad with a ring head and a shell back"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/sollora-infant-anti-fall-head-protection-pillow\">Volas Infant Anti-Fall Head Protection Pillow</a> listing says adorable cartoon styles kids enjoy.</p>\n<p>No second style is offered on the page. The first photo is a turtle. Do not assume a colour picker. If you want a different cartoon, this listing does not show one.</p>\n<p>Look at the <a href=\"https://www.volas.net/products/sollora-infant-anti-fall-head-protection-pillow\">Volas pillow photo</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492628148573"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "sollora-infant-anti-fall-head-protection-pillow"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "7"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "cartoon toddler walking pillow"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-004"
+      }
+    ]
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "Who the Hair-Washing Brush Is For",
+    "handle": "who-the-hair-washing-brush-is-for",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "It may suit someone who wants a listed silicone shampoo brush and can accept a missing colour option.",
+    "tags": [
+      "who needs a shampoo brush",
+      "Volas shampoo brush",
+      "Best sellers",
+      "buying guide",
+      "silicone brush",
+      "default variant",
+      "honest listing",
+      "scalp brush",
+      "shower tool",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0022_watermarked_img_4800252094613985457.jpg?v=1788441078",
+      "altText": "Three round silicone scalp brushes in yellow, beige and dark green"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/sollora-hair-washing-brush-and-shampoo-comb-1\">Volas Hair-washing brush and shampoo comb</a> may suit you if you want the listed silicone brush and the round photo shape looks usable.</p>\n<p>It is a weaker fit if you need a published colour picker, a pin length or a hair-growth claim. The page lists a default title only.</p>\n<p>See the <a href=\"https://www.volas.net/products/sollora-hair-washing-brush-and-shampoo-comb-1\">Volas brush</a> in Best sellers.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492629655901"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "sollora-hair-washing-brush-and-shampoo-comb-1"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "8"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "who a shampoo scalp brush is for"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-007"
+      }
+    ]
+  }
+}

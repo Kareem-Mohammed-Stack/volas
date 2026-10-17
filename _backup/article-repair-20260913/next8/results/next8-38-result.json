@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010527568221",
+      "title": "What the USB Star Projection Lamp Listing Says",
+      "handle": "what-usb-star-lamp-listing-says",
+      "isPublished": true,
+      "tags": [
+        "bedroom lamp",
+        "buying guide",
+        "default variant",
+        "listed themes",
+        "product guide",
+        "smart controls",
+        "star projection lamp",
+        "USB projector",
+        "USB star lamp",
+        "Volas star lamp"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0033_Vostara_USB_Star_Projection_Lamp.jpg?v=1789317593",
+        "altText": "White USB lamp with a hook stem and a perforated top"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

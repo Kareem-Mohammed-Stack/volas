@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010511020381",
+      "title": "Who the Volas Smart Ring Is For",
+      "handle": "who-the-volas-smart-ring-is-for",
+      "isPublished": true,
+      "tags": [
+        "accessories",
+        "Black Gold",
+        "buying guide",
+        "consumer wearable",
+        "Electrics",
+        "everyday tracker",
+        "Volas Smart Ring",
+        "wearable shopper",
+        "wellness ring",
+        "who needs a smart ring"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0011_Gemini_Generated_Image_lgrmadlgrmadlgrm_cc2496fe-384b-4688-a625-a94375784b33.jpg?v=1789310711",
+        "altText": "Black and metallic smart rings standing on a studio podium"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

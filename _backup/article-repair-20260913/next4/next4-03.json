@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "Placing Your Feet on the Volas EMS Pad",
+    "handle": "placing-feet-on-ems-pad",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "The first photo shows two outlined foot shapes. Sit down, place both feet, then use the listed one-touch control.",
+    "tags": [
+      "place feet on pad",
+      "EMS foot pad use",
+      "Volas foot pad",
+      "foot outlines",
+      "how-to",
+      "one-touch pad",
+      "home foot pad",
+      "pulse pad",
+      "default variant",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0068_Vostara_Ankle_Balance_Board.jpg?v=1788444448",
+      "altText": "Black square foot pad with two outlined foot shapes and a top button"
+    },
+    "body": "<p>The first <a href=\"https://www.volas.net/products/sollora-ems-foot-massage-pad-with-pulse-technology\">Volas EMS Foot Massage Pad with Pulse Technology</a> photo is a black square pad with two outlined foot shapes.</p>\n<p>Sit on a stable chair, put both feet on those outlines, then use the top control as the in-box steps describe. The page does not say to stand on it or to use it while walking. The image file name mentions a balance board; the picture is still a foot pad.</p>\n<p>Open the <a href=\"https://www.volas.net/products/sollora-ems-foot-massage-pad-with-pulse-technology\">Volas foot pad page</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492628083037"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "sollora-ems-foot-massage-pad-with-pulse-technology"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "6"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "how to place feet on a foot pad"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-004"
+      }
+    ]
+  }
+}

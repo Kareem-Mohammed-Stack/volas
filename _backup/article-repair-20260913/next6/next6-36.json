@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "How to Start the Volas Starry Sky Light",
+    "handle": "how-to-start-starry-sky-night-light",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "Power it with the listed USB option, point the perforated top and use the brightness control. Projection distance is not published.",
+    "tags": [
+      "how to use star projector",
+      "start starry sky light",
+      "Volas projector",
+      "New Arrivals",
+      "how-to",
+      "default variant",
+      "Electrics",
+      "USB projector",
+      "buying guide",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0027_Vostara_Rotating_Starry_Sky_Projection_Night_Light.jpg?v=1788443390",
+      "altText": "Two cream round projectors with perforated tops on short legs"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/sollorarotating-starry-sky-projection-night-light\">Volas starry sky night light</a> is listed as a rotating projector. One default variant is listed.</p>\n<p>Place a unit on a stable surface, connect the listed USB power and point the perforated top toward a wall or ceiling. The page does not give a throw distance. Darken the room to see the effect.</p>\n<p>Open the <a href=\"https://www.volas.net/products/sollorarotating-starry-sky-projection-night-light\">Volas projector</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492629262685"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "sollorarotating-starry-sky-projection-night-light"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "9"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "how to use a star projector"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-006"
+      }
+    ]
+  }
+}

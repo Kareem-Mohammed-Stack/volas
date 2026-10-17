@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010511282525",
+      "title": "Using the Volas Lick Pad for Treats and Mealtime",
+      "handle": "lick-pad-for-treats-and-meals",
+      "isPublished": true,
+      "tags": [
+        "how-to",
+        "lick mat treats",
+        "mealtime enrichment",
+        "pet enrichment",
+        "Pets collection",
+        "reusable pad",
+        "silicone feeder",
+        "slow feeder meals",
+        "spreadable food",
+        "Volas lick pad"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0040_Vostara_Silicone_Pet_Licking_Slow_Feeder_Pad_34a3500a-079f-4932-9976-3a0ecb29f7e1.jpg?v=1789310737",
+        "altText": "Blue square silicone lick pad with textured sections on a studio stand"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "batch_id": "NEXT-002",
+  "command": "NEXT",
+  "research_date": "2026-09-13",
+  "market": {
+    "country": "United Kingdom",
+    "language": "English",
+    "currency": "GBP",
+    "spelling": "UK"
+  },
+  "already_live_before_batch": 53,
+  "required_total": 800,
+  "remaining_before_batch": 747,
+  "plan": [
+    {
+      "product_id": "gid://shopify/Product/16492627034461",
+      "handle": "pet-chew-toy-with-food-dispenser",
+      "title": "Volas Pet Chew Toy with Food Dispenser",
+      "existing_slots": [1, 2, 3],
+      "planned_slots": [4, 5, 6, 7, 8, 9, 10],
+      "status": "resume"
+    },
+    {
+      "product_id": "gid://shopify/Product/16492627263837",
+      "handle": "smart-ring",
+      "title": "Volas Smart Ring",
+      "existing_slots": [],
+      "planned_slots": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
+      "status": "new"
+    },
+    {
+      "product_id": "gid://shopify/Product/16492627362141",
+      "handle": "sollora-silicone-pet-licking-slow-feeder-pad",
+      "title": "Volas Silicone Pet Licking Slow Feeder Pad",
+      "existing_slots": [],
+      "planned_slots": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
+      "status": "new"
+    },
+    {
+      "product_id": "gid://shopify/Product/16492627460445",
+      "handle": "sollora-handmade-woven-crossbody-bag",
+      "title": "Volas Handmade Woven Crossbody Bag",
+      "existing_slots": [],
+      "planned_slots": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
+      "status": "new",
+      "warning": "Listing includes both handmade bag and DIY crochet kit. First photo is a finished top-handle bag."
+    },
+    {
+      "product_id": "gid://shopify/Product/16492627525981",
+      "handle": "sollora-synthetic-hair-ponytail-with-claw-clip",
+      "title": "Volas Synthetic Hair Ponytail with Claw Clip",
+      "existing_slots": [],
+      "planned_slots": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
+      "status": "new"
+    },
+    {
+      "product_id": "gid://shopify/Product/16492627624285",
+      "handle": "sollora-medieval-style-rabbit-family-figurine",
+      "title": "Volas Medieval Style Rabbit Family Figurine",
+      "existing_slots": [],
+      "planned_slots": [1, 2, 3],
+      "status": "fill-to-50",
+      "warning": "Title says medieval rabbit family; first photo shows three modern animal figures including one with antlers."
+    }
+  ],
+  "blocked": [],
+  "notes": [
+    "Did not recreate the three existing chew articles.",
+    "Figurine used only for three fill articles after photo inspection; not blocked because the product is identifiable as decorative animal figures.",
+    "Next resume after this batch: figurine slots 4-10, then next products by numeric ID."
+  ]
+}

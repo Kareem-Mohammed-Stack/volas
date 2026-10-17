@@ -1,0 +1,52 @@
+query NextProducts {
+  p1: product(id: "gid://shopify/Product/16426739499357") {
+    ...P
+  }
+  p2: product(id: "gid://shopify/Product/16492626477405") {
+    ...P
+  }
+  p3: product(id: "gid://shopify/Product/16492626641245") {
+    ...P
+  }
+  p4: product(id: "gid://shopify/Product/16492626772317") {
+    ...P
+  }
+  p5: product(id: "gid://shopify/Product/16492626968925") {
+    ...P
+  }
+  p6: product(id: "gid://shopify/Product/16492627034461") {
+    ...P
+  }
+  p7: product(id: "gid://shopify/Product/16492627263837") {
+    ...P
+  }
+  p8: product(id: "gid://shopify/Product/16492627362141") {
+    ...P
+  }
+}
+
+fragment P on Product {
+  id
+  title
+  handle
+  status
+  vendor
+  productType
+  tags
+  description
+  publishedAt
+  onlineStoreUrl
+  options { name values }
+  collections(first: 10) { nodes { title handle } }
+  variants(first: 30) {
+    nodes { title availableForSale selectedOptions { name value } }
+  }
+  featuredMedia {
+    ... on MediaImage { image { url width height } }
+  }
+  media(first: 12) {
+    nodes {
+      ... on MediaImage { alt image { url width height } }
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010516885853",
+      "title": "Using the Volas Foot Pad at Home",
+      "handle": "using-ems-foot-pad-at-home",
+      "isPublished": true,
+      "tags": [
+        "buying guide",
+        "default variant",
+        "home foot pad",
+        "how-to",
+        "one-touch",
+        "portable pad",
+        "product guide",
+        "seated use",
+        "use EMS pad",
+        "Volas foot pad"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0068_Vostara_Ankle_Balance_Board_8acccc26-ea96-4eb4-bb76-2d4a6aa3fa37.jpg?v=1789313865",
+        "altText": "Black square foot pad with two outlined foot shapes and a top button"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

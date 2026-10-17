@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "How Compact the Volas Retro Camera Is Listed to Be",
+    "handle": "compact-lightweight-retro-camera",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "The listing says compact, lightweight and easy to carry. No centimetre size or weight is published.",
+    "tags": [
+      "compact digital camera",
+      "lightweight camera",
+      "Volas camera",
+      "easy to carry camera",
+      "Electrics",
+      "retro camera",
+      "travel camera listing",
+      "buying guide",
+      "default variant",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0000s_0001_0f750c2f-9bb8-4ab6-93d6-8e416c6390b3_copy.jpg?v=1788454099",
+      "altText": "Yellow and black compact camera with a box, strap and paper on a studio stand"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/sollora-retro-digital-camera-with-hd-filters\">Volas Retro Digital Camera with HD Filters</a> listing includes compact, lightweight and easy to carry.</p>\n<p>That is carry language, not a gram weight or a pocket measurement. The first photo shows a small yellow-and-black body with a box and a wrist strap. No colour option is listed.</p>\n<p>See the <a href=\"https://www.volas.net/products/sollora-retro-digital-camera-with-hd-filters\">Volas camera</a> if that size in the photo is enough.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492627722589"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "sollora-retro-digital-camera-with-hd-filters"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "4"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "compact retro digital camera"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-003"
+      }
+    ]
+  }
+}

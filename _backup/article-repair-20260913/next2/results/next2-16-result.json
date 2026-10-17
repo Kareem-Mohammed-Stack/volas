@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010511085917",
+      "title": "What the Volas Smart Ring Page Does Not Include",
+      "handle": "what-smart-ring-listing-omits",
+      "isPublished": true,
+      "tags": [
+        "app not listed",
+        "Black Gold options",
+        "buying checklist",
+        "Electrics",
+        "honest listing",
+        "missing ring size",
+        "product guide",
+        "smart ring specifications",
+        "Volas Smart Ring",
+        "wearable limits"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0011_Gemini_Generated_Image_lgrmadlgrmadlgrm_9589599c-90d1-4119-b6af-a1e6522e9a37.jpg?v=1789310715",
+        "altText": "Black and metallic smart rings standing on a studio podium"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

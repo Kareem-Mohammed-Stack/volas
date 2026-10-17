@@ -1,0 +1,31 @@
+{
+  "articleUpdate": {
+    "article": {
+      "id": "gid://shopify/Article/1010508628317",
+      "title": "Red or Green: Choosing a Volas Chew Toy Colour",
+      "handle": "how-to-choose-chew-toy-color",
+      "isPublished": true,
+      "tags": [
+        "bite-resistant toy",
+        "chew toy colour",
+        "choose toy colour",
+        "food dispenser",
+        "green chew toy",
+        "interactive toy",
+        "pet toy colours",
+        "Pets collection",
+        "red dog toy",
+        "Volas treat dispenser"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0053_Vostara_Pet_Chew_Toy_with_Food_Dispenser.jpg?v=1789309931",
+        "altText": "Treat-dispensing pet chew toy shown in the product studio photo"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides"
+      }
+    },
+    "userErrors": []
+  }
+}

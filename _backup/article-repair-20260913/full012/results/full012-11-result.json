@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010602672477",
+      "title": "Food-Safe BPA-Free Wording on the Mould",
+      "handle": "silicone-ice-mold-bpa-free-wording",
+      "isPublished": true,
+      "tags": [
+        "BPA-free ice mould",
+        "buying guide",
+        "default variant",
+        "food-safe silicone mould",
+        "honest listing",
+        "kitchen",
+        "listed safety",
+        "product guide",
+        "silicone",
+        "Volas ice mould"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0041_Vostara_Silicone_Ice_Cube_Mold_96e956ac-ef65-496d-b2bb-66cbbfd52f80.jpg?v=1789384222",
+        "altText": "Mint cylindrical silicone ice mould with inner compartments"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

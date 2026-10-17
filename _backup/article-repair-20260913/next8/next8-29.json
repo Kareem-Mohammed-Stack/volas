@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "What the TheraWrap Photo Shows",
+    "handle": "what-therawrap-photos-show",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "The first photo is a black fingerless wrap on an open hand. Lights are not in that frame.",
+    "tags": [
+      "TheraWrap photo",
+      "what the wrap looks like",
+      "Volas wrap",
+      "black wrist wrap",
+      "buying visual",
+      "default variant",
+      "honest photo",
+      "fingerless wrap",
+      "listed wrap",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0036_Vostara_TheraWrap.jpg?v=1788439362",
+      "altText": "Black fingerless wrist wrap on an open hand"
+    },
+    "body": "<p>The first <a href=\"https://www.volas.net/products/therawrap%E2%84%A2\">Volas TheraWrap</a> photo shows a short black wrap with a thumb hole, worn on a right hand.</p>\n<p>That matches a wrist brace shape. Red or infrared lights are not visible. There is one default variant. Check other images for any window or LED.</p>\n<p>Look at the <a href=\"https://www.volas.net/products/therawrap%E2%84%A2\">Volas wrap images</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492630671709"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "therawrap™"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "2"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "wrist wrap product photo"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-008"
+      }
+    ]
+  }
+}

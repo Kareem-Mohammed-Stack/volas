@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "Winter Warmth Wording on the Coat",
+    "handle": "girls-coat-winter-warmth-wording",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "Cozy warmth for chilly winter days is listing copy, not a tog or a temperature rating.",
+    "tags": [
+      "winter kids coat",
+      "warmth listing",
+      "Volas kids coat",
+      "Best sellers",
+      "honest listing",
+      "buying guide",
+      "Color option",
+      "faux fur",
+      "toddler",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0064_Vostara_Girls_Faux_Fur_Hooded_Coat.jpg?v=1788439011",
+      "altText": "Purple faux-fur toddler coat with a cream bunny-ear hood"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/girls-faux-fur-hooded-coat\">Volas Girls Faux Fur Hooded Coat</a> listing says cozy warmth for chilly winter days.</p>\n<p>Cozy is listing copy. The page does not give a temperature or a lining weight. Use it as a short outdoor coat over other layers if you need more warmth.</p>\n<p>Open the <a href=\"https://www.volas.net/products/girls-faux-fur-hooded-coat\">Volas coat</a> in Best sellers.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492631064925"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "girls-faux-fur-hooded-coat"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "7"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "winter faux fur kids coat"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-009"
+      }
+    ]
+  }
+}

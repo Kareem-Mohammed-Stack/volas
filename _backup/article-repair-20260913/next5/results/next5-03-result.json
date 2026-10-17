@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010519146845",
+      "title": "What 400ml Means on the Volas Portable Juicer Cup",
+      "handle": "what-400ml-juicer-cup-means",
+      "isPublished": true,
+      "tags": [
+        "400ml juicer cup",
+        "buying guide",
+        "compact blender cup",
+        "default variant",
+        "listed volume",
+        "personal blender",
+        "portable juicer",
+        "product guide",
+        "USB cup",
+        "Volas juicer"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0057_Vostara_Mini_USB_Rechargeable_Portable_Juicer_Cup_e62892c1-10f2-4a63-b6b3-c36e3b5f2651.jpg?v=1789314863",
+        "altText": "Portable bottle blender with a cream base, loop lid and orange drink"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

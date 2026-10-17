@@ -1,0 +1,68 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "How to Wash a Machine-Washable Breastfeeding Cover",
+    "handle": "how-to-wash-breastfeeding-cover",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "The Volas breastfeeding cover is listed as machine washable. Use a normal machine cycle and skip unlisted bleach or heat rules.",
+    "tags": [
+      "Volas Breastfeeding",
+      "Machine washable nursing cover",
+      "How to wash",
+      "Muslin care",
+      "Breastfeeding cover",
+      "Beige Black Gray",
+      "New parents",
+      "Volas",
+      "Best sellers",
+      "Care guide",
+      "Lightweight cover"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/O1CN01D7NpOR1zaOdBeh3wW__940256730-0-cib_5f3fc9a0-db25-46ee-9836-586324e1de1d.jpg?v=1788354428",
+      "altText": "Machine-washable breastfeeding cover from the Volas product photos"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/grabora-breastfeeding\">Volas Breastfeeding</a> listing includes a clear care line: machine washable for effortless care. It does not publish water temperature, cycle type, or dryer settings.</p>\n<h2>What you can do from the listing</h2>\n<ol>\n<li>Wash the cover in a washing machine, as stated.</li>\n<li>Choose Beige, Black, or Gray without changing that care line.</li>\n<li>Do not add bleach, iron, or dry-clean steps that are not written.</li>\n</ol>\n<h2>Practical care that does not invent specs</h2>\n<p>Close any items in the same load that could snag a lightweight cover. Wash it when it needs it, not on an invented schedule. If you prefer to air-dry, that is a household choice, not a listed requirement.</p>\n<h2>Why care is part of this product</h2>\n<p>A cover used while nursing is meant to be reused. Machine-wash language supports that. The same listing also calls the piece lightweight and easy to carry, so wash it, then pack it again.</p>\n<p>When you need the product page, <a href=\"https://www.volas.net/products/grabora-breastfeeding\">open Volas Breastfeeding</a> and pick a color. It is also listed in Best sellers.</p>\n<h2>FAQ</h2>\n<h3>Can I tumble dry it?</h3>\n<p>The listing does not say. Machine washable is the only care claim used here.</p>\n<h3>Do the three colors wash differently?</h3>\n<p>The care bullet is written for the product, not per color.</p>\n<h2>Conclusion</h2>\n<p>Wash it in a machine as listed, and skip unlisted chemicals or heat. The <a href=\"https://www.volas.net/products/grabora-breastfeeding\">Volas Breastfeeding</a> cover is sold with that care line.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492626641245"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "grabora-breastfeeding"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "5"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "how to wash a breastfeeding cover"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-001"
+      }
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010514428253",
+      "title": "What Child-Safe Construction Means on This Listing",
+      "handle": "what-child-safe-water-gun-listing-means",
+      "isPublished": true,
+      "tags": [
+        "Best sellers",
+        "buying guide",
+        "child-safe water gun",
+        "default variant",
+        "honest listing",
+        "listed safety wording",
+        "outdoor toy",
+        "product guide",
+        "sturdy water blaster",
+        "Volas water gun"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0024_6ca4d193-ebdb-4272-be8c-848dd577d9a7.jpg?v=1789312688",
+        "altText": "Clear and black pistol-shaped water blaster with a round tank in the grip"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

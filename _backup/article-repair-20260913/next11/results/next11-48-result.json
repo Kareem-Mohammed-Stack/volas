@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010601165149",
+      "title": "What the Solar System Necklace Listing Says",
+      "handle": "what-solar-system-necklace-listing-says",
+      "isPublished": true,
+      "tags": [
+        "accessories",
+        "astronomy gift listing",
+        "buying guide",
+        "Design option",
+        "galaxy pendant",
+        "glass globe",
+        "listed metal",
+        "product guide",
+        "solar system necklace",
+        "Volas necklace"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0010_Gemini_Generated_Image_r8rnl6r8rnl6r8rn.jpg?v=1789383553",
+        "altText": "Round glass planet pendant on a silver chain"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

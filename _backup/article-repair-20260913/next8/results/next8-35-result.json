@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010527469917",
+      "title": "What the TheraWrap Listing Does Not Specify",
+      "handle": "what-therawrap-listing-omits",
+      "isPublished": true,
+      "tags": [
+        "buying checklist",
+        "default variant",
+        "honest listing",
+        "infrared listing",
+        "missing wrap size",
+        "not a treatment",
+        "product guide",
+        "TheraWrap specifications",
+        "Volas wrap",
+        "wrist wrap"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0036_Vostara_TheraWrap_635d0f4f-a9ac-4ab7-805a-b2309186c607.jpg?v=1789317579",
+        "altText": "Black fingerless wrist wrap on an open hand"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

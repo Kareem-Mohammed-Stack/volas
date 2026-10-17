@@ -1,0 +1,13 @@
+query ProductOptions($id: ID!) {
+  product(id: $id) {
+    id
+    options {
+      id
+      name
+      optionValues {
+        id
+        name
+      }
+    }
+  }
+}

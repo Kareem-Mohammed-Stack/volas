@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010602705245",
+      "title": "Compact Cylindrical Design on the Ice Mould",
+      "handle": "silicone-ice-mold-cylindrical-design",
+      "isPublished": true,
+      "tags": [
+        "buying guide",
+        "compact ice tray",
+        "cylindrical ice mould",
+        "default variant",
+        "freezer storage",
+        "honest listing",
+        "listed shape",
+        "product guide",
+        "silicone",
+        "Volas ice mould"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0041_Vostara_Silicone_Ice_Cube_Mold_eb3d909e-d74c-43a1-98e9-dafe978952d3.jpg?v=1789384227",
+        "altText": "Mint cylindrical silicone ice mould with inner compartments"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

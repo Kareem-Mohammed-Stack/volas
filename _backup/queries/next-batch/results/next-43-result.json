@@ -1,0 +1,33 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010508431709",
+      "title": "What a Bladeless Mini Fan Design Changes",
+      "handle": "what-a-bladeless-mini-fan-changes",
+      "isPublished": true,
+      "tags": [
+        "Bladeless design",
+        "Buying guide",
+        "Electrics",
+        "Personal fan",
+        "Product guide",
+        "Quiet fan",
+        "Safe cooling design",
+        "Travel fan",
+        "USB fan",
+        "Volas",
+        "Volas Portable USB Rechargeable Bladeless Mini Fan"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/WhatsApp_Image_2026-06-25_at_11.58.41_PM_2_2b957a51-c8ed-45e8-87a3-4e6fd27cbd49.jpg?v=1789308128",
+        "altText": "Bladeless housing on the portable mini fan"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "Compact Cylindrical Design on the Ice Mould",
+    "handle": "silicone-ice-mold-cylindrical-design",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "The listing says a compact cylindrical design for easy storage. A height is not published.",
+    "tags": [
+      "cylindrical ice mould",
+      "compact ice tray",
+      "Volas ice mould",
+      "listed shape",
+      "buying guide",
+      "default variant",
+      "honest listing",
+      "freezer storage",
+      "silicone",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0041_Vostara_Silicone_Ice_Cube_Mold.jpg?v=1788431623",
+      "altText": "Mint cylindrical silicone ice mould with inner compartments"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/vostara-silicone-ice-cube-mold\">Volas Silicone Ice Cube Mold</a> listing includes a compact cylindrical design for easy storage.</p>\n<p>Compact is listing copy. The first photo is a short tube. No centimetre height is published. Judge freezer space from the photo.</p>\n<p>See the <a href=\"https://www.volas.net/products/vostara-silicone-ice-cube-mold\">Volas mould details</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492634767709"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "vostara-silicone-ice-cube-mold"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "5"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "compact cylindrical ice mold"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "FULL-012"
+      }
+    ]
+  }
+}

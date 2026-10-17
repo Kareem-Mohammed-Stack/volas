@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "What the Pet Carrier Photo Shows",
+    "handle": "what-pet-carrier-photos-show",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "The first photo is a cream front-carry bag with brown straps, a bear pocket and openings for legs.",
+    "tags": [
+      "carrier photo",
+      "what the carrier looks like",
+      "Volas pet carrier",
+      "Pets",
+      "bear pocket bag",
+      "buying visual",
+      "default variant",
+      "honest photo",
+      "front-carry",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0054_Vostara_pet_Carrier_Backpack_for_Small_Dogs.jpg?v=1788432253",
+      "altText": "Cream and brown front-carry pet bag with a bear pocket and leg holes"
+    },
+    "body": "<p>The first <a href=\"https://www.volas.net/products/pet-carrier-backpack-for-small-dogps\">Volas pet Carrier Backpack for Small Dogs</a> photo shows a soft bag with a drawstring top, mesh sides and a teddy-bear pocket.</p>\n<p>The title says backpack. This still looks like a front-carry pouch. Check later images for a back-carry shape. There is one default variant.</p>\n<p>Look at the <a href=\"https://www.volas.net/products/pet-carrier-backpack-for-small-dogps\">Volas carrier images</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492634308957"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "pet-carrier-backpack-for-small-dogps"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "2"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "dog carrier backpack photo"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-011"
+      }
+    ]
+  }
+}

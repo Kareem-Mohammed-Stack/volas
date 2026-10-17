@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010599526749",
+      "title": "Compact Lightweight Wording on the Tiller",
+      "handle": "garden-tiller-compact-lightweight",
+      "isPublished": true,
+      "tags": [
+        "buying guide",
+        "compact garden tiller",
+        "default variant",
+        "Electrics",
+        "handheld",
+        "honest listing",
+        "lightweight tiller",
+        "listed weight wording",
+        "product guide",
+        "Volas garden tiller"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0015_Gemini_Generated_Image_y16pfhy16pfhy16p_0e997e8d-4961-4745-8ecd-852a0da55886.jpg?v=1789383180",
+        "altText": "Three orange cordless garden tools including a tiller head and a long pole"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "Who the Volas LED Nail Lamp Is For",
+    "handle": "who-the-led-nail-lamp-is-for",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "It may suit someone who wants the listed 66-bead lamp and can accept a missing wattage figure.",
+    "tags": [
+      "who needs a nail lamp",
+      "Volas nail lamp",
+      "Electrics",
+      "buying guide",
+      "gel lamp",
+      "default variant",
+      "66 LEDs",
+      "honest listing",
+      "timer lamp",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0059_Vostara_LED_Nail_Lamp_with_Red_Light_Technology_43c303a6-2cbb-4ddb-b163-bd53c1e02f0a.jpg?v=1788443297",
+      "altText": "Pink dome nail lamp with a digital display and lights under the rim"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/sollora-led-nail-lamp-with-red-light-technology\">Volas LED Nail Lamp with Red Light Technology</a> may suit you if you want the listed LED lamp and the pink dome photo looks like the unit you expect.</p>\n<p>It is a weaker fit if you need a published wattage, a timer in seconds or a named gel list. Those are not on the page. Red-light comfort is listing copy, not a skin result.</p>\n<p>Open the <a href=\"https://www.volas.net/products/sollora-led-nail-lamp-with-red-light-technology\">Volas nail lamp</a> in Electrics.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492629459293"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "sollora-led-nail-lamp-with-red-light-technology"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "3"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "who an LED nail lamp is for"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-006"
+      }
+    ]
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "How to Display the Volas Animal Family Figurines",
+    "handle": "how-to-display-animal-family-figurines",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "Set the three figures on a stable shelf. The listing does not give a height or a recommended surface.",
+    "tags": [
+      "display figurines",
+      "animal ornaments",
+      "Volas figurine",
+      "shelf decoration",
+      "resin display",
+      "room decor",
+      "three figures",
+      "how-to",
+      "home ornament",
+      "buying guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0058_Vostara_Medieval_Style_Rabbit_Family_Figurine.jpg?v=1788445873",
+      "altText": "Three small brown animal figurines on a studio stand"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/sollora-medieval-style-rabbit-family-figurine\">Volas Medieval Style Rabbit Family Figurine</a> listing calls the set a charming animal family decoration and a perfect addition to any room.</p>\n<p>Place the three figures from the first photo on a flat shelf or table you will not knock. No centimetre height or stand is listed. The photo shows simple modern shapes, including one with antlers, not a dressed medieval scene.</p>\n<p>See the <a href=\"https://www.volas.net/products/sollora-medieval-style-rabbit-family-figurine\">Volas figurine page</a> if that display is what you want.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492627624285"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "sollora-medieval-style-rabbit-family-figurine"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "4"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "how to display animal figurines"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-003"
+      }
+    ]
+  }
+}

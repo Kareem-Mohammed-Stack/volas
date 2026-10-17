@@ -1,0 +1,33 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010508235101",
+      "title": "How to Use a Neck Comfort Device While Sitting at a Desk",
+      "handle": "how-to-use-neck-device-at-a-desk",
+      "isPublished": true,
+      "tags": [
+        "Desk use",
+        "Everyday home comfort",
+        "How to use",
+        "How-to guide",
+        "MagicPro 2.0",
+        "Neck comfort device",
+        "Quiet time",
+        "Sitting at home",
+        "Volas",
+        "Volas Vitality MagicPro 2.0",
+        "Wearable device"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_-_Copy_0003_Gemini_Generated_Image_swqmcfswqmcfswqm_a1f6da74-2874-4abb-a18f-4142aab70c07.jpg?v=1789308090",
+        "altText": "Neck comfort device used while sitting still at home"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

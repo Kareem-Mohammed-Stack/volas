@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010510692701",
+      "title": "How to Inspect and Store the Volas Chew Toy",
+      "handle": "how-to-inspect-and-store-chew-toy",
+      "isPublished": true,
+      "tags": [
+        "after play",
+        "how-to",
+        "inspect dog toy",
+        "no wash listed",
+        "Pets collection",
+        "Red Green toy",
+        "store chew toy",
+        "toy care",
+        "treat dispenser care",
+        "Volas pet chew toy"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0053_Vostara_Pet_Chew_Toy_with_Food_Dispenser_9836c702-f7f7-4509-bab7-4f837c4f0066.jpg?v=1789310667",
+        "altText": "Golden puppy sitting behind red, green and orange textured chew balls"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

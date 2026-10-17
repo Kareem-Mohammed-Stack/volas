@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010517573981",
+      "title": "Using the Volas Feeder for Mealtime Enrichment",
+      "handle": "slow-feeder-for-mealtime-enrichment",
+      "isPublished": true,
+      "tags": [
+        "default variant",
+        "food-grade PP",
+        "how-to",
+        "interactive slow feeding",
+        "mealtime enrichment",
+        "mental stimulation listing",
+        "Pets collection",
+        "product guide",
+        "puzzle feeder",
+        "Volas pet bowl"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0035_Vostara_Three-Layer_Slow-Feeding_Pet_Bowl_6868a15e-4229-4de3-8ed0-fa718dc47c1f.jpg?v=1789313957",
+        "altText": "Round puzzle feeder with six coloured wedges and a dimpled surface"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

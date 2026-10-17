@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "How to Wear the Volas Woven Crossbody Design",
+    "handle": "how-to-wear-woven-crossbody-bag",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "A crossbody sits across the torso. The listing does not say whether the strap is adjustable.",
+    "tags": [
+      "how to wear a crossbody",
+      "woven crossbody bag",
+      "Volas woven bag",
+      "everyday bag",
+      "accessories",
+      "lightweight bag",
+      "hands-free bag",
+      "White Black Yellow Navy",
+      "wear a bag",
+      "how-to"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0062_Vostara_Handmade_Woven_Crossbody_Bag.jpg?v=1788445975",
+      "altText": "Small black crocheted handbag with a top handle on a studio stand"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/sollora-handmade-woven-crossbody-bag\">Volas Handmade Woven Crossbody Bag</a> is listed as a stylish, elegant crossbody that is lightweight and convenient for everyday use.</p>\n<p>Wear a crossbody with the strap across the body so the bag sits at the hip or waist. The page does not publish strap length or say the strap adjusts. Check the photos for the strap you will actually get.</p>\n<p>See the <a href=\"https://www.volas.net/products/sollora-handmade-woven-crossbody-bag\">Volas woven crossbody bag</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492627460445"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "sollora-handmade-woven-crossbody-bag"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "3"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "how to wear a crossbody bag"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-002"
+      }
+    ]
+  }
+}

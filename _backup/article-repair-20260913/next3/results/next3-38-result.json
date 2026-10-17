@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010515444061",
+      "title": "What the Volas Rear-Leg Support Harness Listing Says",
+      "handle": "what-rear-leg-harness-listing-says",
+      "isPublished": true,
+      "tags": [
+        "adjustable dog harness",
+        "buying guide",
+        "denim harness",
+        "dog support harness",
+        "honest listing",
+        "mobility support",
+        "pet walking",
+        "Pets collection",
+        "rear leg harness",
+        "Volas dog harness"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0051_Vostara_Pet_Dog_Rear_Leg_Injury_Recovery_Support_Harness.jpg?v=1789312968",
+        "altText": "Golden retriever standing with a wide grey band around its midsection"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

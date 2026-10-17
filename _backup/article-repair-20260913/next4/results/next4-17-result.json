@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010517246301",
+      "title": "Putting the Volas Walking Pillow On for a Walk",
+      "handle": "how-to-put-on-walking-pillow",
+      "isPublished": true,
+      "tags": [
+        "adjustable straps",
+        "cartoon pad",
+        "default variant",
+        "fit toddler pad",
+        "how-to",
+        "learning to walk",
+        "product guide",
+        "put on walking pillow",
+        "supervise walking",
+        "Volas walking pillow"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0061_Vostara_Infant_Anti-Fall_Head_Protection_Pillow_f374dd9d-4ba6-4d43-be48-3edcb57667c4.jpg?v=1789313913",
+        "altText": "White and green turtle-shaped wearable pad with a ring head and a shell back"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

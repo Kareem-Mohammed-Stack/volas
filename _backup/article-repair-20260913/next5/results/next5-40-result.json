@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010520588637",
+      "title": "Double-Sided and Erasable on the Volas Board",
+      "handle": "double-sided-erasable-drawing-board",
+      "isPublished": true,
+      "tags": [
+        "acrylic",
+        "buying guide",
+        "default variant",
+        "double sided board",
+        "erasable drawing board",
+        "kids art",
+        "listed surface",
+        "product guide",
+        "reusable board",
+        "Volas drawing board"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0000s_0004_4769a552-82f0-41dd-9acc-6dbee6d6a52a.jpg?v=1789315034",
+        "altText": "Dark square drawing board with a mermaid scene and a fan of marker pens"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

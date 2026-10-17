@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010519900509",
+      "title": "Montessori-Inspired Wording on the Fishing Game",
+      "handle": "montessori-inspired-fishing-game",
+      "isPublished": true,
+      "tags": [
+        "buying guide",
+        "default variant",
+        "fine motor listing",
+        "honest listing",
+        "kids game",
+        "learning through play",
+        "Montessori fishing game",
+        "product guide",
+        "Volas fishing game",
+        "wooden listing"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0002_5820cde0-13a6-4f13-a4ae-57a682ed3b14.jpg?v=1789314947",
+        "altText": "Round blue tub with a white handle labelled fishing game"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

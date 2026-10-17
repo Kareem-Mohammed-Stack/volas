@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010513477981",
+      "title": "What the Volas Figurine Listing Does Not Specify",
+      "handle": "what-figurine-listing-does-not-specify",
+      "isPublished": true,
+      "tags": [
+        "animal decoration",
+        "buying checklist",
+        "default variant",
+        "figurine specifications",
+        "home ornament",
+        "honest listing",
+        "missing figurine size",
+        "product guide",
+        "resin ornament",
+        "Volas figurine"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0058_Vostara_Medieval_Style_Rabbit_Family_Figurine_ff43b7a7-ef47-4d0c-b603-bac623194f25.jpg?v=1789312219",
+        "altText": "Three small brown animal figurines on a studio stand"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010602770781",
+      "title": "Drinks and Cocktails Wording on the Mould",
+      "handle": "silicone-ice-mold-drinks-and-cocktails",
+      "isPublished": true,
+      "tags": [
+        "buying guide",
+        "chilled drinks",
+        "cocktail ice listing",
+        "default variant",
+        "drinks ice mould",
+        "honest listing",
+        "listed uses",
+        "product guide",
+        "silicone",
+        "Volas ice mould"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0041_Vostara_Silicone_Ice_Cube_Mold_a57641bd-5cb0-4fa4-a361-e14832f5d67b.jpg?v=1789384248",
+        "altText": "Mint cylindrical silicone ice mould with inner compartments"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

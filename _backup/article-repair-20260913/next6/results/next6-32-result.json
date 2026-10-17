@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010522554717",
+      "title": "Adjustable Brightness on the Star Projector",
+      "handle": "starry-sky-adjustable-brightness",
+      "isPublished": true,
+      "tags": [
+        "adjustable star projector",
+        "buying guide",
+        "default variant",
+        "Electrics",
+        "listed brightness",
+        "New Arrivals",
+        "product guide",
+        "projector brightness",
+        "starry sky",
+        "Volas projector"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0027_Vostara_Rotating_Starry_Sky_Projection_Night_Light_096bef05-b049-4ee0-bf8f-33a5f51a653b.jpg?v=1789315798",
+        "altText": "Two cream round projectors with perforated tops on short legs"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

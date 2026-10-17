@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010520818013",
+      "title": "Wiping and Reusing the Volas Drawing Board",
+      "handle": "how-to-wipe-luminous-drawing-board",
+      "isPublished": true,
+      "tags": [
+        "acrylic",
+        "buying guide",
+        "default variant",
+        "how-to",
+        "kids art",
+        "listed reusable",
+        "product guide",
+        "reuse erasable board",
+        "Volas drawing board",
+        "wipe drawing board"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0000s_0004_e49a8670-91e0-42cc-a132-376e2882778e.jpg?v=1789315068",
+        "altText": "Dark square drawing board with a mermaid scene and a fan of marker pens"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

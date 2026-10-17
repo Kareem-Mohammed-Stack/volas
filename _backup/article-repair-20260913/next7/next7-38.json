@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "What the Patting Doll Pillow Listing Says",
+    "handle": "what-patting-doll-pillow-listing-says",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "The listing says a cute cuddly companion, ultra-soft comfort, side-sleeping support, a calming design and gift or décor use.",
+    "tags": [
+      "patting doll pillow",
+      "seal plush pillow",
+      "Volas doll pillow",
+      "New Arrivals",
+      "Best sellers",
+      "side sleeping",
+      "buying guide",
+      "Side option",
+      "listed comfort",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0038_Vostara_Soothing_Patting_Doll_Pillow.jpg?v=1788440168",
+      "altText": "Cream seal plush with grey flippers and a wrap-around arm"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/vostara-soothing-patting-doll-pillow\">Volas  Soothing Patting Doll Pillow</a> listing says a cute and cuddly companion, ultra-soft and huggable comfort, comfortable side-sleeping support, a calming and stress-relieving design, and use as a gift and room decoration. It is in New Arrivals and Best sellers.</p>\n<p>The title says patting. The description does not describe a motor or a patting action. The first photo is a cream seal plush with grey flippers.</p>\n<p>See the <a href=\"https://www.volas.net/products/vostara-soothing-patting-doll-pillow\">Volas doll pillow page</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492629852509"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "vostara-soothing-patting-doll-pillow"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "1"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "soothing patting doll pillow"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-007"
+      }
+    ]
+  }
+}

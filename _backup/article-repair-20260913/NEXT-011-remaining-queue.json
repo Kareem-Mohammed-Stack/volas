@@ -1,0 +1,120 @@
+{
+  "after_batch": "NEXT-011",
+  "live_published": 553,
+  "required_total": 800,
+  "remaining": 247,
+  "blocked_not_to_retry": [
+    {
+      "handle": "sollora-rainbow-teenie-stress-relief-ball",
+      "reason": "Third-party branded packaging."
+    },
+    {
+      "handle": "sollora-pet-spray-massage-comb-cat-steam-comb-hair-comb",
+      "reason": "First image is a human hairbrush, not a pet steam comb."
+    },
+    {
+      "handle": "sollora-hair-washing-brush-and-shampoo-comb",
+      "reason": "Third-party brand in title; handle mismatch."
+    },
+    {
+      "handle": "clearvision™-glass-oil-film-remove",
+      "reason": "Third-party branded packaging."
+    },
+    {
+      "handle": "retinol-seruretinol-serumm",
+      "reason": "Third-party branded serum packaging."
+    },
+    {
+      "handle": "nox™-instant-sinus-amp-pressure-relief",
+      "reason": "Title is sinus relief; first photo is earplugs. Unidentifiable plus treatment title."
+    },
+    {
+      "handle": "vitamin",
+      "reason": "Generic title; first image is third-party supplement packaging."
+    },
+    {
+      "handle": "advanced-joint-support-formula",
+      "reason": "First image is third-party supplement packaging."
+    },
+    {
+      "handle": "best-natures-cosmetics-organic-soursop-oil",
+      "reason": "Shopify title uses a third-party cosmetics brand."
+    },
+    {
+      "handle": "cordless-turbo-jet-leaf-blower",
+      "reason": "First image is third-party branded packaging and batteries."
+    },
+    {
+      "handle": "haisstronica-340pcs-solder",
+      "reason": "Third-party brand in title and on the first photo."
+    },
+    {
+      "handle": "electric-toothbrush",
+      "reason": "First image is third-party branded packaging."
+    },
+    {
+      "handle": "fat-burning-machine",
+      "reason": "Title is a fat-burning treatment claim."
+    },
+    {
+      "handle": "knee-compression",
+      "reason": "First image includes third-party branded packaging."
+    },
+    {
+      "handle": "orthopedic-insoles-for-plantar-fasciitis-relief",
+      "reason": "Treatment title plus third-party branded insoles on the first image."
+    },
+    {
+      "handle": "truhear™-invisible-behind-the-ears-hearing-aids",
+      "reason": "Hearing-aid medical product; listing also names another brand."
+    },
+    {
+      "handle": "rotating-suction-cup-hooks-with-adhesive-backing",
+      "reason": "Title is suction-cup hooks; first photo is decorative wall racks."
+    },
+    {
+      "handle": "sunscreen-moisturizing-cream",
+      "reason": "First image is third-party branded sunscreen packaging."
+    },
+    {
+      "handle": "cartoon-silicone-airpods-case-cover",
+      "reason": "Competitor product name in the Shopify title."
+    },
+    {
+      "handle": "grabora-eye-red-light-therapy-glasses",
+      "reason": "Therapy / treatment title; handle uses another brand name."
+    },
+    {
+      "handle": "vostara-professional-hair-dryer-with-negative-ion-technology-1",
+      "reason": "Title is a hair dryer; first photo is gold styling wands."
+    }
+  ],
+  "next_resume": {
+    "product_id": "gid://shopify/Product/16492634603869",
+    "handle": "vostara-solar-system-pendant-necklace",
+    "title": "Volas Solar System Pendant Necklace",
+    "done_slots": [1, 2, 3],
+    "resume_slot": 4,
+    "remaining_slots": 7
+  },
+  "next_products_after_necklace": [
+    {
+      "product_id": "gid://shopify/Product/16492634767709",
+      "handle": "vostara-silicone-ice-cube-mold",
+      "title": "Volas Silicone Ice Cube Mold",
+      "note": "Mint cylindrical ice mold. First photo matches. Writable."
+    },
+    {
+      "product_id": "gid://shopify/Product/16492634964317",
+      "handle": "vostara-wireless-hair-straightening-comb-with-negative-ion-technology-1",
+      "title": "Volas Wireless Hair Straightening Comb with Negative Ion Technology",
+      "note": "Black heated brush photo matches. Color Black/White. Writable."
+    },
+    {
+      "product_id": "gid://shopify/Product/16492635291997",
+      "handle": "vostara-lightweight-breathable-baby-carrier",
+      "title": "Volas Lightweight Breathable Baby Carrier",
+      "note": "Inspect first image. Skip the hair dryer before this."
+    }
+  ]
+}

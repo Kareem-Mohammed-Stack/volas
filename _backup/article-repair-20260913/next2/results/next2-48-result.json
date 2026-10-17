@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010512298333",
+      "title": "What the Volas Medieval Style Rabbit Family Figurine Listing Says",
+      "handle": "what-rabbit-family-figurine-listing-says",
+      "isPublished": true,
+      "tags": [
+        "animal figurine",
+        "buying guide",
+        "display piece",
+        "gift figurine",
+        "home ornament",
+        "medieval style listing",
+        "rabbit family decoration",
+        "resin ornament",
+        "room decoration",
+        "Volas figurine"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0058_Vostara_Medieval_Style_Rabbit_Family_Figurine.jpg?v=1789310926",
+        "altText": "Three small brown animal figurines on a studio stand"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

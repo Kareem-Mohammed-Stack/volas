@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010599919965",
+      "title": "Adjustable Height on the Neck Pillow",
+      "handle": "neck-pillow-adjustable-height",
+      "isPublished": true,
+      "tags": [
+        "adjustable neck pillow",
+        "Best sellers",
+        "buying guide",
+        "default variant",
+        "honest listing",
+        "how-to",
+        "listed height",
+        "personalised pillow height",
+        "product guide",
+        "Volas neck pillow"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0026_Vostora_Adjustable_Heating_Massage_Neck_Pillow_with_Memory_Foam_83567e06-caa9-491b-8c38-286947207beb.jpg?v=1789383292",
+        "altText": "Grey contour neck pillow with an orange honeycomb panel"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

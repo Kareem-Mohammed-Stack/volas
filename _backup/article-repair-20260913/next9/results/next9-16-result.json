@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010529337693",
+      "title": "What the Coat Listing Does Not Specify",
+      "handle": "what-girls-coat-listing-omits",
+      "isPublished": true,
+      "tags": [
+        "Best sellers",
+        "buying checklist",
+        "coat specifications",
+        "Color option",
+        "faux fur",
+        "honest listing",
+        "missing coat size",
+        "product guide",
+        "toddler",
+        "Volas kids coat"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0064_Vostara_Girls_Faux_Fur_Hooded_Coat_79e93b17-8784-4912-bb6e-8d296b098a9b.jpg?v=1789318757",
+        "altText": "Purple faux-fur toddler coat with a cream bunny-ear hood"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

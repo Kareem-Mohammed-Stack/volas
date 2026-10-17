@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010599493981",
+      "title": "Soil and Weed Wording on the Tiller",
+      "handle": "garden-tiller-soil-and-weed-wording",
+      "isPublished": true,
+      "tags": [
+        "buying guide",
+        "default variant",
+        "Electrics",
+        "handheld tiller",
+        "honest listing",
+        "listed cultivation",
+        "product guide",
+        "soil tiller listing",
+        "Volas garden tiller",
+        "weed removal wording"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0015_Gemini_Generated_Image_y16pfhy16pfhy16p_c46a2488-4f06-4fde-9b9b-3e10519b940e.jpg?v=1789383175",
+        "altText": "Three orange cordless garden tools including a tiller head and a long pole"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

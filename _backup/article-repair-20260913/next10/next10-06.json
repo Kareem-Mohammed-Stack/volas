@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "How to Hang the Volas Solar Lantern",
+    "handle": "how-to-hang-solar-garden-light",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "Hang the listed lantern where daylight can reach it. A hook size is not published.",
+    "tags": [
+      "how to hang solar lantern",
+      "install hanging garden light",
+      "Volas garden light",
+      "how-to",
+      "default variant",
+      "buying guide",
+      "solar powered",
+      "outdoor lantern",
+      "automatic night",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0039_Vostara_Solar_Powered_Outdoor_Garden_Hanging_Light.jpg?v=1788438318",
+      "altText": "Copper hanging lantern with cut-out flowers and a thin handle"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/solar-powered-outdoor-garden-hanging-light\">Volas Solar Powered Outdoor Garden Hanging Light</a> is listed as a hanging outdoor lantern. One default variant is listed.</p>\n<p>Use the wire handle on a hook. Keep the top in daylight if you want the listed night-time activation. Do not invent a charge time here.</p>\n<p>Read the <a href=\"https://www.volas.net/products/solar-powered-outdoor-garden-hanging-light\">Volas solar light</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492632244573"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "solar-powered-outdoor-garden-hanging-light"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "9"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "how to hang a solar lantern"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-010"
+      }
+    ]
+  }
+}

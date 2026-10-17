@@ -1,0 +1,165 @@
+{
+  "products": {
+    "pageInfo": {
+      "hasNextPage": false,
+      "endCursor": "eyJsYXN0X2lkIjoxNjU0NzcxMTk3NTc3MywibGFzdF92YWx1ZSI6IjE2NTQ3NzExOTc1NzczIn0="
+    },
+    "nodes": [
+      {
+        "id": "gid://shopify/Product/16492631261533",
+        "handle": "best-natures-cosmetics-organic-soursop-oil",
+        "title": "Volas Best Nature's Cosmetics Organic Soursop Oil"
+      },
+      {
+        "id": "gid://shopify/Product/16492631392605",
+        "handle": "remote-control-color-changing-jellyfish-usb-night-light",
+        "title": "Volas Remote Control Color Changing Jellyfish USB Night Light"
+      },
+      {
+        "id": "gid://shopify/Product/16492631589213",
+        "handle": "cordless-turbo-jet-leaf-blower",
+        "title": "Volas Cordless Turbo Jet Leaf Blower"
+      },
+      {
+        "id": "gid://shopify/Product/16492631720285",
+        "handle": "haisstronica-340pcs-solder",
+        "title": "Volas Haisstronica 340PCS Solder"
+      },
+      {
+        "id": "gid://shopify/Product/16492631851357",
+        "handle": "electric-toothbrush",
+        "title": "Volas Electric Toothbrush"
+      },
+      {
+        "id": "gid://shopify/Product/16492631949661",
+        "handle": "universal-4-in-1-wireless-fast-charger",
+        "title": "Volas Universal 4-in-1 Wireless Fast Charger"
+      },
+      {
+        "id": "gid://shopify/Product/16492632047965",
+        "handle": "foldable-fabric-storage-box-with-dividers",
+        "title": "Volas Foldable Fabric Storage Box with Dividers"
+      },
+      {
+        "id": "gid://shopify/Product/16492632113501",
+        "handle": "fat-burning-machine",
+        "title": "Volas Fat-Burning Machine"
+      },
+      {
+        "id": "gid://shopify/Product/16492632244573",
+        "handle": "solar-powered-outdoor-garden-hanging-light",
+        "title": "Volas Solar Powered Outdoor Garden Hanging Light"
+      },
+      {
+        "id": "gid://shopify/Product/16492632408413",
+        "handle": "knee-compression",
+        "title": "Volas Knee Compression"
+      },
+      {
+        "id": "gid://shopify/Product/16492632572253",
+        "handle": "luminous-magic-beads-diy-educational-craft",
+        "title": "Volas Luminous Magic Beads DIY Educational Craft"
+      },
+      {
+        "id": "gid://shopify/Product/16492632670557",
+        "handle": "posture-corrector-for-shoulder-and-back-support",
+        "title": "Volas Posture Corrector for Shoulder and Back Support"
+      },
+      {
+        "id": "gid://shopify/Product/16492632801629",
+        "handle": "orthopedic-insoles-for-plantar-fasciitis-relief",
+        "title": "Volas Orthopedic Insoles for Plantar Fasciitis Relief"
+      },
+      {
+        "id": "gid://shopify/Product/16492632899933",
+        "handle": "truhear™-invisible-behind-the-ears-hearing-aids",
+        "title": "Volas TruHear™ | Invisible Behind The Ears Hearing Aids"
+      },
+      {
+        "id": "gid://shopify/Product/16492633031005",
+        "handle": "hanging-sink-drain-basket-for-kitchen-use",
+        "title": "Volas Hanging Sink Drain Basket for Kitchen Use"
+      },
+      {
+        "id": "gid://shopify/Product/16492633129309",
+        "handle": "rotating-suction-cup-hooks-with-adhesive-backing",
+        "title": "Volas Rotating Suction Cup Hooks with Adhesive Backing"
+      },
+      {
+        "id": "gid://shopify/Product/16492633293149",
+        "handle": "sunscreen-moisturizing-cream",
+        "title": "Volas Sunscreen Moisturizing Cream"
+      },
+      {
+        "id": "gid://shopify/Product/16492633391453",
+        "handle": "grabora-eye-red-light-therapy-glasses",
+        "title": "Volas Eye Red Light Therapy Glasses"
+      },
+      {
+        "id": "gid://shopify/Product/16492633588061",
+        "handle": "handheld-electric-garden-tiller-and-weeder",
+        "title": "Volas Handheld Electric Garden Tiller and Weeder"
+      },
+      {
+        "id": "gid://shopify/Product/16492633719133",
+        "handle": "cartoon-silicone-airpods-case-cover",
+        "title": "Volas Cartoon Silicone AirPods Case Cover"
+      },
+      {
+        "id": "gid://shopify/Product/16492633850205",
+        "handle": "handwoven-storage-basket-with-removable-compartments",
+        "title": "Volas Handwoven Storage Basket with Removable Compartments"
+      },
+      {
+        "id": "gid://shopify/Product/16492633981277",
+        "handle": "aluminum-alloy-folding-pants-hanger",
+        "title": "Volas Aluminum Alloy Folding Pants Hanger"
+      },
+      {
+        "id": "gid://shopify/Product/16492634145117",
+        "handle": "vostora-adjustable-heating-massage-neck-pillow-with-memory-foam",
+        "title": "Volas Adjustable Heating Massage Neck Pillow with Memory Foam"
+      },
+      {
+        "id": "gid://shopify/Product/16492634308957",
+        "handle": "pet-carrier-backpack-for-small-dogps",
+        "title": "Volas pet Carrier Backpack for Small Dogs"
+      },
+      {
+        "id": "gid://shopify/Product/16492634440029",
+        "handle": "vostara-round-fluffy-plush-pet-bed",
+        "title": "Volas Round Fluffy Plush Pet Bed"
+      },
+      {
+        "id": "gid://shopify/Product/16492634603869",
+        "handle": "vostara-solar-system-pendant-necklace",
+        "title": "Volas Solar System Pendant Necklace"
+      },
+      {
+        "id": "gid://shopify/Product/16492634767709",
+        "handle": "vostara-silicone-ice-cube-mold",
+        "title": "Volas Silicone Ice Cube Mold"
+      },
+      {
+        "id": "gid://shopify/Product/16492634964317",
+        "handle": "vostara-wireless-hair-straightening-comb-with-negative-ion-technology-1",
+        "title": "Volas Wireless Hair Straightening Comb with Negative Ion Technology"
+      },
+      {
+        "id": "gid://shopify/Product/16492635128157",
+        "handle": "vostara-professional-hair-dryer-with-negative-ion-technology-1",
+        "title": "Volas Professional Hair Dryer with Negative Ion Technology"
+      },
+      {
+        "id": "gid://shopify/Product/16492635291997",
+        "handle": "vostara-lightweight-breathable-baby-carrier",
+        "title": "Volas Lightweight Breathable Baby Carrier"
+      },
+      {
+        "id": "gid://shopify/Product/16547711975773",
+        "handle": "westmore-beauty-body-coverage",
+        "title": "Volas Westmore Beauty Body Coverage"
+      }
+    ]
+  }
+}

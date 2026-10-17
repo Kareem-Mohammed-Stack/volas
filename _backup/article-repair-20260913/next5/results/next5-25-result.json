@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010520064349",
+      "title": "What the Fishing Game Listing Does Not Specify",
+      "handle": "what-fishing-game-listing-omits",
+      "isPublished": true,
+      "tags": [
+        "buying checklist",
+        "default variant",
+        "fishing game specifications",
+        "honest listing",
+        "kids game",
+        "magnetic toy",
+        "missing piece count",
+        "product guide",
+        "Volas fishing game",
+        "wooden listing"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0002_e61dc5e2-52db-42f0-b6cc-a5241125add2.jpg?v=1789314965",
+        "altText": "Round blue tub with a white handle labelled fishing game"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

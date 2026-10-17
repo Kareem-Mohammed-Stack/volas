@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010513772893",
+      "title": "What 4K Photo and Video Means on the Volas Camera Listing",
+      "handle": "what-4k-means-volas-camera",
+      "isPublished": true,
+      "tags": [
+        "4K digital camera",
+        "4K photo video",
+        "buying guide",
+        "compact camera",
+        "Electrics",
+        "listed resolution",
+        "photo and video",
+        "product guide",
+        "retro camera 4K",
+        "Volas camera"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0000s_0001_copy_2d1ea3cc-6107-412a-b1be-909f004e0e1f.jpg?v=1789312445",
+        "altText": "Yellow and black compact camera with a box, strap and paper on a studio stand"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

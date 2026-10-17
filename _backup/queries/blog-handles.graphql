@@ -1,0 +1,14 @@
+query BlogHandles {
+  blog(id: "gid://shopify/Blog/134276481373") {
+    id
+    handle
+    articles(first: 250) {
+      nodes {
+        id
+        title
+        handle
+        isPublished
+      }
+    }
+  }
+}

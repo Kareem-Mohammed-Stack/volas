@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010515706205",
+      "title": "What the Volas Harness Photo Shows",
+      "handle": "what-dog-harness-photo-shows",
+      "isPublished": true,
+      "tags": [
+        "buying visual",
+        "default variant",
+        "golden retriever photo",
+        "harness photo",
+        "honest photo",
+        "midsection band",
+        "Pets collection",
+        "product guide",
+        "Volas dog harness",
+        "what the harness looks like"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0051_Vostara_Pet_Dog_Rear_Leg_Injury_Recovery_Support_Harness_831f4231-640b-4947-bf98-c489a38acf2f.jpg?v=1789313009",
+        "altText": "Golden retriever standing with a wide grey band around its midsection"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

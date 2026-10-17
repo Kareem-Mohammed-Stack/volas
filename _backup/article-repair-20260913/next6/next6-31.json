@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "USB Power on the Starry Sky Night Light",
+    "handle": "usb-starry-sky-night-light",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "The listing says USB powered with rechargeable battery options. Charge time is not published.",
+    "tags": [
+      "USB star projector",
+      "rechargeable projector",
+      "Volas projector",
+      "New Arrivals",
+      "listed power",
+      "buying guide",
+      "default variant",
+      "Electrics",
+      "starry sky",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0027_Vostara_Rotating_Starry_Sky_Projection_Night_Light.jpg?v=1788443390",
+      "altText": "Two cream round projectors with perforated tops on short legs"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/sollorarotating-starry-sky-projection-night-light\">Volas starry sky night light</a> listing says USB powered with rechargeable battery options.</p>\n<p>That line can mean USB and a battery. The page does not name a capacity or minutes to charge. Use the cable described in the box.</p>\n<p>Open the <a href=\"https://www.volas.net/products/sollorarotating-starry-sky-projection-night-light\">Volas projector page</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492629262685"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "sollorarotating-starry-sky-projection-night-light"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "4"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "USB star projector"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-006"
+      }
+    ]
+  }
+}

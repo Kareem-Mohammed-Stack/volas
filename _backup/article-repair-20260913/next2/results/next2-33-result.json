@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010511774045",
+      "title": "Who the Volas Woven Crossbody Is For",
+      "handle": "who-the-woven-crossbody-is-for",
+      "isPublished": true,
+      "tags": [
+        "accessories",
+        "buying guide",
+        "DIY kit shopper",
+        "everyday bag",
+        "four colours",
+        "handmade look",
+        "lightweight bag",
+        "Volas woven bag",
+        "who needs a crossbody",
+        "woven bag shopper"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0062_Vostara_Handmade_Woven_Crossbody_Bag_ba9dc4ee-6b54-4933-a1fe-c32986784047.jpg?v=1789310818",
+        "altText": "Small black crocheted handbag with a top handle on a studio stand"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

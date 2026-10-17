@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "What Child-Safe Construction Means on This Listing",
+    "handle": "what-child-safe-water-gun-listing-means",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "The listing says sturdy and child-safe construction. No age, standard or test report is published.",
+    "tags": [
+      "child-safe water gun",
+      "sturdy water blaster",
+      "Volas water gun",
+      "Best sellers",
+      "listed safety wording",
+      "honest listing",
+      "outdoor toy",
+      "buying guide",
+      "default variant",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0024_ead2b41d-bf9e-400b-8f97-7a0af3828b5a.jpg?v=1788445635",
+      "altText": "Clear and black pistol-shaped water blaster with a round tank in the grip"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/sollora-electric-water-gun-with-light-effect-1\">Volas Electric Water Gun with Light Effect</a> listing includes sturdy and child-safe construction.</p>\n<p>That is merchant wording. The page does not name an age, a standard or a material. Adults should still decide who uses a powered water blaster and watch play. This article will not invent an age grade.</p>\n<p>Read the <a href=\"https://www.volas.net/products/sollora-electric-water-gun-with-light-effect-1\">Volas water gun details</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492627788125"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "sollora-electric-water-gun-with-light-effect-1"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "7"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "child-safe water gun listing"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-003"
+      }
+    ]
+  }
+}

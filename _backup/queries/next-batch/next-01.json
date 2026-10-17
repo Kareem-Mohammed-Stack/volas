@@ -1,0 +1,68 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "How to Choose White or Black for a Mattress Topper",
+    "handle": "how-to-choose-mattress-topper-color",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "Pick White or Black for the Volas Mattress Topper after you match Twin through California King to the mattress you already have.",
+    "tags": [
+      "Volas Mattress Topper",
+      "Mattress toppers",
+      "White or Black",
+      "Color options",
+      "Bedroom shoppers",
+      "Keep your current mattress",
+      "Bedding color",
+      "Buying guide",
+      "Home",
+      "Volas",
+      "Quilted topper"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Untitleddesign_35.png?v=1786969586",
+      "altText": "Quilted mattress topper shown as a new sleep surface on a current bed"
+    },
+    "body": "<p>Color is the second listed choice on the <a href=\"https://www.volas.net/products/bamboo-mattress-topper\">Volas Mattress Topper</a>, after mattress size. The product page offers White or Black on every size from Twin through California King.</p>\n<p>This guide covers only those two colors. It does not invent fabric content, thickness, or a wash method, because those details are not in the written listing.</p>\n<h2>Match size before color</h2>\n<p>Confirm the mattress you already own is Twin, Twin XL, Full, Queen, King, or California King. Color will not fix a size mismatch. A White Queen topper still needs a Queen mattress.</p>\n<h2>What White and Black change</h2>\n<p>White and Black change the look of the sleep surface. They do not add extra undocumented options. Each color is sold with the same six sizes.</p>\n<ul>\n<li>White may blend with light sheets.</li>\n<li>Black may blend with darker bedding.</li>\n</ul>\n<p>The product photos show a quilted surface. Some photos include the word bamboo printed on a side panel. The listing does not treat color as a performance option.</p>\n<h2>A short color checklist</h2>\n<ol>\n<li>Select the mattress size first.</li>\n<li>Choose White or Black to fit the bedding you already use.</li>\n<li>Review the variant title, such as White / Queen or Black / King, before checkout.</li>\n</ol>\n<h2>What this choice does not decide</h2>\n<p>Color does not replace the mattress. It does not add a listed care routine. It also does not support health or sleep-diagnosis claims.</p>\n<p>If both colors work with your bedding, pick the one you prefer to see when the bed is made. Then open the <a href=\"https://www.volas.net/products/bamboo-mattress-topper\">Volas Mattress Topper color and size options</a>.</p>\n<h2>FAQ</h2>\n<h3>Are there colors besides White and Black?</h3>\n<p>No. Those are the only listed colors.</p>\n<h3>Does each color include every size?</h3>\n<p>Yes. The listing pairs both colors with Twin, Twin XL, Full, Queen, King, and California King.</p>\n<h2>Conclusion</h2>\n<p>Choose the size that matches your current mattress, then pick White or Black. Review the <a href=\"https://www.volas.net/products/bamboo-mattress-topper\">Volas Mattress Topper</a> if those two colors cover what you need.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16426739499357"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "bamboo-mattress-topper"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "4"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "how to choose mattress topper color"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-001"
+      }
+    ]
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "How to Inspect and Store the Volas Chew Toy",
+    "handle": "how-to-inspect-and-store-chew-toy",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "Check the toy after play and store Red or Green as a pair. No wash method is listed.",
+    "tags": [
+      "store chew toy",
+      "inspect dog toy",
+      "Volas pet chew toy",
+      "toy care",
+      "Pets collection",
+      "Red Green toy",
+      "after play",
+      "treat dispenser care",
+      "no wash listed",
+      "how-to"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0053_Vostara_Pet_Chew_Toy_with_Food_Dispenser.jpg?v=1788446308",
+      "altText": "Golden puppy sitting behind red, green and orange textured chew balls"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/pet-chew-toy-with-food-dispenser\">Volas Pet Chew Toy with Food Dispenser</a> listing does not include a wash cycle. After play, look for cracks or loose pieces, empty leftover treats, and store the Red or Green toy dry.</p>\n<p>Do not add dishwasher or sterilising steps that are not written. If the toy is damaged, stop using it.</p>\n<p>Return to the <a href=\"https://www.volas.net/products/pet-chew-toy-with-food-dispenser\">Volas chew toy options</a> if you want the other colour.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492627034461"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "pet-chew-toy-with-food-dispenser"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "8"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "how to inspect and store a chew toy"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-002"
+      }
+    ]
+  }
+}

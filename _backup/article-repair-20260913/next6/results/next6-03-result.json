@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010521571677",
+      "title": "One-Handed Use on the Volas Oil Dispenser",
+      "handle": "one-handed-oil-dispenser",
+      "isPublished": true,
+      "tags": [
+        "Best sellers",
+        "buying guide",
+        "default variant",
+        "glass spray",
+        "kitchen bottle",
+        "listed use",
+        "oil dispenser handle",
+        "one-handed oil bottle",
+        "product guide",
+        "Volas oil bottle"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0020_Gemini_Generated_Image_zbo9clzbo9clzbo9_50170b04-cc7b-484c-9e55-42d398503032.jpg?v=1789315666",
+        "altText": "Clear glass bottle with a cream spray cap and a small handle"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

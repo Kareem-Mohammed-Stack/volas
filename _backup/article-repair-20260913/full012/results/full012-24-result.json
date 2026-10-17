@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010603196765",
+      "title": "Three Heat Settings and the LCD",
+      "handle": "straightening-comb-three-heat-settings",
+      "isPublished": true,
+      "tags": [
+        "3 heat settings comb",
+        "buying guide",
+        "Color option",
+        "cordless",
+        "honest listing",
+        "how-to",
+        "LCD heated brush",
+        "listed LCD",
+        "product guide",
+        "Volas hair comb"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0004_195c7706-fe79-44d3-a5e1-b513aa0954e4.jpg?v=1789384331",
+        "altText": "Black cordless heated brush with a small display and a purple button"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

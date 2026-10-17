@@ -1,0 +1,68 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "How to Put a Mattress Topper on Your Current Bed",
+    "handle": "how-to-put-on-a-mattress-topper",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "Place a mattress topper on the mattress you already have. Use the listed Volas sizes and colors, then settle the quilted surface before you make the bed.",
+    "tags": [
+      "Volas Mattress Topper",
+      "Mattress toppers",
+      "How to put on a topper",
+      "Bedroom setup",
+      "Keep your current mattress",
+      "Quilted sleep surface",
+      "Home shoppers",
+      "How-to guide",
+      "Bedding setup",
+      "Volas",
+      "Home"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Untitleddesign_31.png?v=1786969586",
+      "altText": "Hand pressing into a white quilted mattress topper"
+    },
+    "body": "\n<p>Putting on a mattress topper is a placement task, not a mattress replacement. The <a href=\"https://www.volas.net/products/bamboo-mattress-topper\">Volas Mattress Topper</a> is listed as something you add to the mattress you already have.</p>\n<p>Use the size you ordered. The listing includes Twin, Twin XL, Full, Queen, King, and California King, in White or Black.</p>\n<h2>Clear the bed first</h2>\n<ol>\n<li>Remove the duvet or comforter, pillows, and fitted sheet.</li>\n<li>Check that the bare mattress is the size you selected.</li>\n<li>Unpack the topper and let it lie flat on the mattress.</li>\n</ol>\n<p>If the topper arrived folded, give it time to flatten before you judge the edges. The listing does not state an unboxing time, so wait until the surface looks even.</p>\n<h2>Align the edges</h2>\n<p>Center the topper so the sides follow the mattress. The photos show a quilted surface. Smooth that surface with your hands so it sits evenly from head to foot.</p>\n<p>Do not stretch the topper to cover a larger mattress. If the size does not match, choose the correct variant instead of forcing the fit.</p>\n<h2>Make the bed over the topper</h2>\n<p>Put the fitted sheet over the topper and mattress together so the sheet holds the topper in place. Add the remaining bedding as usual.</p>\n<h2>What this guide does not claim</h2>\n<p>The product photos show a soft quilted surface. That is not the same as a measured thickness, a wash method, or a health result. Those details are not in the written listing, so they are omitted here.</p>\n<h2>A short placement routine</h2>\n<ol>\n<li>Strip the bed.</li>\n<li>Lay the topper flat and centered.</li>\n<li>Smooth the quilted surface.</li>\n<li>Add the fitted sheet over both layers.</li>\n</ol>\n<p>If you still need to choose a size or color, <a href=\"https://www.volas.net/products/bamboo-mattress-topper\">review the Volas Mattress Topper options</a> before you place an order.</p>\n<h2>FAQ</h2>\n<h3>Should the topper go above or below the fitted sheet?</h3>\n<p>Place it on the mattress, then put the fitted sheet over it so the sheet helps keep it in place.</p>\n<h3>What if the corners do not match?</h3>\n<p>Check that you ordered the same size as the mattress. The listing does not include extra sizes beyond the six named options.</p>\n<h2>Conclusion</h2>\n<p>Clear the bed, center the topper, and make the bed over it. Then use the <a href=\"https://www.volas.net/products/bamboo-mattress-topper\">Volas Mattress Topper</a> in the size that already matches your mattress.</p>\n",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16426739499357"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "bamboo-mattress-topper"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "2"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "how to put on a mattress topper"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "START-001"
+      }
+    ]
+  }
+}

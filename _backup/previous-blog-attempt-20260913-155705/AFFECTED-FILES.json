@@ -1,0 +1,24 @@
+﻿{
+    "shopify_articles_created":  [
+
+                                 ],
+    "source":  "C:\\Users\\zezos\\OneDrive\\Desktop\\orca\\volas\\seo-content",
+    "theme_files_modified":  [
+
+                             ],
+    "files":  [
+                  "seo-content\\blog-content-plan.csv",
+                  "seo-content\\blog-manifest.json",
+                  "seo-content\\blog-seo-report.md",
+                  "seo-content\\_generate_content_map.py",
+                  "seo-content\\articles\\how-to-use-negative-ion-hair-dryer\\article.html",
+                  "seo-content\\articles\\how-to-use-negative-ion-hair-dryer\\article.md",
+                  "seo-content\\articles\\how-to-use-negative-ion-hair-dryer\\image-brief.md",
+                  "seo-content\\articles\\how-to-use-negative-ion-hair-dryer\\metadata.json",
+                  "seo-content\\articles\\how-to-use-negative-ion-hair-dryer\\_preview-detail.webp",
+                  "seo-content\\articles\\how-to-use-negative-ion-hair-dryer\\_preview-featured.jpg",
+                  "seo-content\\articles\\how-to-use-negative-ion-hair-dryer\\_preview-lifestyle.webp"
+              ],
+    "attribution":  "Previous Cursor attempt in this conversation. Local drafts only. No Shopify Admin articles were created.",
+    "backup_created_at":  "2026-09-13T15:57:05.8902834+03:00"
+}

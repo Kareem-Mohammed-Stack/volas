@@ -1,0 +1,1046 @@
+{
+  "p1": {
+    "id": "gid://shopify/Product/16426739499357",
+    "title": "Volas Mattress Topper",
+    "handle": "bamboo-mattress-topper",
+    "status": "ACTIVE",
+    "vendor": "MATVIR",
+    "productType": "",
+    "tags": [],
+    "description": "Sleep Comfortably Again — Without Replacing Your Mattress. ✔ Reduces Insomnia✔ Improves Sleep Quality✔ Supports Spine & Joints✔ Relieves Chronic Pain & Fibromyalgia",
+    "publishedAt": "2026-08-17T12:26:20Z",
+    "onlineStoreUrl": "https://www.volas.net/products/bamboo-mattress-topper",
+    "options": [
+      {
+        "name": "Color",
+        "values": [
+          "White",
+          "Black"
+        ]
+      },
+      {
+        "name": "Choose Mattress Size",
+        "values": [
+          "Twin",
+          "Twin XL",
+          "Full",
+          "Queen",
+          "King",
+          "California King"
+        ]
+      }
+    ],
+    "collections": {
+      "nodes": []
+    },
+    "variants": {
+      "nodes": [
+        {
+          "title": "White / Twin",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Color",
+              "value": "White"
+            },
+            {
+              "name": "Choose Mattress Size",
+              "value": "Twin"
+            }
+          ]
+        },
+        {
+          "title": "White / Twin XL",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Color",
+              "value": "White"
+            },
+            {
+              "name": "Choose Mattress Size",
+              "value": "Twin XL"
+            }
+          ]
+        },
+        {
+          "title": "White / Full",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Color",
+              "value": "White"
+            },
+            {
+              "name": "Choose Mattress Size",
+              "value": "Full"
+            }
+          ]
+        },
+        {
+          "title": "White / Queen",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Color",
+              "value": "White"
+            },
+            {
+              "name": "Choose Mattress Size",
+              "value": "Queen"
+            }
+          ]
+        },
+        {
+          "title": "White / King",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Color",
+              "value": "White"
+            },
+            {
+              "name": "Choose Mattress Size",
+              "value": "King"
+            }
+          ]
+        },
+        {
+          "title": "White / California King",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Color",
+              "value": "White"
+            },
+            {
+              "name": "Choose Mattress Size",
+              "value": "California King"
+            }
+          ]
+        },
+        {
+          "title": "Black / Twin",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Color",
+              "value": "Black"
+            },
+            {
+              "name": "Choose Mattress Size",
+              "value": "Twin"
+            }
+          ]
+        },
+        {
+          "title": "Black / Twin XL",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Color",
+              "value": "Black"
+            },
+            {
+              "name": "Choose Mattress Size",
+              "value": "Twin XL"
+            }
+          ]
+        },
+        {
+          "title": "Black / Full",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Color",
+              "value": "Black"
+            },
+            {
+              "name": "Choose Mattress Size",
+              "value": "Full"
+            }
+          ]
+        },
+        {
+          "title": "Black / Queen",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Color",
+              "value": "Black"
+            },
+            {
+              "name": "Choose Mattress Size",
+              "value": "Queen"
+            }
+          ]
+        },
+        {
+          "title": "Black / King",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Color",
+              "value": "Black"
+            },
+            {
+              "name": "Choose Mattress Size",
+              "value": "King"
+            }
+          ]
+        },
+        {
+          "title": "Black / California King",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Color",
+              "value": "Black"
+            },
+            {
+              "name": "Choose Mattress Size",
+              "value": "California King"
+            }
+          ]
+        }
+      ]
+    },
+    "featuredMedia": {
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/ChatGPT_Image_May_14_2026_04_38_14_PM.png?v=1786969586",
+        "width": 1254,
+        "height": 1254
+      }
+    },
+    "media": {
+      "nodes": [
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/ChatGPT_Image_May_14_2026_04_38_14_PM.png?v=1786969586",
+            "width": 1254,
+            "height": 1254
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/ChatGPT_Image_May_14_2026_04_53_59_PM_c31860eb-6128-4528-8fa3-14e230ab86bc.png?v=1786969586",
+            "width": 1254,
+            "height": 1254
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/ChatGPT_Image_May_14_2026_04_55_12_PM.png?v=1786969586",
+            "width": 1254,
+            "height": 1254
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Untitleddesign_31.png?v=1786969586",
+            "width": 1920,
+            "height": 1920
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Untitleddesign_29.png?v=1786969586",
+            "width": 1920,
+            "height": 1920
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Untitleddesign_35.png?v=1786969586",
+            "width": 1920,
+            "height": 1920
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Untitleddesign_32.png?v=1786969586",
+            "width": 1920,
+            "height": 1920
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Untitleddesign_33.png?v=1786969586",
+            "width": 1920,
+            "height": 1405
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Untitleddesign_30.png?v=1786969586",
+            "width": 1920,
+            "height": 1920
+          }
+        }
+      ]
+    }
+  },
+  "p2": {
+    "id": "gid://shopify/Product/16492626477405",
+    "title": "Volas Waterproof Non-Slip PVC Shoe Covers",
+    "handle": "waterproof-non-slip-pvc-shoe-covers",
+    "status": "ACTIVE",
+    "vendor": "Sollora",
+    "productType": "",
+    "tags": [],
+    "description": "100% Waterproof Protection Enhanced Anti-Slip Grip Durable Reinforced Construction Lightweight & Travel-Friendly Designed for Outdoor Adventures",
+    "publishedAt": "2026-09-02T13:07:02Z",
+    "onlineStoreUrl": "https://www.volas.net/products/waterproof-non-slip-pvc-shoe-covers",
+    "options": [
+      {
+        "name": "Color",
+        "values": [
+          "Blue",
+          "White"
+        ]
+      }
+    ],
+    "collections": {
+      "nodes": []
+    },
+    "variants": {
+      "nodes": [
+        {
+          "title": "Blue",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Color",
+              "value": "Blue"
+            }
+          ]
+        },
+        {
+          "title": "White",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Color",
+              "value": "White"
+            }
+          ]
+        }
+      ]
+    },
+    "featuredMedia": {
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0030_Vostara_Waterproof_Non-Slip_PVC_Shoe_Covers.jpg?v=1788446936",
+        "width": 1080,
+        "height": 1080
+      }
+    },
+    "media": {
+      "nodes": [
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0030_Vostara_Waterproof_Non-Slip_PVC_Shoe_Covers.jpg?v=1788446936",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_-_Copy_0043_Vostara_Waterproof_Non-Slip_PVC_Shoe_Covers.jpg?v=1788354425",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/hhhh_9ac6965a-4376-4e06-98ee-c7e3d6b7a580.webp?v=1788354425",
+            "width": 797,
+            "height": 797
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/b1b40a3a-c9b9-43c5-984a-cf6d78380f5f_6b20b72f-20e3-4249-af65-092f499c382b.webp?v=1788354425",
+            "width": 800,
+            "height": 800
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/23f1f1c2-34c1-4d37-aff6-76dcd972565e_5b39712d-7f82-4dbe-9dcf-eca07498760d.webp?v=1788354424",
+            "width": 800,
+            "height": 800
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/9bf2221a-0fa9-48e8-827f-a66e6b43977b_7972097d-3a27-452a-a9ad-197510288f78.webp?v=1788354425",
+            "width": 800,
+            "height": 800
+          }
+        }
+      ]
+    }
+  },
+  "p3": {
+    "id": "gid://shopify/Product/16492626641245",
+    "title": "Volas Breastfeeding",
+    "handle": "grabora-breastfeeding",
+    "status": "ACTIVE",
+    "vendor": "Sollora",
+    "productType": "",
+    "tags": [],
+    "description": "• Versatile 5-in-1 Multi-Use Design • Ultra-Soft & Breathable Muslin Fabric • Generous Size for Full Coverage • Lightweight & Easy to Carry Anywhere • Machine Washable for Effortless Care",
+    "publishedAt": "2026-09-02T13:07:04Z",
+    "onlineStoreUrl": "https://www.volas.net/products/grabora-breastfeeding",
+    "options": [
+      {
+        "name": "Color",
+        "values": [
+          "Beige",
+          "Black",
+          "Gray"
+        ]
+      }
+    ],
+    "collections": {
+      "nodes": [
+        {
+          "title": "Best sellers",
+          "handle": "best-sellers"
+        }
+      ]
+    },
+    "variants": {
+      "nodes": [
+        {
+          "title": "Beige",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Color",
+              "value": "Beige"
+            }
+          ]
+        },
+        {
+          "title": "Black",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Color",
+              "value": "Black"
+            }
+          ]
+        },
+        {
+          "title": "Gray",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Color",
+              "value": "Gray"
+            }
+          ]
+        }
+      ]
+    },
+    "featuredMedia": {
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/2.jpg?v=1788454100",
+        "width": 1080,
+        "height": 1080
+      }
+    },
+    "media": {
+      "nodes": [
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/2.jpg?v=1788454100",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_-_Copy_0018_Group_2.jpg?v=1788354428",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/6666_1a0a0602-58ba-4193-bb4e-f9605ae38eaf.jpg?v=1788354428",
+            "width": 1033,
+            "height": 1280
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/666666_800x800_3b22d5e7-f3b7-40d3-ac1f-01b22110ee43.jpg?v=1788354427",
+            "width": 646,
+            "height": 800
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/O1CN01D7NpOR1zaOdBeh3wW__940256730-0-cib_5f3fc9a0-db25-46ee-9836-586324e1de1d.jpg?v=1788354428",
+            "width": 1200,
+            "height": 1200
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/O1CN01V7O6tk1zaOd7l6UDL__940256730-0-cib_2ac70b5f-62ce-462f-bc28-e8825e22af46.jpg?v=1788354428",
+            "width": 1500,
+            "height": 1500
+          }
+        }
+      ]
+    }
+  },
+  "p4": {
+    "id": "gid://shopify/Product/16492626772317",
+    "title": "Volas Vitality™ MagicPro 2.0",
+    "handle": "sollora-vitality™-magicpro-2-0",
+    "status": "ACTIVE",
+    "vendor": "Sollora",
+    "productType": "",
+    "tags": [],
+    "description": "• Relieves Everyday Neck Discomfort & Tightness • Encourages Gentle Muscle Recovery & Relaxation • Helps Improve Natural Neck Movement • Provides Soothing Support While Resting & Sleeping • Small & Convenient for Everyday Home Comfort",
+    "publishedAt": "2026-09-02T13:07:06Z",
+    "onlineStoreUrl": "https://www.volas.net/products/sollora-vitality%E2%84%A2-magicpro-2-0",
+    "options": [
+      {
+        "name": "Title",
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "collections": {
+      "nodes": []
+    },
+    "variants": {
+      "nodes": [
+        {
+          "title": "Default Title",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Title",
+              "value": "Default Title"
+            }
+          ]
+        }
+      ]
+    },
+    "featuredMedia": {
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0003_Gemini_Generated_Image_swqmcfswqmcfswqm.jpg?v=1788446879",
+        "width": 1080,
+        "height": 1080
+      }
+    },
+    "media": {
+      "nodes": [
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0003_Gemini_Generated_Image_swqmcfswqmcfswqm.jpg?v=1788446879",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_-_Copy_0003_Gemini_Generated_Image_swqmcfswqmcfswqm.jpg?v=1788354430",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/07b7a31a-0cf0-4f73-b37d-29360335639e.webp?v=1788354429",
+            "width": 800,
+            "height": 800
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/161616.jpg?v=1788354430",
+            "width": 1033,
+            "height": 1280
+          }
+        }
+      ]
+    }
+  },
+  "p5": {
+    "id": "gid://shopify/Product/16492626968925",
+    "title": "Volas Portable USB Rechargeable Bladeless Mini Fan",
+    "handle": "sollora-portable-usb-rechargeable-bladeless-mini-fan",
+    "status": "ACTIVE",
+    "vendor": "Sollora",
+    "productType": "",
+    "tags": [],
+    "description": "• Safe & Innovative Bladeless Cooling Design • Whisper-Quiet Performance for Work & Sleep • USB Rechargeable for Easy Everyday Use • Compact & Lightweight for Travel Convenience • Low-Energy Personal Cooling Solution",
+    "publishedAt": "2026-09-02T13:07:10Z",
+    "onlineStoreUrl": "https://www.volas.net/products/sollora-portable-usb-rechargeable-bladeless-mini-fan",
+    "options": [
+      {
+        "name": "Color",
+        "values": [
+          "White",
+          "Green",
+          "Pink"
+        ]
+      }
+    ],
+    "collections": {
+      "nodes": [
+        {
+          "title": "Electrics",
+          "handle": "electrics"
+        }
+      ]
+    },
+    "variants": {
+      "nodes": [
+        {
+          "title": "White",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Color",
+              "value": "White"
+            }
+          ]
+        },
+        {
+          "title": "Green",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Color",
+              "value": "Green"
+            }
+          ]
+        },
+        {
+          "title": "Pink",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Color",
+              "value": "Pink"
+            }
+          ]
+        }
+      ]
+    },
+    "featuredMedia": {
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0070_Vostara_Portable_USB_Rechargeable_Bladeless_Mini_Fan.jpg?v=1788446993",
+        "width": 1080,
+        "height": 1080
+      }
+    },
+    "media": {
+      "nodes": [
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0070_Vostara_Portable_USB_Rechargeable_Bladeless_Mini_Fan.jpg?v=1788446993",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_-_Copy_0015_Vostara_Portable_USB_Rechargeable_Bladeless_Mini_Fan.jpg?v=1788354433",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "alt": "Round white air purifier with metallic grille on a white background",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/WhatsApp_Image_2026-06-25_at_11.58.41_PM_1_b6d581d4-0ebc-4091-ac2b-7767503248b5.jpg?v=1788354433",
+            "width": 1254,
+            "height": 1254
+          }
+        },
+        {
+          "alt": "Three 360° rotating turbo fans in green, white, and pink on a blue background with promotional text.",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/WhatsApp_Image_2026-06-25_at_11.51.16_PM_ad0b1456-dbf3-477c-bcf6-91715607466e.jpg?v=1788354433",
+            "width": 1254,
+            "height": 1254
+          }
+        },
+        {
+          "alt": "Teal portable speaker with a grill design on a white background",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/WhatsApp_Image_2026-06-25_at_11.58.41_PM.jpg?v=1788354433",
+            "width": 1254,
+            "height": 1254
+          }
+        },
+        {
+          "alt": "Pink handheld hair dryer with a white background",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/WhatsApp_Image_2026-06-25_at_11.58.41_PM_2_2b957a51-c8ed-45e8-87a3-4e6fd27cbd49.jpg?v=1788354433",
+            "width": 1254,
+            "height": 1254
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/WhatsApp_Image_2026-06-25_at_11.51.30_PM_fd2fbc41-fdee-416a-bdef-8c21d7dee841.jpg?v=1788354433",
+            "width": 1254,
+            "height": 1254
+          }
+        }
+      ]
+    }
+  },
+  "p6": {
+    "id": "gid://shopify/Product/16492627034461",
+    "title": "Volas Pet Chew Toy with Food Dispenser",
+    "handle": "pet-chew-toy-with-food-dispenser",
+    "status": "ACTIVE",
+    "vendor": "Sollora",
+    "productType": "",
+    "tags": [],
+    "description": "Fun Treat Dispensing Toy Supports Dental Health Durable Bite-Resistant Material Reduces Boredom & Anxiety Interactive & Easy to Use",
+    "publishedAt": "2026-09-02T13:07:11Z",
+    "onlineStoreUrl": "https://www.volas.net/products/pet-chew-toy-with-food-dispenser",
+    "options": [
+      {
+        "name": "Color",
+        "values": [
+          "Red",
+          "Green"
+        ]
+      }
+    ],
+    "collections": {
+      "nodes": [
+        {
+          "title": "Pets",
+          "handle": "pets"
+        }
+      ]
+    },
+    "variants": {
+      "nodes": [
+        {
+          "title": "Red",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Color",
+              "value": "Red"
+            }
+          ]
+        },
+        {
+          "title": "Green",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Color",
+              "value": "Green"
+            }
+          ]
+        }
+      ]
+    },
+    "featuredMedia": {
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0053_Vostara_Pet_Chew_Toy_with_Food_Dispenser.jpg?v=1788446308",
+        "width": 1080,
+        "height": 1080
+      }
+    },
+    "media": {
+      "nodes": [
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0053_Vostara_Pet_Chew_Toy_with_Food_Dispenser.jpg?v=1788446308",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_-_Copy_0027_Vostara_Pet_Chew_Toy_with_Food_Dispenser.jpg?v=1788354434",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/ChatGPTImageJun23_2026_12_58_04AM_13bd3657-dc5a-44b3-95e1-dc29678d4a5c.png?v=1788354436",
+            "width": 1254,
+            "height": 1254
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/k_c83991cc-b9ac-457f-be7f-44c7df3b529e.webp?v=1788354434",
+            "width": 800,
+            "height": 800
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/969a0fd3-28bc-40f1-b706-9b272dc87cbc_b339339e-04c4-4c87-8e28-f15b41f630d9.webp?v=1788354434",
+            "width": 800,
+            "height": 800
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/6e25a17f-f823-4230-9741-26b0b85e75f5_3533617c-54fc-4602-8ad3-be0481291f40.webp?v=1788354434",
+            "width": 800,
+            "height": 800
+          }
+        }
+      ]
+    }
+  },
+  "p7": {
+    "id": "gid://shopify/Product/16492627263837",
+    "title": "Volas Smart Ring",
+    "handle": "smart-ring",
+    "status": "ACTIVE",
+    "vendor": "Sollora",
+    "productType": "",
+    "tags": [],
+    "description": "• Monitors Heart Rate, Blood Oxygen & Wellness Data • Diverse Sports Modes for Active Everyday Use • Fast Bluetooth 5.3 Wireless Connectivity • Long-Lasting 7–9 Day Battery Performance • 5ATM Water-Resistant for Everyday Activities",
+    "publishedAt": "2026-09-02T13:07:12Z",
+    "onlineStoreUrl": "https://www.volas.net/products/smart-ring",
+    "options": [
+      {
+        "name": "Color",
+        "values": [
+          "Black",
+          "Gold"
+        ]
+      }
+    ],
+    "collections": {
+      "nodes": [
+        {
+          "title": "accessories",
+          "handle": "accessories"
+        },
+        {
+          "title": "Electrics",
+          "handle": "electrics"
+        }
+      ]
+    },
+    "variants": {
+      "nodes": [
+        {
+          "title": "Black",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Color",
+              "value": "Black"
+            }
+          ]
+        },
+        {
+          "title": "Gold",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Color",
+              "value": "Gold"
+            }
+          ]
+        }
+      ]
+    },
+    "featuredMedia": {
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0011_Gemini_Generated_Image_lgrmadlgrmadlgrm.jpg?v=1788446100",
+        "width": 1080,
+        "height": 1080
+      }
+    },
+    "media": {
+      "nodes": [
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0011_Gemini_Generated_Image_lgrmadlgrmadlgrm.jpg?v=1788446100",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_-_Copy_0069_Gemini_Generated_Image_lgrmadlgrmadlgrm.jpg?v=1788354436",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Smart_Ring_b4b22011-3a90-48cb-b71b-a863d5ec94e4.webp?v=1788354435",
+            "width": 1000,
+            "height": 1000
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/3333_47055fb8-a71d-47a9-afbd-425385e8cf72.jpg?v=1788354435",
+            "width": 1033,
+            "height": 1280
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/ostara_Smart_Ring_3fcc9661-2cb2-438d-942e-bc6c08d725e1.webp?v=1788354435",
+            "width": 1920,
+            "height": 1920
+          }
+        }
+      ]
+    }
+  },
+  "p8": {
+    "id": "gid://shopify/Product/16492627362141",
+    "title": "Volas Silicone Pet Licking Slow Feeder Pad",
+    "handle": "sollora-silicone-pet-licking-slow-feeder-pad",
+    "status": "ACTIVE",
+    "vendor": "Sollora",
+    "productType": "",
+    "tags": [],
+    "description": ". Encourages Healthier Eating Habits . Premium Food-Grade Silicone Material . Strong & Secure Suction Base . Ideal for Treats & Mealtime Enrichment . Easy to Clean & Reusable Design",
+    "publishedAt": "2026-09-02T13:07:14Z",
+    "onlineStoreUrl": "https://www.volas.net/products/sollora-silicone-pet-licking-slow-feeder-pad",
+    "options": [
+      {
+        "name": "Title",
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "collections": {
+      "nodes": [
+        {
+          "title": "Pets",
+          "handle": "pets"
+        }
+      ]
+    },
+    "variants": {
+      "nodes": [
+        {
+          "title": "Default Title",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Title",
+              "value": "Default Title"
+            }
+          ]
+        }
+      ]
+    },
+    "featuredMedia": {
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0040_Vostara_Silicone_Pet_Licking_Slow_Feeder_Pad.jpg?v=1788446014",
+        "width": 1080,
+        "height": 1080
+      }
+    },
+    "media": {
+      "nodes": [
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0040_Vostara_Silicone_Pet_Licking_Slow_Feeder_Pad.jpg?v=1788446014",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_-_Copy_0041_Vostara_Silicone_Pet_Licking_Slow_Feeder_Pad.jpg?v=1788354437",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/328a45f6cf18d528764cb205922380bb.webp?v=1788354436",
+            "width": 800,
+            "height": 800
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/4cb6fc68ce602452fdffad23aba42638_3ef78d3b-ca56-4c37-8220-028f007ec769.webp?v=1788354437",
+            "width": 1000,
+            "height": 1000
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/ad3341039739a14a6bc0d78623c53421.webp?v=1788354437",
+            "width": 800,
+            "height": 800
+          }
+        }
+      ]
+    }
+  }
+}

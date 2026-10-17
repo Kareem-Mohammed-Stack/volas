@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010519474525",
+      "title": "What the Protective Cover Means on the Scraper Listing",
+      "handle": "what-scraper-protective-cover-means",
+      "isPublished": true,
+      "tags": [
+        "Best sellers",
+        "buying guide",
+        "default variant",
+        "honest listing",
+        "kitchen tool",
+        "listed cover",
+        "product guide",
+        "scraper cover",
+        "splash cover scaler",
+        "Volas scraper"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0066_Vostara_Creative_Fish_Shaped_Scale_Scraper_8d930de6-7009-46b0-9a49-396b56d90217.jpg?v=1789314901",
+        "altText": "Green fish-shaped scraper with a metal blade in a slot on the body"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

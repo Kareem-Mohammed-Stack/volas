@@ -1,0 +1,7 @@
+query FabricMetaobject {
+  metaobject(id: "gid://shopify/Metaobject/1869584826717") {
+    type
+    displayName
+    fields { key value }
+  }
+}

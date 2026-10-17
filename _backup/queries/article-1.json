@@ -1,0 +1,68 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "How to Choose a Mattress Topper Size Without Replacing Your Mattress",
+    "handle": "how-to-choose-mattress-topper-size",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "Match Twin through California King and White or Black before you buy a mattress topper. Keep your current mattress and choose the listed Volas size options.",
+    "tags": [
+      "Volas Mattress Topper",
+      "Mattress toppers",
+      "Mattress size guide",
+      "Twin to California King",
+      "Keep your current mattress",
+      "Bedroom shoppers",
+      "White or Black",
+      "Buying guide",
+      "Bedding",
+      "Volas",
+      "Home"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Untitleddesign_33.png?v=1786969586",
+      "altText": "Woman sleeping on a white quilted mattress topper with bamboo printed along the side"
+    },
+    "body": "\n<p>A mattress topper is easiest to buy when you match it to the mattress you already have. The <a href=\"https://www.volas.net/products/bamboo-mattress-topper\">Volas Mattress Topper</a> is sold as a way to change the sleep surface without replacing the whole mattress, and it is listed in six sizes and two colors.</p>\n<p>This guide uses only the sizes and colors shown on the product page. It does not diagnose sleep problems or promise medical results.</p>\n<h2>Start with the mattress you already own</h2>\n<p>Measure the mattress, or read the size label on its side. Then choose the matching topper size. The Volas listing includes:</p>\n<ul>\n<li>Twin</li>\n<li>Twin XL</li>\n<li>Full</li>\n<li>Queen</li>\n<li>King</li>\n<li>California King</li>\n</ul>\n<p>Pick the same size as the mattress. A smaller topper leaves edges uncovered. A larger topper can overhang and feel uneven.</p>\n<h2>Choose White or Black</h2>\n<p>Each size is available in White or Black. That is the only option pair listed besides size. Choose the color that fits the rest of the bedding you already use.</p>\n<h2>What the listing actually confirms</h2>\n<p>The product is presented as a mattress topper you can add while keeping your current mattress. The storefront shows a quilted white surface in the photos. The written listing does not give thickness, fill type, or wash instructions, so those details are not guessed here.</p>\n<h2>A simple size checklist</h2>\n<ol>\n<li>Confirm the current mattress size.</li>\n<li>Select the same size on the product page.</li>\n<li>Choose White or Black.</li>\n<li>Review the selected variant before checkout.</li>\n</ol>\n<h2>Common size mistakes</h2>\n<ul>\n<li>Guessing Queen when the mattress is Full.</li>\n<li>Confusing King with California King.</li>\n<li>Choosing Twin XL for a standard Twin bed, or the reverse.</li>\n</ul>\n<h2>When this topper may be a practical choice</h2>\n<p>It may suit someone who wants a new sleep surface and prefers not to replace the mattress underneath. It is less useful if you need a size that is not in the list above.</p>\n<p>Explore the <a href=\"https://www.volas.net/products/bamboo-mattress-topper\">Volas Mattress Topper sizes and color options</a> and choose the combination that matches your current bed.</p>\n<h2>FAQ</h2>\n<h3>Does the listing include every common mattress size?</h3>\n<p>It includes Twin, Twin XL, Full, Queen, King, and California King. Other sizes are not listed.</p>\n<h3>Can I keep my current mattress?</h3>\n<p>Yes. The product is described as a way to sleep more comfortably without replacing the mattress.</p>\n<h3>Are there options besides color and size?</h3>\n<p>The listing shows Color and Choose Mattress Size only.</p>\n<h2>Conclusion</h2>\n<p>Match the topper to the mattress you already have, then choose White or Black. Review the <a href=\"https://www.volas.net/products/bamboo-mattress-topper\">Volas Mattress Topper</a> if those listed sizes fit your bed.</p>\n",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16426739499357"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "bamboo-mattress-topper"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "1"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "how to choose a mattress topper size"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "START-001"
+      }
+    ]
+  }
+}

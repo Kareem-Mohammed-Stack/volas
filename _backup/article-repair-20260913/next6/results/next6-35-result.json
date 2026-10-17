@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010522653021",
+      "title": "What the Starry Sky Listing Does Not Specify",
+      "handle": "what-starry-sky-listing-omits",
+      "isPublished": true,
+      "tags": [
+        "buying checklist",
+        "default variant",
+        "Electrics",
+        "honest listing",
+        "missing projector details",
+        "New Arrivals",
+        "product guide",
+        "star projector specifications",
+        "USB powered",
+        "Volas projector"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0027_Vostara_Rotating_Starry_Sky_Projection_Night_Light_fb2fbb07-d660-4151-b058-9b6c3d21c457.jpg?v=1789315811",
+        "altText": "Two cream round projectors with perforated tops on short legs"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

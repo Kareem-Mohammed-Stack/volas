@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010525077853",
+      "title": "No Permanent Changes on the Backlight Listing",
+      "handle": "tv-backlight-no-permanent-changes",
+      "isPublished": true,
+      "tags": [
+        "buying guide",
+        "Electrics",
+        "honest listing",
+        "LED strip",
+        "listed install",
+        "New Arrivals",
+        "no permanent changes",
+        "product guide",
+        "removable TV backlight",
+        "Volas TV light"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0006_Gemini_Generated_Image_jo1jgdjo1jgdjo1j_645c14cc-5007-4c76-b404-77a43da18896.jpg?v=1789316630",
+        "altText": "LED strip reel, USB cable, clip sensor and a black box labelled immersion TV backlight"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

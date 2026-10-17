@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010527928669",
+      "title": "Projection Versus the Still Photo",
+      "handle": "usb-star-lamp-projection-versus-photo",
+      "isPublished": true,
+      "tags": [
+        "buying visual",
+        "default variant",
+        "honest photo",
+        "hook lamp",
+        "perforated top",
+        "product guide",
+        "projection versus photo",
+        "star lamp still",
+        "USB lamp",
+        "Volas star lamp"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0033_Vostara_USB_Star_Projection_Lamp_2565d8f7-05b6-4bc8-9b93-34287e699b89.jpg?v=1789317633",
+        "altText": "White USB lamp with a hook stem and a perforated top"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

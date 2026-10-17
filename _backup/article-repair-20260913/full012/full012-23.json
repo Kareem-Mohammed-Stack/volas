@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "Negative Ion and Frizz Wording on the Comb",
+    "handle": "straightening-comb-negative-ion-wording",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "Negative ion technology helps tame frizz is listing copy, not a hair-science result.",
+    "tags": [
+      "negative ion comb listing",
+      "tame frizz wording",
+      "Volas hair comb",
+      "honest listing",
+      "buying guide",
+      "Color option",
+      "not a result",
+      "listed ions",
+      "cordless",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0004_d5be04db-c42c-4f96-94a9-fffb9b9214fe.jpg?v=1788431848",
+      "altText": "Black cordless heated brush with a small display and a purple button"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/vostara-wireless-hair-straightening-comb-with-negative-ion-technology-1\">Volas Wireless Hair Straightening Comb with Negative Ion Technology</a> listing says negative ion technology helps tame frizz.</p>\n<p>Helps tame is listing copy. This article will not claim frizz-free hair. Shop the listed heat settings plus the photo.</p>\n<p>Look at the <a href=\"https://www.volas.net/products/vostara-wireless-hair-straightening-comb-with-negative-ion-technology-1\">Volas comb page</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492634964317"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "vostara-wireless-hair-straightening-comb-with-negative-ion-technology-1"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "6"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "negative ion straightening comb"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "FULL-012"
+      }
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010526585181",
+      "title": "What the Maltose Stress-Toy Set Listing Says",
+      "handle": "what-maltose-stress-toy-listing-says",
+      "isPublished": true,
+      "tags": [
+        "8 toys",
+        "buying guide",
+        "default variant",
+        "listed gift",
+        "maltose toy set",
+        "Pets",
+        "product guide",
+        "sensory set",
+        "squishy gift set",
+        "Volas stress toys"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0049_Vostara_Piece_Maltose_Stress_Relief_Toys_Set.jpg?v=1789317457",
+        "altText": "Purple gift box labelled squishy giftbox with eight food-shaped toys on the lid"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

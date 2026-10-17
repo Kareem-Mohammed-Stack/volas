@@ -1,0 +1,33 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010507219293",
+      "title": "How to Put On and Take Off PVC Shoe Covers",
+      "handle": "how-to-put-on-pvc-shoe-covers",
+      "isPublished": true,
+      "tags": [
+        "Anti-slip sole",
+        "Blue or White",
+        "Footwear",
+        "How to put on shoe covers",
+        "How to take off shoe covers",
+        "How-to guide",
+        "Outdoor use",
+        "PVC shoe covers",
+        "Volas",
+        "Volas Waterproof Non-Slip PVC Shoe Covers",
+        "Waterproof"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/9bf2221a-0fa9-48e8-827f-a66e6b43977b_7972097d-3a27-452a-a9ad-197510288f78.webp?v=1789307949",
+        "altText": "PVC shoe covers being used as a pull-on layer over existing shoes"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

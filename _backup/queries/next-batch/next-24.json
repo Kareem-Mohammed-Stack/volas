@@ -1,0 +1,68 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "How to Pack a Lightweight Breastfeeding Cover",
+    "handle": "how-to-pack-a-nursing-cover",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "Fold the lightweight Volas breastfeeding cover so you can carry listed full coverage and machine-washable muslin without extra bulk.",
+    "tags": [
+      "Volas Breastfeeding",
+      "Pack a nursing cover",
+      "Lightweight breastfeeding cover",
+      "Travel with a cover",
+      "Easy to carry",
+      "Muslin",
+      "Beige Black Gray",
+      "Volas",
+      "New parents",
+      "How-to guide",
+      "Best sellers"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/2.jpg?v=1788454100",
+      "altText": "Lightweight breastfeeding cover folded for everyday carry"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/grabora-breastfeeding\">Volas Breastfeeding</a> listing says lightweight and easy to carry anywhere. Packing is part of that claim: take the cover with you, then machine-wash it later.</p>\n<h2>What to pack</h2>\n<ul>\n<li>The cover in Beige, Black, or Gray</li>\n<li>The clothes you already planned to wear under it</li>\n</ul>\n<p>The page does not include a pouch or a packed size. Fold the poncho-style piece so it fits a tote or changing bag. The photos show a soft, unstructured garment, which is easier to fold than a framed cover.</p>\n<h2>A carry routine</h2>\n<ol>\n<li>Wash it when needed, because machine washable is listed.</li>\n<li>Fold it after it is dry.</li>\n<li>Keep it in the bag you already use for outings.</li>\n<li>Put it on as a cover when you need the listed full coverage.</li>\n</ol>\n<p>It is also in <a href=\"https://www.volas.net/collections/best-sellers\">Best sellers</a>. Choose a color on the <a href=\"https://www.volas.net/products/grabora-breastfeeding\">Volas Breastfeeding product page</a> if you have not yet.</p>\n<h2>FAQ</h2>\n<h3>Is there a listed bag?</h3>\n<p>No. Easy to carry is the wording, without a case name.</p>\n<h3>Should I pack more than one color?</h3>\n<p>Only if you want more than one look. One cover is a complete product.</p>\n<h2>Conclusion</h2>\n<p>Fold the lightweight cover and take it along. The <a href=\"https://www.volas.net/products/grabora-breastfeeding\">Volas Breastfeeding</a> listing is built for that carry-and-cover use.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492626641245"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "grabora-breastfeeding"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "7"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "how to pack a nursing cover"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-001"
+      }
+    ]
+  }
+}

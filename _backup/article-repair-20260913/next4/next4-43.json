@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "Who the Volas Hand Massager Is For",
+    "handle": "who-the-hand-massager-is-for",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "It may suit someone who wants listed warmth and air-pressure in a compact shell, and can accept missing setting names.",
+    "tags": [
+      "who needs a hand massager",
+      "Volas hand massager",
+      "Electrics",
+      "buying guide",
+      "heated massager",
+      "air wave",
+      "default variant",
+      "portable",
+      "honest listing",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0063_Vostara_Hand_Massager_with_Heating_and_Air_Wave_Technology.jpg?v=1788444217",
+      "altText": "Cream dome-shaped hand massager with three buttons on the top"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/sollora-hand-massager-with-heating-and-air-wave-technology\">Volas Hand Massager with Heating and Air Wave Technology</a> may suit you if the listed warmth, air-pressure and portable lines are enough.</p>\n<p>It is a weaker fit if you need a published temperature, named programmes or a medical-device statement. Tension and fatigue wording is not a treatment claim.</p>\n<p>See the <a href=\"https://www.volas.net/products/sollora-hand-massager-with-heating-and-air-wave-technology\">Volas hand massager page</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492628509021"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "sollora-hand-massager-with-heating-and-air-wave-technology"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "6"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "who a hand massager is for"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-004"
+      }
+    ]
+  }
+}

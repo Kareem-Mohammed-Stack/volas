@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010511479133",
+      "title": "What Reusable Means on the Volas Lick Pad",
+      "handle": "what-reusable-lick-pad-means",
+      "isPublished": true,
+      "tags": [
+        "buying guide",
+        "easy clean",
+        "everyday pad",
+        "food-grade silicone",
+        "Pets collection",
+        "reusable lick mat",
+        "silicone feeder reuse",
+        "slow feeder pad",
+        "treat mat",
+        "Volas lick pad"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0040_Vostara_Silicone_Pet_Licking_Slow_Feeder_Pad_75d0e920-0c9f-4cdd-8990-b3ed63263075.jpg?v=1789310759",
+        "altText": "Blue square silicone lick pad with textured sections on a studio stand"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

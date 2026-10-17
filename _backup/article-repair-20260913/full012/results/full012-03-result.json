@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010602377565",
+      "title": "Electroplated Metal Setting on the Necklace",
+      "handle": "solar-system-necklace-metal-setting",
+      "isPublished": true,
+      "tags": [
+        "accessories",
+        "buying guide",
+        "Design option",
+        "electroplated pendant",
+        "glass globe",
+        "honest listing",
+        "listed metal",
+        "metal alloy necklace",
+        "product guide",
+        "Volas necklace"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0010_Gemini_Generated_Image_r8rnl6r8rnl6r8rn_a4a89a94-8641-468d-ad4b-e6825c7d61cb.jpg?v=1789384168",
+        "altText": "Round glass planet pendant on a silver chain"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

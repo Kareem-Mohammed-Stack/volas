@@ -1,0 +1,68 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "How to Carry a Breastfeeding Cover for Everyday Outings",
+    "handle": "breastfeeding-cover-for-everyday-carry",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "Keep the lightweight Volas breastfeeding cover in the bag you already use so listed full coverage and machine-washable muslin are available on ordinary outings.",
+    "tags": [
+      "Volas Breastfeeding",
+      "Everyday nursing cover",
+      "Carry a breastfeeding cover",
+      "Lightweight muslin",
+      "Full coverage",
+      "Best sellers",
+      "Beige Black Gray",
+      "Volas",
+      "New parents",
+      "How-to guide",
+      "Machine washable"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/666666_800x800_3b22d5e7-f3b7-40d3-ac1f-01b22110ee43.jpg?v=1788354427",
+      "altText": "Lightweight breastfeeding cover kept ready for everyday outings"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/grabora-breastfeeding\">Volas Breastfeeding</a> listing says the cover is lightweight and easy to carry anywhere. Everyday carry is that sentence in practice: the cover lives in a bag, then comes out when you need coverage.</p>\n<h2>Make it part of the bag you already carry</h2>\n<ol>\n<li>Choose Beige, Black, or Gray so you know which cover is in the bag.</li>\n<li>Fold it after a machine wash, which the listing allows.</li>\n<li>Keep it next to the other outing items you already pack.</li>\n<li>Put it on as a poncho-style layer when you need the listed full coverage.</li>\n</ol>\n<h2>What everyday carry does not require</h2>\n<p>You do not need an unlisted travel case. You do not need a second product to complete the 5-in-1 line. You do not need medical guidance to carry fabric.</p>\n<h2>After the outing</h2>\n<p>If the cover needs cleaning, machine-wash it as listed. If it does not, fold it again. The generous coverage and muslin language stay the same whether you are at home or out.</p>\n<p>The product is in <a href=\"https://www.volas.net/collections/best-sellers\">Best sellers</a>. Open the <a href=\"https://www.volas.net/products/grabora-breastfeeding\">Volas Breastfeeding page</a> when you want to add the cover to everyday carry.</p>\n<h2>FAQ</h2>\n<h3>Is it only for travel days?</h3>\n<p>No. Easy to carry anywhere includes ordinary days, not only trips.</p>\n<h3>Should I leave it in the car?</h3>\n<p>You can, but a bag you already take inside is closer to the listing’s carry language.</p>\n<h2>Conclusion</h2>\n<p>Carry the lightweight cover in your usual bag and use it for listed coverage. That is the everyday role of the <a href=\"https://www.volas.net/products/grabora-breastfeeding\">Volas Breastfeeding</a> product.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492626641245"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "grabora-breastfeeding"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "10"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "breastfeeding cover for everyday carry"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-001"
+      }
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010529599837",
+      "title": "Who the Jellyfish Night Light Is For",
+      "handle": "who-the-jellyfish-night-light-is-for",
+      "isPublished": true,
+      "tags": [
+        "16 colours",
+        "buying guide",
+        "default variant",
+        "Electrics",
+        "honest listing",
+        "product guide",
+        "remote listing",
+        "USB lamp",
+        "Volas jellyfish light",
+        "who needs a jellyfish lamp"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0044_Vostara_Remote_Control_Color_Changing_Jellyfish_USB_Night_Light_95382cfa-d934-4468-a7a8-851f3cb20762.jpg?v=1789318792",
+        "altText": "Tall clear cylinder lamp with jellyfish figures and a black base"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

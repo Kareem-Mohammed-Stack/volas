@@ -1,0 +1,369 @@
+{
+  "batch_id": "NEXT-011",
+  "country": "United Kingdom",
+  "language": "English",
+  "currency": "GBP",
+  "research_date": "2026-09-14",
+  "blocked": [
+    {
+      "handle": "grabora-eye-red-light-therapy-glasses",
+      "reason": "Therapy / treatment title; handle uses another brand name."
+    },
+    {
+      "handle": "vostara-professional-hair-dryer-with-negative-ion-technology-1",
+      "reason": "Title is a hair dryer; first photo is gold styling wands."
+    }
+  ],
+  "articles": [
+    {
+      "file": "next11-01.json",
+      "title": "Aluminium Alloy Build on the Pants Hanger",
+      "handle": "pants-hanger-aluminium-alloy-build",
+      "product": "aluminum-alloy-folding-pants-hanger",
+      "slot": "4"
+    },
+    {
+      "file": "next11-02.json",
+      "title": "Foldable Storage on the Pants Hanger",
+      "handle": "foldable-pants-hanger-storage",
+      "product": "aluminum-alloy-folding-pants-hanger",
+      "slot": "5"
+    },
+    {
+      "file": "next11-03.json",
+      "title": "Multiple Garments on the Pants Hanger Listing",
+      "handle": "pants-hanger-multiple-garments",
+      "product": "aluminum-alloy-folding-pants-hanger",
+      "slot": "6"
+    },
+    {
+      "file": "next11-04.json",
+      "title": "Space-Saving Closet Use on the Hanger",
+      "handle": "pants-hanger-space-saving-closet",
+      "product": "aluminum-alloy-folding-pants-hanger",
+      "slot": "7"
+    },
+    {
+      "file": "next11-05.json",
+      "title": "What the Pants Hanger Listing Does Not Specify",
+      "handle": "what-pants-hanger-listing-omits",
+      "product": "aluminum-alloy-folding-pants-hanger",
+      "slot": "8"
+    },
+    {
+      "file": "next11-06.json",
+      "title": "How to Use the Volas Pants Hanger",
+      "handle": "how-to-use-folding-pants-hanger",
+      "product": "aluminum-alloy-folding-pants-hanger",
+      "slot": "9"
+    },
+    {
+      "file": "next11-07.json",
+      "title": "Sleek Closet Accessory Wording on the Hanger",
+      "handle": "pants-hanger-sleek-modern-wording",
+      "product": "aluminum-alloy-folding-pants-hanger",
+      "slot": "10"
+    },
+    {
+      "file": "next11-08.json",
+      "title": "What the Garden Tiller Listing Says",
+      "handle": "what-garden-tiller-listing-says",
+      "product": "handheld-electric-garden-tiller-and-weeder",
+      "slot": "1"
+    },
+    {
+      "file": "next11-09.json",
+      "title": "What the Tiller Photos Show",
+      "handle": "what-garden-tiller-photos-show",
+      "product": "handheld-electric-garden-tiller-and-weeder",
+      "slot": "2"
+    },
+    {
+      "file": "next11-10.json",
+      "title": "Cordless Use on the Garden Tiller",
+      "handle": "cordless-garden-tiller-listing",
+      "product": "handheld-electric-garden-tiller-and-weeder",
+      "slot": "3"
+    },
+    {
+      "file": "next11-11.json",
+      "title": "Soil and Weed Wording on the Tiller",
+      "handle": "garden-tiller-soil-and-weed-wording",
+      "product": "handheld-electric-garden-tiller-and-weeder",
+      "slot": "4"
+    },
+    {
+      "file": "next11-12.json",
+      "title": "Compact Lightweight Wording on the Tiller",
+      "handle": "garden-tiller-compact-lightweight",
+      "product": "handheld-electric-garden-tiller-and-weeder",
+      "slot": "5"
+    },
+    {
+      "file": "next11-13.json",
+      "title": "Beds, Pots and Small Areas on the Listing",
+      "handle": "garden-tiller-beds-pots-small-areas",
+      "product": "handheld-electric-garden-tiller-and-weeder",
+      "slot": "6"
+    },
+    {
+      "file": "next11-14.json",
+      "title": "Who the Garden Tiller Is For",
+      "handle": "who-the-garden-tiller-is-for",
+      "product": "handheld-electric-garden-tiller-and-weeder",
+      "slot": "7"
+    },
+    {
+      "file": "next11-15.json",
+      "title": "What the Tiller Listing Does Not Specify",
+      "handle": "what-garden-tiller-listing-omits",
+      "product": "handheld-electric-garden-tiller-and-weeder",
+      "slot": "8"
+    },
+    {
+      "file": "next11-16.json",
+      "title": "How to Use the Volas Garden Tiller",
+      "handle": "how-to-use-garden-tiller",
+      "product": "handheld-electric-garden-tiller-and-weeder",
+      "slot": "9"
+    },
+    {
+      "file": "next11-17.json",
+      "title": "Rechargeable Design on the Tiller Listing",
+      "handle": "garden-tiller-rechargeable-design",
+      "product": "handheld-electric-garden-tiller-and-weeder",
+      "slot": "10"
+    },
+    {
+      "file": "next11-18.json",
+      "title": "What the Neck Pillow Listing Says",
+      "handle": "what-neck-pillow-listing-says",
+      "product": "vostora-adjustable-heating-massage-neck-pillow-with-memory-foam",
+      "slot": "1"
+    },
+    {
+      "file": "next11-19.json",
+      "title": "What the Neck Pillow Photo Shows",
+      "handle": "what-neck-pillow-photos-show",
+      "product": "vostora-adjustable-heating-massage-neck-pillow-with-memory-foam",
+      "slot": "2"
+    },
+    {
+      "file": "next11-20.json",
+      "title": "Memory Foam Wording on the Neck Pillow",
+      "handle": "neck-pillow-memory-foam-wording",
+      "product": "vostora-adjustable-heating-massage-neck-pillow-with-memory-foam",
+      "slot": "3"
+    },
+    {
+      "file": "next11-21.json",
+      "title": "Adjustable Height on the Neck Pillow",
+      "handle": "neck-pillow-adjustable-height",
+      "product": "vostora-adjustable-heating-massage-neck-pillow-with-memory-foam",
+      "slot": "4"
+    },
+    {
+      "file": "next11-22.json",
+      "title": "Heating and Massage Wording on the Pillow",
+      "handle": "neck-pillow-heating-massage-wording",
+      "product": "vostora-adjustable-heating-massage-neck-pillow-with-memory-foam",
+      "slot": "5"
+    },
+    {
+      "file": "next11-23.json",
+      "title": "Home, Office and Travel Use on the Pillow",
+      "handle": "neck-pillow-home-office-travel",
+      "product": "vostora-adjustable-heating-massage-neck-pillow-with-memory-foam",
+      "slot": "6"
+    },
+    {
+      "file": "next11-24.json",
+      "title": "Who the Neck Pillow Is For",
+      "handle": "who-the-neck-pillow-is-for",
+      "product": "vostora-adjustable-heating-massage-neck-pillow-with-memory-foam",
+      "slot": "7"
+    },
+    {
+      "file": "next11-25.json",
+      "title": "What the Neck Pillow Listing Does Not Specify",
+      "handle": "what-neck-pillow-listing-omits",
+      "product": "vostora-adjustable-heating-massage-neck-pillow-with-memory-foam",
+      "slot": "8"
+    },
+    {
+      "file": "next11-26.json",
+      "title": "How to Use the Volas Neck Pillow",
+      "handle": "how-to-use-heating-neck-pillow",
+      "product": "vostora-adjustable-heating-massage-neck-pillow-with-memory-foam",
+      "slot": "9"
+    },
+    {
+      "file": "next11-27.json",
+      "title": "Support Wording on the Neck Pillow Listing",
+      "handle": "neck-pillow-support-wording-not-a-result",
+      "product": "vostora-adjustable-heating-massage-neck-pillow-with-memory-foam",
+      "slot": "10"
+    },
+    {
+      "file": "next11-28.json",
+      "title": "What the Pet Carrier Listing Says",
+      "handle": "what-pet-carrier-backpack-listing-says",
+      "product": "pet-carrier-backpack-for-small-dogps",
+      "slot": "1"
+    },
+    {
+      "file": "next11-29.json",
+      "title": "What the Pet Carrier Photo Shows",
+      "handle": "what-pet-carrier-photos-show",
+      "product": "pet-carrier-backpack-for-small-dogps",
+      "slot": "2"
+    },
+    {
+      "file": "next11-30.json",
+      "title": "Mesh Ventilation on the Pet Carrier",
+      "handle": "pet-carrier-mesh-ventilation",
+      "product": "pet-carrier-backpack-for-small-dogps",
+      "slot": "3"
+    },
+    {
+      "file": "next11-31.json",
+      "title": "Padded Straps on the Pet Carrier",
+      "handle": "pet-carrier-padded-shoulder-straps",
+      "product": "pet-carrier-backpack-for-small-dogps",
+      "slot": "4"
+    },
+    {
+      "file": "next11-32.json",
+      "title": "Small Dogs on the Carrier Title",
+      "handle": "pet-carrier-for-small-dogs",
+      "product": "pet-carrier-backpack-for-small-dogps",
+      "slot": "5"
+    },
+    {
+      "file": "next11-33.json",
+      "title": "Walks and Trips Wording on the Carrier",
+      "handle": "pet-carrier-walks-and-trips",
+      "product": "pet-carrier-backpack-for-small-dogps",
+      "slot": "6"
+    },
+    {
+      "file": "next11-34.json",
+      "title": "Who the Pet Carrier Is For",
+      "handle": "who-the-pet-carrier-is-for",
+      "product": "pet-carrier-backpack-for-small-dogps",
+      "slot": "7"
+    },
+    {
+      "file": "next11-35.json",
+      "title": "What the Pet Carrier Listing Does Not Specify",
+      "handle": "what-pet-carrier-listing-omits",
+      "product": "pet-carrier-backpack-for-small-dogps",
+      "slot": "8"
+    },
+    {
+      "file": "next11-36.json",
+      "title": "How to Use the Volas Pet Carrier",
+      "handle": "how-to-use-pet-carrier-backpack",
+      "product": "pet-carrier-backpack-for-small-dogps",
+      "slot": "9"
+    },
+    {
+      "file": "next11-37.json",
+      "title": "Cozy Secure Fit Wording on the Carrier",
+      "handle": "pet-carrier-cozy-secure-fit-wording",
+      "product": "pet-carrier-backpack-for-small-dogps",
+      "slot": "10"
+    },
+    {
+      "file": "next11-38.json",
+      "title": "What the Round Pet Bed Listing Says",
+      "handle": "what-round-pet-bed-listing-says",
+      "product": "vostara-round-fluffy-plush-pet-bed",
+      "slot": "1"
+    },
+    {
+      "file": "next11-39.json",
+      "title": "What the Pet Bed Photo Shows",
+      "handle": "what-round-pet-bed-photos-show",
+      "product": "vostara-round-fluffy-plush-pet-bed",
+      "slot": "2"
+    },
+    {
+      "file": "next11-40.json",
+      "title": "Gray, Brown, Beige and Green Bed Colours",
+      "handle": "round-pet-bed-color-options",
+      "product": "vostara-round-fluffy-plush-pet-bed",
+      "slot": "3"
+    },
+    {
+      "file": "next11-41.json",
+      "title": "Plush Surface Wording on the Pet Bed",
+      "handle": "round-pet-bed-plush-wording",
+      "product": "vostara-round-fluffy-plush-pet-bed",
+      "slot": "4"
+    },
+    {
+      "file": "next11-42.json",
+      "title": "Round Nesting Shape on the Pet Bed",
+      "handle": "round-pet-bed-nesting-shape",
+      "product": "vostara-round-fluffy-plush-pet-bed",
+      "slot": "5"
+    },
+    {
+      "file": "next11-43.json",
+      "title": "Non-Slip Bottom on the Pet Bed",
+      "handle": "round-pet-bed-non-slip-bottom",
+      "product": "vostara-round-fluffy-plush-pet-bed",
+      "slot": "6"
+    },
+    {
+      "file": "next11-44.json",
+      "title": "Cats and Small Dogs on the Bed Listing",
+      "handle": "round-pet-bed-cats-and-small-dogs",
+      "product": "vostara-round-fluffy-plush-pet-bed",
+      "slot": "7"
+    },
+    {
+      "file": "next11-45.json",
+      "title": "Sizes Wording Versus the Color Option",
+      "handle": "round-pet-bed-sizes-versus-color",
+      "product": "vostara-round-fluffy-plush-pet-bed",
+      "slot": "8"
+    },
+    {
+      "file": "next11-46.json",
+      "title": "Who the Round Pet Bed Is For",
+      "handle": "who-the-round-pet-bed-is-for",
+      "product": "vostara-round-fluffy-plush-pet-bed",
+      "slot": "9"
+    },
+    {
+      "file": "next11-47.json",
+      "title": "How to Choose a Pet Bed Colour",
+      "handle": "how-to-choose-pet-bed-colour",
+      "product": "vostara-round-fluffy-plush-pet-bed",
+      "slot": "10"
+    },
+    {
+      "file": "next11-48.json",
+      "title": "What the Solar System Necklace Listing Says",
+      "handle": "what-solar-system-necklace-listing-says",
+      "product": "vostara-solar-system-pendant-necklace",
+      "slot": "1"
+    },
+    {
+      "file": "next11-49.json",
+      "title": "What the Necklace Photo Shows",
+      "handle": "what-solar-system-necklace-photos-show",
+      "product": "vostara-solar-system-pendant-necklace",
+      "slot": "2"
+    },
+    {
+      "file": "next11-50.json",
+      "title": "Who the Solar System Necklace Is For",
+      "handle": "who-the-solar-system-necklace-is-for",
+      "product": "vostara-solar-system-pendant-necklace",
+      "slot": "3"
+    }
+  ]
+}

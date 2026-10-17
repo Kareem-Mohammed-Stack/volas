@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010530156893",
+      "title": "Rapid Charging Wording on the Stand",
+      "handle": "4-in-1-charger-rapid-wording",
+      "isPublished": true,
+      "tags": [
+        "4-in-1",
+        "buying guide",
+        "default variant",
+        "efficient charging wording",
+        "fast charger",
+        "honest listing",
+        "product guide",
+        "rapid charger listing",
+        "Volas charger",
+        "wireless"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0005_bb32f38e-32c0-494d-ba9a-62a8125b4832.jpg?v=1789318849",
+        "altText": "Black charging stand with a phone, a watch and a white earbud case"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

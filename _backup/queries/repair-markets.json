@@ -1,0 +1,66 @@
+{
+  "markets": {
+    "nodes": [
+      {
+        "id": "gid://shopify/Market/118191128925",
+        "name": "Australia",
+        "handle": "australia",
+        "status": "ACTIVE",
+        "primary": false,
+        "currencySettings": {
+          "baseCurrency": {
+            "currencyCode": "AUD"
+          }
+        }
+      },
+      {
+        "id": "gid://shopify/Market/118191096157",
+        "name": "Canada",
+        "handle": "canada",
+        "status": "ACTIVE",
+        "primary": false,
+        "currencySettings": {
+          "baseCurrency": {
+            "currencyCode": "CAD"
+          }
+        }
+      },
+      {
+        "id": "gid://shopify/Market/118191161693",
+        "name": "New Zealand",
+        "handle": "new-zealand",
+        "status": "ACTIVE",
+        "primary": false,
+        "currencySettings": {
+          "baseCurrency": {
+            "currencyCode": "NZD"
+          }
+        }
+      },
+      {
+        "id": "gid://shopify/Market/113167532381",
+        "name": "United Kingdom",
+        "handle": "world",
+        "status": "ACTIVE",
+        "primary": true,
+        "currencySettings": {
+          "baseCurrency": {
+            "currencyCode": "GBP"
+          }
+        }
+      },
+      {
+        "id": "gid://shopify/Market/118191063389",
+        "name": "United States",
+        "handle": "united-states",
+        "status": "ACTIVE",
+        "primary": false,
+        "currencySettings": {
+          "baseCurrency": {
+            "currencyCode": "USD"
+          }
+        }
+      }
+    ]
+  }
+}

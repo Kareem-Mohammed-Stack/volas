@@ -1,0 +1,68 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "How a Treat-Dispensing Chew Toy Works During Play",
+    "handle": "how-a-treat-dispensing-chew-toy-works",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "The Volas toy combines a chew body with a food dispenser. Movement during play can release treats. Supervise, and skip unverified dental or anxiety claims.",
+    "tags": [
+      "Volas Pet Chew Toy with Food Dispenser",
+      "How it works",
+      "Treat dispensing toy",
+      "Interactive play",
+      "Pets collection",
+      "Red or Green",
+      "Volas",
+      "Buying guide",
+      "Bite-resistant",
+      "Food dispenser",
+      "Pet play"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/ChatGPTImageJun23_2026_12_58_04AM_13bd3657-dc5a-44b3-95e1-dc29678d4a5c.png?v=1788354436",
+      "altText": "Treat-dispensing chew toy used during interactive play"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/pet-chew-toy-with-food-dispenser\">Volas Pet Chew Toy with Food Dispenser</a> is two listed ideas in one object: a chew toy and a food dispenser. Interactive play is the third listed idea.</p>\n<h2>The working idea</h2>\n<p>You add food or treats. The pet chews or moves the toy. Treats can come out of the dispenser. The page does not diagram the opening or name a treat capacity.</p>\n<h2>How to run a play session</h2>\n<ol>\n<li>Fill the dispenser with a treat size that can move through it.</li>\n<li>Offer the Red or Green toy.</li>\n<li>Let the pet interact with it.</li>\n<li>Stop the session if the toy is damaged. Bite-resistant is listed; indestructible is not.</li>\n</ol>\n<h2>Claims this article skips</h2>\n<p>Dental health and anxiety reduction appear as marketing bullets. They are not used here as verified outcomes. The working product is still a treat-dispensing chew toy.</p>\n<p>See the toy in <a href=\"https://www.volas.net/collections/pets\">Pets</a> and on the <a href=\"https://www.volas.net/products/pet-chew-toy-with-food-dispenser\">Volas chew toy page</a>.</p>\n<h2>FAQ</h2>\n<h3>What treats should I use?</h3>\n<p>The listing does not name a brand or size. Use treats that fit the dispenser and that your pet can eat. Ask a veterinarian if you need diet advice.</p>\n<h3>Is it a slow feeder?</h3>\n<p>It is listed as a food dispenser chew toy, not as a slow-feeder pad.</p>\n<h2>Conclusion</h2>\n<p>Fill it, let play move the treats, and supervise. That is how the <a href=\"https://www.volas.net/products/pet-chew-toy-with-food-dispenser\">Volas Pet Chew Toy with Food Dispenser</a> works from the listing.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492627034461"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "pet-chew-toy-with-food-dispenser"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "3"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "how a treat dispensing chew toy works"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-001"
+      }
+    ]
+  }
+}

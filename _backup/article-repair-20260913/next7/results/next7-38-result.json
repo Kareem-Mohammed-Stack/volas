@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010525241693",
+      "title": "What the Patting Doll Pillow Listing Says",
+      "handle": "what-patting-doll-pillow-listing-says",
+      "isPublished": true,
+      "tags": [
+        "Best sellers",
+        "buying guide",
+        "listed comfort",
+        "New Arrivals",
+        "patting doll pillow",
+        "product guide",
+        "seal plush pillow",
+        "Side option",
+        "side sleeping",
+        "Volas doll pillow"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0038_Vostara_Soothing_Patting_Doll_Pillow.jpg?v=1789316653",
+        "altText": "Cream seal plush with grey flippers and a wrap-around arm"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

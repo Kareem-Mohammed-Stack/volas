@@ -1,0 +1,31 @@
+{
+  "articleUpdate": {
+    "article": {
+      "id": "gid://shopify/Article/1010508530013",
+      "title": "What Low-Energy Personal Cooling Means on the Volas Mini Fan",
+      "handle": "low-energy-personal-cooling-mini-fan",
+      "isPublished": true,
+      "tags": [
+        "bladeless personal fan",
+        "buying guide",
+        "compact cooling",
+        "Electrics",
+        "energy wording",
+        "low-energy fan",
+        "personal cooling",
+        "quiet USB fan",
+        "travel cooling",
+        "Volas USB fan"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0070_Vostara_Portable_USB_Rechargeable_Bladeless_Mini_Fan_bf10a2b3-2000-4c09-b18e-12d08835b134.jpg?v=1789309914",
+        "altText": "Compact round bladeless mini fan with a carry clip on a studio stand"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides"
+      }
+    },
+    "userErrors": []
+  }
+}

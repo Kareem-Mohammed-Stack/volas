@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010603131229",
+      "title": "Ceramic Heating Wording on the Comb",
+      "handle": "straightening-comb-ceramic-heating-wording",
+      "isPublished": true,
+      "tags": [
+        "buying guide",
+        "ceramic heated comb",
+        "Color option",
+        "cordless",
+        "honest listing",
+        "listed ceramic",
+        "not a result",
+        "product guide",
+        "smooth results listing",
+        "Volas hair comb"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0004_0cb0371c-7b4c-4f6e-a322-8ed9f3498bf9.jpg?v=1789384322",
+        "altText": "Black cordless heated brush with a small display and a purple button"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

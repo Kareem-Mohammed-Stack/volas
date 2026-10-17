@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "What the Handwoven Basket Listing Says",
+    "handle": "what-handwoven-basket-listing-says",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "The listing says woven cotton, removable compartments, a lightweight carry, stylish storage and use for clothes, toys and accessories.",
+    "tags": [
+      "handwoven storage basket",
+      "cotton storage basket",
+      "Volas storage basket",
+      "Best sellers",
+      "removable compartments",
+      "buying guide",
+      "default variant",
+      "listed cotton",
+      "stylish storage",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0000s_0008_db6d6d2c456b4520cd2735f1bb750bb5.jpg?v=1788454099",
+      "altText": "Two-tone woven basket with handles and a striped lining"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/handwoven-storage-basket-with-removable-compartments\">Volas Handwoven Storage Basket with Removable Compartments</a> listing says handcrafted woven cotton construction, removable compartments for flexible organisation, lightweight and easy to carry, stylish storage for any room, and a versatile organiser for clothes, toys and accessories. It is in Best sellers.</p>\n<p>The first photo is a two-tone basket with handles and a striped lining. A divider is visible inside.</p>\n<p>See the <a href=\"https://www.volas.net/products/handwoven-storage-basket-with-removable-compartments\">Volas basket page</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492633850205"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "handwoven-storage-basket-with-removable-compartments"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "1"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "handwoven storage basket"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-010"
+      }
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010507972957",
+      "title": "How to Place the MagicPro 2.0 Contacts on the Neck",
+      "handle": "how-to-place-magicpro-neck-device",
+      "isPublished": true,
+      "tags": [
+        "Home comfort",
+        "How to place",
+        "How-to guide",
+        "MagicPro 2.0",
+        "Neck device placement",
+        "Neck wearable",
+        "Setup",
+        "U-shaped frame",
+        "Volas",
+        "Volas Vitality MagicPro 2.0",
+        "Wearable contacts"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/161616.jpg?v=1789308055",
+        "altText": "Padded and rounded contacts on the Vitality MagicPro 2.0 neck frame"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

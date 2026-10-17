@@ -1,0 +1,389 @@
+{
+  "batch_id": "NEXT-009",
+  "country": "United Kingdom",
+  "language": "English",
+  "currency": "GBP",
+  "research_date": "2026-09-13",
+  "blocked": [
+    {
+      "handle": "advanced-joint-support-formula",
+      "reason": "First image is third-party supplement packaging."
+    },
+    {
+      "handle": "best-natures-cosmetics-organic-soursop-oil",
+      "reason": "Shopify title uses a third-party cosmetics brand."
+    },
+    {
+      "handle": "cordless-turbo-jet-leaf-blower",
+      "reason": "First image is third-party branded packaging and batteries."
+    },
+    {
+      "handle": "haisstronica-340pcs-solder",
+      "reason": "Third-party brand in title and on the first photo."
+    },
+    {
+      "handle": "electric-toothbrush",
+      "reason": "First image is third-party branded packaging."
+    },
+    {
+      "handle": "fat-burning-machine",
+      "reason": "Title is a fat-burning treatment claim."
+    },
+    {
+      "handle": "knee-compression",
+      "reason": "First image includes third-party branded packaging."
+    }
+  ],
+  "articles": [
+    {
+      "file": "next9-01.json",
+      "title": "Double-Layer Storage on the Jewellery Box",
+      "handle": "double-layer-jewelry-storage-box",
+      "product": "portable-dual-layer-jewelry-storage-box",
+      "slot": "4"
+    },
+    {
+      "file": "next9-02.json",
+      "title": "Travel Use on the Volas Jewellery Box",
+      "handle": "travel-jewelry-storage-box",
+      "product": "portable-dual-layer-jewelry-storage-box",
+      "slot": "5"
+    },
+    {
+      "file": "next9-03.json",
+      "title": "Dust and Tarnish Wording on the Box",
+      "handle": "jewelry-box-dust-and-tarnish-wording",
+      "product": "portable-dual-layer-jewelry-storage-box",
+      "slot": "6"
+    },
+    {
+      "file": "next9-04.json",
+      "title": "Chic Everyday Look on the Jewellery Box",
+      "handle": "chic-everyday-jewelry-box",
+      "product": "portable-dual-layer-jewelry-storage-box",
+      "slot": "7"
+    },
+    {
+      "file": "next9-05.json",
+      "title": "What the Jewellery Box Listing Does Not Specify",
+      "handle": "what-jewelry-box-listing-omits",
+      "product": "portable-dual-layer-jewelry-storage-box",
+      "slot": "8"
+    },
+    {
+      "file": "next9-06.json",
+      "title": "How to Pack the Volas Jewellery Box",
+      "handle": "how-to-pack-jewelry-storage-box",
+      "product": "portable-dual-layer-jewelry-storage-box",
+      "slot": "9"
+    },
+    {
+      "file": "next9-07.json",
+      "title": "Organised Storage on the Jewellery Listing",
+      "handle": "organized-jewelry-storage-listing",
+      "product": "portable-dual-layer-jewelry-storage-box",
+      "slot": "10"
+    },
+    {
+      "file": "next9-08.json",
+      "title": "What the Girls Faux Fur Coat Listing Says",
+      "handle": "what-girls-faux-fur-coat-listing-says",
+      "product": "girls-faux-fur-hooded-coat",
+      "slot": "1"
+    },
+    {
+      "file": "next9-09.json",
+      "title": "What the Faux Fur Coat Photo Shows",
+      "handle": "what-girls-faux-fur-coat-photos-show",
+      "product": "girls-faux-fur-hooded-coat",
+      "slot": "2"
+    },
+    {
+      "file": "next9-10.json",
+      "title": "Purple, Pink, Red and White Coat Colours",
+      "handle": "girls-coat-color-options",
+      "product": "girls-faux-fur-hooded-coat",
+      "slot": "3"
+    },
+    {
+      "file": "next9-11.json",
+      "title": "The Rabbit-Ear Hood on This Coat",
+      "handle": "girls-coat-rabbit-ear-hood",
+      "product": "girls-faux-fur-hooded-coat",
+      "slot": "4"
+    },
+    {
+      "file": "next9-12.json",
+      "title": "Girls Title Versus Babies and Toddlers",
+      "handle": "girls-coat-babies-and-toddlers",
+      "product": "girls-faux-fur-hooded-coat",
+      "slot": "5"
+    },
+    {
+      "file": "next9-13.json",
+      "title": "Faux Fur and Plush Wording on the Coat",
+      "handle": "girls-coat-faux-fur-wording",
+      "product": "girls-faux-fur-hooded-coat",
+      "slot": "6"
+    },
+    {
+      "file": "next9-14.json",
+      "title": "Winter Warmth Wording on the Coat",
+      "handle": "girls-coat-winter-warmth-wording",
+      "product": "girls-faux-fur-hooded-coat",
+      "slot": "7"
+    },
+    {
+      "file": "next9-15.json",
+      "title": "Who the Faux Fur Coat Is For",
+      "handle": "who-the-girls-faux-fur-coat-is-for",
+      "product": "girls-faux-fur-hooded-coat",
+      "slot": "8"
+    },
+    {
+      "file": "next9-16.json",
+      "title": "What the Coat Listing Does Not Specify",
+      "handle": "what-girls-coat-listing-omits",
+      "product": "girls-faux-fur-hooded-coat",
+      "slot": "9"
+    },
+    {
+      "file": "next9-17.json",
+      "title": "How to Choose a Coat Colour",
+      "handle": "how-to-choose-girls-coat-colour",
+      "product": "girls-faux-fur-hooded-coat",
+      "slot": "10"
+    },
+    {
+      "file": "next9-18.json",
+      "title": "What the Jellyfish Night Light Listing Says",
+      "handle": "what-jellyfish-night-light-listing-says",
+      "product": "remote-control-color-changing-jellyfish-usb-night-light",
+      "slot": "1"
+    },
+    {
+      "file": "next9-19.json",
+      "title": "What the Jellyfish Lamp Photo Shows",
+      "handle": "what-jellyfish-night-light-photos-show",
+      "product": "remote-control-color-changing-jellyfish-usb-night-light",
+      "slot": "2"
+    },
+    {
+      "file": "next9-20.json",
+      "title": "16 Colour Effects on the Jellyfish Lamp",
+      "handle": "jellyfish-lamp-16-colour-effects",
+      "product": "remote-control-color-changing-jellyfish-usb-night-light",
+      "slot": "3"
+    },
+    {
+      "file": "next9-21.json",
+      "title": "Remote Control on the Jellyfish Light",
+      "handle": "jellyfish-lamp-remote-control",
+      "product": "remote-control-color-changing-jellyfish-usb-night-light",
+      "slot": "4"
+    },
+    {
+      "file": "next9-22.json",
+      "title": "USB Power on the Jellyfish Night Light",
+      "handle": "usb-jellyfish-night-light",
+      "product": "remote-control-color-changing-jellyfish-usb-night-light",
+      "slot": "5"
+    },
+    {
+      "file": "next9-23.json",
+      "title": "Calming Glow Wording on the Jellyfish Lamp",
+      "handle": "jellyfish-lamp-calming-glow-wording",
+      "product": "remote-control-color-changing-jellyfish-usb-night-light",
+      "slot": "6"
+    },
+    {
+      "file": "next9-24.json",
+      "title": "Who the Jellyfish Night Light Is For",
+      "handle": "who-the-jellyfish-night-light-is-for",
+      "product": "remote-control-color-changing-jellyfish-usb-night-light",
+      "slot": "7"
+    },
+    {
+      "file": "next9-25.json",
+      "title": "What the Jellyfish Lamp Listing Does Not Specify",
+      "handle": "what-jellyfish-lamp-listing-omits",
+      "product": "remote-control-color-changing-jellyfish-usb-night-light",
+      "slot": "8"
+    },
+    {
+      "file": "next9-26.json",
+      "title": "How to Use the Jellyfish Night Light",
+      "handle": "how-to-use-jellyfish-night-light",
+      "product": "remote-control-color-changing-jellyfish-usb-night-light",
+      "slot": "9"
+    },
+    {
+      "file": "next9-27.json",
+      "title": "Floating Illusion Wording on the Lamp",
+      "handle": "jellyfish-lamp-floating-illusion",
+      "product": "remote-control-color-changing-jellyfish-usb-night-light",
+      "slot": "10"
+    },
+    {
+      "file": "next9-28.json",
+      "title": "What the 4-in-1 Charger Listing Says",
+      "handle": "what-4-in-1-charger-listing-says",
+      "product": "universal-4-in-1-wireless-fast-charger",
+      "slot": "1"
+    },
+    {
+      "file": "next9-29.json",
+      "title": "What the 4-in-1 Charger Photo Shows",
+      "handle": "what-4-in-1-charger-photos-show",
+      "product": "universal-4-in-1-wireless-fast-charger",
+      "slot": "2"
+    },
+    {
+      "file": "next9-30.json",
+      "title": "What 4-in-1 Means on This Charger",
+      "handle": "what-4-in-1-charger-means",
+      "product": "universal-4-in-1-wireless-fast-charger",
+      "slot": "3"
+    },
+    {
+      "file": "next9-31.json",
+      "title": "Foldable Storage on the Charger",
+      "handle": "foldable-4-in-1-charger",
+      "product": "universal-4-in-1-wireless-fast-charger",
+      "slot": "4"
+    },
+    {
+      "file": "next9-32.json",
+      "title": "Safety Protection Wording on the Charger",
+      "handle": "4-in-1-charger-safety-wording",
+      "product": "universal-4-in-1-wireless-fast-charger",
+      "slot": "5"
+    },
+    {
+      "file": "next9-33.json",
+      "title": "Multiple Devices on the Charger Listing",
+      "handle": "4-in-1-charger-multiple-devices",
+      "product": "universal-4-in-1-wireless-fast-charger",
+      "slot": "6"
+    },
+    {
+      "file": "next9-34.json",
+      "title": "Who the 4-in-1 Charger Is For",
+      "handle": "who-the-4-in-1-charger-is-for",
+      "product": "universal-4-in-1-wireless-fast-charger",
+      "slot": "7"
+    },
+    {
+      "file": "next9-35.json",
+      "title": "What the Charger Listing Does Not Specify",
+      "handle": "what-4-in-1-charger-listing-omits",
+      "product": "universal-4-in-1-wireless-fast-charger",
+      "slot": "8"
+    },
+    {
+      "file": "next9-36.json",
+      "title": "How to Use the Volas Charging Stand",
+      "handle": "how-to-use-4-in-1-charger",
+      "product": "universal-4-in-1-wireless-fast-charger",
+      "slot": "9"
+    },
+    {
+      "file": "next9-37.json",
+      "title": "Rapid Charging Wording on the Stand",
+      "handle": "4-in-1-charger-rapid-wording",
+      "product": "universal-4-in-1-wireless-fast-charger",
+      "slot": "10"
+    },
+    {
+      "file": "next9-38.json",
+      "title": "What the Fabric Storage Box Listing Says",
+      "handle": "what-fabric-storage-box-listing-says",
+      "product": "foldable-fabric-storage-box-with-dividers",
+      "slot": "1"
+    },
+    {
+      "file": "next9-39.json",
+      "title": "What the Storage Box Photos Show",
+      "handle": "what-fabric-storage-box-photos-show",
+      "product": "foldable-fabric-storage-box-with-dividers",
+      "slot": "2"
+    },
+    {
+      "file": "next9-40.json",
+      "title": "Foldable Design on the Storage Box",
+      "handle": "foldable-fabric-storage-box",
+      "product": "foldable-fabric-storage-box-with-dividers",
+      "slot": "3"
+    },
+    {
+      "file": "next9-41.json",
+      "title": "Dual Lid Wording on the Storage Box",
+      "handle": "fabric-box-dual-lid",
+      "product": "foldable-fabric-storage-box-with-dividers",
+      "slot": "4"
+    },
+    {
+      "file": "next9-42.json",
+      "title": "Large Capacity Wording on the Box",
+      "handle": "fabric-box-large-capacity",
+      "product": "foldable-fabric-storage-box-with-dividers",
+      "slot": "5"
+    },
+    {
+      "file": "next9-43.json",
+      "title": "Dividers on the Title Versus the Photo",
+      "handle": "fabric-box-dividers-versus-photo",
+      "product": "foldable-fabric-storage-box-with-dividers",
+      "slot": "6"
+    },
+    {
+      "file": "next9-44.json",
+      "title": "Who the Fabric Storage Box Is For",
+      "handle": "who-the-fabric-storage-box-is-for",
+      "product": "foldable-fabric-storage-box-with-dividers",
+      "slot": "7"
+    },
+    {
+      "file": "next9-45.json",
+      "title": "What the Storage Box Listing Does Not Specify",
+      "handle": "what-fabric-storage-box-listing-omits",
+      "product": "foldable-fabric-storage-box-with-dividers",
+      "slot": "8"
+    },
+    {
+      "file": "next9-46.json",
+      "title": "How to Use the Volas Storage Box",
+      "handle": "how-to-use-fabric-storage-box",
+      "product": "foldable-fabric-storage-box-with-dividers",
+      "slot": "9"
+    },
+    {
+      "file": "next9-47.json",
+      "title": "Durable and Stylish Wording on the Box",
+      "handle": "fabric-box-durable-stylish-wording",
+      "product": "foldable-fabric-storage-box-with-dividers",
+      "slot": "10"
+    },
+    {
+      "file": "next9-48.json",
+      "title": "What the Solar Garden Light Listing Says",
+      "handle": "what-solar-garden-light-listing-says",
+      "product": "solar-powered-outdoor-garden-hanging-light",
+      "slot": "1"
+    },
+    {
+      "file": "next9-49.json",
+      "title": "What the Solar Lantern Photo Shows",
+      "handle": "what-solar-garden-light-photos-show",
+      "product": "solar-powered-outdoor-garden-hanging-light",
+      "slot": "2"
+    },
+    {
+      "file": "next9-50.json",
+      "title": "Who the Solar Garden Light Is For",
+      "handle": "who-the-solar-garden-light-is-for",
+      "product": "solar-powered-outdoor-garden-hanging-light",
+      "slot": "3"
+    }
+  ]
+}

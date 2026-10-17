@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010527371613",
+      "title": "Recovery Wording on TheraWrap",
+      "handle": "therawrap-recovery-wording",
+      "isPublished": true,
+      "tags": [
+        "buying guide",
+        "daily use",
+        "default variant",
+        "honest listing",
+        "not a treatment",
+        "product guide",
+        "recovery listing",
+        "TheraWrap",
+        "Volas wrap",
+        "wellness wrap wording"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0036_Vostara_TheraWrap_af6585bb-20b0-4187-b145-d66ec6483461.jpg?v=1789317565",
+        "altText": "Black fingerless wrist wrap on an open hand"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

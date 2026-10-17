@@ -1,0 +1,21 @@
+{
+  "productOptionUpdate": {
+    "product": {
+      "id": "gid://shopify/Product/16492628902237",
+      "options": [
+        {
+          "name": "Color",
+          "optionValues": [
+            {
+              "name": "White"
+            },
+            {
+              "name": "Orange"
+            }
+          ]
+        }
+      ]
+    },
+    "userErrors": []
+  }
+}

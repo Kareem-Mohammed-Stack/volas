@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "How the Claw-Clip Attachment Is Listed to Work",
+    "handle": "how-claw-clip-ponytail-attaches",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "The listing says secure and easy claw-clip attachment. Clamp it over hair you have already gathered.",
+    "tags": [
+      "claw clip attachment",
+      "secure ponytail clip",
+      "Volas ponytail",
+      "easy clip-on",
+      "how it attaches",
+      "synthetic piece",
+      "wavy pony",
+      "how-to",
+      "hairpiece",
+      "instant ponytail"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0037_Vostara_Synthetic_Hair_Ponytail_with_Claw_Clip.jpg?v=1788445930",
+      "altText": "Dark wavy ponytail hairpiece with a clip at the top"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/sollora-synthetic-hair-ponytail-with-claw-clip\">Volas Synthetic Hair Ponytail with Claw Clip</a> listing says secure and easy claw-clip attachment.</p>\n<p>That is the fastening system: a claw clip, not a drawstring or wrap-around comb. Secure still depends on how well the clip grips your gathered hair. The page does not promise all-day hold for every hair type.</p>\n<p>See the <a href=\"https://www.volas.net/products/sollora-synthetic-hair-ponytail-with-claw-clip\">Volas claw-clip ponytail</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492627525981"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "sollora-synthetic-hair-ponytail-with-claw-clip"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "8"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "claw clip attachment ponytail"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-002"
+      }
+    ]
+  }
+}

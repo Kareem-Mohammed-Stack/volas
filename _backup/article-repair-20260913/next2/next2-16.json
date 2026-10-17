@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "What the Volas Smart Ring Page Does Not Include",
+    "handle": "what-smart-ring-listing-omits",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "No ring size, app name, charger type or accuracy score is published.",
+    "tags": [
+      "smart ring specifications",
+      "missing ring size",
+      "Volas Smart Ring",
+      "wearable limits",
+      "app not listed",
+      "Electrics",
+      "buying checklist",
+      "Black Gold options",
+      "honest listing",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0011_Gemini_Generated_Image_lgrmadlgrmadlgrm.jpg?v=1788446100",
+      "altText": "Black and metallic smart rings standing on a studio podium"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/smart-ring\">Volas Smart Ring</a> page is short. Besides colour, it does not list ring sizes, an app, a charger, sensors by name or accuracy figures.</p>\n<p>What it does list: heart rate, blood oxygen and wellness data; sports modes; Bluetooth 5.3; 7–9 day battery; 5ATM water resistance; Black and Gold.</p>\n<p>Buy from those written facts on the <a href=\"https://www.volas.net/products/smart-ring\">Volas Smart Ring product page</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492627263837"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "smart-ring"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "9"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "what the smart ring listing does not include"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-002"
+      }
+    ]
+  }
+}

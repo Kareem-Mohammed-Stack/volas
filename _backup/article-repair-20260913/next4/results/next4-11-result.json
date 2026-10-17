@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010517049693",
+      "title": "Anti-Fall Wording Is Not a Safety Guarantee",
+      "handle": "walking-pillow-not-a-safety-guarantee",
+      "isPublished": true,
+      "tags": [
+        "anti-fall listing",
+        "buying caution",
+        "default variant",
+        "head pad",
+        "honest listing",
+        "not a guarantee",
+        "product guide",
+        "supervise walking",
+        "toddler pad",
+        "Volas walking pillow"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0061_Vostara_Infant_Anti-Fall_Head_Protection_Pillow_515f351e-3cf9-4081-aa58-b5f5cb9c943e.jpg?v=1789313887",
+        "altText": "White and green turtle-shaped wearable pad with a ring head and a shell back"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

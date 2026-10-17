@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "What the Volas Ponytail Listing Does Not Include",
+    "handle": "what-ponytail-listing-omits",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "No length in inches or centimetres, no colour selector and no weight are published.",
+    "tags": [
+      "ponytail specifications",
+      "missing hair length",
+      "Volas ponytail",
+      "colour not listed",
+      "claw clip piece",
+      "buying checklist",
+      "synthetic hairpiece",
+      "honest listing",
+      "default title",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0037_Vostara_Synthetic_Hair_Ponytail_with_Claw_Clip.jpg?v=1788445930",
+      "altText": "Dark wavy ponytail hairpiece with a clip at the top"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/sollora-synthetic-hair-ponytail-with-claw-clip\">Volas Synthetic Hair Ponytail with Claw Clip</a> page does not list length, colour, gram weight or a heat-temperature number.</p>\n<p>It does list claw-clip attachment, wavy texture, heat-resistant synthetic hair and instant length and volume. Shop the photos plus those bullets.</p>\n<p>Read the <a href=\"https://www.volas.net/products/sollora-synthetic-hair-ponytail-with-claw-clip\">Volas ponytail details</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492627525981"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "sollora-synthetic-hair-ponytail-with-claw-clip"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "7"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "ponytail length and colour"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-002"
+      }
+    ]
+  }
+}

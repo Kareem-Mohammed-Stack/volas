@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "How to Use the Volas Pet Carrier",
+    "handle": "how-to-use-pet-carrier-backpack",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "Put the listed bag on, then settle a small dog as labelled. A weight limit is not published.",
+    "tags": [
+      "how to use pet carrier",
+      "put on dog carrier bag",
+      "Volas pet carrier",
+      "Pets",
+      "how-to",
+      "default variant",
+      "buying guide",
+      "adjustable straps",
+      "mesh",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0054_Vostara_pet_Carrier_Backpack_for_Small_Dogs.jpg?v=1788432253",
+      "altText": "Cream and brown front-carry pet bag with a bear pocket and leg holes"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/pet-carrier-backpack-for-small-dogps\">Volas pet Carrier Backpack for Small Dogs</a> is listed with adjustable straps. One default variant is listed.</p>\n<p>Fit the straps first. Place the pet so the head is free and the mesh is open. Do not leave a pet unattended in the bag.</p>\n<p>See the <a href=\"https://www.volas.net/products/pet-carrier-backpack-for-small-dogps\">Volas carrier</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492634308957"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "pet-carrier-backpack-for-small-dogps"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "9"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "how to use a pet carrier backpack"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-011"
+      }
+    ]
+  }
+}

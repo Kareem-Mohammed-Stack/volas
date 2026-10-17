@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010522587485",
+      "title": "Bedroom and Décor Use on the Starry Listing",
+      "handle": "starry-sky-light-for-bedrooms",
+      "isPublished": true,
+      "tags": [
+        "bedroom star projector",
+        "buying guide",
+        "default variant",
+        "Electrics",
+        "home décor light",
+        "listed rooms",
+        "New Arrivals",
+        "product guide",
+        "starry sky",
+        "Volas projector"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0027_Vostara_Rotating_Starry_Sky_Projection_Night_Light_d571cd2a-6fe3-4262-8d53-ee270a685af5.jpg?v=1789315802",
+        "altText": "Two cream round projectors with perforated tops on short legs"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

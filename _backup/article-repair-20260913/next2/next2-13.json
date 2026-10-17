@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "What 5ATM Water Resistance Means on the Volas Smart Ring",
+    "handle": "what-5atm-means-smart-ring",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "The listing says 5ATM water-resistant for everyday activities. It does not publish a swim or shower protocol.",
+    "tags": [
+      "5ATM smart ring",
+      "water resistant ring",
+      "Volas Smart Ring",
+      "everyday water resistance",
+      "wearable rating",
+      "Electrics",
+      "Black Gold ring",
+      "daily wear",
+      "listed rating",
+      "buying guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0011_Gemini_Generated_Image_lgrmadlgrmadlgrm.jpg?v=1788446100",
+      "altText": "Black and metallic smart rings standing on a studio podium"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/smart-ring\">Volas Smart Ring</a> page says 5ATM water-resistant for everyday activities.</p>\n<p>5ATM is the rating written on the listing. The page does not say you can swim, dive or shower with it, and it does not define everyday activities further. Do not invent a depth chart.</p>\n<p>Review the <a href=\"https://www.volas.net/products/smart-ring\">Volas Smart Ring details</a> for the full bullet list.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492627263837"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "smart-ring"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "6"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "5ATM water resistant smart ring"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-002"
+      }
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+mutation CreateArticle($article: ArticleCreateInput!) {
+  articleCreate(article: $article) {
+    article {
+      id
+      title
+      handle
+      isPublished
+      tags
+      image {
+        url
+        altText
+      }
+      blog {
+        id
+        handle
+        title
+      }
+    }
+    userErrors {
+      field
+      message
+    }
+  }
+}

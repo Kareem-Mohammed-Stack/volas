@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010511741277",
+      "title": "Handmade Bag or DIY Crochet Kit: Reading the Volas Listing",
+      "handle": "handmade-bag-or-diy-crochet-kit",
+      "isPublished": true,
+      "tags": [
+        "accessories",
+        "buying caution",
+        "crochet bag kit",
+        "DIY crochet kit",
+        "handmade crossbody",
+        "honest product page",
+        "kit or finished bag",
+        "Volas woven bag",
+        "White Black Yellow Navy",
+        "woven bag"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0062_Vostara_Handmade_Woven_Crossbody_Bag_bc229e1f-953e-4e5b-bc49-38da480b9b4e.jpg?v=1789310787",
+        "altText": "Small black crocheted handbag with a top handle on a studio stand"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

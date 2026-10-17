@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010529632605",
+      "title": "What the Jellyfish Lamp Listing Does Not Specify",
+      "handle": "what-jellyfish-lamp-listing-omits",
+      "isPublished": true,
+      "tags": [
+        "16 colours",
+        "buying checklist",
+        "default variant",
+        "Electrics",
+        "honest listing",
+        "jellyfish lamp specifications",
+        "missing lamp size",
+        "product guide",
+        "USB",
+        "Volas jellyfish light"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0044_Vostara_Remote_Control_Color_Changing_Jellyfish_USB_Night_Light_7662b2ba-c240-4c59-9051-4beb37057a2a.jpg?v=1789318797",
+        "altText": "Tall clear cylinder lamp with jellyfish figures and a black base"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

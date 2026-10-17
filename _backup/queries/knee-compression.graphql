@@ -1,0 +1,30 @@
+query KneeCompression {
+  productByIdentifier(identifier: { handle: "knee-compression" }) {
+    id
+    title
+    handle
+    status
+    vendor
+    productType
+    tags
+    description
+    publishedAt
+    onlineStoreUrl
+    options { name values }
+    variants(first: 20) {
+      nodes { id title availableForSale selectedOptions { name value } }
+    }
+    media(first: 20) {
+      nodes {
+        ... on MediaImage {
+          id
+          alt
+          image { url width height }
+        }
+      }
+    }
+    metafields(first: 30) {
+      nodes { namespace key type value }
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010525012317",
+      "title": "UK, EU and US Plugs on the TV Backlight",
+      "handle": "tv-backlight-uk-eu-us-plug",
+      "isPublished": true,
+      "tags": [
+        "buying guide",
+        "Electrics",
+        "EU plug",
+        "LED strip plug",
+        "New Arrivals",
+        "Plug option",
+        "product guide",
+        "TV backlight UK plug",
+        "UK plug",
+        "Volas TV light"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0006_Gemini_Generated_Image_jo1jgdjo1jgdjo1j_54ec3497-6b57-4913-a73f-f266529f91dd.jpg?v=1789316621",
+        "altText": "LED strip reel, USB cable, clip sensor and a black box labelled immersion TV backlight"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

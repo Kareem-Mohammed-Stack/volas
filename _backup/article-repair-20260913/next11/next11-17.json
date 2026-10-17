@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "Rechargeable Design on the Tiller Listing",
+    "handle": "garden-tiller-rechargeable-design",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "Rechargeable design for convenient gardening is listing copy. A charge time is not published.",
+    "tags": [
+      "rechargeable tiller",
+      "charge garden tiller",
+      "Volas garden tiller",
+      "Electrics",
+      "listed recharge",
+      "buying guide",
+      "default variant",
+      "honest listing",
+      "cordless",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0015_Gemini_Generated_Image_y16pfhy16pfhy16p.jpg?v=1788433953",
+      "altText": "Three orange cordless garden tools including a tiller head and a long pole"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/handheld-electric-garden-tiller-and-weeder\">Volas Handheld Electric Garden Tiller and Weeder</a> listing includes a rechargeable design for convenient gardening.</p>\n<p>Convenient is listing copy. Use the charger in the box. This article will not invent hours to a full charge.</p>\n<p>Look at the <a href=\"https://www.volas.net/products/handheld-electric-garden-tiller-and-weeder\">Volas tiller images</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492633588061"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "handheld-electric-garden-tiller-and-weeder"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "10"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "rechargeable garden tiller"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-011"
+      }
+    ]
+  }
+}

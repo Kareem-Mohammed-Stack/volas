@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010513805661",
+      "title": "Fill Light and Artistic Filters on the Volas Camera",
+      "handle": "volas-camera-fill-light-and-filters",
+      "isPublished": true,
+      "tags": [
+        "artistic camera filters",
+        "built-in light",
+        "buying guide",
+        "camera fill light",
+        "compact camera",
+        "Electrics",
+        "HD filters",
+        "product guide",
+        "retro digital camera",
+        "Volas camera"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0000s_0001_copy_6755f2be-9d30-48e5-a29c-8f50a229e9bf.jpg?v=1789312470",
+        "altText": "Yellow and black compact camera with a box, strap and paper on a studio stand"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

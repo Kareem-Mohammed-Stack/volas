@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "Shoulder and Back Support Wording",
+    "handle": "posture-brace-support-wording",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "Shoulder and upper back support is listing copy for the crossed straps. It is not a treatment claim here.",
+    "tags": [
+      "shoulder support brace",
+      "upper back brace listing",
+      "Volas posture brace",
+      "listed support",
+      "honest listing",
+      "buying guide",
+      "default variant",
+      "crossed straps",
+      "not a result",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0009_0ea7d0e5-daa1-4cd8-bdf4-761f490c106c.jpg?v=1788437859",
+      "altText": "Black back brace with crossed straps and a wide waist band"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/posture-corrector-for-shoulder-and-back-support\">Volas Posture Corrector for Shoulder and Back Support</a> listing includes shoulder and upper back support.</p>\n<p>Support is listing copy. This article will not claim it treats a back condition. Shop the photo straps, not an invented clinic result.</p>\n<p>See the <a href=\"https://www.volas.net/products/posture-corrector-for-shoulder-and-back-support\">Volas brace details</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492632670557"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "posture-corrector-for-shoulder-and-back-support"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "5"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "shoulder and back support brace"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-010"
+      }
+    ]
+  }
+}

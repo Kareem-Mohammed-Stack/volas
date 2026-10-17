@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "Three-Layer Listing vs the Volas Feeder Photo",
+    "handle": "three-layer-bowl-vs-photo",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "The title says three-layer bowl. The first photo is a single round puzzle tray with six coloured wedges.",
+    "tags": [
+      "three-layer feeder",
+      "slow feeder photo",
+      "Volas pet bowl",
+      "Pets collection",
+      "honest listing",
+      "puzzle feeder",
+      "buying visual",
+      "default variant",
+      "what you get",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0035_Vostara_Three-Layer_Slow-Feeding_Pet_Bowl.jpg?v=1788444299",
+      "altText": "Round puzzle feeder with six coloured wedges and a dimpled surface"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/sollora-three-layer-slow-feeding-pet-bowl\">Volas Three-Layer Slow-Feeding Pet Bowl</a> title and first bullet say three-layer / three-level. The first photo is one round dimpled tray divided into six wedges, with a bone mark in the centre.</p>\n<p>Shop both. This article will not invent three stacked bowls. If you need a deep dish, the photo may not match that idea.</p>\n<p>Compare the <a href=\"https://www.volas.net/products/sollora-three-layer-slow-feeding-pet-bowl\">Volas feeder images</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492628345181"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "sollora-three-layer-slow-feeding-pet-bowl"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "2"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "three layer slow feeder photo"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-004"
+      }
+    ]
+  }
+}

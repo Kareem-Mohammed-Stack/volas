@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "What the Volas Camera Listing Does Not Include",
+    "handle": "what-volas-camera-listing-omits",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "No memory-card type, battery minutes, screen size or filter names are published.",
+    "tags": [
+      "camera specifications",
+      "missing camera details",
+      "Volas camera",
+      "Electrics",
+      "buying checklist",
+      "4K listing",
+      "honest listing",
+      "compact camera",
+      "default variant",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0000s_0001_0f750c2f-9bb8-4ab6-93d6-8e416c6390b3_copy.jpg?v=1788454099",
+      "altText": "Yellow and black compact camera with a box, strap and paper on a studio stand"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/sollora-retro-digital-camera-with-hd-filters\">Volas Retro Digital Camera with HD Filters</a> page does not list a card slot, a battery size, a screen measurement, a USB type or named filters.</p>\n<p>It does list retro style, 4K photo and video, a fill light and artistic filters, compact carry and versatile modes. Buy from those written facts and the photos.</p>\n<p>Read the <a href=\"https://www.volas.net/products/sollora-retro-digital-camera-with-hd-filters\">Volas camera details</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492627722589"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "sollora-retro-digital-camera-with-hd-filters"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "8"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "digital camera specifications"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-003"
+      }
+    ]
+  }
+}

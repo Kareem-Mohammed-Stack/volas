@@ -1,0 +1,31 @@
+{
+  "articleUpdate": {
+    "article": {
+      "id": "gid://shopify/Article/1010506760541",
+      "title": "How to Unpack and Store the Volas Mattress Topper",
+      "handle": "how-to-unpack-and-store-mattress-topper",
+      "isPublished": true,
+      "tags": [
+        "bed setup",
+        "bedroom storage",
+        "folded topper",
+        "keep existing mattress",
+        "no wash instructions",
+        "quilted surface",
+        "store mattress topper",
+        "topper care",
+        "unpack mattress topper",
+        "Volas Mattress Topper"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/ChatGPT_Image_May_14_2026_04_38_14_PM_e4c0adb8-3a3e-47b0-bc20-49b114f293b1.png?v=1789309661",
+        "altText": "White quilted mattress topper on a light wood bed with two mint pillows"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides"
+      }
+    },
+    "userErrors": []
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010523996509",
+      "title": "What 66 LED Beads Means on the Nail Lamp",
+      "handle": "what-66-led-nail-lamp-means",
+      "isPublished": true,
+      "tags": [
+        "66 LED nail lamp",
+        "buying guide",
+        "default variant",
+        "Electrics",
+        "gel lamp",
+        "honest listing",
+        "LED bead lamp",
+        "listed LEDs",
+        "product guide",
+        "Volas nail lamp"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0059_Vostara_LED_Nail_Lamp_with_Red_Light_Technology_5b8f130e-fd62-4286-8459-a2d7875216dd.jpg?v=1789316479",
+        "altText": "Pink dome nail lamp with a digital display and lights under the rim"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

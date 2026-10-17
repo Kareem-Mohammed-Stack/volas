@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010514755933",
+      "title": "What the Volas Water Gun Photo Shows",
+      "handle": "what-volas-water-gun-photo-shows",
+      "isPublished": true,
+      "tags": [
+        "Best sellers",
+        "buying visual",
+        "clear tank",
+        "default variant",
+        "LED toy",
+        "pistol water toy",
+        "product guide",
+        "Volas water gun",
+        "water gun photo",
+        "what the blaster looks like"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0024_3195143e-3f4b-47a2-918a-97a4e186e9c5.jpg?v=1789312913",
+        "altText": "Clear and black pistol-shaped water blaster with a round tank in the grip"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

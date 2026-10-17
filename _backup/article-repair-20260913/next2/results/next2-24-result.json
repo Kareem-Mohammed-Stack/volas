@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010511413597",
+      "title": "Volas Lick Pad or Chew Dispenser: Which Listing Matches",
+      "handle": "lick-pad-or-chew-dispenser",
+      "isPublished": true,
+      "tags": [
+        "buying comparison",
+        "food-grade silicone",
+        "lick mat vs chew toy",
+        "pet feeding",
+        "Pets collection",
+        "product guide",
+        "slow feeder or dispenser",
+        "suction pad",
+        "treat enrichment",
+        "Volas lick pad"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0040_Vostara_Silicone_Pet_Licking_Slow_Feeder_Pad_80524fb5-6b41-4f19-96c0-a4c26762272a.jpg?v=1789310750",
+        "altText": "Blue square silicone lick pad with textured sections on a studio stand"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

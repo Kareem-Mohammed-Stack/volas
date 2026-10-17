@@ -1,0 +1,33 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010508071261",
+      "title": "How to Store a Home Neck Comfort Device Between Uses",
+      "handle": "how-to-store-neck-comfort-device",
+      "isPublished": true,
+      "tags": [
+        "Compact device",
+        "Everyday comfort",
+        "Home storage",
+        "How-to guide",
+        "MagicPro 2.0",
+        "Setup",
+        "Store a neck device",
+        "U-shaped device",
+        "Volas",
+        "Volas Vitality MagicPro 2.0",
+        "Wearable care"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_-_Copy_0003_Gemini_Generated_Image_swqmcfswqmcfswqm_c74ecc9b-f9c2-4e25-bb91-e27cece467a9.jpg?v=1789308067",
+        "altText": "Vitality MagicPro 2.0 stored on a stand between home uses"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "Safety Protection Wording on the Charger",
+    "handle": "4-in-1-charger-safety-wording",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "Built-in advanced safety protection is listing copy. No certification name is published.",
+    "tags": [
+      "charger safety listing",
+      "protected wireless charger",
+      "Volas charger",
+      "honest listing",
+      "buying guide",
+      "default variant",
+      "4-in-1",
+      "listed protection",
+      "wireless",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0005_ca43889c-7b98-44ae-aef1-1194c3789765.jpg?v=1788438514",
+      "altText": "Black charging stand with a phone, a watch and a white earbud case"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/universal-4-in-1-wireless-fast-charger\">Volas Universal 4-in-1 Wireless Fast Charger</a> listing includes built-in advanced safety protection.</p>\n<p>Advanced is listing copy. No standard name is published. Use the cable in the box and keep drinks off the pads.</p>\n<p>See the <a href=\"https://www.volas.net/products/universal-4-in-1-wireless-fast-charger\">Volas charger details</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492631949661"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "universal-4-in-1-wireless-fast-charger"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "5"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "wireless charger safety listing"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-009"
+      }
+    ]
+  }
+}

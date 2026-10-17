@@ -1,0 +1,956 @@
+{
+  "p1": {
+    "id": "gid://shopify/Product/16492628312413",
+    "title": "Volas Rainbow Teenie Stress Relief Ball",
+    "handle": "sollora-rainbow-teenie-stress-relief-ball",
+    "status": "ACTIVE",
+    "publishedAt": "2026-09-02T13:07:26Z",
+    "onlineStoreUrl": "https://www.volas.net/products/sollora-rainbow-teenie-stress-relief-ball",
+    "vendor": "Sollora",
+    "productType": "",
+    "tags": [],
+    "description": ". Bright Rainbow Colors for Engaging Sensory Play . Soft & Squishy Gel-Filled Texture . Provides Calming Stress-Relief & Relaxation . Encourages Better Hand-Eye Coordination . Fun for Children, Teens & Grown-Ups",
+    "descriptionHtml": "<h3>. Bright Rainbow Colors for Engaging Sensory Play</h3>\n<h3>. Soft &amp; Squishy Gel-Filled Texture</h3>\n<h3>. Provides Calming Stress-Relief &amp; Relaxation</h3>\n<h3>. Encourages Better Hand-Eye Coordination</h3>\n<h3>. Fun for Children, Teens &amp; Grown-Ups</h3>",
+    "options": [
+      {
+        "name": "Title",
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "collections": {
+      "nodes": []
+    },
+    "variants": {
+      "nodes": [
+        {
+          "title": "Default Title",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Title",
+              "value": "Default Title"
+            }
+          ]
+        }
+      ]
+    },
+    "metafields": {
+      "nodes": [
+        {
+          "namespace": "shopify",
+          "key": "color-pattern",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1886387306845\",\"gid://shopify/Metaobject/1886386913629\",\"gid://shopify/Metaobject/1886387274077\"]"
+        },
+        {
+          "namespace": "mc-facebook",
+          "key": "google_product_category",
+          "type": "string",
+          "value": "1253"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "data",
+          "type": "json",
+          "value": "{\"reviews\":[],\"hasPre\":false,\"hasNext\":false,\"reviewSummary\":{\"id\":\"EwLipbMnAZvUrDCwkzW8\",\"shopId\":\"a7r3ctOx65BF4bo09V9f\",\"productId\":16492628312413,\"createdAt\":\"2026-09-02T13:07:29.468Z\",\"five_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"four_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"three_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"two_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"one_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0}}}"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "review_avg",
+          "type": "single_line_text_field",
+          "value": "0.0"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "review_count",
+          "type": "number_integer",
+          "value": "0"
+        },
+        {
+          "namespace": "reviews",
+          "key": "rating_count",
+          "type": "number_integer",
+          "value": "0"
+        },
+        {
+          "namespace": "custom",
+          "key": "landing_images",
+          "type": "list.file_reference",
+          "value": "[\"gid://shopify/MediaImage/77001066840413\",\"gid://shopify/MediaImage/77001067004253\",\"gid://shopify/MediaImage/77001067037021\",\"gid://shopify/MediaImage/77001066971485\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "recommended-age-group",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1892925243741\"]"
+        }
+      ]
+    },
+    "featuredMedia": {
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0007_Gemini_Generated_Image_hrd7k7hrd7k7hrd7.jpg?v=1788444349",
+        "altText": "",
+        "width": 1080,
+        "height": 1080
+      }
+    },
+    "media": {
+      "nodes": [
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0007_Gemini_Generated_Image_hrd7k7hrd7k7hrd7.jpg?v=1788444349",
+            "altText": "",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_-_Copy_0065_Gemini_Generated_Image_hrd7k7hrd7k7hrd7.jpg?v=1788354450",
+            "altText": "",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/ZZZZZZZ.webp?v=1788354449",
+            "altText": "",
+            "width": 1200,
+            "height": 1200
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/1.webp?v=1788354450",
+            "altText": "",
+            "width": 1200,
+            "height": 1200
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/ZZ_42afb296-bb69-43ac-94ec-a3ee8e8b8963.webp?v=1788354449",
+            "altText": "",
+            "width": 1200,
+            "height": 1200
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/ZZZZZ.webp?v=1788354450",
+            "altText": "",
+            "width": 1200,
+            "height": 1200
+          }
+        }
+      ]
+    }
+  },
+  "p2": {
+    "id": "gid://shopify/Product/16492628345181",
+    "title": "Volas Three-Layer Slow-Feeding Pet Bowl",
+    "handle": "sollora-three-layer-slow-feeding-pet-bowl",
+    "status": "ACTIVE",
+    "publishedAt": "2026-09-02T13:07:27Z",
+    "onlineStoreUrl": "https://www.volas.net/products/sollora-three-layer-slow-feeding-pet-bowl",
+    "vendor": "Sollora",
+    "productType": "",
+    "tags": [],
+    "description": ". Three-Level Interactive Slow Feeding System . Supports Better Digestion & Safer Eating . Encourages Mental Stimulation at Mealtime . Durable Food-Grade PP Plastic Construction . Compact, Stable & Simple to Clean",
+    "descriptionHtml": "<div class=\"qMYqUG_convSearchResultHighlightRoot\">\n<div class=\"\">\n<section class=\"text-token-text-primary w-full focus:outline-none has-data-writing-block:pointer-events-none [&amp;:has([data-writing-block])&gt;*]:pointer-events-auto R6Vx5W_threadScrollVars scroll-mb-[calc(var(--scroll-root-safe-area-inset-bottom,0px)+var(--thread-response-height))] scroll-mt-[calc(var(--header-height)+min(200px,max(70px,20svh)))]\" dir=\"auto\">\n<div class=\"text-base my-auto mx-auto pb-10 [--thread-content-margin:var(--thread-content-margin-xs,calc(var(--spacing)*4))] @w-sm/main:[--thread-content-margin:var(--thread-content-margin-sm,calc(var(--spacing)*6))] @w-lg/main:[--thread-content-margin:var(--thread-content-margin-lg,calc(var(--spacing)*16))] px-(--thread-content-margin)\">\n<div class=\"[--thread-content-max-width:40rem] @w-lg/main:[--thread-content-max-width:48rem] mx-auto max-w-(--thread-content-max-width) flex-1 group/turn-messages focus-visible:outline-hidden relative flex w-full min-w-0 flex-col agent-turn\">\n<div class=\"flex max-w-full flex-col gap-4 grow\">\n<div dir=\"auto\" class=\"min-h-8 text-message relative flex w-full flex-col items-end gap-2 text-start break-words whitespace-normal outline-none keyboard-focused:focus-ring [.text-message+&amp;]:mt-1\" tabindex=\"0\">\n<div class=\"flex w-full flex-col gap-1 empty:hidden\">\n<div class=\"markdown prose dark:prose-invert wrap-break-word w-full light markdown-new-styling\">\n<h3>. Three-Level Interactive Slow Feeding System</h3>\n<h3>. Supports Better Digestion &amp; Safer Eating</h3>\n<h3>. Encourages Mental Stimulation at Mealtime</h3>\n<h3>. Durable Food-Grade PP Plastic Construction</h3>\n<h3>. Compact, Stable &amp; Simple to Clean</h3>\n</div>\n</div>\n</div>\n</div>\n<div class=\"z-0 flex min-h-[46px] justify-start\"><br></div>\n<div class=\"mt-3 w-full empty:hidden\">\n<div class=\"text-center\"><br></div>\n</div>\n</div>\n</div>\n</section>\n</div>\n</div>",
+    "options": [
+      {
+        "name": "Title",
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "collections": {
+      "nodes": [
+        {
+          "title": "Pets",
+          "handle": "pets"
+        }
+      ]
+    },
+    "variants": {
+      "nodes": [
+        {
+          "title": "Default Title",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Title",
+              "value": "Default Title"
+            }
+          ]
+        }
+      ]
+    },
+    "metafields": {
+      "nodes": [
+        {
+          "namespace": "shopify",
+          "key": "color-pattern",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1886387077469\",\"gid://shopify/Metaobject/1886386913629\",\"gid://shopify/Metaobject/1886387011933\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "material",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1886388027741\",\"gid://shopify/Metaobject/1886387929437\"]"
+        },
+        {
+          "namespace": "mc-facebook",
+          "key": "google_product_category",
+          "type": "string",
+          "value": "6252"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "data",
+          "type": "json",
+          "value": "{\"reviews\":[],\"hasPre\":false,\"hasNext\":false,\"reviewSummary\":{\"id\":\"sm3r0j1dr9imSDXbEM3K\",\"shopId\":\"a7r3ctOx65BF4bo09V9f\",\"productId\":16492628345181,\"createdAt\":\"2026-09-02T13:07:30.745Z\",\"five_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"four_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"three_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"two_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"one_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0}}}"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "review_avg",
+          "type": "single_line_text_field",
+          "value": "0.0"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "review_count",
+          "type": "number_integer",
+          "value": "0"
+        },
+        {
+          "namespace": "reviews",
+          "key": "rating_count",
+          "type": "number_integer",
+          "value": "0"
+        },
+        {
+          "namespace": "custom",
+          "key": "landing_images",
+          "type": "list.file_reference",
+          "value": "[\"gid://shopify/MediaImage/77001491841373\",\"gid://shopify/MediaImage/77001491874141\",\"gid://shopify/MediaImage/77001492070749\",\"gid://shopify/MediaImage/77001492136285\"]"
+        }
+      ]
+    },
+    "featuredMedia": {
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0035_Vostara_Three-Layer_Slow-Feeding_Pet_Bowl.jpg?v=1788444299",
+        "altText": "",
+        "width": 1080,
+        "height": 1080
+      }
+    },
+    "media": {
+      "nodes": [
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0035_Vostara_Three-Layer_Slow-Feeding_Pet_Bowl.jpg?v=1788444299",
+            "altText": "",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_-_Copy_0048_Vostara_Three-Layer_Slow-Feeding_Pet_Bowl.jpg?v=1788354450",
+            "altText": "",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/FF.webp?v=1788354450",
+            "altText": "",
+            "width": 800,
+            "height": 800
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/FFF.webp?v=1788354450",
+            "altText": "",
+            "width": 800,
+            "height": 800
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/FFFFFF.webp?v=1788354450",
+            "altText": "",
+            "width": 800,
+            "height": 800
+          }
+        }
+      ]
+    }
+  },
+  "p3": {
+    "id": "gid://shopify/Product/16492628410717",
+    "title": "Volas Posture Corrector",
+    "handle": "sollora-posture-corrector",
+    "status": "ACTIVE",
+    "publishedAt": "2026-09-02T13:07:28Z",
+    "onlineStoreUrl": "https://www.volas.net/products/sollora-posture-corrector",
+    "vendor": "Sollora",
+    "productType": "",
+    "tags": [],
+    "description": ". Intelligent Vibration Reminders for Improved Posture . Supports Straighter Back & Proper Spinal Alignment . Lightweight & Breathable for Comfortable Daily Wear . Adjustable Straps for a Personalized Secure Fit . CE Certified for Trusted Safety & Quality",
+    "descriptionHtml": "<div class=\"qMYqUG_convSearchResultHighlightRoot\">\n<div class=\"\">\n<section class=\"text-token-text-primary w-full focus:outline-none has-data-writing-block:pointer-events-none [&amp;:has([data-writing-block])&gt;*]:pointer-events-auto R6Vx5W_threadScrollVars scroll-mb-[calc(var(--scroll-root-safe-area-inset-bottom,0px)+var(--thread-response-height))] scroll-mt-[calc(var(--header-height)+min(200px,max(70px,20svh)))]\" dir=\"auto\">\n<div class=\"text-base my-auto mx-auto pb-10 [--thread-content-margin:var(--thread-content-margin-xs,calc(var(--spacing)*4))] @w-sm/main:[--thread-content-margin:var(--thread-content-margin-sm,calc(var(--spacing)*6))] @w-lg/main:[--thread-content-margin:var(--thread-content-margin-lg,calc(var(--spacing)*16))] px-(--thread-content-margin)\">\n<div class=\"[--thread-content-max-width:40rem] @w-lg/main:[--thread-content-max-width:48rem] mx-auto max-w-(--thread-content-max-width) flex-1 group/turn-messages focus-visible:outline-hidden relative flex w-full min-w-0 flex-col agent-turn\">\n<div class=\"flex max-w-full flex-col gap-4 grow\">\n<div dir=\"auto\" class=\"min-h-8 text-message relative flex w-full flex-col items-end gap-2 text-start break-words whitespace-normal outline-none keyboard-focused:focus-ring [.text-message+&amp;]:mt-1\" tabindex=\"0\">\n<div class=\"flex w-full flex-col gap-1 empty:hidden\">\n<div class=\"markdown prose dark:prose-invert wrap-break-word w-full light markdown-new-styling\">\n<h3>. Intelligent Vibration Reminders for Improved Posture</h3>\n<h3>. Supports Straighter Back &amp; Proper Spinal Alignment</h3>\n<h3>. Lightweight &amp; Breathable for Comfortable Daily Wear</h3>\n<h3>. Adjustable Straps for a Personalized Secure Fit</h3>\n<h3>. CE Certified for Trusted Safety &amp; Quality</h3>\n</div>\n</div>\n</div>\n</div>\n<div class=\"mt-3 w-full empty:hidden\">\n<div class=\"text-center\"><br></div>\n</div>\n</div>\n</div>\n</section>\n</div>\n</div>",
+    "options": [
+      {
+        "name": "Title",
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "collections": {
+      "nodes": []
+    },
+    "variants": {
+      "nodes": [
+        {
+          "title": "Default Title",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Title",
+              "value": "Default Title"
+            }
+          ]
+        }
+      ]
+    },
+    "metafields": {
+      "nodes": [
+        {
+          "namespace": "shopify",
+          "key": "material",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1702398853469\"]"
+        },
+        {
+          "namespace": "mc-facebook",
+          "key": "google_product_category",
+          "type": "string",
+          "value": "493"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "data",
+          "type": "json",
+          "value": "{\"reviews\":[],\"hasPre\":false,\"hasNext\":false,\"reviewSummary\":{\"id\":\"JqYGktMD5DpNQ9Mi0c8s\",\"shopId\":\"a7r3ctOx65BF4bo09V9f\",\"productId\":16492628410717,\"createdAt\":\"2026-09-02T13:07:31.093Z\",\"five_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"four_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"three_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"two_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"one_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0}}}"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "review_avg",
+          "type": "single_line_text_field",
+          "value": "0.0"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "review_count",
+          "type": "number_integer",
+          "value": "0"
+        },
+        {
+          "namespace": "reviews",
+          "key": "rating_count",
+          "type": "number_integer",
+          "value": "0"
+        },
+        {
+          "namespace": "custom",
+          "key": "landing_images",
+          "type": "list.file_reference",
+          "value": "[\"gid://shopify/MediaImage/77001051570525\",\"gid://shopify/MediaImage/77001051668829\",\"gid://shopify/MediaImage/77001051636061\",\"gid://shopify/MediaImage/77001051701597\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "treatment-objective",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1892924457309\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "body-area",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1892924490077\"]"
+        }
+      ]
+    },
+    "featuredMedia": {
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0012_7a3a3176-14b4-4c41-a1e8-6dbe381b3ecf.jpg?v=1788444274",
+        "altText": "",
+        "width": 1080,
+        "height": 1080
+      }
+    },
+    "media": {
+      "nodes": [
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0012_7a3a3176-14b4-4c41-a1e8-6dbe381b3ecf.jpg?v=1788444274",
+            "altText": "",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_-_Copy_0070_7a3a3176-14b4-4c41-a1e8-6dbe381b3ecf.jpg?v=1788354451",
+            "altText": "",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/346aafc0-80e2-45fb-a14f-ea6764d7b3ac_48a0b4ca-7a9b-4a5b-ac2a-2604e447efe9.webp?v=1788354451",
+            "altText": "",
+            "width": 800,
+            "height": 800
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/6923b63f-d3b8-4d5f-80e1-85ed3f7f32fd_247d9005-2810-4e47-91e6-638b9f1d5046.webp?v=1788354451",
+            "altText": "",
+            "width": 800,
+            "height": 800
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/44ec2bb9-6276-4ed9-b517-fd5efabe711d_ac17059a-4dd1-4260-ba7b-c58d35e494a0.webp?v=1788354451",
+            "altText": "",
+            "width": 800,
+            "height": 800
+          }
+        }
+      ]
+    }
+  },
+  "p4": {
+    "id": "gid://shopify/Product/16492628509021",
+    "title": "Volas Hand Massager with Heating and Air Wave Technology",
+    "handle": "sollora-hand-massager-with-heating-and-air-wave-technology",
+    "status": "ACTIVE",
+    "publishedAt": "2026-09-02T13:07:29Z",
+    "onlineStoreUrl": "https://www.volas.net/products/sollora-hand-massager-with-heating-and-air-wave-technology",
+    "vendor": "Sollora",
+    "productType": "",
+    "tags": [],
+    "description": ". Helps Ease Hand Tension & Everyday Fatigue . Soothing Warmth for Enhanced Comfort . Air Pressure Massage for Relaxing Relief . Various Massage Settings for Personalized Use . Compact & Portable Design for Travel",
+    "descriptionHtml": "<h3>. Helps Ease Hand Tension &amp; Everyday Fatigue</h3>\n<h3>. Soothing Warmth for Enhanced Comfort</h3>\n<h3>. Air Pressure Massage for Relaxing Relief</h3>\n<h3>. Various Massage Settings for Personalized Use</h3>\n<h3>. Compact &amp; Portable Design for Travel</h3>",
+    "options": [
+      {
+        "name": "Title",
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "collections": {
+      "nodes": [
+        {
+          "title": "Electrics",
+          "handle": "electrics"
+        }
+      ]
+    },
+    "variants": {
+      "nodes": [
+        {
+          "title": "Default Title",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Title",
+              "value": "Default Title"
+            }
+          ]
+        }
+      ]
+    },
+    "metafields": {
+      "nodes": [
+        {
+          "namespace": "shopify",
+          "key": "color-pattern",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1863532249437\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "material",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1886387634525\",\"gid://shopify/Metaobject/1886387929437\"]"
+        },
+        {
+          "namespace": "mc-facebook",
+          "key": "google_product_category",
+          "type": "string",
+          "value": "543596"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "data",
+          "type": "json",
+          "value": "{\"reviews\":[],\"hasPre\":false,\"hasNext\":false,\"reviewSummary\":{\"id\":\"vh02VVBUzB4jQQw6dvh0\",\"shopId\":\"a7r3ctOx65BF4bo09V9f\",\"productId\":16492628509021,\"createdAt\":\"2026-09-02T13:07:32.536Z\",\"five_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"four_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"three_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"two_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"one_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0}}}"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "review_avg",
+          "type": "single_line_text_field",
+          "value": "0.0"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "review_count",
+          "type": "number_integer",
+          "value": "0"
+        },
+        {
+          "namespace": "reviews",
+          "key": "rating_count",
+          "type": "number_integer",
+          "value": "0"
+        },
+        {
+          "namespace": "custom",
+          "key": "landing_images",
+          "type": "list.file_reference",
+          "value": "[\"gid://shopify/MediaImage/77025874772317\",\"gid://shopify/MediaImage/77025875034461\"]"
+        }
+      ]
+    },
+    "featuredMedia": {
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0063_Vostara_Hand_Massager_with_Heating_and_Air_Wave_Technology.jpg?v=1788444217",
+        "altText": "",
+        "width": 1080,
+        "height": 1080
+      }
+    },
+    "media": {
+      "nodes": [
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0063_Vostara_Hand_Massager_with_Heating_and_Air_Wave_Technology.jpg?v=1788444217",
+            "altText": "",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_-_Copy_0008_Vostara_Hand_Massager_with_Heating_and_Air_Wave_Technology.jpg?v=1788354453",
+            "altText": "",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/AAAAA.webp?v=1788354452",
+            "altText": "",
+            "width": 800,
+            "height": 800
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/AAAA_31e6c823-60da-44a0-b020-107ffd9b3847.webp?v=1788354452",
+            "altText": "",
+            "width": 800,
+            "height": 800
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/AAA_a2c36d3f-c963-4c80-a002-34e005c0bae7.webp?v=1788354452",
+            "altText": "",
+            "width": 800,
+            "height": 800
+          }
+        }
+      ]
+    }
+  },
+  "p5": {
+    "id": "gid://shopify/Product/16492628574557",
+    "title": "Volas Mini USB Rechargeable Portable Juicer Cup",
+    "handle": "sollora-mini-usb-rechargeable-portable-juicer-cup",
+    "status": "ACTIVE",
+    "publishedAt": "2026-09-02T13:07:31Z",
+    "onlineStoreUrl": "https://www.volas.net/products/sollora-mini-usb-rechargeable-portable-juicer-cup",
+    "vendor": "Sollora",
+    "productType": "",
+    "tags": [],
+    "description": ". High-Speed 6-Blade Blending at 18,000 RPM . USB Rechargeable for Cord-Free Convenience . 400ml Compact Personal Blender Cup . Food-Safe Materials for Everyday Blending . Ideal for Smoothies, Shakes & Fresh Juices",
+    "descriptionHtml": "<div class=\"flex max-w-full flex-col gap-4 grow\">\n<div dir=\"auto\" class=\"min-h-8 text-message relative flex w-full flex-col items-end gap-2 text-start break-words whitespace-normal outline-none keyboard-focused:focus-ring [.text-message+&amp;]:mt-1\" tabindex=\"0\">\n<div class=\"flex w-full flex-col gap-1 empty:hidden\">\n<div class=\"markdown prose dark:prose-invert wrap-break-word w-full light markdown-new-styling\">\n<h3>. High-Speed 6-Blade Blending at 18,000 RPM</h3>\n<h3>. USB Rechargeable for Cord-Free Convenience</h3>\n<h3>. 400ml Compact Personal Blender Cup</h3>\n<h3>. Food-Safe Materials for Everyday Blending</h3>\n<h3>. Ideal for Smoothies, Shakes &amp; Fresh Juices</h3>\n</div>\n</div>\n</div>\n</div>",
+    "options": [
+      {
+        "name": "Title",
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "collections": {
+      "nodes": [
+        {
+          "title": "Electrics",
+          "handle": "electrics"
+        }
+      ]
+    },
+    "variants": {
+      "nodes": [
+        {
+          "title": "Default Title",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Title",
+              "value": "Default Title"
+            }
+          ]
+        }
+      ]
+    },
+    "metafields": {
+      "nodes": [
+        {
+          "namespace": "shopify",
+          "key": "material",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1886387929437\",\"gid://shopify/Metaobject/1886387863901\"]"
+        },
+        {
+          "namespace": "mc-facebook",
+          "key": "google_product_category",
+          "type": "string",
+          "value": "505666"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "data",
+          "type": "json",
+          "value": "{\"reviews\":[],\"hasPre\":false,\"hasNext\":false,\"reviewSummary\":{\"id\":\"BjJNJxj61GdentJoOjzZ\",\"shopId\":\"a7r3ctOx65BF4bo09V9f\",\"productId\":16492628574557,\"createdAt\":\"2026-09-02T13:07:33.427Z\",\"five_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"four_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"three_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"two_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"one_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0}}}"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "review_avg",
+          "type": "single_line_text_field",
+          "value": "0.0"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "review_count",
+          "type": "number_integer",
+          "value": "0"
+        },
+        {
+          "namespace": "reviews",
+          "key": "rating_count",
+          "type": "number_integer",
+          "value": "0"
+        },
+        {
+          "namespace": "custom",
+          "key": "landing_images",
+          "type": "list.file_reference",
+          "value": "[\"gid://shopify/MediaImage/77028982391133\",\"gid://shopify/MediaImage/77028982292829\",\"gid://shopify/MediaImage/77028982325597\",\"gid://shopify/MediaImage/77028982358365\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "speed-settings",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1894558630237\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "power-source",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1892902175069\",\"gid://shopify/Metaobject/1892908859741\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "blade-material",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1894558663005\"]"
+        }
+      ]
+    },
+    "featuredMedia": {
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0057_Vostara_Mini_USB_Rechargeable_Portable_Juicer_Cup.jpg?v=1788444160",
+        "altText": "",
+        "width": 1080,
+        "height": 1080
+      }
+    },
+    "media": {
+      "nodes": [
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0057_Vostara_Mini_USB_Rechargeable_Portable_Juicer_Cup.jpg?v=1788444160",
+            "altText": "",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_-_Copy_0022_Vostara_Mini_USB_Rechargeable_Portable_Juicer_Cup.jpg?v=1788354454",
+            "altText": "",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/5ce23ebe-a979-4859-94a4-c605d348164d_532c07e2-78bb-4097-897d-558f9be8a3aa.webp?v=1788354453",
+            "altText": "",
+            "width": 800,
+            "height": 800
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/a8102e81-fae6-41ba-bf11-7b371ef840a3_3fd3d21c-1741-492c-a6b2-a63e0a88277e.webp?v=1788354453",
+            "altText": "",
+            "width": 800,
+            "height": 800
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/48eff014-cfdf-41c4-8fa2-260a3eeee6e8_4d96d4d2-a201-40ac-bfbe-d4ec4207597d.webp?v=1788354454",
+            "altText": "",
+            "width": 800,
+            "height": 800
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/e6aa2794-2955-45e2-9424-493157f138ce_ed8b8879-ceb5-4975-bdec-999035953388.webp?v=1788354453",
+            "altText": "",
+            "width": 1200,
+            "height": 1200
+          }
+        }
+      ]
+    }
+  },
+  "p6": {
+    "id": "gid://shopify/Product/16492628672861",
+    "title": "Volas Creative Fish Shaped Scale Scraper",
+    "handle": "sollora-creative-fish-shaped-scale-scraper",
+    "status": "ACTIVE",
+    "publishedAt": "2026-09-02T13:07:32Z",
+    "onlineStoreUrl": "https://www.volas.net/products/sollora-creative-fish-shaped-scale-scraper",
+    "vendor": "Sollora",
+    "productType": "",
+    "tags": [],
+    "description": ". Effortless & Clean Fish Scale Removal . Integrated Container for Collected Scales . Protective Cover to Minimize Water Splashes . Durable Stainless Steel Scraping Blade . Ergonomic Non-Slip Handle for Comfortable Use",
+    "descriptionHtml": "<h3>. Effortless &amp; Clean Fish Scale Removal</h3>\n<h3>. Integrated Container for Collected Scales</h3>\n<h3>. Protective Cover to Minimize Water Splashes</h3>\n<h3>. Durable Stainless Steel Scraping Blade</h3>\n<h3>. Ergonomic Non-Slip Handle for Comfortable Use</h3>",
+    "options": [
+      {
+        "name": "Title",
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "collections": {
+      "nodes": [
+        {
+          "title": "New Arrivals",
+          "handle": "new-arrivals"
+        },
+        {
+          "title": "Best sellers",
+          "handle": "best-sellers"
+        }
+      ]
+    },
+    "variants": {
+      "nodes": [
+        {
+          "title": "Default Title",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Title",
+              "value": "Default Title"
+            }
+          ]
+        }
+      ]
+    },
+    "metafields": {
+      "nodes": [
+        {
+          "namespace": "shopify",
+          "key": "color-pattern",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1886387077469\",\"gid://shopify/Metaobject/1863532249437\"]"
+        },
+        {
+          "namespace": "mc-facebook",
+          "key": "google_product_category",
+          "type": "string",
+          "value": "3256"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "data",
+          "type": "json",
+          "value": "{\"reviews\":[],\"hasPre\":false,\"hasNext\":false,\"reviewSummary\":{\"id\":\"7EXJU7CyoMuaOJMMqL8g\",\"shopId\":\"a7r3ctOx65BF4bo09V9f\",\"productId\":16492628672861,\"createdAt\":\"2026-09-02T13:07:35.151Z\",\"five_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"four_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"three_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"two_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"one_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0}}}"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "review_avg",
+          "type": "single_line_text_field",
+          "value": "0.0"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "review_count",
+          "type": "number_integer",
+          "value": "0"
+        },
+        {
+          "namespace": "reviews",
+          "key": "rating_count",
+          "type": "number_integer",
+          "value": "0"
+        },
+        {
+          "namespace": "custom",
+          "key": "landing_images",
+          "type": "list.file_reference",
+          "value": "[\"gid://shopify/MediaImage/77025817198941\",\"gid://shopify/MediaImage/77025817166173\",\"gid://shopify/MediaImage/77025817231709\"]"
+        }
+      ]
+    },
+    "featuredMedia": {
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0066_Vostara_Creative_Fish_Shaped_Scale_Scraper.jpg?v=1788444109",
+        "altText": "",
+        "width": 1080,
+        "height": 1080
+      }
+    },
+    "media": {
+      "nodes": [
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0066_Vostara_Creative_Fish_Shaped_Scale_Scraper.jpg?v=1788444109",
+            "altText": "",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_-_Copy_0011_Vostara_Creative_Fish_Shaped_Scale_Scraper.jpg?v=1788354455",
+            "altText": "",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/sssss.webp?v=1788354455",
+            "altText": "",
+            "width": 800,
+            "height": 800
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/s_dc30511a-b6e1-4a5e-bb70-69b01c1c36e7.webp?v=1788354455",
+            "altText": "",
+            "width": 800,
+            "height": 800
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/ss_b2dd614c-8657-4120-bab4-b7d908b6d12a.webp?v=1788354455",
+            "altText": "",
+            "width": 800,
+            "height": 800
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/sss_e73952b3-6e26-43f3-acff-7cfe5b60ffaf.webp?v=1788354455",
+            "altText": "",
+            "width": 800,
+            "height": 800
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/ssss_7afaefd3-c90a-4eaa-9d43-1a358830b0a0.webp?v=1788354455",
+            "altText": "",
+            "width": 800,
+            "height": 800
+          }
+        }
+      ]
+    }
+  }
+}

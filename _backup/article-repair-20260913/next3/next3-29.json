@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "The Wireless Microphone Included With the Volas Karaoke Speaker",
+    "handle": "wireless-microphone-included-karaoke",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "The listing says a wireless karaoke microphone is included. It does not name a spare mic or a charging dock.",
+    "tags": [
+      "wireless karaoke microphone",
+      "speaker with mic",
+      "Volas karaoke",
+      "Electrics",
+      "included microphone",
+      "portable karaoke",
+      "buying guide",
+      "Bluetooth karaoke",
+      "default variant",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0048_d27a10ca-ecd9-402a-b515-d6fcd676abfe.jpg?v=1788445589",
+      "altText": "Small cream speaker with a tan handle beside a matching microphone"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/sollora-portable-bluetooth-karaoke-speaker-with-microphone\">Volas Portable Bluetooth Karaoke Speaker with Microphone</a> listing says wireless karaoke microphone included.</p>\n<p>The first photo shows one cream microphone beside the speaker. The page does not say how the mic charges or whether a second mic is in the box. Do not invent a range in metres.</p>\n<p>Open the <a href=\"https://www.volas.net/products/sollora-portable-bluetooth-karaoke-speaker-with-microphone\">Volas karaoke page</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492627853661"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "sollora-portable-bluetooth-karaoke-speaker-with-microphone"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "2"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "karaoke speaker with microphone"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-003"
+      }
+    ]
+  }
+}

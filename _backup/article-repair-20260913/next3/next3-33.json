@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "What 360° Surround Means on the Volas Karaoke Listing",
+    "handle": "what-360-surround-karaoke-means",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "The listing says 360° surround sound for an immersive experience. It does not name a wattage or a speaker count.",
+    "tags": [
+      "360 surround speaker",
+      "immersive karaoke",
+      "Volas karaoke",
+      "Electrics",
+      "portable sound",
+      "listed audio",
+      "buying guide",
+      "Bluetooth speaker",
+      "honest listing",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0048_d27a10ca-ecd9-402a-b515-d6fcd676abfe.jpg?v=1788445589",
+      "altText": "Small cream speaker with a tan handle beside a matching microphone"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/sollora-portable-bluetooth-karaoke-speaker-with-microphone\">Volas Portable Bluetooth Karaoke Speaker with Microphone</a> listing opens with 360° surround sound for an immersive experience.</p>\n<p>That is audio marketing on the page, not a watt or driver count. The first photo is a small cube speaker. Immersive is not a room-size promise.</p>\n<p>Read the <a href=\"https://www.volas.net/products/sollora-portable-bluetooth-karaoke-speaker-with-microphone\">Volas karaoke details</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492627853661"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "sollora-portable-bluetooth-karaoke-speaker-with-microphone"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "6"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "360 surround karaoke speaker"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-003"
+      }
+    ]
+  }
+}

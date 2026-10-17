@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010529272157",
+      "title": "Winter Warmth Wording on the Coat",
+      "handle": "girls-coat-winter-warmth-wording",
+      "isPublished": true,
+      "tags": [
+        "Best sellers",
+        "buying guide",
+        "Color option",
+        "faux fur",
+        "honest listing",
+        "product guide",
+        "toddler",
+        "Volas kids coat",
+        "warmth listing",
+        "winter kids coat"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0064_Vostara_Girls_Faux_Fur_Hooded_Coat_4f99b60f-cd99-48bb-96c9-d09cf6896546.jpg?v=1789318749",
+        "altText": "Purple faux-fur toddler coat with a cream bunny-ear hood"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

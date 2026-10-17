@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "Who the Volas Treat-Dispensing Chew Toy Is For",
+    "handle": "who-the-treat-dispenser-chew-toy-is-for",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "It suits someone who wants an interactive treat-dispensing chew toy in Red or Green and will supervise play.",
+    "tags": [
+      "who needs a chew toy",
+      "treat dispenser toy",
+      "Volas pet chew toy",
+      "interactive dog toy",
+      "Red or Green",
+      "Pets collection",
+      "supervised play",
+      "bite-resistant toy",
+      "food dispenser",
+      "buying guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0053_Vostara_Pet_Chew_Toy_with_Food_Dispenser.jpg?v=1788446308",
+      "altText": "Golden puppy sitting behind red, green and orange textured chew balls"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/pet-chew-toy-with-food-dispenser\">Volas Pet Chew Toy with Food Dispenser</a> is for a pet owner who wants one toy that dispenses treats and can be chewed, and who will stay nearby during play.</p>\n<p>A good match: you want an interactive dispenser, Red or Green is enough choice, and you accept that no species, weight or treat size is listed. A weaker match: you need a published material name, dishwasher steps or a dental result. Those are not on the page.</p>\n<p>Dental-health and anxiety lines are marketing copy. They are not used here as proven outcomes.</p>\n<p>See the <a href=\"https://www.volas.net/products/pet-chew-toy-with-food-dispenser\">Volas chew toy options</a> in Pets.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492627034461"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "pet-chew-toy-with-food-dispenser"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "4"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "who a treat dispenser chew toy is for"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-002"
+      }
+    ]
+  }
+}

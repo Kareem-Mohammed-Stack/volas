@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "What the Ankle Balance Board Listing Says",
+    "handle": "what-ankle-balance-board-listing-says",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "The listing talks about ankles, balance, recovery wording, stability and posture. It is not listed as a treatment you should follow from this page.",
+    "tags": [
+      "ankle balance board",
+      "folding balance board",
+      "Volas board",
+      "Electrics",
+      "listed balance",
+      "buying guide",
+      "default variant",
+      "honest listing",
+      "not a treatment",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0000s_0016_92beaa5e-badb-455f-a03b-5640481461ea_1.jpg?v=1788454099",
+      "altText": "Folding light-wood board with two black rectangular pads"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/ankle-balance-board\">Volas Ankle Balance Board</a> listing says it builds stronger ankles and lower-leg muscles, enhances balance and coordination, aids recovery and rehabilitation after injury, provides added stability and joint support, and encourages better posture. It is in Electrics.</p>\n<p>Those lines are listing copy, not care advice. The first photo is a folding light-wood board with two black pads, not a round wobble disc.</p>\n<p>See the <a href=\"https://www.volas.net/products/ankle-balance-board\">Volas board page</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492630442333"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "ankle-balance-board"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "1"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "ankle balance board listing"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-008"
+      }
+    ]
+  }
+}

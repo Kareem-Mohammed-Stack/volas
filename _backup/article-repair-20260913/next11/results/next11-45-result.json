@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010601066845",
+      "title": "Sizes Wording Versus the Color Option",
+      "handle": "round-pet-bed-sizes-versus-color",
+      "isPublished": true,
+      "tags": [
+        "buying guide",
+        "Color only pet bed",
+        "Gray Brown Beige",
+        "honest listing",
+        "pet bed sizes listing",
+        "Pets",
+        "product guide",
+        "round bed",
+        "title versus options",
+        "Volas pet bed"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0042_Vostara_Round_Fluffy_Plush_Pet_Bed_9e10a285-a2c0-4102-97d0-3651d0d29349.jpg?v=1789383537",
+        "altText": "Round grey plush pet bed with a cat lying in it"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

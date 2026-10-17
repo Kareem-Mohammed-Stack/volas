@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "What the Volas Walking Pillow Listing Does Not Specify",
+    "handle": "what-walking-pillow-listing-omits",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "No age in months, chest size, weight or wash method is published.",
+    "tags": [
+      "walking pillow specifications",
+      "missing pillow size",
+      "Volas walking pillow",
+      "buying checklist",
+      "honest listing",
+      "default variant",
+      "adjustable straps",
+      "toddler pad",
+      "listed fabric",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0061_Vostara_Infant_Anti-Fall_Head_Protection_Pillow.jpg?v=1788444230",
+      "altText": "White and green turtle-shaped wearable pad with a ring head and a shell back"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/sollora-infant-anti-fall-head-protection-pillow\">Volas Infant Anti-Fall Head Protection Pillow</a> page does not list months of age, a chest measurement, a gram weight or a wash cycle.</p>\n<p>It does list toddler walking use, lightweight fabric, adjustable straps and cartoon styles. Shop those facts plus the photo.</p>\n<p>Read the <a href=\"https://www.volas.net/products/sollora-infant-anti-fall-head-protection-pillow\">Volas walking pillow details</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492628148573"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "sollora-infant-anti-fall-head-protection-pillow"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "8"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "walking pillow size"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-004"
+      }
+    ]
+  }
+}

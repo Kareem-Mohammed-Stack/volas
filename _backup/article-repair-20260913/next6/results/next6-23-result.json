@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010522227037",
+      "title": "Bedrooms, Nurseries and Kids' Rooms on the Listing",
+      "handle": "animal-night-light-for-bedrooms",
+      "isPublished": true,
+      "tags": [
+        "animal lamp",
+        "buying guide",
+        "default variant",
+        "Electrics",
+        "kids room lamp",
+        "listed rooms",
+        "New Arrivals",
+        "nursery night light",
+        "product guide",
+        "Volas night light"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0071_Vostara_Animal_Shape_Rechargeable_Night_Light_9dffd22b-5678-4cc7-82e0-9b8922115820.jpg?v=1789315757",
+        "altText": "Cream dog-shaped night light lying down with closed eyes"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

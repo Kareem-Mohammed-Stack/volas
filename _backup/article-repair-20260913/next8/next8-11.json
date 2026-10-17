@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "Sensory Wording on the Maltose Toy Set",
+    "handle": "maltose-set-sensory-wording",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "Complete sensory and relaxation activity set is listing copy, not a measured calm result.",
+    "tags": [
+      "sensory toy set",
+      "relaxation listing",
+      "Volas stress toys",
+      "Pets",
+      "honest listing",
+      "buying guide",
+      "default variant",
+      "squishy set",
+      "not a treatment",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0049_Vostara_Piece_Maltose_Stress_Relief_Toys_Set.jpg?v=1788439743",
+      "altText": "Purple gift box labelled squishy giftbox with eight food-shaped toys on the lid"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/piece-maltose-stress-relief-toys-set\">Volas Piece Maltose Stress Relief Toys Set</a> listing says a complete sensory and relaxation activity set.</p>\n<p>Those words are merchant copy. This article will not claim lower stress. Use the toys as fidget pieces if they suit the person who will hold them.</p>\n<p>Open the <a href=\"https://www.volas.net/products/piece-maltose-stress-relief-toys-set\">Volas toy set</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492630311261"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "piece-maltose-stress-relief-toys-set"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "4"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "sensory relaxation toy set"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-008"
+      }
+    ]
+  }
+}

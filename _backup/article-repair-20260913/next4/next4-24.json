@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "Volas Slow-Feeder Bowl or Lick Pad: Which Listing Matches",
+    "handle": "slow-feeder-bowl-or-lick-pad",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "This listing is a PP puzzle feeder. The silicone lick pad is a different Pets product.",
+    "tags": [
+      "slow feeder vs lick mat",
+      "PP bowl or silicone pad",
+      "Volas pet bowl",
+      "Pets collection",
+      "buying comparison",
+      "puzzle feeder",
+      "mealtime",
+      "default variant",
+      "food-grade PP",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0035_Vostara_Three-Layer_Slow-Feeding_Pet_Bowl.jpg?v=1788444299",
+      "altText": "Round puzzle feeder with six coloured wedges and a dimpled surface"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/sollora-three-layer-slow-feeding-pet-bowl\">Volas Three-Layer Slow-Feeding Pet Bowl</a> is listed as food-grade PP with a three-level slow feeding system.</p>\n<p>A silicone lick pad with suction is a different Volas Pets product. If you want the round puzzle tray in the photo, stay with this page. If you want a suctioned silicone mat, that is not this listing.</p>\n<p>See the <a href=\"https://www.volas.net/products/sollora-three-layer-slow-feeding-pet-bowl\">Volas three-layer feeder</a> when you want this tray.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492628345181"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "sollora-three-layer-slow-feeding-pet-bowl"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "7"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "slow feeder vs lick mat"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-004"
+      }
+    ]
+  }
+}

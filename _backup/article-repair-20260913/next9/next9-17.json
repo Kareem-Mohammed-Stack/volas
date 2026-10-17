@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "How to Choose a Coat Colour",
+    "handle": "how-to-choose-girls-coat-colour",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "Pick Purple, Pink, Red or White on the Color option. The first photo is purple.",
+    "tags": [
+      "choose coat colour",
+      "Color Purple Pink",
+      "Volas kids coat",
+      "Best sellers",
+      "how-to",
+      "listed Color",
+      "bunny hood",
+      "buying guide",
+      "faux fur",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0064_Vostara_Girls_Faux_Fur_Hooded_Coat.jpg?v=1788439011",
+      "altText": "Purple faux-fur toddler coat with a cream bunny-ear hood"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/girls-faux-fur-hooded-coat\">Volas Girls Faux Fur Hooded Coat</a> Color list is Purple, Pink, Red and White.</p>\n<p>Open the swatches on the page. The first photo is Purple. This article will not invent how Pink or Red look in daylight.</p>\n<p>Open the <a href=\"https://www.volas.net/products/girls-faux-fur-hooded-coat\">Volas coat</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492631064925"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "girls-faux-fur-hooded-coat"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "10"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "choose faux fur coat colour"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-009"
+      }
+    ]
+  }
+}

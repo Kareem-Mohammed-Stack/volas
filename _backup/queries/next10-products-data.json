@@ -1,0 +1,968 @@
+{
+  "p1": {
+    "id": "gid://shopify/Product/16492632670557",
+    "title": "Volas Posture Corrector for Shoulder and Back Support",
+    "handle": "posture-corrector-for-shoulder-and-back-support",
+    "status": "ACTIVE",
+    "publishedAt": "2026-09-02T13:08:24Z",
+    "onlineStoreUrl": "https://www.volas.net/products/posture-corrector-for-shoulder-and-back-support",
+    "vendor": "Sollora",
+    "productType": "",
+    "tags": [],
+    "description": "• Helps Improve Posture & Body Alignment • Provides Shoulder & Upper Back Support • Helps Reduce Posture-Related Discomfort • Adjustable & Comfortable Fit • Lightweight Design for Everyday Wear",
+    "descriptionHtml": "<div class=\"flex max-w-full flex-col gap-4 grow\">\n<div dir=\"auto\" class=\"min-h-8 text-message relative flex w-full flex-col items-end gap-2 text-start break-words whitespace-normal outline-none keyboard-focused:focus-ring [.text-message+&amp;]:mt-1\" tabindex=\"0\">\n<div class=\"flex w-full flex-col gap-1 empty:hidden\">\n<div class=\"markdown prose dark:prose-invert wrap-break-word w-full light markdown-new-styling\">\n<h3>• Helps Improve Posture &amp; Body Alignment</h3>\n<h3>• Provides Shoulder &amp; Upper Back Support</h3>\n<h3>• Helps Reduce Posture-Related Discomfort</h3>\n<h3>• Adjustable &amp; Comfortable Fit</h3>\n<h3>• Lightweight Design for Everyday Wear</h3>\n<p><br></p>\n</div>\n</div>\n</div>\n</div>\n<div class=\"z-0 flex min-h-[46px] justify-start\"><br></div>",
+    "options": [
+      {
+        "name": "Title",
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "collections": {
+      "nodes": []
+    },
+    "variants": {
+      "nodes": [
+        {
+          "title": "Default Title",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Title",
+              "value": "Default Title"
+            }
+          ]
+        }
+      ]
+    },
+    "metafields": {
+      "nodes": [
+        {
+          "namespace": "shopify",
+          "key": "material",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1886387994973\",\"gid://shopify/Metaobject/1702398853469\",\"gid://shopify/Metaobject/1886387863901\"]"
+        },
+        {
+          "namespace": "mc-facebook",
+          "key": "google_product_category",
+          "type": "string",
+          "value": "493"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "data",
+          "type": "json",
+          "value": "{\"reviews\":[],\"hasPre\":false,\"hasNext\":false,\"reviewSummary\":{\"id\":\"wmVJg7M898FKmfpgTcjL\",\"shopId\":\"a7r3ctOx65BF4bo09V9f\",\"productId\":16492632670557,\"createdAt\":\"2026-09-02T13:08:26.721Z\",\"five_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"four_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"three_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"two_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"one_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0}}}"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "review_avg",
+          "type": "single_line_text_field",
+          "value": "0.0"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "review_count",
+          "type": "number_integer",
+          "value": "0"
+        },
+        {
+          "namespace": "reviews",
+          "key": "rating_count",
+          "type": "number_integer",
+          "value": "0"
+        },
+        {
+          "namespace": "custom",
+          "key": "landing_images",
+          "type": "list.file_reference",
+          "value": "[\"gid://shopify/MediaImage/77001029288285\",\"gid://shopify/MediaImage/77001029255517\",\"gid://shopify/MediaImage/77001029321053\",\"gid://shopify/MediaImage/77001029222749\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "treatment-objective",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1892900864349\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "body-area",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1892922229085\",\"gid://shopify/Metaobject/1892922261853\"]"
+        }
+      ]
+    },
+    "featuredMedia": {
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0009_0ea7d0e5-daa1-4cd8-bdf4-761f490c106c.jpg?v=1788437859",
+        "altText": "",
+        "width": 1080,
+        "height": 1080
+      }
+    },
+    "media": {
+      "nodes": [
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0009_0ea7d0e5-daa1-4cd8-bdf4-761f490c106c.jpg?v=1788437859",
+            "altText": "",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_-_Copy_0067_0ea7d0e5-daa1-4cd8-bdf4-761f490c106c.jpg?v=1788354507",
+            "altText": "",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/WhatsAppImage2026-06-23at1.42.33PM.jpg?v=1788354507",
+            "altText": "",
+            "width": 800,
+            "height": 800
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/fd878d68-0274-4ef2-a4f1-a7c64171cfdc.webp?v=1788354507",
+            "altText": "",
+            "width": 1200,
+            "height": 1200
+          }
+        }
+      ]
+    }
+  },
+  "p2": {
+    "id": "gid://shopify/Product/16492632801629",
+    "title": "Volas Orthopedic Insoles for Plantar Fasciitis Relief",
+    "handle": "orthopedic-insoles-for-plantar-fasciitis-relief",
+    "status": "ACTIVE",
+    "publishedAt": "2026-09-02T13:08:25Z",
+    "onlineStoreUrl": "https://www.volas.net/products/orthopedic-insoles-for-plantar-fasciitis-relief",
+    "vendor": "Sollora",
+    "productType": "",
+    "tags": [],
+    "description": "Helps soothe plantar fasciitis and reduce heel discomfort. Delivers reliable arch support for improved foot stability. Helps minimize heel pressure and reduce foot fatigue during extended standing or walking. Encourages proper walking alignment and enhances overall foot comfort. Crafted from soft, breathable materials for all-day comfort and designed to fit most types of shoes.",
+    "descriptionHtml": "<ul>\n<li>\n<p>Helps soothe <strong>plantar fasciitis</strong> and reduce heel discomfort.</p>\n</li>\n<li>\n<p>Delivers reliable <strong>arch support</strong> for improved foot stability.</p>\n</li>\n<li>\n<p>Helps minimize <strong>heel pressure</strong> and reduce foot fatigue during extended standing or walking.</p>\n</li>\n<li>\n<p>Encourages proper <strong>walking alignment</strong> and enhances overall foot comfort.</p>\n</li>\n<li>\n<p>Crafted from <strong>soft, breathable materials</strong> for all-day comfort and designed to fit most types of shoes.<br></p>\n</li>\n</ul>",
+    "options": [
+      {
+        "name": "Title",
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "collections": {
+      "nodes": []
+    },
+    "variants": {
+      "nodes": [
+        {
+          "title": "Default Title",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Title",
+              "value": "Default Title"
+            }
+          ]
+        }
+      ]
+    },
+    "metafields": {
+      "nodes": [
+        {
+          "namespace": "shopify",
+          "key": "material",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1702398853469\",\"gid://shopify/Metaobject/1886388191581\"]"
+        },
+        {
+          "namespace": "mc-facebook",
+          "key": "google_product_category",
+          "type": "string",
+          "value": "2801"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "data",
+          "type": "json",
+          "value": "{\"reviews\":[],\"hasPre\":false,\"hasNext\":false,\"reviewSummary\":{\"id\":\"nfhC6OIsJP4MOM5c0fY1\",\"shopId\":\"a7r3ctOx65BF4bo09V9f\",\"productId\":16492632801629,\"createdAt\":\"2026-09-02T13:08:27.984Z\",\"five_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"four_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"three_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"two_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"one_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0}}}"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "review_avg",
+          "type": "single_line_text_field",
+          "value": "0.0"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "review_count",
+          "type": "number_integer",
+          "value": "0"
+        },
+        {
+          "namespace": "reviews",
+          "key": "rating_count",
+          "type": "number_integer",
+          "value": "0"
+        },
+        {
+          "namespace": "custom",
+          "key": "landing_images",
+          "type": "list.file_reference",
+          "value": "[\"gid://shopify/MediaImage/77036072436061\",\"gid://shopify/MediaImage/77036072567133\",\"gid://shopify/MediaImage/77036072632669\",\"gid://shopify/MediaImage/77036072599901\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "treatment-objective",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1892900864349\",\"gid://shopify/Metaobject/1892924457309\",\"gid://shopify/Metaobject/1892900962653\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "body-area",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1892903354717\",\"gid://shopify/Metaobject/1894836175197\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "insole-length-type",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1894836240733\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "support-rigidity-level",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1894836306269\"]"
+        }
+      ]
+    },
+    "featuredMedia": {
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0000s_0007_WhatsAppImage2026-05-31at3.17.52PM_1.jpg?v=1788454099",
+        "altText": "",
+        "width": 1080,
+        "height": 1080
+      }
+    },
+    "media": {
+      "nodes": [
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0000s_0007_WhatsAppImage2026-05-31at3.17.52PM_1.jpg?v=1788454099",
+            "altText": "",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/WhatsApp_Image_2026-08-10_at_4_43_52_PM_1__jpg.jpg?v=1788354508",
+            "altText": "",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/WhatsAppImage2026-05-31at3.17.52PM_1.jpg?v=1788354508",
+            "altText": "",
+            "width": 990,
+            "height": 990
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/WhatsAppImage2026-05-31at3.17.52PM_f4482afd-d8b8-4baa-a4bf-b0386e722f72.jpg?v=1788354508",
+            "altText": "",
+            "width": 990,
+            "height": 990
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/O1CN013B6hyL1yWRY9z9OiI__1083736586-0-cib.jpg?v=1788354508",
+            "altText": "",
+            "width": 800,
+            "height": 800
+          }
+        }
+      ]
+    }
+  },
+  "p3": {
+    "id": "gid://shopify/Product/16492632899933",
+    "title": "Volas TruHear™ | Invisible Behind The Ears Hearing Aids",
+    "handle": "truhear™-invisible-behind-the-ears-hearing-aids",
+    "status": "ACTIVE",
+    "publishedAt": "2026-09-02T13:08:26Z",
+    "onlineStoreUrl": "https://www.volas.net/products/truhear%E2%84%A2-invisible-behind-the-ears-hearing-aids",
+    "vendor": "Sollora",
+    "productType": "",
+    "tags": [],
+    "description": "Experience clearer conversations with the Sollora TruHear™ Hearing Aids — designed for comfortable, discreet, and rechargeable everyday hearing support. Clear, Natural Sound – Less Background Noise & Feedback Enhances voices while helping reduce distracting background sounds Fully Rechargeable – Up to 48 Hours of Battery Life",
+    "descriptionHtml": "<p class=\"isSelectedEnd\"><strong><span>Experience clearer conversations with the Sollora TruHear™ Hearing Aids — designed for comfortable, discreet, and rechargeable everyday hearing support.</span></strong></p>\n<p class=\"isSelectedEnd\"><span>Clear, Natural Sound – Less Background Noise &amp; Feedback</span></p>\n<p class=\"isSelectedEnd\"><span>Enhances voices while helping reduce distracting background sounds</span></p>\n<p><span>Fully Rechargeable – Up to 48 Hours of Battery Life</span></p>",
+    "options": [
+      {
+        "name": "Title",
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "collections": {
+      "nodes": []
+    },
+    "variants": {
+      "nodes": [
+        {
+          "title": "Default Title",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Title",
+              "value": "Default Title"
+            }
+          ]
+        }
+      ]
+    },
+    "metafields": {
+      "nodes": [
+        {
+          "namespace": "mc-facebook",
+          "key": "google_product_category",
+          "type": "string",
+          "value": "5690"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "data",
+          "type": "json",
+          "value": "{\"reviews\":[],\"hasPre\":false,\"hasNext\":false,\"reviewSummary\":{\"id\":\"9eYnunMiLu5vY2gsI5p8\",\"shopId\":\"a7r3ctOx65BF4bo09V9f\",\"productId\":16492632899933,\"createdAt\":\"2026-09-02T13:08:29.661Z\",\"five_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"four_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"three_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"two_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"one_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0}}}"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "review_avg",
+          "type": "single_line_text_field",
+          "value": "0.0"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "review_count",
+          "type": "number_integer",
+          "value": "0"
+        },
+        {
+          "namespace": "reviews",
+          "key": "rating_count",
+          "type": "number_integer",
+          "value": "0"
+        },
+        {
+          "namespace": "custom",
+          "key": "landing_images",
+          "type": "list.file_reference",
+          "value": "[\"gid://shopify/MediaImage/77001495707997\",\"gid://shopify/MediaImage/77001495675229\",\"gid://shopify/MediaImage/77001495642461\",\"gid://shopify/MediaImage/77001495576925\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "battery-type",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1892901257565\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "battery-size",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1892951228765\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "hearing-aid-material",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1892951294301\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "hearing-aid-features",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1892951261533\",\"gid://shopify/Metaobject/1892951327069\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "ear-side",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1892951195997\"]"
+        }
+      ]
+    },
+    "featuredMedia": {
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0034_Vostara_TruHear___Invisible_Behind_The_Ears_Hearing_Aids.jpg?v=1788436967",
+        "altText": "",
+        "width": 1080,
+        "height": 1080
+      }
+    },
+    "media": {
+      "nodes": [
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0034_Vostara_TruHear___Invisible_Behind_The_Ears_Hearing_Aids.jpg?v=1788436967",
+            "altText": "",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_-_Copy_0047_Vostara_TruHear___Invisible_Behind_The_Ears_Hearing_Aids.jpg?v=1788354509",
+            "altText": "",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/IMG-20260602-WA0097.jpg?v=1788354509",
+            "altText": "",
+            "width": 1033,
+            "height": 1280
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/IMG-20260602-WA0098.jpg?v=1788354509",
+            "altText": "",
+            "width": 1033,
+            "height": 1280
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/IMG-20260602-WA0100.jpg?v=1788354510",
+            "altText": "",
+            "width": 1033,
+            "height": 1280
+          }
+        }
+      ]
+    }
+  },
+  "p4": {
+    "id": "gid://shopify/Product/16492633031005",
+    "title": "Volas Hanging Sink Drain Basket for Kitchen Use",
+    "handle": "hanging-sink-drain-basket-for-kitchen-use",
+    "status": "ACTIVE",
+    "publishedAt": "2026-09-02T13:08:27Z",
+    "onlineStoreUrl": "https://www.volas.net/products/hanging-sink-drain-basket-for-kitchen-use",
+    "vendor": "Sollora",
+    "productType": "",
+    "tags": [],
+    "description": "Space-Saving Hanging Sink DesignQuick Drainage & Effective Food Waste FilteringKeeps Sink Area Clean & OrganizedDurable & Lightweight for Everyday Kitchen UseEasy to Install, Empty & Clean",
+    "descriptionHtml": "<p><strong>Space-Saving Hanging Sink Design</strong><br><strong>Quick Drainage &amp; Effective Food Waste Filtering</strong><br><strong>Keeps Sink Area Clean &amp; Organized</strong><br><strong>Durable &amp; Lightweight for Everyday Kitchen Use</strong><br><strong>Easy to Install, Empty &amp; Clean</strong></p>",
+    "options": [
+      {
+        "name": "Title",
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "collections": {
+      "nodes": []
+    },
+    "variants": {
+      "nodes": [
+        {
+          "title": "Default Title",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Title",
+              "value": "Default Title"
+            }
+          ]
+        }
+      ]
+    },
+    "metafields": {
+      "nodes": [
+        {
+          "namespace": "shopify",
+          "key": "color-pattern",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1886387077469\",\"gid://shopify/Metaobject/1886387405149\"]"
+        },
+        {
+          "namespace": "mc-facebook",
+          "key": "google_product_category",
+          "type": "string",
+          "value": "653"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "data",
+          "type": "json",
+          "value": "{\"reviews\":[],\"hasPre\":false,\"hasNext\":false,\"reviewSummary\":{\"id\":\"LCbvs47ZshlExxmx4t0o\",\"shopId\":\"a7r3ctOx65BF4bo09V9f\",\"productId\":16492633031005,\"createdAt\":\"2026-09-02T13:08:29.970Z\",\"five_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"four_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"three_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"two_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"one_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0}}}"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "review_avg",
+          "type": "single_line_text_field",
+          "value": "0.0"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "review_count",
+          "type": "number_integer",
+          "value": "0"
+        },
+        {
+          "namespace": "reviews",
+          "key": "rating_count",
+          "type": "number_integer",
+          "value": "0"
+        },
+        {
+          "namespace": "custom",
+          "key": "landing_images",
+          "type": "list.file_reference",
+          "value": "[\"gid://shopify/MediaImage/77036050809181\",\"gid://shopify/MediaImage/77036050874717\",\"gid://shopify/MediaImage/77036050841949\",\"gid://shopify/MediaImage/77036050776413\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "shape",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1894482411869\"]"
+        }
+      ]
+    },
+    "featuredMedia": {
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0000s_0015_95e81bcd-4e58-4ea7-b4b1-856da682f294_jpeg.jpg?v=1788454098",
+        "altText": "",
+        "width": 1080,
+        "height": 1080
+      }
+    },
+    "media": {
+      "nodes": [
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0000s_0015_95e81bcd-4e58-4ea7-b4b1-856da682f294_jpeg.jpg?v=1788454098",
+            "altText": "",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/WhatsApp_Image_2026-08-10_at_4_43_52_PM_jpg.jpg?v=1788354510",
+            "altText": "",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/95e81bcd-4e58-4ea7-b4b1-856da682f294_jpeg.jpg?v=1788354510",
+            "altText": "",
+            "width": 790,
+            "height": 790
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/1c9630a4-57b6-4a77-a571-e8c1fe39eb3b.webp?v=1788354510",
+            "altText": "",
+            "width": 800,
+            "height": 800
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/7453dce8-7903-4038-879b-c6fce44595c9.webp?v=1788354511",
+            "altText": "",
+            "width": 1200,
+            "height": 1200
+          }
+        }
+      ]
+    }
+  },
+  "p5": {
+    "id": "gid://shopify/Product/16492633129309",
+    "title": "Volas Rotating Suction Cup Hooks with Adhesive Backing",
+    "handle": "rotating-suction-cup-hooks-with-adhesive-backing",
+    "status": "ACTIVE",
+    "publishedAt": "2026-09-02T13:08:29Z",
+    "onlineStoreUrl": "https://www.volas.net/products/rotating-suction-cup-hooks-with-adhesive-backing",
+    "vendor": "Sollora",
+    "productType": "",
+    "tags": [],
+    "description": "360° Rotating Hook for Flexible HangingStrong Suction & Adhesive Mounting SupportSturdy Design for Everyday ItemsPerfect for Kitchens, Bathrooms & MoreEasy Installation Without Drilling",
+    "descriptionHtml": "<p><strong>360° Rotating Hook for Flexible Hanging</strong><br><strong>Strong Suction &amp; Adhesive Mounting Support</strong><br><strong>Sturdy Design for Everyday Items</strong><br><strong>Perfect for Kitchens, Bathrooms &amp; More</strong><br><strong>Easy Installation Without Drilling</strong></p>",
+    "options": [
+      {
+        "name": "Color",
+        "values": [
+          "White",
+          "Black",
+          "Pink"
+        ]
+      }
+    ],
+    "collections": {
+      "nodes": []
+    },
+    "variants": {
+      "nodes": [
+        {
+          "title": "White",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Color",
+              "value": "White"
+            }
+          ]
+        },
+        {
+          "title": "Black",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Color",
+              "value": "Black"
+            }
+          ]
+        },
+        {
+          "title": "Pink",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Color",
+              "value": "Pink"
+            }
+          ]
+        }
+      ]
+    },
+    "metafields": {
+      "nodes": [
+        {
+          "namespace": "shopify",
+          "key": "material",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1886387929437\",\"gid://shopify/Metaobject/1886387863901\",\"gid://shopify/Metaobject/1892925473117\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "color-pattern",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1863532249437\",\"gid://shopify/Metaobject/1863532183901\",\"gid://shopify/Metaobject/1886387208541\"]"
+        },
+        {
+          "namespace": "mc-facebook",
+          "key": "google_product_category",
+          "type": "string",
+          "value": "5707"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "data",
+          "type": "json",
+          "value": "{\"reviews\":[],\"hasPre\":false,\"hasNext\":false,\"reviewSummary\":{\"id\":\"IPuAcza2oHB9lWYa8CMu\",\"shopId\":\"a7r3ctOx65BF4bo09V9f\",\"productId\":16492633129309,\"createdAt\":\"2026-09-02T13:08:31.957Z\",\"five_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"four_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"three_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"two_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"one_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0}}}"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "review_avg",
+          "type": "single_line_text_field",
+          "value": "0.0"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "review_count",
+          "type": "number_integer",
+          "value": "0"
+        },
+        {
+          "namespace": "reviews",
+          "key": "rating_count",
+          "type": "number_integer",
+          "value": "0"
+        },
+        {
+          "namespace": "custom",
+          "key": "landing_images",
+          "type": "list.file_reference",
+          "value": "[\"gid://shopify/MediaImage/77001077817693\",\"gid://shopify/MediaImage/77001077784925\",\"gid://shopify/MediaImage/77001077850461\",\"gid://shopify/MediaImage/77001078407517\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "mounting-type",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1892925407581\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "mounting-hardware",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1892925440349\"]"
+        }
+      ]
+    },
+    "featuredMedia": {
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0008_d8942fbc-e6d2-4fb1-bbd3-c55093daf6ba.jpg?v=1788436323",
+        "altText": "",
+        "width": 1080,
+        "height": 1080
+      }
+    },
+    "media": {
+      "nodes": [
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0008_d8942fbc-e6d2-4fb1-bbd3-c55093daf6ba.jpg?v=1788436323",
+            "altText": "",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_-_Copy_0066_d8942fbc-e6d2-4fb1-bbd3-c55093daf6ba.jpg?v=1788354513",
+            "altText": "",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/f5dbb9266501c275817dc637edf6a71f.jpg?v=1788354513",
+            "altText": "",
+            "width": 1254,
+            "height": 1254
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/88.webp?v=1788354512",
+            "altText": "",
+            "width": 1200,
+            "height": 1200
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/8.webp?v=1788354513",
+            "altText": "",
+            "width": 1200,
+            "height": 1200
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/8888.webp?v=1788354512",
+            "altText": "",
+            "width": 1200,
+            "height": 1200
+          }
+        }
+      ]
+    }
+  },
+  "p6": {
+    "id": "gid://shopify/Product/16492633850205",
+    "title": "Volas Handwoven Storage Basket with Removable Compartments",
+    "handle": "handwoven-storage-basket-with-removable-compartments",
+    "status": "ACTIVE",
+    "publishedAt": "2026-09-02T13:08:37Z",
+    "onlineStoreUrl": "https://www.volas.net/products/handwoven-storage-basket-with-removable-compartments",
+    "vendor": "Sollora",
+    "productType": "",
+    "tags": [],
+    "description": "Handcrafted Woven Cotton ConstructionRemovable Compartments for Flexible OrganizationLightweight & Easy to CarryStylish Storage for Any RoomVersatile Organizer for Clothes, Toys & Accessories",
+    "descriptionHtml": "<p><strong><span>Handcrafted Woven Cotton Construction</span></strong><br><strong><span>Removable Compartments for Flexible Organization</span></strong><br><strong><span>Lightweight &amp; Easy to Carry</span></strong><br><strong><span>Stylish Storage for Any Room</span></strong><br><strong><span>Versatile Organizer for Clothes, Toys &amp; Accessories</span></strong></p>",
+    "options": [
+      {
+        "name": "Title",
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "collections": {
+      "nodes": [
+        {
+          "title": "Best sellers",
+          "handle": "best-sellers"
+        }
+      ]
+    },
+    "variants": {
+      "nodes": [
+        {
+          "title": "Default Title",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Title",
+              "value": "Default Title"
+            }
+          ]
+        }
+      ]
+    },
+    "metafields": {
+      "nodes": [
+        {
+          "namespace": "shopify",
+          "key": "material",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1886387700061\"]"
+        },
+        {
+          "namespace": "mc-facebook",
+          "key": "google_product_category",
+          "type": "string",
+          "value": "636"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "data",
+          "type": "json",
+          "value": "{\"reviews\":[],\"hasPre\":false,\"hasNext\":false,\"reviewSummary\":{\"id\":\"Yn8AFalX9iDszEvAAwA9\",\"shopId\":\"a7r3ctOx65BF4bo09V9f\",\"productId\":16492633850205,\"createdAt\":\"2026-09-02T13:08:39.853Z\",\"five_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"four_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"three_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"two_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"one_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0}}}"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "review_avg",
+          "type": "single_line_text_field",
+          "value": "0.0"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "review_count",
+          "type": "number_integer",
+          "value": "0"
+        },
+        {
+          "namespace": "reviews",
+          "key": "rating_count",
+          "type": "number_integer",
+          "value": "0"
+        },
+        {
+          "namespace": "custom",
+          "key": "landing_images",
+          "type": "list.file_reference",
+          "value": "[\"gid://shopify/MediaImage/77036037996893\",\"gid://shopify/MediaImage/77036038095197\",\"gid://shopify/MediaImage/77036038029661\",\"gid://shopify/MediaImage/77036038062429\"]"
+        }
+      ]
+    },
+    "featuredMedia": {
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0000s_0008_db6d6d2c456b4520cd2735f1bb750bb5.jpg?v=1788454099",
+        "altText": "",
+        "width": 1080,
+        "height": 1080
+      }
+    },
+    "media": {
+      "nodes": [
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0000s_0008_db6d6d2c456b4520cd2735f1bb750bb5.jpg?v=1788454099",
+            "altText": "",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/WhatsApp_Image_2026-08-10_at_4_43_52_PM_2__jpg.jpg?v=1788354520",
+            "altText": "",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/db6d6d2c456b4520cd2735f1bb750bb5.jpg?v=1788354520",
+            "altText": "",
+            "width": 800,
+            "height": 800
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Handwoven_Storage_Basket_with_Removable_Compartments.webp?v=1788354520",
+            "altText": "",
+            "width": 800,
+            "height": 800
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/7759a342-50ae-4c22-a53d-f1ba9c3ba734.webp?v=1788354520",
+            "altText": "",
+            "width": 800,
+            "height": 800
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/e95b251b-dff1-4f8e-9e2b-d89fe48eeb29.webp?v=1788354520",
+            "altText": "",
+            "width": 800,
+            "height": 800
+          }
+        }
+      ]
+    }
+  }
+}

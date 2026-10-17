@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "What the 4-in-1 Charger Photo Shows",
+    "handle": "what-4-in-1-charger-photos-show",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "The first photo is a black stand holding a phone and a watch, with an earbud pad and a second phone on a cable.",
+    "tags": [
+      "charger photo",
+      "what the stand looks like",
+      "Volas charger",
+      "4-in-1 stand",
+      "buying visual",
+      "default variant",
+      "honest photo",
+      "watch puck",
+      "earbud pad",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0005_ca43889c-7b98-44ae-aef1-1194c3789765.jpg?v=1788438514",
+      "altText": "Black charging stand with a phone, a watch and a white earbud case"
+    },
+    "body": "<p>The first <a href=\"https://www.volas.net/products/universal-4-in-1-wireless-fast-charger\">Volas Universal 4-in-1 Wireless Fast Charger</a> photo shows a vertical phone slot, a watch cone, a round pad with a white case and a phone lying on a lead.</p>\n<p>That looks like more than one charging point. The extra phone on a cable may be styling. There is one default variant. This article will not name phone brands.</p>\n<p>Look at the <a href=\"https://www.volas.net/products/universal-4-in-1-wireless-fast-charger\">Volas charger images</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492631949661"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "universal-4-in-1-wireless-fast-charger"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "2"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "wireless charger stand photo"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-009"
+      }
+    ]
+  }
+}

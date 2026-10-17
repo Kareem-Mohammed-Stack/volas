@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010517410141",
+      "title": "How to Clean the Listed Simple-to-Clean Bowl",
+      "handle": "how-to-clean-slow-feeder-bowl",
+      "isPublished": true,
+      "tags": [
+        "clean a slow feeder",
+        "default variant",
+        "food-grade bowl",
+        "how-to",
+        "Pets collection",
+        "PP plastic",
+        "product guide",
+        "simple to clean",
+        "Volas pet bowl",
+        "wash pet bowl"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0035_Vostara_Three-Layer_Slow-Feeding_Pet_Bowl_5af0bf39-0a24-4f4b-a282-5e02f9be6870.jpg?v=1789313936",
+        "altText": "Round puzzle feeder with six coloured wedges and a dimpled surface"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

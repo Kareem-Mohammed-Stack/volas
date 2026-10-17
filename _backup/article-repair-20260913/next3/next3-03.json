@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "The Volas Figurine as a Listed Gift Choice",
+    "handle": "figurine-as-listed-gift-choice",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "The listing says it is a wonderful gift choice. It does not name an occasion or include wrapping.",
+    "tags": [
+      "figurine gift",
+      "animal ornament gift",
+      "Volas figurine",
+      "resin decoration",
+      "room gift",
+      "default variant",
+      "home decor gift",
+      "buying guide",
+      "display set",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0058_Vostara_Medieval_Style_Rabbit_Family_Figurine.jpg?v=1788445873",
+      "altText": "Three small brown animal figurines on a studio stand"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/sollora-medieval-style-rabbit-family-figurine\">Volas Medieval Style Rabbit Family Figurine</a> listing ends with wonderful gift choice.</p>\n<p>That is a general gift line, not a birthday, housewarming or boxed-set promise. There is one default variant. Judge the three figures in the photos before you treat it as a present.</p>\n<p>Open the <a href=\"https://www.volas.net/products/sollora-medieval-style-rabbit-family-figurine\">Volas figurine listing</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492627624285"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "sollora-medieval-style-rabbit-family-figurine"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "6"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "animal figurine gift"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-003"
+      }
+    ]
+  }
+}

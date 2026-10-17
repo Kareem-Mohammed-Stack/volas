@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010601099613",
+      "title": "Who the Round Pet Bed Is For",
+      "handle": "who-the-round-pet-bed-is-for",
+      "isPublished": true,
+      "tags": [
+        "buying guide",
+        "cats and small dogs",
+        "Color option",
+        "honest listing",
+        "non-slip listing",
+        "Pets",
+        "product guide",
+        "round plush",
+        "Volas pet bed",
+        "who needs a pet bed"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0042_Vostara_Round_Fluffy_Plush_Pet_Bed_6dd32a11-e4bb-43e1-a27f-b8c026671f09.jpg?v=1789383542",
+        "altText": "Round grey plush pet bed with a cat lying in it"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

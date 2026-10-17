@@ -1,0 +1,31 @@
+{
+  "articleUpdate": {
+    "article": {
+      "id": "gid://shopify/Article/1010506989917",
+      "title": "Mattress Topper or New Mattress: What the Volas Listing Offers",
+      "handle": "mattress-topper-vs-replacing-mattress",
+      "isPublished": true,
+      "tags": [
+        "add-on layer",
+        "bedroom decision",
+        "buying comparison",
+        "keep current mattress",
+        "mattress topper or new mattress",
+        "quilted topper",
+        "replace mattress",
+        "sleep surface",
+        "US sizes only",
+        "Volas Mattress Topper"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/ChatGPT_Image_May_14_2026_04_38_14_PM_57c88b41-cd5d-4b3b-a2d7-a3724839d941.png?v=1789309684",
+        "altText": "White quilted mattress topper on a light wood bed with two mint pillows"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides"
+      }
+    },
+    "userErrors": []
+  }
+}

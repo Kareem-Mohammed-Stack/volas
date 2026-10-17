@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "Gray or Blue: Choosing a Volas Lumbar Plate Colour",
+    "handle": "how-to-choose-lumbar-plate-colour",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "Colour is Gray or Blue. The air-bag and alignment lines are written for the product, not per colour.",
+    "tags": [
+      "Gray lumbar support",
+      "Blue lumbar plate",
+      "Volas lumbar",
+      "Best sellers",
+      "choose colour",
+      "air bag support",
+      "buying guide",
+      "Color option",
+      "seated support",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/115009e8-ca3b-400c-bdb9-08117c0cc9ba_e94b85d3-9842-47c6-bc49-87923c276690.jpg?v=1788354458",
+      "altText": "White arched back plate with a raised centre and small nubs on the surface"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/sollora-inflatable-lumbar-reliever-adjustable-air-bag-waist-support-plate-to-relieve-lumbar-disc-and-waist-stretching-artifact-wholesale\">Volas Inflatable Lumbar Reliever, Adjustable Air Bag Waist Support Plate to Relieve Lumbar Disc and Waist Stretching Artifact Wholesale</a> comes in Gray and Blue. The option name on the page is Color.</p>\n<p>Pick the colour you will actually use. The listing does not give different air bags by colour. Alignment and acupressure wording stay the same.</p>\n<p>Choose a colour on the <a href=\"https://www.volas.net/products/sollora-inflatable-lumbar-reliever-adjustable-air-bag-waist-support-plate-to-relieve-lumbar-disc-and-waist-stretching-artifact-wholesale\">Volas lumbar colour options</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492628803933"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "sollora-inflatable-lumbar-reliever-adjustable-air-bag-waist-support-plate-to-relieve-lumbar-disc-and-waist-stretching-artifact-wholesale"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "2"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "lumbar support colour Gray Blue"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-005"
+      }
+    ]
+  }
+}

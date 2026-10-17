@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010515607901",
+      "title": "What the Volas Dog Harness Listing Does Not Specify",
+      "handle": "what-dog-harness-listing-omits",
+      "isPublished": true,
+      "tags": [
+        "buying checklist",
+        "default variant",
+        "denim harness",
+        "dog harness specifications",
+        "honest listing",
+        "missing harness size",
+        "mobility harness",
+        "Pets collection",
+        "product guide",
+        "Volas dog harness"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0051_Vostara_Pet_Dog_Rear_Leg_Injury_Recovery_Support_Harness_da901250-7e8b-4631-82d2-590eb9e538be.jpg?v=1789312992",
+        "altText": "Golden retriever standing with a wide grey band around its midsection"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

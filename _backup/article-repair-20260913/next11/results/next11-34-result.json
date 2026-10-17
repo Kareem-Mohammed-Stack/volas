@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010600608093",
+      "title": "Who the Pet Carrier Is For",
+      "handle": "who-the-pet-carrier-is-for",
+      "isPublished": true,
+      "tags": [
+        "buying guide",
+        "default variant",
+        "front-carry photo",
+        "honest listing",
+        "mesh panels",
+        "Pets",
+        "product guide",
+        "small dog",
+        "Volas pet carrier",
+        "who needs a pet carrier"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0054_Vostara_pet_Carrier_Backpack_for_Small_Dogs_30db5e67-cf0f-49af-bd49-5b3ab7ae797a.jpg?v=1789383443",
+        "altText": "Cream and brown front-carry pet bag with a bear pocket and leg holes"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

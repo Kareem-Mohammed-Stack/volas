@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "What the Volas Walking Pillow Listing Actually Says",
+    "handle": "what-walking-pillow-listing-says",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "The title says infant. The bullets say toddlers learning to walk, with straps and cartoon styles. Check both.",
+    "tags": [
+      "walking pillow",
+      "toddler head pad",
+      "Volas walking pillow",
+      "adjustable straps",
+      "learning to walk",
+      "cartoon pillow",
+      "honest listing",
+      "buying guide",
+      "default variant",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0061_Vostara_Infant_Anti-Fall_Head_Protection_Pillow.jpg?v=1788444230",
+      "altText": "White and green turtle-shaped wearable pad with a ring head and a shell back"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/sollora-infant-anti-fall-head-protection-pillow\">Volas Infant Anti-Fall Head Protection Pillow</a> title says infant anti-fall head protection. The bullets say gentle head and back protection for toddlers, lightweight fabric, adjustable straps, cartoon styles and little ones learning to walk.</p>\n<p>Infant and toddler are not the same age group. There is one default variant. This article will not invent an age in months. Anti-fall is listing language, not a proven injury result.</p>\n<p>See the <a href=\"https://www.volas.net/products/sollora-infant-anti-fall-head-protection-pillow\">Volas walking pillow page</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492628148573"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "sollora-infant-anti-fall-head-protection-pillow"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "1"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "toddler walking head pillow"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-004"
+      }
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010511216989",
+      "title": "What Food-Grade Silicone Means on the Volas Lick Pad",
+      "handle": "what-food-grade-silicone-lick-pad-means",
+      "isPublished": true,
+      "tags": [
+        "buying guide",
+        "food grade silicone",
+        "material listing",
+        "pet feeding mat",
+        "Pets collection",
+        "reusable pad",
+        "silicone lick mat",
+        "slow feeder",
+        "treat mat",
+        "Volas lick pad"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0040_Vostara_Silicone_Pet_Licking_Slow_Feeder_Pad_3b747998-f582-47c1-8e00-6bb663e43f4a.jpg?v=1789310728",
+        "altText": "Blue square silicone lick pad with textured sections on a studio stand"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "What the Volas Inflatable Lumbar Support Listing Says",
+    "handle": "what-inflatable-lumbar-listing-says",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "The listing describes customisable air-filled support, seated or reclined use, and acupressure points. Disc-relief wording is not a treatment.",
+    "tags": [
+      "inflatable lumbar support",
+      "air bag waist plate",
+      "Volas lumbar",
+      "Best sellers",
+      "Gray or Blue",
+      "seated support",
+      "buying guide",
+      "honest listing",
+      "adjustable air bag",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/115009e8-ca3b-400c-bdb9-08117c0cc9ba_e94b85d3-9842-47c6-bc49-87923c276690.jpg?v=1788354458",
+      "altText": "White arched back plate with a raised centre and small nubs on the surface"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/sollora-inflatable-lumbar-reliever-adjustable-air-bag-waist-support-plate-to-relieve-lumbar-disc-and-waist-stretching-artifact-wholesale\">Volas Inflatable Lumbar Reliever, Adjustable Air Bag Waist Support Plate to Relieve Lumbar Disc and Waist Stretching Artifact Wholesale</a> listing says customizable air-filled lumbar support, help with back discomfort and tiredness, spinal-alignment wording, acupressure massage points, and use in seated and reclined positions. Colours are Gray and Blue.</p>\n<p>The Shopify title also includes wholesale and lumbar-disc wording. Those lines are not a medical treatment. The first usable photo is a white arched plate with a raised centre.</p>\n<p>See the <a href=\"https://www.volas.net/products/sollora-inflatable-lumbar-reliever-adjustable-air-bag-waist-support-plate-to-relieve-lumbar-disc-and-waist-stretching-artifact-wholesale\">Volas lumbar support page</a> in Best sellers.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492628803933"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "sollora-inflatable-lumbar-reliever-adjustable-air-bag-waist-support-plate-to-relieve-lumbar-disc-and-waist-stretching-artifact-wholesale"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "1"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "inflatable lumbar support"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-005"
+      }
+    ]
+  }
+}

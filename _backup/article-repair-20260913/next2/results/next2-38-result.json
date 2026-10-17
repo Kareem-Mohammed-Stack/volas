@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010511937885",
+      "title": "How to Put On the Volas Claw-Clip Ponytail",
+      "handle": "how-to-put-on-claw-clip-ponytail",
+      "isPublished": true,
+      "tags": [
+        "claw clip",
+        "claw clip ponytail",
+        "clip-on ponytail",
+        "hair how-to",
+        "hairpiece",
+        "how to put on a ponytail extension",
+        "instant ponytail",
+        "synthetic ponytail",
+        "Volas ponytail",
+        "wavy hair piece"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0037_Vostara_Synthetic_Hair_Ponytail_with_Claw_Clip.jpg?v=1789310864",
+        "altText": "Dark wavy ponytail hairpiece with a clip at the top"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

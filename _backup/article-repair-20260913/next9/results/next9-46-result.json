@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010530615645",
+      "title": "How to Use the Volas Storage Box",
+      "handle": "how-to-use-fabric-storage-box",
+      "isPublished": true,
+      "tags": [
+        "Best sellers",
+        "buying guide",
+        "default variant",
+        "dual lid",
+        "fill fabric box",
+        "foldable",
+        "how to use storage box",
+        "how-to",
+        "product guide",
+        "Volas storage box"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0000s_0013_800x800_7d3c4b88-e879-46b9-a2a0-b3f139744c93.jpg?v=1789318890",
+        "altText": "Two stacked grey fabric boxes with lids and handles"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

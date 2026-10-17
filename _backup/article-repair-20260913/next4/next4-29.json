@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "What Vibration Reminders Mean on the Volas Posture Strap",
+    "handle": "what-posture-vibration-reminders-mean",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "The listing says intelligent vibration reminders for improved posture. It does not name a sensitivity setting.",
+    "tags": [
+      "vibration posture strap",
+      "posture reminder",
+      "Volas posture corrector",
+      "intelligent vibration",
+      "buying guide",
+      "default variant",
+      "listed feature",
+      "daily wear",
+      "honest listing",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0012_7a3a3176-14b4-4c41-a1e8-6dbe381b3ecf.jpg?v=1788444274",
+      "altText": "Pink X-shaped back strap with a small round control at the crossing"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/sollora-posture-corrector\">Volas Posture Corrector</a> listing opens with intelligent vibration reminders for improved posture.</p>\n<p>Improved posture is listing copy. The page does not say when it buzzes or how to change that. Use any in-box control on the pod you see in the photo.</p>\n<p>Read the <a href=\"https://www.volas.net/products/sollora-posture-corrector\">Volas posture corrector details</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492628410717"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "sollora-posture-corrector"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "2"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "posture corrector vibration reminder"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-004"
+      }
+    ]
+  }
+}

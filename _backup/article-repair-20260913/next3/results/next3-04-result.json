@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010513379677",
+      "title": "What Medieval Style Means on the Volas Figurine Page",
+      "handle": "what-medieval-style-figurine-means",
+      "isPublished": true,
+      "tags": [
+        "animal family",
+        "buying guide",
+        "display piece",
+        "home ornament",
+        "honest listing",
+        "medieval style figurine",
+        "photo vs title",
+        "resin decoration",
+        "vintage figurine listing",
+        "Volas figurine"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0058_Vostara_Medieval_Style_Rabbit_Family_Figurine_23caef0e-af6b-4a84-b808-d3e3166e7896.jpg?v=1789312181",
+        "altText": "Three small brown animal figurines on a studio stand"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

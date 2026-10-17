@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010599592285",
+      "title": "Beds, Pots and Small Areas on the Listing",
+      "handle": "garden-tiller-beds-pots-small-areas",
+      "isPublished": true,
+      "tags": [
+        "buying guide",
+        "default variant",
+        "Electrics",
+        "honest listing",
+        "listed uses",
+        "pot tiller listing",
+        "product guide",
+        "small garden",
+        "tiller for garden beds",
+        "Volas garden tiller"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0015_Gemini_Generated_Image_y16pfhy16pfhy16p_24468ad6-5ae0-4bc8-bc81-6864f8b475af.jpg?v=1789383185",
+        "altText": "Three orange cordless garden tools including a tiller head and a long pole"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

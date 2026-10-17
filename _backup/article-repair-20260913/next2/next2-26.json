@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "What Reusable Means on the Volas Lick Pad",
+    "handle": "what-reusable-lick-pad-means",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "The listing says reusable as well as easy to clean. It does not give a reuse count.",
+    "tags": [
+      "reusable lick mat",
+      "silicone feeder reuse",
+      "Volas lick pad",
+      "Pets collection",
+      "easy clean",
+      "slow feeder pad",
+      "food-grade silicone",
+      "everyday pad",
+      "treat mat",
+      "buying guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0040_Vostara_Silicone_Pet_Licking_Slow_Feeder_Pad.jpg?v=1788446014",
+      "altText": "Blue square silicone lick pad with textured sections on a studio stand"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/sollora-silicone-pet-licking-slow-feeder-pad\">Volas Silicone Pet Licking Slow Feeder Pad</a> listing pairs easy to clean with a reusable design.</p>\n<p>That means you are meant to wash it and use it again. No reuse count or warranty is published. Inspect the suction and surface; stop if the pad is torn.</p>\n<p>See the <a href=\"https://www.volas.net/products/sollora-silicone-pet-licking-slow-feeder-pad\">Volas silicone lick pad</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492627362141"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "sollora-silicone-pet-licking-slow-feeder-pad"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "9"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "reusable lick mat"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-002"
+      }
+    ]
+  }
+}

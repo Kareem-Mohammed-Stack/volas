@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010599756125",
+      "title": "Rechargeable Design on the Tiller Listing",
+      "handle": "garden-tiller-rechargeable-design",
+      "isPublished": true,
+      "tags": [
+        "buying guide",
+        "charge garden tiller",
+        "cordless",
+        "default variant",
+        "Electrics",
+        "honest listing",
+        "listed recharge",
+        "product guide",
+        "rechargeable tiller",
+        "Volas garden tiller"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0015_Gemini_Generated_Image_y16pfhy16pfhy16p_68afc4ca-3dc7-4841-bc65-658f084c169c.jpg?v=1789383219",
+        "altText": "Three orange cordless garden tools including a tiller head and a long pole"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

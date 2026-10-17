@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "What the Fishing Game Photos Show",
+    "handle": "what-fishing-game-photos-show",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "The first photo is a round blue tub with a white handle and fishing-game wording on the lid and side.",
+    "tags": [
+      "fishing game photo",
+      "what is in the tub",
+      "Volas fishing game",
+      "buying visual",
+      "closed tub",
+      "honest photo",
+      "default variant",
+      "ocean toy",
+      "kids game",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0002_bf01b366-bd6e-45be-bafe-ed927868211f.jpg?v=1788444053",
+      "altText": "Round blue tub with a white handle labelled fishing game"
+    },
+    "body": "<p>The first <a href=\"https://www.volas.net/products/sollora-wooden-magnetic-fishing-game-for-kids\">Volas Wooden Magnetic Fishing Game for Kids</a> photo shows a round blue tub, a white handle, sea drawings and the words fishing game on the lid.</p>\n<p>You cannot see rods or wooden fish in that frame. The listing still says a wooden magnetic set. Open the other images before you decide what is in the tub.</p>\n<p>Look at the <a href=\"https://www.volas.net/products/sollora-wooden-magnetic-fishing-game-for-kids\">Volas fishing game images</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492628738397"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "sollora-wooden-magnetic-fishing-game-for-kids"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "2"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "fishing game tub photo"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-005"
+      }
+    ]
+  }
+}

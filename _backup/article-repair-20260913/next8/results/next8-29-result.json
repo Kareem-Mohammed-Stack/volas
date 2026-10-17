@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010527273309",
+      "title": "What the TheraWrap Photo Shows",
+      "handle": "what-therawrap-photos-show",
+      "isPublished": true,
+      "tags": [
+        "black wrist wrap",
+        "buying visual",
+        "default variant",
+        "fingerless wrap",
+        "honest photo",
+        "listed wrap",
+        "product guide",
+        "TheraWrap photo",
+        "Volas wrap",
+        "what the wrap looks like"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0036_Vostara_TheraWrap_2e5dbeca-507b-4b37-bcb9-8d92f4ae94ec.jpg?v=1789317552",
+        "altText": "Black fingerless wrist wrap on an open hand"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

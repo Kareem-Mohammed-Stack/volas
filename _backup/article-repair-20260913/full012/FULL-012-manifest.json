@@ -1,0 +1,205 @@
+{
+  "batch_id": "FULL-012",
+  "country": "United Kingdom",
+  "language": "English",
+  "currency": "GBP",
+  "research_date": "2026-09-14",
+  "requested": 27,
+  "blocked": [
+    {
+      "handle": "vostara-lightweight-breathable-baby-carrier",
+      "reason": "First image shows third-party HELE branding."
+    }
+  ],
+  "articles": [
+    {
+      "file": "full012-01.json",
+      "title": "Earth to Saturn Design Options on the Necklace",
+      "handle": "solar-system-necklace-design-options",
+      "product": "vostara-solar-system-pendant-necklace",
+      "slot": "4"
+    },
+    {
+      "file": "full012-02.json",
+      "title": "Glass Globe Wording on the Planet Pendant",
+      "handle": "solar-system-necklace-glass-globe",
+      "product": "vostara-solar-system-pendant-necklace",
+      "slot": "5"
+    },
+    {
+      "file": "full012-03.json",
+      "title": "Electroplated Metal Setting on the Necklace",
+      "handle": "solar-system-necklace-metal-setting",
+      "product": "vostara-solar-system-pendant-necklace",
+      "slot": "6"
+    },
+    {
+      "file": "full012-04.json",
+      "title": "Lightweight Everyday Wear on the Necklace",
+      "handle": "solar-system-necklace-everyday-wear",
+      "product": "vostara-solar-system-pendant-necklace",
+      "slot": "7"
+    },
+    {
+      "file": "full012-05.json",
+      "title": "What the Necklace Listing Does Not Specify",
+      "handle": "what-solar-system-necklace-listing-omits",
+      "product": "vostara-solar-system-pendant-necklace",
+      "slot": "8"
+    },
+    {
+      "file": "full012-06.json",
+      "title": "How to Choose a Planet Pendant Design",
+      "handle": "how-to-choose-solar-system-necklace-design",
+      "product": "vostara-solar-system-pendant-necklace",
+      "slot": "9"
+    },
+    {
+      "file": "full012-07.json",
+      "title": "Astronomy Gift Wording on the Necklace",
+      "handle": "solar-system-necklace-gift-wording",
+      "product": "vostara-solar-system-pendant-necklace",
+      "slot": "10"
+    },
+    {
+      "file": "full012-08.json",
+      "title": "What the Silicone Ice Mould Listing Says",
+      "handle": "what-silicone-ice-mold-listing-says",
+      "product": "vostara-silicone-ice-cube-mold",
+      "slot": "1"
+    },
+    {
+      "file": "full012-09.json",
+      "title": "What the Ice Mould Photo Shows",
+      "handle": "what-silicone-ice-mold-photos-show",
+      "product": "vostara-silicone-ice-cube-mold",
+      "slot": "2"
+    },
+    {
+      "file": "full012-10.json",
+      "title": "Flexible Silicone on the Ice Mould",
+      "handle": "silicone-ice-mold-flexible-silicone",
+      "product": "vostara-silicone-ice-cube-mold",
+      "slot": "3"
+    },
+    {
+      "file": "full012-11.json",
+      "title": "Food-Safe BPA-Free Wording on the Mould",
+      "handle": "silicone-ice-mold-bpa-free-wording",
+      "product": "vostara-silicone-ice-cube-mold",
+      "slot": "4"
+    },
+    {
+      "file": "full012-12.json",
+      "title": "Compact Cylindrical Design on the Ice Mould",
+      "handle": "silicone-ice-mold-cylindrical-design",
+      "product": "vostara-silicone-ice-cube-mold",
+      "slot": "5"
+    },
+    {
+      "file": "full012-13.json",
+      "title": "Drinks and Cocktails Wording on the Mould",
+      "handle": "silicone-ice-mold-drinks-and-cocktails",
+      "product": "vostara-silicone-ice-cube-mold",
+      "slot": "6"
+    },
+    {
+      "file": "full012-14.json",
+      "title": "Who the Silicone Ice Mould Is For",
+      "handle": "who-the-silicone-ice-mold-is-for",
+      "product": "vostara-silicone-ice-cube-mold",
+      "slot": "7"
+    },
+    {
+      "file": "full012-15.json",
+      "title": "What the Ice Mould Listing Does Not Specify",
+      "handle": "what-silicone-ice-mold-listing-omits",
+      "product": "vostara-silicone-ice-cube-mold",
+      "slot": "8"
+    },
+    {
+      "file": "full012-16.json",
+      "title": "How to Use the Volas Ice Mould",
+      "handle": "how-to-use-silicone-ice-mold",
+      "product": "vostara-silicone-ice-cube-mold",
+      "slot": "9"
+    },
+    {
+      "file": "full012-17.json",
+      "title": "Generous Capacity Wording on the Ice Mould",
+      "handle": "silicone-ice-mold-generous-capacity",
+      "product": "vostara-silicone-ice-cube-mold",
+      "slot": "10"
+    },
+    {
+      "file": "full012-18.json",
+      "title": "What the Wireless Straightening Comb Listing Says",
+      "handle": "what-wireless-straightening-comb-listing-says",
+      "product": "vostara-wireless-hair-straightening-comb-with-negative-ion-technology-1",
+      "slot": "1"
+    },
+    {
+      "file": "full012-19.json",
+      "title": "What the Straightening Comb Photo Shows",
+      "handle": "what-wireless-straightening-comb-photos-show",
+      "product": "vostara-wireless-hair-straightening-comb-with-negative-ion-technology-1",
+      "slot": "2"
+    },
+    {
+      "file": "full012-20.json",
+      "title": "Black and White Colour Options on the Comb",
+      "handle": "wireless-straightening-comb-color-options",
+      "product": "vostara-wireless-hair-straightening-comb-with-negative-ion-technology-1",
+      "slot": "3"
+    },
+    {
+      "file": "full012-21.json",
+      "title": "Cordless Rechargeable Use on the Comb",
+      "handle": "cordless-rechargeable-straightening-comb",
+      "product": "vostara-wireless-hair-straightening-comb-with-negative-ion-technology-1",
+      "slot": "4"
+    },
+    {
+      "file": "full012-22.json",
+      "title": "Ceramic Heating Wording on the Comb",
+      "handle": "straightening-comb-ceramic-heating-wording",
+      "product": "vostara-wireless-hair-straightening-comb-with-negative-ion-technology-1",
+      "slot": "5"
+    },
+    {
+      "file": "full012-23.json",
+      "title": "Negative Ion and Frizz Wording on the Comb",
+      "handle": "straightening-comb-negative-ion-wording",
+      "product": "vostara-wireless-hair-straightening-comb-with-negative-ion-technology-1",
+      "slot": "6"
+    },
+    {
+      "file": "full012-24.json",
+      "title": "Three Heat Settings and the LCD",
+      "handle": "straightening-comb-three-heat-settings",
+      "product": "vostara-wireless-hair-straightening-comb-with-negative-ion-technology-1",
+      "slot": "7"
+    },
+    {
+      "file": "full012-25.json",
+      "title": "Straightening and Curling Wording on the Comb",
+      "handle": "straightening-comb-straighten-and-curl",
+      "product": "vostara-wireless-hair-straightening-comb-with-negative-ion-technology-1",
+      "slot": "8"
+    },
+    {
+      "file": "full012-26.json",
+      "title": "Who the Wireless Comb Is For",
+      "handle": "who-the-wireless-straightening-comb-is-for",
+      "product": "vostara-wireless-hair-straightening-comb-with-negative-ion-technology-1",
+      "slot": "9"
+    },
+    {
+      "file": "full012-27.json",
+      "title": "How to Use the Volas Straightening Comb",
+      "handle": "how-to-use-wireless-straightening-comb",
+      "product": "vostara-wireless-hair-straightening-comb-with-negative-ion-technology-1",
+      "slot": "10"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "after_batch": "NEXT-008",
+  "live_published": 403,
+  "required_total": 800,
+  "remaining": 397,
+  "blocked_not_to_retry": [
+    {
+      "handle": "sollora-rainbow-teenie-stress-relief-ball",
+      "reason": "Third-party branded packaging."
+    },
+    {
+      "handle": "sollora-pet-spray-massage-comb-cat-steam-comb-hair-comb",
+      "reason": "First image is a human hairbrush, not a pet steam comb."
+    },
+    {
+      "handle": "sollora-hair-washing-brush-and-shampoo-comb",
+      "reason": "Third-party brand in title; handle mismatch."
+    },
+    {
+      "handle": "clearvision™-glass-oil-film-remove",
+      "reason": "Third-party branded packaging."
+    },
+    {
+      "handle": "retinol-seruretinol-serumm",
+      "reason": "Third-party branded serum packaging."
+    },
+    {
+      "handle": "nox™-instant-sinus-amp-pressure-relief",
+      "reason": "Title is sinus relief; first photo is earplugs. Unidentifiable plus treatment title."
+    },
+    {
+      "handle": "vitamin",
+      "reason": "Generic title; first image is third-party supplement packaging."
+    }
+  ],
+  "next_resume": {
+    "product_id": "gid://shopify/Product/16492630966621",
+    "handle": "portable-dual-layer-jewelry-storage-box",
+    "title": "Volas Portable Dual Layer Jewelry Storage Box",
+    "done_slots": [
+      1,
+      2,
+      3
+    ],
+    "resume_slot": 4,
+    "remaining_slots": 7
+  },
+  "next_products_after_jewelry": [
+    {
+      "product_id": "gid://shopify/Product/16492631064925",
+      "handle": "girls-faux-fur-hooded-coat",
+      "title": "Volas Girls Faux Fur Hooded Coat",
+      "note": "Color Purple/Pink/Red/White. Listing says babies and toddlers. First photo is a purple bunny-ear coat."
+    },
+    {
+      "product_id": "gid://shopify/Product/16492631163229",
+      "handle": "advanced-joint-support-formula",
+      "title": "Volas Advanced Joint Support Formula",
+      "note": "Inspect or block. Supplement / treatment-style title."
+    },
+    {
+      "product_id": "gid://shopify/Product/16492631392605",
+      "handle": "remote-control-color-changing-jellyfish-usb-night-light",
+      "title": "Volas Remote Control Color Changing Jellyfish USB Night Light"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010525602141",
+      "title": "Using the Volas Doll Pillow Day to Day",
+      "handle": "using-patting-doll-pillow-day-to-day",
+      "isPublished": true,
+      "tags": [
+        "Best sellers",
+        "buying guide",
+        "how to use doll pillow",
+        "how-to",
+        "New Arrivals",
+        "product guide",
+        "seal cushion",
+        "Side option",
+        "side sleep plush",
+        "Volas doll pillow"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0038_Vostara_Soothing_Patting_Doll_Pillow_0d1ab7b8-0491-41a3-8198-d84f7b55f82a.jpg?v=1789316693",
+        "altText": "Cream seal plush with grey flippers and a wrap-around arm"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

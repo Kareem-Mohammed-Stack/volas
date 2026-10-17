@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010511905117",
+      "title": "Check the Photos Before You Buy the Volas Woven Bag",
+      "handle": "check-photos-before-buying-woven-bag",
+      "isPublished": true,
+      "tags": [
+        "accessories",
+        "buying caution",
+        "crossbody photos",
+        "DIY or finished",
+        "four colours",
+        "handmade listing",
+        "product guide",
+        "product photo check",
+        "Volas woven bag",
+        "woven bag photos"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0062_Vostara_Handmade_Woven_Crossbody_Bag_fb371deb-d522-46e6-8a1a-a94315135a4e.jpg?v=1789310859",
+        "altText": "Small black crocheted handbag with a top handle on a studio stand"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

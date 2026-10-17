@@ -1,0 +1,363 @@
+{
+  "product": {
+    "id": "gid://shopify/Product/16426739499357",
+    "title": "Volas Mattress Topper",
+    "handle": "bamboo-mattress-topper",
+    "status": "ACTIVE",
+    "vendor": "MATVIR",
+    "productType": "",
+    "tags": [],
+    "description": "Sleep Comfortably Again — Without Replacing Your Mattress. ✔ Reduces Insomnia✔ Improves Sleep Quality✔ Supports Spine & Joints✔ Relieves Chronic Pain & Fibromyalgia",
+    "publishedAt": "2026-08-17T12:26:20Z",
+    "onlineStoreUrl": "https://www.volas.net/products/bamboo-mattress-topper",
+    "options": [
+      {
+        "name": "Color",
+        "values": [
+          "White",
+          "Black"
+        ]
+      },
+      {
+        "name": "Choose Mattress Size",
+        "values": [
+          "Twin",
+          "Twin XL",
+          "Full",
+          "Queen",
+          "King",
+          "California King"
+        ]
+      }
+    ],
+    "collections": {
+      "nodes": []
+    },
+    "variants": {
+      "nodes": [
+        {
+          "id": "gid://shopify/ProductVariant/65601022460253",
+          "title": "White / Twin",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Color",
+              "value": "White"
+            },
+            {
+              "name": "Choose Mattress Size",
+              "value": "Twin"
+            }
+          ]
+        },
+        {
+          "id": "gid://shopify/ProductVariant/65601022493021",
+          "title": "White / Twin XL",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Color",
+              "value": "White"
+            },
+            {
+              "name": "Choose Mattress Size",
+              "value": "Twin XL"
+            }
+          ]
+        },
+        {
+          "id": "gid://shopify/ProductVariant/65601022525789",
+          "title": "White / Full",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Color",
+              "value": "White"
+            },
+            {
+              "name": "Choose Mattress Size",
+              "value": "Full"
+            }
+          ]
+        },
+        {
+          "id": "gid://shopify/ProductVariant/65601022591325",
+          "title": "White / Queen",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Color",
+              "value": "White"
+            },
+            {
+              "name": "Choose Mattress Size",
+              "value": "Queen"
+            }
+          ]
+        },
+        {
+          "id": "gid://shopify/ProductVariant/65601022624093",
+          "title": "White / King",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Color",
+              "value": "White"
+            },
+            {
+              "name": "Choose Mattress Size",
+              "value": "King"
+            }
+          ]
+        },
+        {
+          "id": "gid://shopify/ProductVariant/65601022656861",
+          "title": "White / California King",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Color",
+              "value": "White"
+            },
+            {
+              "name": "Choose Mattress Size",
+              "value": "California King"
+            }
+          ]
+        },
+        {
+          "id": "gid://shopify/ProductVariant/65601022001501",
+          "title": "Black / Twin",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Color",
+              "value": "Black"
+            },
+            {
+              "name": "Choose Mattress Size",
+              "value": "Twin"
+            }
+          ]
+        },
+        {
+          "id": "gid://shopify/ProductVariant/65601022034269",
+          "title": "Black / Twin XL",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Color",
+              "value": "Black"
+            },
+            {
+              "name": "Choose Mattress Size",
+              "value": "Twin XL"
+            }
+          ]
+        },
+        {
+          "id": "gid://shopify/ProductVariant/65601022067037",
+          "title": "Black / Full",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Color",
+              "value": "Black"
+            },
+            {
+              "name": "Choose Mattress Size",
+              "value": "Full"
+            }
+          ]
+        },
+        {
+          "id": "gid://shopify/ProductVariant/65601022132573",
+          "title": "Black / Queen",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Color",
+              "value": "Black"
+            },
+            {
+              "name": "Choose Mattress Size",
+              "value": "Queen"
+            }
+          ]
+        },
+        {
+          "id": "gid://shopify/ProductVariant/65601022165341",
+          "title": "Black / King",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Color",
+              "value": "Black"
+            },
+            {
+              "name": "Choose Mattress Size",
+              "value": "King"
+            }
+          ]
+        },
+        {
+          "id": "gid://shopify/ProductVariant/65601022198109",
+          "title": "Black / California King",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Color",
+              "value": "Black"
+            },
+            {
+              "name": "Choose Mattress Size",
+              "value": "California King"
+            }
+          ]
+        }
+      ]
+    },
+    "featuredMedia": {
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/ChatGPT_Image_May_14_2026_04_38_14_PM.png?v=1786969586",
+        "width": 1254,
+        "height": 1254,
+        "altText": ""
+      }
+    },
+    "media": {
+      "nodes": [
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/ChatGPT_Image_May_14_2026_04_38_14_PM.png?v=1786969586",
+            "width": 1254,
+            "height": 1254
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/ChatGPT_Image_May_14_2026_04_53_59_PM_c31860eb-6128-4528-8fa3-14e230ab86bc.png?v=1786969586",
+            "width": 1254,
+            "height": 1254
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/ChatGPT_Image_May_14_2026_04_55_12_PM.png?v=1786969586",
+            "width": 1254,
+            "height": 1254
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Untitleddesign_31.png?v=1786969586",
+            "width": 1920,
+            "height": 1920
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Untitleddesign_29.png?v=1786969586",
+            "width": 1920,
+            "height": 1920
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Untitleddesign_35.png?v=1786969586",
+            "width": 1920,
+            "height": 1920
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Untitleddesign_32.png?v=1786969586",
+            "width": 1920,
+            "height": 1920
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Untitleddesign_33.png?v=1786969586",
+            "width": 1920,
+            "height": 1405
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Untitleddesign_30.png?v=1786969586",
+            "width": 1920,
+            "height": 1920
+          }
+        }
+      ]
+    },
+    "metafields": {
+      "nodes": [
+        {
+          "namespace": "reviews",
+          "key": "rating_count",
+          "type": "number_integer",
+          "value": "35"
+        },
+        {
+          "namespace": "shopify",
+          "key": "color-pattern",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1863532249437\",\"gid://shopify/Metaobject/1863532183901\",\"gid://shopify/Metaobject/1863532216669\"]"
+        },
+        {
+          "namespace": "mc-facebook",
+          "key": "google_product_category",
+          "type": "string",
+          "value": "569"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "data",
+          "type": "json",
+          "value": "{\"reviews\":[{\"firstName\":\"Roni Rosen\",\"content\":\"Good quality, with accurate description. Arrived very fast.\",\"rate\":5,\"countryCode\":\"IL\",\"images\":[],\"videos\":[],\"createdAt\":\"2026-06-05T00:00:00.000Z\",\"productIds\":[16426739499357],\"products\":[{\"image\":\"https://cdn.shopify.com/s/files/1/1029/9064/3549/files/ChatGPT_Image_May_14_2026_04_38_14_PM.png?v=1786969586\",\"productLink\":\"https://l-u-x.co/products/bamboo-mattress-topper\",\"title\":\"Bamboo Mattress Topper\",\"handle\":\"bamboo-mattress-topper\"}],\"verifyBuyer\":false,\"variants\":null,\"shopId\":\"a7r3ctOx65BF4bo09V9f\",\"helpful\":0,\"notHelpful\":0,\"hasImages\":false,\"verified\":false,\"source\":\"AliExpress\",\"pinned\":false,\"isFeatured\":false,\"status\":\"approved\",\"id\":\"zihA9sVfaOdkhFsfSPE7\",\"isProductExists\":true,\"statusBeforeTrash\":\"disapproved\",\"product\":{\"image\":\"https://cdn.shopify.com/s/files/1/1029/9064/3549/files/ChatGPT_Image_May_14_2026_04_38_14_PM.png?v=1786969586\",\"productLink\":\"https://l-u-x.co/products/bamboo-mattress-topper\",\"title\":\"Bamboo Mattress Topper\",\"handle\":\"bamboo-mattress-topper\"},\"productId\":16426739499357},{\"firstName\":\"Adi Rubin\",\"content\":\"Good quality, with accurate description. Arrived very fast.\",\"rate\":5,\"countryCode\":\"IL\",\"images\":[],\"videos\":[],\"createdAt\":\"2026-06-05T00:00:00.000Z\",\"productIds\":[16426739499357],\"products\":[{\"image\":\"https://cdn.shopify.com/s/files/1/1029/9064/3549/files/ChatGPT_Image_May_14_2026_04_38_14_PM.png?v=1786969586\",\"productLink\":\"https://l-u-x.co/products/bamboo-mattress-topper\",\"title\":\"Bamboo Mattress Topper\",\"handle\":\"bamboo-mattress-topper\"}],\"verifyBuyer\":false,\"variants\":null,\"shopId\":\"a7r3ctOx65BF4bo09V9f\",\"helpful\":0,\"notHelpful\":0,\"hasImages\":false,\"verified\":false,\"source\":\"AliExpress\",\"pinned\":false,\"isFeatured\":false,\"status\":\"approved\",\"id\":\"0LILX8cDQzcVsHJinseK\",\"isProductExists\":true,\"statusBeforeTrash\":\"disapproved\",\"product\":{\"image\":\"https://cdn.shopify.com/s/files/1/1029/9064/3549/files/ChatGPT_Image_May_14_2026_04_38_14_PM.png?v=1786969586\",\"productLink\":\"https://l-u-x.co/products/bamboo-mattress-topper\",\"title\":\"Bamboo Mattress Topper\",\"handle\":\"bamboo-mattress-topper\"},\"productId\":16426739499357},{\"firstName\":\"Clay Ramos\",\"content\":\"bonne qualité rien a dire\",\"rate\":5,\"countryCode\":\"FR\",\"images\":[],\"videos\":[],\"createdAt\":\"2026-06-03T00:00:00.000Z\",\"productIds\":[16426739499357],\"products\":[{\"image\":\"https://cdn.shopify.com/s/files/1/1029/9064/3549/files/ChatGPT_Image_May_14_2026_04_38_14_PM.png?v=1786969586\",\"productLink\":\"https://l-u-x.co/products/bamboo-mattress-topper\",\"title\":\"Bamboo Mattress Topper\",\"handle\":\"bamboo-mattress-topper\"}],\"verifyBuyer\":false,\"variants\":null,\"shopId\":\"a7r3ctOx65BF4bo09V9f\",\"helpful\":0,\"notHelpful\":0,\"hasImages\":false,\"verified\":false,\"source\":\"AliExpress\",\"pinned\":false,\"isFeatured\":false,\"status\":\"approved\",\"id\":\"ipz1wHkONUKQwCJv564E\",\"isProductExists\":true,\"statusBeforeTrash\":\"disapproved\",\"product\":{\"image\":\"https://cdn.shopify.com/s/files/1/1029/9064/3549/files/ChatGPT_Image_May_14_2026_04_38_14_PM.png?v=1786969586\",\"productLink\":\"https://l-u-x.co/products/bamboo-mattress-topper\",\"title\":\"Bamboo Mattress Topper\",\"handle\":\"bamboo-mattress-topper\"},\"productId\":16426739499357},{\"firstName\":\"Hila Levy\",\"content\":\"Очень понравилось. Быстрая доставка.Все соответствует описанию. Большое спасибо.\",\"rate\":5,\"countryCode\":\"IL\",\"images\":[],\"videos\":[],\"createdAt\":\"2026-05-27T00:00:00.000Z\",\"productIds\":[16426739499357],\"products\":[{\"image\":\"https://cdn.shopify.com/s/files/1/1029/9064/3549/files/ChatGPT_Image_May_14_2026_04_38_14_PM.png?v=1786969586\",\"productLink\":\"https://l-u-x.co/products/bamboo-mattress-topper\",\"title\":\"Bamboo Mattress Topper\",\"handle\":\"bamboo-mattress-topper\"}],\"verifyBuyer\":false,\"variants\":null,\"shopId\":\"a7r3ctOx65BF4bo09V9f\",\"helpful\":0,\"notHelpful\":0,\"hasImages\":false,\"verified\":false,\"source\":\"AliExpress\",\"pinned\":false,\"isFeatured\":false,\"status\":\"approved\",\"id\":\"1LUD5i26nASq60ZogVWj\",\"isProductExists\":true,\"statusBeforeTrash\":\"disapproved\",\"product\":{\"image\":\"https://cdn.shopify.com/s/files/1/1029/9064/3549/files/ChatGPT_Image_May_14_2026_04_38_14_PM.png?v=1786969586\",\"productLink\":\"https://l-u-x.co/products/bamboo-mattress-topper\",\"title\":\"Bamboo Mattress Topper\",\"handle\":\"bamboo-mattress-topper\"},\"productId\":16426739499357},{\"firstName\":\"Cal Dougherty\",\"content\":\"Très beau produit. Belle qualité. Parfait\",\"rate\":5,\"countryCode\":\"FR\",\"images\":[],\"videos\":[],\"createdAt\":\"2026-05-16T00:00:00.000Z\",\"productIds\":[16426739499357],\"products\":[{\"image\":\"https://cdn.shopify.com/s/files/1/1029/9064/3549/files/ChatGPT_Image_May_14_2026_04_38_14_PM.png?v=1786969586\",\"productLink\":\"https://l-u-x.co/products/bamboo-mattress-topper\",\"title\":\"Bamboo Mattress Topper\",\"handle\":\"bamboo-mattress-topper\"}],\"verifyBuyer\":false,\"variants\":null,\"shopId\":\"a7r3ctOx65BF4bo09V9f\",\"helpful\":0,\"notHelpful\":0,\"hasImages\":false,\"verified\":false,\"source\":\"AliExpress\",\"pinned\":false,\"isFeatured\":false,\"status\":\"approved\",\"id\":\"BmhcPUlyW3N8RtooNwz1\",\"isProductExists\":true,\"statusBeforeTrash\":\"disapproved\",\"product\":{\"image\":\"https://cdn.shopify.com/s/files/1/1029/9064/3549/files/ChatGPT_Image_May_14_2026_04_38_14_PM.png?v=1786969586\",\"productLink\":\"https://l-u-x.co/products/bamboo-mattress-topper\",\"title\":\"Bamboo Mattress Topper\",\"handle\":\"bamboo-mattress-topper\"},\"productId\":16426739499357},{\"firstName\":\"Christoph Vogt\",\"content\":\"Comfortable, fits and does its job\",\"rate\":5,\"countryCode\":\"CH\",\"images\":[],\"videos\":[],\"createdAt\":\"2026-05-05T00:00:00.000Z\",\"productIds\":[16426739499357],\"products\":[{\"image\":\"https://cdn.shopify.com/s/files/1/1029/9064/3549/files/ChatGPT_Image_May_14_2026_04_38_14_PM.png?v=1786969586\",\"productLink\":\"https://l-u-x.co/products/bamboo-mattress-topper\",\"title\":\"Bamboo Mattress Topper\",\"handle\":\"bamboo-mattress-topper\"}],\"verifyBuyer\":false,\"variants\":null,\"shopId\":\"a7r3ctOx65BF4bo09V9f\",\"helpful\":0,\"notHelpful\":0,\"hasImages\":false,\"verified\":false,\"source\":\"AliExpress\",\"pinned\":false,\"isFeatured\":false,\"status\":\"approved\",\"id\":\"wNyJDjtWp8XRoKEyLa9P\",\"isProductExists\":true,\"statusBeforeTrash\":\"disapproved\",\"product\":{\"image\":\"https://cdn.shopify.com/s/files/1/1029/9064/3549/files/ChatGPT_Image_May_14_2026_04_38_14_PM.png?v=1786969586\",\"productLink\":\"https://l-u-x.co/products/bamboo-mattress-topper\",\"title\":\"Bamboo Mattress Topper\",\"handle\":\"bamboo-mattress-topper\"},\"productId\":16426739499357},{\"firstName\":\"Brian Mitchell\",\"content\":\"Very well made, strong and cooling Bamboo fitted sheet, which fits my super King Size mattress with wiggle room which will allow for shrinkage after washing.\",\"rate\":5,\"countryCode\":\"GB\",\"images\":[],\"videos\":[],\"createdAt\":\"2026-03-31T00:00:00.000Z\",\"productIds\":[16426739499357],\"products\":[{\"image\":\"https://cdn.shopify.com/s/files/1/1029/9064/3549/files/ChatGPT_Image_May_14_2026_04_38_14_PM.png?v=1786969586\",\"productLink\":\"https://l-u-x.co/products/bamboo-mattress-topper\",\"title\":\"Bamboo Mattress Topper\",\"handle\":\"bamboo-mattress-topper\"}],\"verifyBuyer\":false,\"variants\":null,\"shopId\":\"a7r3ctOx65BF4bo09V9f\",\"helpful\":0,\"notHelpful\":0,\"hasImages\":false,\"verified\":false,\"source\":\"AliExpress\",\"pinned\":false,\"isFeatured\":false,\"status\":\"approved\",\"id\":\"JlIOyYWUtm0QBY7EJ3GJ\",\"isProductExists\":true,\"statusBeforeTrash\":\"disapproved\",\"product\":{\"image\":\"https://cdn.shopify.com/s/files/1/1029/9064/3549/files/ChatGPT_Image_May_14_2026_04_38_14_PM.png?v=1786969586\",\"productLink\":\"https://l-u-x.co/products/bamboo-mattress-topper\",\"title\":\"Bamboo Mattress Topper\",\"handle\":\"bamboo-mattress-topper\"},\"productId\":16426739499357},{\"firstName\":\"Barbara Pawlak\",\"content\":\"Na dzień dzisiejszy brak  słabych stron,wszystko ok,ale wyjdzie podczas użytkowania.Polecam\",\"rate\":5,\"countryCode\":\"PL\",\"images\":[],\"videos\":[],\"createdAt\":\"2026-03-30T00:00:00.000Z\",\"productIds\":[16426739499357],\"products\":[{\"image\":\"https://cdn.shopify.com/s/files/1/1029/9064/3549/files/ChatGPT_Image_May_14_2026_04_38_14_PM.png?v=1786969586\",\"productLink\":\"https://l-u-x.co/products/bamboo-mattress-topper\",\"title\":\"Bamboo Mattress Topper\",\"handle\":\"bamboo-mattress-topper\"}],\"verifyBuyer\":false,\"variants\":null,\"shopId\":\"a7r3ctOx65BF4bo09V9f\",\"helpful\":0,\"notHelpful\":0,\"hasImages\":false,\"verified\":false,\"source\":\"AliExpress\",\"pinned\":false,\"isFeatured\":false,\"status\":\"approved\",\"id\":\"dNlBrcxHBAi2UxLVxhqZ\",\"isProductExists\":true,\"statusBeforeTrash\":\"disapproved\",\"product\":{\"image\":\"https://cdn.shopify.com/s/files/1/1029/9064/3549/files/ChatGPT_Image_May_14_2026_04_38_14_PM.png?v=1786969586\",\"productLink\":\"https://l-u-x.co/products/bamboo-mattress-topper\",\"title\":\"Bamboo Mattress Topper\",\"handle\":\"bamboo-mattress-topper\"},\"productId\":16426739499357},{\"firstName\":\"Moshé Ben-David\",\"content\":\"סופר איכותי נעים ביותר לשינה\",\"rate\":5,\"countryCode\":\"IL\",\"images\":[],\"videos\":[],\"createdAt\":\"2026-03-25T00:00:00.000Z\",\"productIds\":[16426739499357],\"products\":[{\"image\":\"https://cdn.shopify.com/s/files/1/1029/9064/3549/files/ChatGPT_Image_May_14_2026_04_38_14_PM.png?v=1786969586\",\"productLink\":\"https://l-u-x.co/products/bamboo-mattress-topper\",\"title\":\"Bamboo Mattress Topper\",\"handle\":\"bamboo-mattress-topper\"}],\"verifyBuyer\":false,\"variants\":null,\"shopId\":\"a7r3ctOx65BF4bo09V9f\",\"helpful\":0,\"notHelpful\":0,\"hasImages\":false,\"verified\":false,\"source\":\"AliExpress\",\"pinned\":false,\"isFeatured\":false,\"status\":\"approved\",\"id\":\"aEFzh22g3JwvbiJ6MXiU\",\"isProductExists\":true,\"statusBeforeTrash\":\"disapproved\",\"product\":{\"image\":\"https://cdn.shopify.com/s/files/1/1029/9064/3549/files/ChatGPT_Image_May_14_2026_04_38_14_PM.png?v=1786969586\",\"productLink\":\"https://l-u-x.co/products/bamboo-mattress-topper\",\"title\":\"Bamboo Mattress Topper\",\"handle\":\"bamboo-mattress-topper\"},\"productId\":16426739499357},{\"firstName\":\"Katerina Kyriakou\",\"content\":\"Большое спасибо! Очень нравится!\",\"rate\":5,\"countryCode\":\"GR\",\"images\":[],\"videos\":[],\"createdAt\":\"2026-03-24T00:00:00.000Z\",\"productIds\":[16426739499357],\"products\":[{\"image\":\"https://cdn.shopify.com/s/files/1/1029/9064/3549/files/ChatGPT_Image_May_14_2026_04_38_14_PM.png?v=1786969586\",\"productLink\":\"https://l-u-x.co/products/bamboo-mattress-topper\",\"title\":\"Bamboo Mattress Topper\",\"handle\":\"bamboo-mattress-topper\"}],\"verifyBuyer\":false,\"variants\":null,\"shopId\":\"a7r3ctOx65BF4bo09V9f\",\"helpful\":0,\"notHelpful\":0,\"hasImages\":false,\"verified\":false,\"source\":\"AliExpress\",\"pinned\":false,\"isFeatured\":false,\"status\":\"approved\",\"id\":\"4xG3sJjh19JM8kZbarIw\",\"isProductExists\":true,\"statusBeforeTrash\":\"disapproved\",\"product\":{\"image\":\"https://cdn.shopify.com/s/files/1/1029/9064/3549/files/ChatGPT_Image_May_14_2026_04_38_14_PM.png?v=1786969586\",\"productLink\":\"https://l-u-x.co/products/bamboo-mattress-topper\",\"title\":\"Bamboo Mattress Topper\",\"handle\":\"bamboo-mattress-topper\"},\"productId\":16426739499357}],\"hasPre\":false,\"hasNext\":true,\"reviewSummary\":{\"shopId\":\"a7r3ctOx65BF4bo09V9f\",\"productId\":16426739499357,\"createdAt\":\"2026-08-17T12:26:23.702Z\",\"three_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"two_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"one_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"four_star\":{\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0,\"approved\":1},\"five_star\":{\"pending\":0,\"published\":0,\"unpublished\":0,\"approved\":34,\"disapproved\":5},\"id\":\"runU4QkvJXLXNjkBBHJO\"}}"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "review_avg",
+          "type": "single_line_text_field",
+          "value": "5.0"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "review_count",
+          "type": "number_integer",
+          "value": "35"
+        },
+        {
+          "namespace": "reviews",
+          "key": "rating",
+          "type": "rating",
+          "value": "{\"scale_min\":\"1.0\",\"scale_max\":\"5.0\",\"value\":\"5.0\"}"
+        },
+        {
+          "namespace": "shopify",
+          "key": "bedding-size",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1869584859485\",\"gid://shopify/Metaobject/1869584925021\",\"gid://shopify/Metaobject/1869584990557\",\"gid://shopify/Metaobject/1869585056093\",\"gid://shopify/Metaobject/1869585088861\",\"gid://shopify/Metaobject/1869585121629\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "fabric",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1869584826717\"]"
+        }
+      ]
+    }
+  }
+}

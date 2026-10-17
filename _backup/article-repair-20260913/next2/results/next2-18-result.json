@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010511184221",
+      "title": "How to Use the Volas Silicone Licking Slow Feeder Pad",
+      "handle": "how-to-use-silicone-lick-pad",
+      "isPublished": true,
+      "tags": [
+        "food-grade silicone",
+        "how to use a lick mat",
+        "lick mat",
+        "pet feeding",
+        "Pets collection",
+        "silicone feeder",
+        "slow feeder pad",
+        "suction lick mat",
+        "treat enrichment",
+        "Volas lick pad"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0040_Vostara_Silicone_Pet_Licking_Slow_Feeder_Pad.jpg?v=1789310724",
+        "altText": "Blue square silicone lick pad with textured sections on a studio stand"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

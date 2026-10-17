@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010523308381",
+      "title": "What the Nail Lamp Photo Shows",
+      "handle": "what-led-nail-lamp-photos-show",
+      "isPublished": true,
+      "tags": [
+        "buying visual",
+        "default variant",
+        "Electrics",
+        "honest photo",
+        "LED beads",
+        "nail lamp photo",
+        "pink dome lamp",
+        "product guide",
+        "Volas nail lamp",
+        "what the lamp looks like"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0059_Vostara_LED_Nail_Lamp_with_Red_Light_Technology_ddc23fd9-603a-4ffd-b7cf-ced7ba88d6ac.jpg?v=1789315875",
+        "altText": "Pink dome nail lamp with a digital display and lights under the rim"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

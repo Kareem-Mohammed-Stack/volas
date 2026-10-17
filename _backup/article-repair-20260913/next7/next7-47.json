@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "Using the Volas Doll Pillow Day to Day",
+    "handle": "using-patting-doll-pillow-day-to-day",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "Use it as the listed side-sleeping plush. Care and fill details are not published.",
+    "tags": [
+      "how to use doll pillow",
+      "side sleep plush",
+      "Volas doll pillow",
+      "New Arrivals",
+      "how-to",
+      "Best sellers",
+      "Side option",
+      "buying guide",
+      "seal cushion",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0038_Vostara_Soothing_Patting_Doll_Pillow.jpg?v=1788440168",
+      "altText": "Cream seal plush with grey flippers and a wrap-around arm"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/vostara-soothing-patting-doll-pillow\">Volas  Soothing Patting Doll Pillow</a> is listed for side-sleeping support. The option value is Side.</p>\n<p>Place it where you already sleep on your side. Follow any care label in the box. The page does not say it is machine washable.</p>\n<p>Open the <a href=\"https://www.volas.net/products/vostara-soothing-patting-doll-pillow\">Volas doll pillow</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492629852509"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "vostara-soothing-patting-doll-pillow"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "10"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "how to use a doll pillow"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-007"
+      }
+    ]
+  }
+}

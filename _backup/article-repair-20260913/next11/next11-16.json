@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "How to Use the Volas Garden Tiller",
+    "handle": "how-to-use-garden-tiller",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "Charge the listed tool, then till soil as any booklet shows. A depth is not published.",
+    "tags": [
+      "how to use garden tiller",
+      "start cordless tiller",
+      "Volas garden tiller",
+      "Electrics",
+      "how-to",
+      "default variant",
+      "buying guide",
+      "rechargeable",
+      "weed removal",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0015_Gemini_Generated_Image_y16pfhy16pfhy16p.jpg?v=1788433953",
+      "altText": "Three orange cordless garden tools including a tiller head and a long pole"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/handheld-electric-garden-tiller-and-weeder\">Volas Handheld Electric Garden Tiller and Weeder</a> is listed as rechargeable and cordless. One default variant is listed.</p>\n<p>Charge it as labelled. Keep both hands on the handle. Do not use it on stone or near buried lines. Stop if the blades jam.</p>\n<p>See the <a href=\"https://www.volas.net/products/handheld-electric-garden-tiller-and-weeder\">Volas tiller</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492633588061"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "handheld-electric-garden-tiller-and-weeder"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "9"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "how to use a handheld tiller"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-011"
+      }
+    ]
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "Sleek Closet Accessory Wording on the Hanger",
+    "handle": "pants-hanger-sleek-modern-wording",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "Sleek and modern closet accessory is listing copy. Colour options are not published.",
+    "tags": [
+      "sleek pants hanger",
+      "modern closet hanger",
+      "Volas pants hanger",
+      "Best sellers",
+      "honest listing",
+      "buying guide",
+      "default variant",
+      "listed look",
+      "gold bar",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0000s_0011_483766f2-bc2d-42cd-b39f-d1e76d0af23a_1.jpg?v=1788454059",
+      "altText": "Gold folding bar hanger with two hooks and round holes"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/aluminum-alloy-folding-pants-hanger\">Volas Aluminum Alloy Folding Pants Hanger</a> listing includes a sleek and modern closet accessory.</p>\n<p>Sleek is listing copy. There is one default variant. The first photo is gold-coloured. This article will not invent other finishes.</p>\n<p>Look at the <a href=\"https://www.volas.net/products/aluminum-alloy-folding-pants-hanger\">Volas hanger images</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492633981277"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "aluminum-alloy-folding-pants-hanger"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "10"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "sleek folding pants hanger"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-011"
+      }
+    ]
+  }
+}

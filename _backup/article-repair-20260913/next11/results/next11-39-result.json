@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010600837469",
+      "title": "What the Pet Bed Photo Shows",
+      "handle": "what-round-pet-bed-photos-show",
+      "isPublished": true,
+      "tags": [
+        "buying visual",
+        "cat styling",
+        "Color Gray",
+        "grey round bed",
+        "honest photo",
+        "pet bed photo",
+        "Pets",
+        "product guide",
+        "Volas pet bed",
+        "what the bed looks like"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0042_Vostara_Round_Fluffy_Plush_Pet_Bed_0d29dfa1-bb4b-442b-a234-4dcb8f83a1be.jpg?v=1789383508",
+        "altText": "Round grey plush pet bed with a cat lying in it"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

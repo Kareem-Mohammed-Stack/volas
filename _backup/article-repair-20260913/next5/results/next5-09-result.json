@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010519408989",
+      "title": "What the Stainless-Steel Blade Means on This Scraper",
+      "handle": "what-stainless-blade-scraper-means",
+      "isPublished": true,
+      "tags": [
+        "Best sellers",
+        "buying guide",
+        "default variant",
+        "fish scaler blade",
+        "kitchen tool",
+        "listed blade",
+        "New Arrivals",
+        "product guide",
+        "stainless steel scraper",
+        "Volas scraper"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0066_Vostara_Creative_Fish_Shaped_Scale_Scraper_0e0ad120-5a09-42c7-8ad7-5a9d57144f00.jpg?v=1789314891",
+        "altText": "Green fish-shaped scraper with a metal blade in a slot on the body"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

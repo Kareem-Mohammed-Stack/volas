@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010513838429",
+      "title": "How Compact the Volas Retro Camera Is Listed to Be",
+      "handle": "compact-lightweight-retro-camera",
+      "isPublished": true,
+      "tags": [
+        "buying guide",
+        "compact digital camera",
+        "default variant",
+        "easy to carry camera",
+        "Electrics",
+        "lightweight camera",
+        "product guide",
+        "retro camera",
+        "travel camera listing",
+        "Volas camera"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0000s_0001_copy_c67787b0-e052-4044-823b-a8fd58f7208c.jpg?v=1789312481",
+        "altText": "Yellow and black compact camera with a box, strap and paper on a studio stand"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

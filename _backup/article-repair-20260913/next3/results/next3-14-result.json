@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010514002269",
+      "title": "What the Volas Camera Photos Show",
+      "handle": "what-volas-camera-photos-show",
+      "isPublished": true,
+      "tags": [
+        "buying visual",
+        "camera photos",
+        "Electrics",
+        "product guide",
+        "product photo",
+        "retro body",
+        "Volas camera",
+        "what is in the box",
+        "wrist strap",
+        "yellow compact camera"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0000s_0001_copy_2cbe4247-38b2-4534-bdaa-749385ac592e.jpg?v=1789312535",
+        "altText": "Yellow and black compact camera with a box, strap and paper on a studio stand"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010517803357",
+      "title": "What the Volas Posture Corrector Photo Shows",
+      "handle": "what-posture-corrector-photo-shows",
+      "isPublished": true,
+      "tags": [
+        "buying visual",
+        "daily wear",
+        "default variant",
+        "pink posture corrector",
+        "posture strap photo",
+        "product guide",
+        "vibration pod",
+        "Volas posture corrector",
+        "what it looks like",
+        "X-back photo"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0012_105ebd0b-d5a6-47cb-9b3c-a8283fb95de4.jpg?v=1789313987",
+        "altText": "Pink X-shaped back strap with a small round control at the crossing"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010528846173",
+      "title": "Double-Layer Storage on the Jewellery Box",
+      "handle": "double-layer-jewelry-storage-box",
+      "isPublished": true,
+      "tags": [
+        "accessories",
+        "buying guide",
+        "default variant",
+        "double layer jewellery box",
+        "dual layer case",
+        "honest listing",
+        "listed layers",
+        "product guide",
+        "travel case",
+        "Volas jewellery box"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0013_Gemini_Generated_Image_7rpisl7rpisl7rpi_0dfd7d61-73a5-407c-b657-e9fe25d745c8.jpg?v=1789318692",
+        "altText": "Open black jewellery case with a cream lining, earring holes and ring slots"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

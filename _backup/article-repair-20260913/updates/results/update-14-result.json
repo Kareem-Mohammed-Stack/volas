@@ -1,0 +1,31 @@
+{
+  "articleUpdate": {
+    "article": {
+      "id": "gid://shopify/Article/1010507153757",
+      "title": "How to Pack Volas Travel-Friendly PVC Shoe Covers",
+      "handle": "how-to-pack-travel-shoe-covers",
+      "isPublished": true,
+      "tags": [
+        "Blue White pair",
+        "compact footwear",
+        "lightweight PVC covers",
+        "outdoor travel",
+        "pack shoe covers",
+        "packing list",
+        "reusable covers",
+        "travel shoe covers",
+        "Volas shoe covers",
+        "waterproof travel gear"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0030_Vostara_Waterproof_Non-Slip_PVC_Shoe_Covers_4a2b1e00-d861-4e88-bb20-72d489e63fa1.jpg?v=1789309715",
+        "altText": "Pair of waterproof PVC shoe covers shown on a studio stand"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides"
+      }
+    },
+    "userErrors": []
+  }
+}

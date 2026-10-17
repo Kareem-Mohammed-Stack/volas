@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010510954845",
+      "title": "What 5ATM Water Resistance Means on the Volas Smart Ring",
+      "handle": "what-5atm-means-smart-ring",
+      "isPublished": true,
+      "tags": [
+        "5ATM smart ring",
+        "Black Gold ring",
+        "buying guide",
+        "daily wear",
+        "Electrics",
+        "everyday water resistance",
+        "listed rating",
+        "Volas Smart Ring",
+        "water resistant ring",
+        "wearable rating"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0011_Gemini_Generated_Image_lgrmadlgrmadlgrm_9491c44b-76c7-4401-9f03-d3f3312dc7f2.jpg?v=1789310702",
+        "altText": "Black and metallic smart rings standing on a studio podium"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

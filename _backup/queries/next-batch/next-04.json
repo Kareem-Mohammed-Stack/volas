@@ -1,0 +1,68 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "Mattress Topper Size Comparison: Twin Through California King",
+    "handle": "mattress-topper-size-comparison",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "Compare Twin, Twin XL, Full, Queen, King, and California King on the Volas Mattress Topper so the layer matches the mattress you already own.",
+    "tags": [
+      "Volas Mattress Topper",
+      "Mattress toppers",
+      "Size comparison",
+      "Twin XL vs Twin",
+      "King vs California King",
+      "Queen mattress",
+      "Bedroom shoppers",
+      "Buying guide",
+      "Home",
+      "Volas",
+      "Bedding sizes"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/ChatGPT_Image_May_14_2026_04_38_14_PM.png?v=1786969586",
+      "altText": "Mattress topper product photo used to compare listed bed sizes"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/bamboo-mattress-topper\">Volas Mattress Topper</a> lists six mattress sizes and two colors. This comparison is only about those listed names. It does not add inch measurements that are not on the product page.</p>\n<h2>The six listed sizes</h2>\n<ul>\n<li>Twin</li>\n<li>Twin XL</li>\n<li>Full</li>\n<li>Queen</li>\n<li>King</li>\n<li>California King</li>\n</ul>\n<p>Each size is available in White or Black. That makes 12 variants. Pick the name that matches the mattress label, not a neighboring name that “looks close.”</p>\n<h2>Pairs people often mix up</h2>\n<p><strong>Twin and Twin XL.</strong> These are listed as separate options. A Twin topper is not a Twin XL topper.</p>\n<p><strong>King and California King.</strong> These are also separate. Do not treat them as interchangeable on the product page.</p>\n<p><strong>Full and Queen.</strong> Full is smaller than Queen on a standard bed. A Full topper leaves a Queen mattress uncovered at the edges.</p>\n<h2>How to compare without extra specs</h2>\n<ol>\n<li>Read the size on the mattress or the fitted sheet tag.</li>\n<li>Find the same word on the Volas size list.</li>\n<li>Ignore nearby sizes even if they sound similar.</li>\n<li>Then choose White or Black.</li>\n</ol>\n<p>The listing does not publish a size chart with measurements. If your mattress uses a name that is not in the list, this product does not include that size.</p>\n<p>Open the <a href=\"https://www.volas.net/products/bamboo-mattress-topper\">Volas Mattress Topper size options</a> and select the matching variant title, such as White / Twin XL or Black / California King.</p>\n<h2>FAQ</h2>\n<h3>Is Twin XL the same as Twin?</h3>\n<p>No. Both names appear as separate choices.</p>\n<h3>Can I split the difference between King and California King?</h3>\n<p>No. Choose the name that matches the mattress you already have.</p>\n<h2>Conclusion</h2>\n<p>Compare the six listed names, not nearby guesses. Then buy the <a href=\"https://www.volas.net/products/bamboo-mattress-topper\">Volas Mattress Topper</a> in that size and in White or Black.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16426739499357"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "bamboo-mattress-topper"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "7"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "mattress topper size comparison"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-001"
+      }
+    ]
+  }
+}

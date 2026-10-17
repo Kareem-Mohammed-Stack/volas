@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "What 18,000 RPM Means on the Volas Juicer Cup",
+    "handle": "what-18000-rpm-juicer-cup-means",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "The listing says high-speed 6-blade blending at 18,000 RPM. It does not publish a wattage or a blend time.",
+    "tags": [
+      "18000 RPM blender",
+      "6-blade juicer cup",
+      "Volas juicer",
+      "portable blender",
+      "listed speed",
+      "USB cup",
+      "400ml blender",
+      "buying guide",
+      "default variant",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0057_Vostara_Mini_USB_Rechargeable_Portable_Juicer_Cup.jpg?v=1788444160",
+      "altText": "Portable bottle blender with a cream base, loop lid and orange drink"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/sollora-mini-usb-rechargeable-portable-juicer-cup\">Volas Mini USB Rechargeable Portable Juicer Cup</a> listing includes high-speed 6-blade blending at 18,000 RPM.</p>\n<p>That figure is what the page publishes. No motor wattage or a seconds-per-blend is listed. The first photo is a bottle cup, not a countertop jug.</p>\n<p>See the <a href=\"https://www.volas.net/products/sollora-mini-usb-rechargeable-portable-juicer-cup\">Volas juicer cup details</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492628574557"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "sollora-mini-usb-rechargeable-portable-juicer-cup"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "4"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "18000 RPM portable juicer"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-005"
+      }
+    ]
+  }
+}

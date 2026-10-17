@@ -1,0 +1,31 @@
+{
+  "articleUpdate": {
+    "article": {
+      "id": "gid://shopify/Article/1010508661085",
+      "title": "How the Volas Treat-Dispensing Chew Toy Works",
+      "handle": "how-a-treat-dispensing-chew-toy-works",
+      "isPublished": true,
+      "tags": [
+        "buying guide",
+        "food puzzle",
+        "how chew dispensers work",
+        "interactive play",
+        "kibble dispenser",
+        "Pets collection",
+        "Red Green toy",
+        "supervised chewing",
+        "treat dispensing toy",
+        "Volas pet chew toy"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0053_Vostara_Pet_Chew_Toy_with_Food_Dispenser_de1e6ad4-149a-4a05-a0d3-4f268aea31ac.jpg?v=1789309936",
+        "altText": "Treat-dispensing pet chew toy shown in the product studio photo"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides"
+      }
+    },
+    "userErrors": []
+  }
+}

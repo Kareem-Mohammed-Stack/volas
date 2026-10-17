@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "What Retro-Inspired Style Means on the Volas Camera",
+    "handle": "what-retro-style-volas-camera-means",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "The listing says timeless retro-inspired classic style. That is a look, not a film-camera mechanism.",
+    "tags": [
+      "retro inspired camera",
+      "classic style camera",
+      "Volas camera",
+      "Electrics",
+      "digital retro look",
+      "compact body",
+      "buying guide",
+      "4K digital",
+      "product photo",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0000s_0001_0f750c2f-9bb8-4ab6-93d6-8e416c6390b3_copy.jpg?v=1788454099",
+      "altText": "Yellow and black compact camera with a box, strap and paper on a studio stand"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/sollora-retro-digital-camera-with-hd-filters\">Volas Retro Digital Camera with HD Filters</a> listing opens with timeless retro-inspired classic style.</p>\n<p>The product is still listed as a digital camera with 4K photo and video. Retro-inspired is the look. Do not assume film, a flash cube or a wind-on wheel. The first photo is a compact yellow-and-black body.</p>\n<p>Open the <a href=\"https://www.volas.net/products/sollora-retro-digital-camera-with-hd-filters\">Volas camera listing</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492627722589"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "sollora-retro-digital-camera-with-hd-filters"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "10"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "retro inspired digital camera"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-003"
+      }
+    ]
+  }
+}

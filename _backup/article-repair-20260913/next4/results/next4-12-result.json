@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010517082461",
+      "title": "This Volas Pillow Is Not Listed as a Sleep Cushion",
+      "handle": "walking-pillow-not-a-sleep-cushion",
+      "isPublished": true,
+      "tags": [
+        "buying caution",
+        "default variant",
+        "head and back pad",
+        "honest listing",
+        "learning to walk",
+        "not a sleep pillow",
+        "product guide",
+        "toddler wearable",
+        "Volas walking pillow",
+        "walking pad not crib"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0061_Vostara_Infant_Anti-Fall_Head_Protection_Pillow_7f63b0ac-b11f-4cfd-a148-09b6f3c15066.jpg?v=1789313892",
+        "altText": "White and green turtle-shaped wearable pad with a ring head and a shell back"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

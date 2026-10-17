@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "How to Use the Volas Animal Night Light",
+    "handle": "how-to-use-animal-night-light",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "Charge it with the listed USB power and switch the three brightness modes. Hours of glow are not published.",
+    "tags": [
+      "how to use night light",
+      "charge animal lamp",
+      "Volas night light",
+      "New Arrivals",
+      "how-to",
+      "default variant",
+      "Electrics",
+      "USB lamp",
+      "buying guide",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0071_Vostara_Animal_Shape_Rechargeable_Night_Light.jpg?v=1788443557",
+      "altText": "Cream dog-shaped night light lying down with closed eyes"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/sollora-animal-shape-rechargeable-night-light\">Volas Animal Shape Rechargeable Night Light</a> is listed as USB rechargeable with three brightness modes.</p>\n<p>Charge it before bedtime. Switch modes as any booklet describes. The page does not say how long a charge lasts. Keep the light dry unless a card says otherwise.</p>\n<p>Open the <a href=\"https://www.volas.net/products/sollora-animal-shape-rechargeable-night-light\">Volas animal night light</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492629131613"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "sollora-animal-shape-rechargeable-night-light"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "10"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "how to use a rechargeable night light"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-006"
+      }
+    ]
+  }
+}

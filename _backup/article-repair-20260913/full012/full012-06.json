@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "How to Choose a Planet Pendant Design",
+    "handle": "how-to-choose-solar-system-necklace-design",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "Pick one Design from Earth through Blue Planet. The first photo looks like Jupiter.",
+    "tags": [
+      "choose planet necklace",
+      "Design Jupiter necklace",
+      "Volas necklace",
+      "accessories",
+      "how-to",
+      "listed Design",
+      "buying guide",
+      "glass globe",
+      "honest photo",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0010_Gemini_Generated_Image_r8rnl6r8rnl6r8rn.jpg?v=1788431670",
+      "altText": "Round glass planet pendant on a silver chain"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/vostara-solar-system-pendant-necklace\">Volas Solar System Pendant Necklace</a> Design list is Earth, Moon, Sun, Jupiter, Red Planet, Orange Planet, Galaxy, Saturn and Blue Planet.</p>\n<p>Open the swatches. The first photo is a banded globe. This article will not invent how Galaxy looks in person.</p>\n<p>Look at the <a href=\"https://www.volas.net/products/vostara-solar-system-pendant-necklace\">Volas necklace images</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492634603869"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "vostara-solar-system-pendant-necklace"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "9"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "choose planet pendant design"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "FULL-012"
+      }
+    ]
+  }
+}

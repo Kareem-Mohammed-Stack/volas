@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010524094813",
+      "title": "Red-Light Wording on the Volas Nail Lamp",
+      "handle": "nail-lamp-red-light-wording",
+      "isPublished": true,
+      "tags": [
+        "buying guide",
+        "comfort listing",
+        "default variant",
+        "Electrics",
+        "gel polish",
+        "honest listing",
+        "LED lamp",
+        "product guide",
+        "red light nail lamp",
+        "Volas nail lamp"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0059_Vostara_LED_Nail_Lamp_with_Red_Light_Technology_5125bce0-e33a-4552-b020-7749129f34c2.jpg?v=1789316487",
+        "altText": "Pink dome nail lamp with a digital display and lights under the rim"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

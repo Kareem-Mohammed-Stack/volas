@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010517672285",
+      "title": "Spinal Alignment Wording Is Not a Treatment Claim",
+      "handle": "posture-corrector-not-a-treatment",
+      "isPublished": true,
+      "tags": [
+        "adjustable strap",
+        "buying caution",
+        "daily wear",
+        "default variant",
+        "honest listing",
+        "not a treatment",
+        "product guide",
+        "spinal alignment listing",
+        "vibration strap",
+        "Volas posture corrector"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0012_a721fa79-e4e9-4a0d-976e-3496d2510860.jpg?v=1789313970",
+        "altText": "Pink X-shaped back strap with a small round control at the crossing"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

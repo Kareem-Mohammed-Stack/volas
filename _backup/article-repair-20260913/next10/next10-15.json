@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "What the Beads Listing Does Not Specify",
+    "handle": "what-luminous-beads-listing-omits",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "No bead count, age mark, case size or a glow time is published.",
+    "tags": [
+      "beads kit specifications",
+      "missing bead count",
+      "Volas craft beads",
+      "buying checklist",
+      "honest listing",
+      "default variant",
+      "DIY kit",
+      "glow in the dark",
+      "kid-friendly listing",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0016_Gemini_Generated_Image_mkizlrmkizlrmkiz.jpg?v=1788437909",
+      "altText": "Open purple bead case with colourful beads and sample figures"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/luminous-magic-beads-diy-educational-craft\">Volas Luminous Magic Beads DIY Educational Craft</a> page does not list a bead count, an age, centimetres or hours of glow.</p>\n<p>It does list a DIY craft, glow-in-the-dark wording, educational wording and kid-friendly materials. Shop those facts plus the photo.</p>\n<p>Open the <a href=\"https://www.volas.net/products/luminous-magic-beads-diy-educational-craft\">Volas beads details</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492632572253"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "luminous-magic-beads-diy-educational-craft"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "8"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "magic beads kit specifications"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-010"
+      }
+    ]
+  }
+}

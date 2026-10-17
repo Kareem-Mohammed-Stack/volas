@@ -1,0 +1,15 @@
+{
+  "articles": {
+    "nodes": [
+      {
+        "id": "gid://shopify/Article/1010513707357",
+        "title": "Placing the Three Volas Animal Figures Together",
+        "handle": "placing-three-animal-figurines",
+        "isPublished": true,
+        "blog": {
+          "handle": "product-guides"
+        }
+      }
+    ]
+  }
+}

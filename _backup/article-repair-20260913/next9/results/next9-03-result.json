@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010528911709",
+      "title": "Dust and Tarnish Wording on the Box",
+      "handle": "jewelry-box-dust-and-tarnish-wording",
+      "isPublished": true,
+      "tags": [
+        "accessories",
+        "buying guide",
+        "default variant",
+        "dust-free jewellery box",
+        "honest listing",
+        "listed protection",
+        "product guide",
+        "tarnish listing",
+        "Volas jewellery box",
+        "zip case"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0013_Gemini_Generated_Image_7rpisl7rpisl7rpi_e177d274-70cb-408a-bb0d-179b61b96f14.jpg?v=1789318701",
+        "altText": "Open black jewellery case with a cream lining, earring holes and ring slots"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

@@ -1,0 +1,109 @@
+[
+  {
+    "handle": "cc-color-correcting-tinted-serum-hydrating-light-coverage-skin-tone-evener-cc-cream",
+    "status": "updated",
+    "linked": 5,
+    "errors": []
+  },
+  {
+    "handle": "step-by-step-brightening-skin-moisturizing-liquid-foundation",
+    "status": "already_linked"
+  },
+  {
+    "handle": "bamboo-mattress-topper",
+    "status": "already_linked"
+  },
+  {
+    "handle": "waterproof-non-slip-pvc-shoe-covers",
+    "status": "error",
+    "linked": 2,
+    "errors": [
+      {
+        "field": [
+          "variantMedia",
+          "0",
+          "variantId"
+        ],
+        "message": "The given variant already has attached media."
+      },
+      {
+        "field": [
+          "variantMedia",
+          "1",
+          "variantId"
+        ],
+        "message": "The given variant already has attached media."
+      }
+    ]
+  },
+  {
+    "handle": "grabora-breastfeeding",
+    "status": "already_linked"
+  },
+  {
+    "handle": "sollora-portable-usb-rechargeable-bladeless-mini-fan",
+    "status": "already_linked"
+  },
+  {
+    "handle": "pet-chew-toy-with-food-dispenser",
+    "status": "updated",
+    "linked": 2,
+    "errors": []
+  },
+  {
+    "handle": "smart-ring",
+    "status": "already_linked"
+  },
+  {
+    "handle": "sollora-handmade-woven-crossbody-bag",
+    "status": "already_linked"
+  },
+  {
+    "handle": "sollora-inflatable-lumbar-reliever-adjustable-air-bag-waist-support-plate-to-relieve-lumbar-disc-and-waist-stretching-artifact-wholesale",
+    "status": "updated",
+    "linked": 2,
+    "errors": []
+  },
+  {
+    "handle": "sollora-pet-spray-massage-comb-cat-steam-comb-hair-comb",
+    "status": "updated",
+    "linked": 2,
+    "errors": []
+  },
+  {
+    "handle": "vostora-cinema-immersion-tv-backlight",
+    "status": "updated",
+    "linked": 45,
+    "errors": []
+  },
+  {
+    "handle": "womens-retro-striped-vest-and-wide-leg-pants-set",
+    "status": "updated",
+    "linked": 3,
+    "errors": []
+  },
+  {
+    "handle": "girls-faux-fur-hooded-coat",
+    "status": "already_linked"
+  },
+  {
+    "handle": "knee-compression",
+    "status": "already_linked"
+  },
+  {
+    "handle": "rotating-suction-cup-hooks-with-adhesive-backing",
+    "status": "already_linked"
+  },
+  {
+    "handle": "vostara-round-fluffy-plush-pet-bed",
+    "status": "already_linked"
+  },
+  {
+    "handle": "vostara-wireless-hair-straightening-comb-with-negative-ion-technology-1",
+    "status": "already_linked"
+  },
+  {
+    "handle": "westmore-beauty-body-coverage",
+    "status": "already_linked"
+  }
+]

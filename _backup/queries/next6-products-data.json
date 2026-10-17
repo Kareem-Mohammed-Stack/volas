@@ -1,0 +1,1051 @@
+{
+  "p1": {
+    "id": "gid://shopify/Product/16492629000541",
+    "title": "Volas LED Desk Lamp",
+    "handle": "sollora-led-desk-lamp",
+    "status": "ACTIVE",
+    "publishedAt": "2026-09-02T13:07:40Z",
+    "onlineStoreUrl": "https://www.volas.net/products/sollora-led-desk-lamp",
+    "vendor": "Sollora",
+    "productType": "",
+    "tags": [],
+    "description": ". Futuristic Magnetic Floating Design . Convenient 15W Wireless Phone Charging . Responsive Hand Gesture Operation . Colorful Multi-Mode RGB Ambient Glow . Great for Home, Office & Desk Setup",
+    "descriptionHtml": "<h3>. Futuristic Magnetic Floating Design</h3>\n<h3>. Convenient 15W Wireless Phone Charging</h3>\n<h3>. Responsive Hand Gesture Operation</h3>\n<h3>. Colorful Multi-Mode RGB Ambient Glow</h3>\n<h3>. Great for Home, Office &amp; Desk Setup</h3>",
+    "options": [
+      {
+        "name": "Title",
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "collections": {
+      "nodes": [
+        {
+          "title": "Electrics",
+          "handle": "electrics"
+        }
+      ]
+    },
+    "variants": {
+      "nodes": [
+        {
+          "title": "Default Title",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Title",
+              "value": "Default Title"
+            }
+          ]
+        }
+      ]
+    },
+    "metafields": {
+      "nodes": [
+        {
+          "namespace": "shopify",
+          "key": "color-pattern",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1863532183901\",\"gid://shopify/Metaobject/1863532249437\",\"gid://shopify/Metaobject/1886386880861\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "material",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1886387929437\",\"gid://shopify/Metaobject/1886387863901\"]"
+        },
+        {
+          "namespace": "mc-facebook",
+          "key": "google_product_category",
+          "type": "string",
+          "value": "4636"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "data",
+          "type": "json",
+          "value": "{\"reviews\":[],\"hasPre\":false,\"hasNext\":false,\"reviewSummary\":{\"id\":\"olrv2BS6o88yd8qNvAcw\",\"shopId\":\"a7r3ctOx65BF4bo09V9f\",\"productId\":16492629000541,\"createdAt\":\"2026-09-02T13:07:42.692Z\",\"five_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"four_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"three_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"two_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"one_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0}}}"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "review_avg",
+          "type": "single_line_text_field",
+          "value": "0.0"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "review_count",
+          "type": "number_integer",
+          "value": "0"
+        },
+        {
+          "namespace": "reviews",
+          "key": "rating_count",
+          "type": "number_integer",
+          "value": "0"
+        },
+        {
+          "namespace": "custom",
+          "key": "landing_images",
+          "type": "list.file_reference",
+          "value": "[\"gid://shopify/MediaImage/77035728961885\",\"gid://shopify/MediaImage/77035728994653\",\"gid://shopify/MediaImage/77035729060189\",\"gid://shopify/MediaImage/77035729027421\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "switch-control-type",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1894819529053\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "lighting-features",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1892908990813\",\"gid://shopify/Metaobject/1892950344029\",\"gid://shopify/Metaobject/1894483362141\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "mounting-type",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1892902273373\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "power-source",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1892908859741\"]"
+        }
+      ]
+    },
+    "featuredMedia": {
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0000s_0005_Gemini_Generated_Image_utwjiutwjiutwjiu.jpg?v=1788454099",
+        "altText": "",
+        "width": 1080,
+        "height": 1080
+      }
+    },
+    "media": {
+      "nodes": [
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0000s_0005_Gemini_Generated_Image_utwjiutwjiutwjiu.jpg?v=1788454099",
+            "altText": "",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Gemini_Generated_Image_utwjiutwjiutwjiu_copy.jpg?v=1788354463",
+            "altText": "",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/5cc84cf9-af2b-4432-8261-d165da604f8f.webp?v=1788354462",
+            "altText": "",
+            "width": 800,
+            "height": 800
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/13c5baae-da8e-4820-9674-77be06b73f47.webp?v=1788354462",
+            "altText": "",
+            "width": 800,
+            "height": 800
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/1fd95bc6-2100-4736-8277-cb7284dbbed0_107e8fb6-d349-40e1-955d-f30b4df90d0d.webp?v=1788354462",
+            "altText": "",
+            "width": 800,
+            "height": 800
+          }
+        }
+      ]
+    }
+  },
+  "p2": {
+    "id": "gid://shopify/Product/16492629066077",
+    "title": "Volas Neakasa P1 Pro Pet Grooming Clipper",
+    "handle": "sollora-hair-washing-brush-and-shampoo-comb",
+    "status": "ACTIVE",
+    "publishedAt": "2026-09-02T13:07:41Z",
+    "onlineStoreUrl": "https://www.volas.net/products/sollora-hair-washing-brush-and-shampoo-comb",
+    "vendor": "Sollora",
+    "productType": "",
+    "tags": [],
+    "description": ". Complete All-in-One Pet Grooming Solution . Strong Vacuum Power for Cleaner Grooming . Professional Tools for Trimming & Styling . Quiet Operation for Stress-Free Grooming . Suitable for Cats, Dogs & Other Pets",
+    "descriptionHtml": "<div class=\"qMYqUG_convSearchResultHighlightRoot\">\n<div class=\"\">\n<section class=\"text-token-text-primary w-full focus:outline-none has-data-writing-block:pointer-events-none [&amp;:has([data-writing-block])&gt;*]:pointer-events-auto R6Vx5W_threadScrollVars scroll-mb-[calc(var(--scroll-root-safe-area-inset-bottom,0px)+var(--thread-response-height))] scroll-mt-[calc(var(--header-height)+min(200px,max(70px,20svh)))]\" dir=\"auto\">\n<div class=\"text-base my-auto mx-auto pb-10 [--thread-content-margin:var(--thread-content-margin-xs,calc(var(--spacing)*4))] @w-sm/main:[--thread-content-margin:var(--thread-content-margin-sm,calc(var(--spacing)*6))] @w-lg/main:[--thread-content-margin:var(--thread-content-margin-lg,calc(var(--spacing)*16))] px-(--thread-content-margin)\">\n<div class=\"[--thread-content-max-width:40rem] @w-lg/main:[--thread-content-max-width:48rem] mx-auto max-w-(--thread-content-max-width) flex-1 group/turn-messages focus-visible:outline-hidden relative flex w-full min-w-0 flex-col agent-turn\">\n<div class=\"flex max-w-full flex-col gap-4 grow\">\n<div dir=\"auto\" class=\"min-h-8 text-message relative flex w-full flex-col items-end gap-2 text-start break-words whitespace-normal outline-none keyboard-focused:focus-ring [.text-message+&amp;]:mt-1\" tabindex=\"0\">\n<div class=\"flex w-full flex-col gap-1 empty:hidden\">\n<div class=\"markdown prose dark:prose-invert wrap-break-word w-full light markdown-new-styling\">\n<ul>\n<li>\n<h3>. Complete All-in-One Pet Grooming Solution</h3>\n<h3>. Strong Vacuum Power for Cleaner Grooming</h3>\n<h3>. Professional Tools for Trimming &amp; Styling</h3>\n<h3>. Quiet Operation for Stress-Free Grooming</h3>\n<h3>. Suitable for Cats, Dogs &amp; Other Pets</h3>\n</li>\n</ul>\n</div>\n</div>\n</div>\n</div>\n<div class=\"mt-3 w-full empty:hidden\">\n<div class=\"text-center\"><br></div>\n</div>\n</div>\n</div>\n</section>\n</div>\n</div>",
+    "options": [
+      {
+        "name": "Title",
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "collections": {
+      "nodes": [
+        {
+          "title": "Electrics",
+          "handle": "electrics"
+        }
+      ]
+    },
+    "variants": {
+      "nodes": [
+        {
+          "title": "Default Title",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Title",
+              "value": "Default Title"
+            }
+          ]
+        }
+      ]
+    },
+    "metafields": {
+      "nodes": [
+        {
+          "namespace": "mc-facebook",
+          "key": "google_product_category",
+          "type": "string",
+          "value": "6385"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "data",
+          "type": "json",
+          "value": "{\"reviews\":[],\"hasPre\":false,\"hasNext\":false,\"reviewSummary\":{\"id\":\"lgJ2K03y1XiZ3uM3M1Js\",\"shopId\":\"a7r3ctOx65BF4bo09V9f\",\"productId\":16492629066077,\"createdAt\":\"2026-09-02T13:07:43.856Z\",\"five_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"four_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"three_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"two_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"one_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0}}}"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "review_avg",
+          "type": "single_line_text_field",
+          "value": "0.0"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "review_count",
+          "type": "number_integer",
+          "value": "0"
+        },
+        {
+          "namespace": "reviews",
+          "key": "rating_count",
+          "type": "number_integer",
+          "value": "0"
+        },
+        {
+          "namespace": "custom",
+          "key": "landing_images",
+          "type": "list.file_reference",
+          "value": "[\"gid://shopify/MediaImage/77028989239645\",\"gid://shopify/MediaImage/77028989469021\",\"gid://shopify/MediaImage/77028989337949\",\"gid://shopify/MediaImage/77028989403485\"]"
+        }
+      ]
+    },
+    "featuredMedia": {
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0056_Vostara_Neakasa_P1_Pro_Pet_Grooming_Clipper.jpg?v=1788443620",
+        "altText": "",
+        "width": 1080,
+        "height": 1080
+      }
+    },
+    "media": {
+      "nodes": [
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0056_Vostara_Neakasa_P1_Pro_Pet_Grooming_Clipper.jpg?v=1788443620",
+            "altText": "",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_-_Copy_0021_Vostara_Neakasa_P1_Pro_Pet_Grooming_Clipper.jpg?v=1788354464",
+            "altText": "",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/345a9b7f-d72f-4f53-9a48-60463d173874.webp?v=1788354464",
+            "altText": "",
+            "width": 864,
+            "height": 864
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/15f1232a-d990-49fb-be17-46f21ea13a7b.webp?v=1788354463",
+            "altText": "",
+            "width": 636,
+            "height": 636
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/0b6dc9bf-dda5-45dc-b32b-cd1127e4eb6b.webp?v=1788354463",
+            "altText": "",
+            "width": 591,
+            "height": 591
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/b0f3dbd7-7891-4018-b266-43beaf46837b.webp?v=1788354463",
+            "altText": "",
+            "width": 800,
+            "height": 800
+          }
+        }
+      ]
+    }
+  },
+  "p3": {
+    "id": "gid://shopify/Product/16492629131613",
+    "title": "Volas Animal Shape Rechargeable Night Light",
+    "handle": "sollora-animal-shape-rechargeable-night-light",
+    "status": "ACTIVE",
+    "publishedAt": "2026-09-02T13:07:42Z",
+    "onlineStoreUrl": "https://www.volas.net/products/sollora-animal-shape-rechargeable-night-light",
+    "vendor": "Sollora",
+    "productType": "",
+    "tags": [],
+    "description": ". Gentle & Comfortable Eye-Safe Illumination . Convenient USB Rechargeable Power . Three Customizable Brightness Modes . Cute & Charming Animal-Inspired Design . Ideal for Bedrooms, Nurseries & Kids' Rooms",
+    "descriptionHtml": "<div class=\"\">\n<section class=\"text-token-text-primary w-full focus:outline-none has-data-writing-block:pointer-events-none [&amp;:has([data-writing-block])&gt;*]:pointer-events-auto R6Vx5W_threadScrollVars scroll-mb-[calc(var(--scroll-root-safe-area-inset-bottom,0px)+var(--thread-response-height))] scroll-mt-(--sticky-padding-top)\" dir=\"auto\"></section>\n<h3>. Gentle &amp; Comfortable Eye-Safe Illumination</h3>\n<h3>. Convenient USB Rechargeable Power</h3>\n<h3>. Three Customizable Brightness Modes</h3>\n<h3>. Cute &amp; Charming Animal-Inspired Design</h3>\n<h3>. Ideal for Bedrooms, Nurseries &amp; Kids' Rooms</h3>\n<br>\n</div>",
+    "options": [
+      {
+        "name": "Title",
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "collections": {
+      "nodes": [
+        {
+          "title": "New Arrivals",
+          "handle": "new-arrivals"
+        },
+        {
+          "title": "Electrics",
+          "handle": "electrics"
+        }
+      ]
+    },
+    "variants": {
+      "nodes": [
+        {
+          "title": "Default Title",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Title",
+              "value": "Default Title"
+            }
+          ]
+        }
+      ]
+    },
+    "metafields": {
+      "nodes": [
+        {
+          "namespace": "shopify",
+          "key": "color-pattern",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1863532249437\",\"gid://shopify/Metaobject/1886387405149\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "material",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1886387929437\"]"
+        },
+        {
+          "namespace": "mc-facebook",
+          "key": "google_product_category",
+          "type": "string",
+          "value": "505826"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "data",
+          "type": "json",
+          "value": "{\"reviews\":[],\"hasPre\":false,\"hasNext\":false,\"reviewSummary\":{\"id\":\"L4RVj3rR3Dj26vaOVzAy\",\"shopId\":\"a7r3ctOx65BF4bo09V9f\",\"productId\":16492629131613,\"createdAt\":\"2026-09-02T13:07:44.999Z\",\"five_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"four_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"three_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"two_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"one_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0}}}"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "review_avg",
+          "type": "single_line_text_field",
+          "value": "0.0"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "review_count",
+          "type": "number_integer",
+          "value": "0"
+        },
+        {
+          "namespace": "reviews",
+          "key": "rating_count",
+          "type": "number_integer",
+          "value": "0"
+        },
+        {
+          "namespace": "custom",
+          "key": "landing_images",
+          "type": "list.file_reference",
+          "value": "[\"gid://shopify/MediaImage/77000926265693\",\"gid://shopify/MediaImage/77000926232925\",\"gid://shopify/MediaImage/77000926167389\",\"gid://shopify/MediaImage/77000926200157\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "mounting-type",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1892902273373\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "power-source",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1892902175069\",\"gid://shopify/Metaobject/1892908859741\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "light-temperature",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1892908892509\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "suitable-location",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1892908958045\",\"gid://shopify/Metaobject/1892909121885\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "brightness-levels",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1892908925277\",\"gid://shopify/Metaobject/1892909023581\",\"gid://shopify/Metaobject/1892909089117\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "lighting-features",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1892908990813\",\"gid://shopify/Metaobject/1892909056349\"]"
+        }
+      ]
+    },
+    "featuredMedia": {
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0071_Vostara_Animal_Shape_Rechargeable_Night_Light.jpg?v=1788443557",
+        "altText": "",
+        "width": 1080,
+        "height": 1080
+      }
+    },
+    "media": {
+      "nodes": [
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0071_Vostara_Animal_Shape_Rechargeable_Night_Light.jpg?v=1788443557",
+            "altText": "",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_-_Copy_0016_Vostara_Animal_Shape_Rechargeable_Night_Light.jpg?v=1788354465",
+            "altText": "",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/555.webp?v=1788354465",
+            "altText": "",
+            "width": 800,
+            "height": 800
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/555555.webp?v=1788354465",
+            "altText": "",
+            "width": 800,
+            "height": 800
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/5_db6fbeda-33d7-4bbd-aad1-eb7d80517282.webp?v=1788354464",
+            "altText": "",
+            "width": 800,
+            "height": 800
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/55.webp?v=1788354465",
+            "altText": "",
+            "width": 800,
+            "height": 800
+          }
+        }
+      ]
+    }
+  },
+  "p4": {
+    "id": "gid://shopify/Product/16492629262685",
+    "title": "Volas \"Rotating Starry Sky Projection Night Light \"",
+    "handle": "sollorarotating-starry-sky-projection-night-light",
+    "status": "ACTIVE",
+    "publishedAt": "2026-09-02T13:07:43Z",
+    "onlineStoreUrl": "https://www.volas.net/products/sollorarotating-starry-sky-projection-night-light",
+    "vendor": "Sollora",
+    "productType": "",
+    "tags": [],
+    "description": ". Captivating Starry Sky Projection Experience . Rotating Display with Multiple Dreamy Themes . USB Powered with Rechargeable Battery Options . Adjustable Brightness for Customized Ambience . Ideal for Bedrooms & Stylish Home Décor",
+    "descriptionHtml": "<div class=\"\">\n<section class=\"text-token-text-primary w-full focus:outline-none has-data-writing-block:pointer-events-none [&amp;:has([data-writing-block])&gt;*]:pointer-events-auto R6Vx5W_threadScrollVars scroll-mb-[calc(var(--scroll-root-safe-area-inset-bottom,0px)+var(--thread-response-height))] scroll-mt-(--sticky-padding-top)\" dir=\"auto\"></section>\n<h3>. Captivating Starry Sky Projection Experience</h3>\n<h3>. Rotating Display with Multiple Dreamy Themes</h3>\n<h3>. USB Powered with Rechargeable Battery Options</h3>\n<h3>. Adjustable Brightness for Customized Ambience</h3>\n<h3>. Ideal for Bedrooms &amp; Stylish Home Décor</h3>\n<br>\n</div>",
+    "options": [
+      {
+        "name": "Title",
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "collections": {
+      "nodes": [
+        {
+          "title": "New Arrivals",
+          "handle": "new-arrivals"
+        },
+        {
+          "title": "Electrics",
+          "handle": "electrics"
+        }
+      ]
+    },
+    "variants": {
+      "nodes": [
+        {
+          "title": "Default Title",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Title",
+              "value": "Default Title"
+            }
+          ]
+        }
+      ]
+    },
+    "metafields": {
+      "nodes": [
+        {
+          "namespace": "shopify",
+          "key": "material",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1886387929437\"]"
+        },
+        {
+          "namespace": "mc-facebook",
+          "key": "google_product_category",
+          "type": "string",
+          "value": "505826"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "data",
+          "type": "json",
+          "value": "{\"reviews\":[],\"hasPre\":false,\"hasNext\":false,\"reviewSummary\":{\"id\":\"8xuUInLZnKA8gVFWPhET\",\"shopId\":\"a7r3ctOx65BF4bo09V9f\",\"productId\":16492629262685,\"createdAt\":\"2026-09-02T13:07:46.064Z\",\"five_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"four_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"three_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"two_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"one_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0}}}"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "review_avg",
+          "type": "single_line_text_field",
+          "value": "0.0"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "review_count",
+          "type": "number_integer",
+          "value": "0"
+        },
+        {
+          "namespace": "reviews",
+          "key": "rating_count",
+          "type": "number_integer",
+          "value": "0"
+        },
+        {
+          "namespace": "custom",
+          "key": "landing_images",
+          "type": "list.file_reference",
+          "value": "[\"gid://shopify/MediaImage/77001485091165\",\"gid://shopify/MediaImage/77001485255005\",\"gid://shopify/MediaImage/77001485287773\",\"gid://shopify/MediaImage/77001485123933\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "lighting-features",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1892909056349\",\"gid://shopify/Metaobject/1892950344029\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "suitable-location",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1892908958045\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "switch-control-type",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1892950376797\"]"
+        }
+      ]
+    },
+    "featuredMedia": {
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0027_Vostara_Rotating_Starry_Sky_Projection_Night_Light.jpg?v=1788443390",
+        "altText": "",
+        "width": 1080,
+        "height": 1080
+      }
+    },
+    "media": {
+      "nodes": [
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0027_Vostara_Rotating_Starry_Sky_Projection_Night_Light.jpg?v=1788443390",
+            "altText": "",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_-_Copy_0061_Vostara_Rotating_Starry_Sky_Projection_Night_Light.jpg?v=1788354467",
+            "altText": "",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/07b4b5ff-edeb-48fa-b8e2-178dffd4fd92_8830760c-3d51-49cd-b914-d6fc632aa8e0.webp?v=1788354466",
+            "altText": "",
+            "width": 800,
+            "height": 800
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/98b7eaa5-94b0-4427-bf0d-3e571ef5aa31.webp?v=1788354466",
+            "altText": "",
+            "width": 1200,
+            "height": 1200
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/d334dd16-9ec7-4cf2-b84e-ccf80930631f.webp?v=1788354466",
+            "altText": "",
+            "width": 800,
+            "height": 800
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/c3a5bde0-9abe-41d1-980c-3bdebb9c00b2.webp?v=1788354466",
+            "altText": "",
+            "width": 1200,
+            "height": 1200
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/8936fc8a-ef5e-43ab-a6b3-0d541cee9503.webp?v=1788354467",
+            "altText": "",
+            "width": 1200,
+            "height": 1200
+          }
+        }
+      ]
+    }
+  },
+  "p5": {
+    "id": "gid://shopify/Product/16492629360989",
+    "title": "Volas Electric Heating Ankle Protector with Vibration Massage and Graphene Technology",
+    "handle": "sollora-electric-heating-ankle-protector-with-vibration-massage-and-graphene-technology",
+    "status": "ACTIVE",
+    "publishedAt": "2026-09-02T13:07:45Z",
+    "onlineStoreUrl": "https://www.volas.net/products/sollora-electric-heating-ankle-protector-with-vibration-massage-and-graphene-technology",
+    "vendor": "Sollora",
+    "productType": "",
+    "tags": [],
+    "description": ". Advanced Graphene-Based Heat Therapy . Gentle Vibration for Relaxing Massage . Customizable Temperature Settings . Targeted Comfort for Multiple Body Areas . Lightweight Design for Comfortable Wear",
+    "descriptionHtml": "<div class=\"qMYqUG_convSearchResultHighlightRoot\">\n<div class=\"\">\n<section class=\"text-token-text-primary w-full focus:outline-none has-data-writing-block:pointer-events-none [&amp;:has([data-writing-block])&gt;*]:pointer-events-auto R6Vx5W_threadScrollVars scroll-mb-[calc(var(--scroll-root-safe-area-inset-bottom,0px)+var(--thread-response-height))] scroll-mt-[calc(var(--header-height)+min(200px,max(70px,20svh)))]\" dir=\"auto\">\n<div class=\"text-base my-auto mx-auto pb-10 [--thread-content-margin:var(--thread-content-margin-xs,calc(var(--spacing)*4))] @w-sm/main:[--thread-content-margin:var(--thread-content-margin-sm,calc(var(--spacing)*6))] @w-lg/main:[--thread-content-margin:var(--thread-content-margin-lg,calc(var(--spacing)*16))] px-(--thread-content-margin)\">\n<div class=\"[--thread-content-max-width:40rem] @w-lg/main:[--thread-content-max-width:48rem] mx-auto max-w-(--thread-content-max-width) flex-1 group/turn-messages focus-visible:outline-hidden relative flex w-full min-w-0 flex-col agent-turn\">\n<div class=\"flex max-w-full flex-col gap-4 grow\">\n<div dir=\"auto\" class=\"min-h-8 text-message relative flex w-full flex-col items-end gap-2 text-start break-words whitespace-normal outline-none keyboard-focused:focus-ring [.text-message+&amp;]:mt-1\" tabindex=\"0\">\n<div class=\"flex w-full flex-col gap-1 empty:hidden\">\n<div class=\"markdown prose dark:prose-invert wrap-break-word w-full light markdown-new-styling\">\n<h3>. Advanced Graphene-Based Heat Therapy</h3>\n<h3>. Gentle Vibration for Relaxing Massage</h3>\n<h3>. Customizable Temperature Settings</h3>\n<h3>. Targeted Comfort for Multiple Body Areas</h3>\n<h3>. Lightweight Design for Comfortable Wear</h3>\n</div>\n</div>\n</div>\n</div>\n<div class=\"mt-3 w-full empty:hidden\">\n<div class=\"text-center\"><br></div>\n</div>\n</div>\n</div>\n</section>\n</div>\n</div>",
+    "options": [
+      {
+        "name": "Title",
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "collections": {
+      "nodes": [
+        {
+          "title": "Best sellers",
+          "handle": "best-sellers"
+        }
+      ]
+    },
+    "variants": {
+      "nodes": [
+        {
+          "title": "Default Title",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Title",
+              "value": "Default Title"
+            }
+          ]
+        }
+      ]
+    },
+    "metafields": {
+      "nodes": [
+        {
+          "namespace": "shopify",
+          "key": "color-pattern",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1702398886237\",\"gid://shopify/Metaobject/1863532183901\"]"
+        },
+        {
+          "namespace": "mc-facebook",
+          "key": "google_product_category",
+          "type": "string",
+          "value": "6205"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "data",
+          "type": "json",
+          "value": "{\"reviews\":[],\"hasPre\":false,\"hasNext\":false,\"reviewSummary\":{\"id\":\"fKviGCVntjcOerPB6LKF\",\"shopId\":\"a7r3ctOx65BF4bo09V9f\",\"productId\":16492629360989,\"createdAt\":\"2026-09-02T13:07:47.624Z\",\"five_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"four_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"three_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"two_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"one_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0}}}"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "review_avg",
+          "type": "single_line_text_field",
+          "value": "0.0"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "review_count",
+          "type": "number_integer",
+          "value": "0"
+        },
+        {
+          "namespace": "reviews",
+          "key": "rating_count",
+          "type": "number_integer",
+          "value": "0"
+        },
+        {
+          "namespace": "custom",
+          "key": "landing_images",
+          "type": "list.file_reference",
+          "value": "[\"gid://shopify/MediaImage/77001493840221\",\"gid://shopify/MediaImage/77001495150941\",\"gid://shopify/MediaImage/77001494397277\",\"gid://shopify/MediaImage/77001495085405\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "treatment-objective",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1892900864349\",\"gid://shopify/Metaobject/1892900962653\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "usage-type",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1892950835549\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "therapy-temperature-type",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1892950802781\",\"gid://shopify/Metaobject/1892950868317\"]"
+        }
+      ]
+    },
+    "featuredMedia": {
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0065_Vostara_Electric_Heating_Ankle_Protector_with_Vibration_Massage_and_Graphene_Technology.jpg?v=1788443354",
+        "altText": "",
+        "width": 1080,
+        "height": 1080
+      }
+    },
+    "media": {
+      "nodes": [
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0065_Vostara_Electric_Heating_Ankle_Protector_with_Vibration_Massage_and_Graphene_Technology.jpg?v=1788443354",
+            "altText": "",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_-_Copy_0010_Vostara_Electric_Heating_Ankle_Protector_with_Vibration_Massage_and_Graphene_Technology.jpg?v=1788354468",
+            "altText": "",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/QQQQ_884c6f23-a35f-434b-a40e-f712a2d30497.webp?v=1788354468",
+            "altText": "",
+            "width": 800,
+            "height": 800
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/QQQ_d5ccd868-e762-41f3-a640-ba7b0b9610f4.webp?v=1788354467",
+            "altText": "",
+            "width": 800,
+            "height": 800
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/QQ_d1543864-d88c-4087-94d4-c2e408670e46.webp?v=1788354467",
+            "altText": "",
+            "width": 800,
+            "height": 800
+          }
+        }
+      ]
+    }
+  },
+  "p6": {
+    "id": "gid://shopify/Product/16492629459293",
+    "title": "Volas LED Nail Lamp with Red Light Technology",
+    "handle": "sollora-led-nail-lamp-with-red-light-technology",
+    "status": "ACTIVE",
+    "publishedAt": "2026-09-02T13:07:46Z",
+    "onlineStoreUrl": "https://www.volas.net/products/sollora-led-nail-lamp-with-red-light-technology",
+    "vendor": "Sollora",
+    "productType": "",
+    "tags": [],
+    "description": ". Rapid LED-Powered Nail Drying . 66 High-Intensity LED Light Beads . Convenient Automatic Timer Controls . Gentle Red-Light Comfort Technology . Professional-Grade Gel Polish Curing",
+    "descriptionHtml": "<div class=\"qMYqUG_convSearchResultHighlightRoot\">\n<div class=\"\">\n<section class=\"text-token-text-primary w-full focus:outline-none has-data-writing-block:pointer-events-none [&amp;:has([data-writing-block])&gt;*]:pointer-events-auto R6Vx5W_threadScrollVars scroll-mb-[calc(var(--scroll-root-safe-area-inset-bottom,0px)+var(--thread-response-height))] scroll-mt-[calc(var(--header-height)+min(200px,max(70px,20svh)))]\" dir=\"auto\">\n<div class=\"text-base my-auto mx-auto pb-10 [--thread-content-margin:var(--thread-content-margin-xs,calc(var(--spacing)*4))] @w-sm/main:[--thread-content-margin:var(--thread-content-margin-sm,calc(var(--spacing)*6))] @w-lg/main:[--thread-content-margin:var(--thread-content-margin-lg,calc(var(--spacing)*16))] px-(--thread-content-margin)\">\n<div class=\"[--thread-content-max-width:40rem] @w-lg/main:[--thread-content-max-width:48rem] mx-auto max-w-(--thread-content-max-width) flex-1 group/turn-messages focus-visible:outline-hidden relative flex w-full min-w-0 flex-col agent-turn\">\n<div class=\"flex max-w-full flex-col gap-4 grow\">\n<div dir=\"auto\" class=\"min-h-8 text-message relative flex w-full flex-col items-end gap-2 text-start break-words whitespace-normal outline-none keyboard-focused:focus-ring [.text-message+&amp;]:mt-1\" tabindex=\"0\">\n<div class=\"flex w-full flex-col gap-1 empty:hidden\">\n<div class=\"markdown prose dark:prose-invert wrap-break-word w-full light markdown-new-styling\">\n<ul>\n<li>\n<h3>. Rapid LED-Powered Nail Drying</h3>\n<h3>. 66 High-Intensity LED Light Beads</h3>\n<h3>. Convenient Automatic Timer Controls</h3>\n<h3>. Gentle Red-Light Comfort Technology</h3>\n<h3>. Professional-Grade Gel Polish Curing</h3>\n</li>\n</ul>\n</div>\n</div>\n</div>\n</div>\n<div class=\"mt-3 w-full empty:hidden\">\n<div class=\"text-center\"><br></div>\n</div>\n</div>\n</div>\n</section>\n</div>\n</div>",
+    "options": [
+      {
+        "name": "Title",
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "collections": {
+      "nodes": [
+        {
+          "title": "Electrics",
+          "handle": "electrics"
+        }
+      ]
+    },
+    "variants": {
+      "nodes": [
+        {
+          "title": "Default Title",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Title",
+              "value": "Default Title"
+            }
+          ]
+        }
+      ]
+    },
+    "metafields": {
+      "nodes": [
+        {
+          "namespace": "shopify",
+          "key": "material",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1886387929437\"]"
+        },
+        {
+          "namespace": "mc-facebook",
+          "key": "google_product_category",
+          "type": "string",
+          "value": "5880"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "data",
+          "type": "json",
+          "value": "{\"reviews\":[],\"hasPre\":false,\"hasNext\":false,\"reviewSummary\":{\"id\":\"i3GEofPd5NCZRWNW15Vl\",\"shopId\":\"a7r3ctOx65BF4bo09V9f\",\"productId\":16492629459293,\"createdAt\":\"2026-09-02T13:07:48.649Z\",\"five_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"four_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"three_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"two_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"one_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0}}}"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "review_avg",
+          "type": "single_line_text_field",
+          "value": "0.0"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "review_count",
+          "type": "number_integer",
+          "value": "0"
+        },
+        {
+          "namespace": "reviews",
+          "key": "rating_count",
+          "type": "number_integer",
+          "value": "0"
+        },
+        {
+          "namespace": "custom",
+          "key": "landing_images",
+          "type": "list.file_reference",
+          "value": "[\"gid://shopify/MediaImage/77001495609693\",\"gid://shopify/MediaImage/77001494954333\",\"gid://shopify/MediaImage/77001494987101\",\"gid://shopify/MediaImage/77001495019869\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "shape",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1892950966621\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "light-source",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1892913938781\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "usage-type",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1892950999389\"]"
+        }
+      ]
+    },
+    "featuredMedia": {
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0059_Vostara_LED_Nail_Lamp_with_Red_Light_Technology_43c303a6-2cbb-4ddb-b163-bd53c1e02f0a.jpg?v=1788443297",
+        "altText": "",
+        "width": 1080,
+        "height": 1080
+      }
+    },
+    "media": {
+      "nodes": [
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0059_Vostara_LED_Nail_Lamp_with_Red_Light_Technology_43c303a6-2cbb-4ddb-b163-bd53c1e02f0a.jpg?v=1788443297",
+            "altText": "",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_-_Copy_0024_Vostara_LED_Nail_Lamp_with_Red_Light_Technology.jpg?v=1788354469",
+            "altText": "",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/dddd_2eca98c7-0114-4195-a4a8-27278a417099.webp?v=1788354468",
+            "altText": "",
+            "width": 684,
+            "height": 684
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/ddd.webp?v=1788354469",
+            "altText": "",
+            "width": 800,
+            "height": 800
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/d_fa22a3bd-6171-45c3-89eb-21e69d992c81.webp?v=1788354469",
+            "altText": "",
+            "width": 800,
+            "height": 800
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/dd_4949c85c-1e49-4563-b04b-938aee5b189f.webp?v=1788354469",
+            "altText": "",
+            "width": 800,
+            "height": 800
+          }
+        }
+      ]
+    }
+  }
+}

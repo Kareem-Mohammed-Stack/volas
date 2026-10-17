@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010523079005",
+      "title": "Ankle Title Versus Multiple Body Areas",
+      "handle": "ankle-wrap-multiple-body-areas",
+      "isPublished": true,
+      "tags": [
+        "ankle wrap listing",
+        "Best sellers",
+        "buying guide",
+        "default variant",
+        "heated wrap",
+        "honest listing",
+        "multiple body areas",
+        "product guide",
+        "title versus copy",
+        "Volas ankle wrap"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0065_Vostara_Electric_Heating_Ankle_Protector_with_Vibration_Massage_and_Graphene_Technology_09120471-aadd-41fe-90ee-9a0dd486d37d.jpg?v=1789315847",
+        "altText": "Dark grey wrap with a black control panel showing 38"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

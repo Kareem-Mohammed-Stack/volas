@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "What IPX7 Means on the Volas Karaoke Speaker Listing",
+    "handle": "what-ipx7-means-karaoke-speaker",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "The listing says IPX7 waterproof and durable design. It does not publish a test time or a swimming use.",
+    "tags": [
+      "IPX7 speaker",
+      "waterproof karaoke speaker",
+      "Volas karaoke",
+      "Electrics",
+      "durable speaker",
+      "listed water rating",
+      "portable speaker",
+      "buying guide",
+      "honest listing",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0048_d27a10ca-ecd9-402a-b515-d6fcd676abfe.jpg?v=1788445589",
+      "altText": "Small cream speaker with a tan handle beside a matching microphone"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/sollora-portable-bluetooth-karaoke-speaker-with-microphone\">Volas Portable Bluetooth Karaoke Speaker with Microphone</a> listing includes IPX7 waterproof and durable design.</p>\n<p>IPX7 is the rating written on the page. This article will not add a depth or a minute count. Keep charging ports dry unless a booklet says otherwise. Durable is listing copy, not a drop-test score.</p>\n<p>Read the <a href=\"https://www.volas.net/products/sollora-portable-bluetooth-karaoke-speaker-with-microphone\">Volas karaoke details</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492627853661"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "sollora-portable-bluetooth-karaoke-speaker-with-microphone"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "3"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "IPX7 waterproof karaoke speaker"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-003"
+      }
+    ]
+  }
+}

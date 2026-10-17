@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010526388573",
+      "title": "Adjustable Telescopic Height on the Stool",
+      "handle": "adjustable-telescopic-folding-stool",
+      "isPublished": true,
+      "tags": [
+        "adjustable height stool",
+        "buying guide",
+        "default variant",
+        "honest listing",
+        "how-to",
+        "listed height",
+        "portable seat",
+        "product guide",
+        "telescopic folding stool",
+        "Volas stool"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0000s_0014_281d1cfbc36899fdd93f70c019a10f4d_fabdb139-da0a-4c13-9dae-410d5d6e606c.jpg?v=1789317431",
+        "altText": "Cream telescopic folding stool with a black carry strap"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "Eye-Safe Wording on the Volas Night Light",
+    "handle": "animal-night-light-eye-safe-wording",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "Gentle and comfortable eye-safe illumination is listing copy, not an eye-test result.",
+    "tags": [
+      "eye-safe listing",
+      "gentle night light",
+      "Volas night light",
+      "New Arrivals",
+      "honest listing",
+      "buying guide",
+      "default variant",
+      "Electrics",
+      "kids room",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0071_Vostara_Animal_Shape_Rechargeable_Night_Light.jpg?v=1788443557",
+      "altText": "Cream dog-shaped night light lying down with closed eyes"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/sollora-animal-shape-rechargeable-night-light\">Volas Animal Shape Rechargeable Night Light</a> listing says gentle and comfortable eye-safe illumination.</p>\n<p>Those words are merchant copy, not a clinical rating. Place it where a child cannot pull a cable. This article will not claim a sleep or eye result.</p>\n<p>See the <a href=\"https://www.volas.net/products/sollora-animal-shape-rechargeable-night-light\">Volas night light details</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492629131613"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "sollora-animal-shape-rechargeable-night-light"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "5"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "eye-safe night light listing"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-006"
+      }
+    ]
+  }
+}

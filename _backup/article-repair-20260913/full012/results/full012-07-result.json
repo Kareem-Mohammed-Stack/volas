@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010602541405",
+      "title": "Astronomy Gift Wording on the Necklace",
+      "handle": "solar-system-necklace-gift-wording",
+      "isPublished": true,
+      "tags": [
+        "accessories",
+        "astronomy necklace listing",
+        "buying guide",
+        "Design option",
+        "gift wording",
+        "glass globe",
+        "honest listing",
+        "product guide",
+        "space fans pendant",
+        "Volas necklace"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0010_Gemini_Generated_Image_r8rnl6r8rnl6r8rn_2529421e-bd11-465a-9a24-0cdd0cb8e360.jpg?v=1789384202",
+        "altText": "Round glass planet pendant on a silver chain"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

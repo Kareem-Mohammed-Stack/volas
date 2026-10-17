@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010519933277",
+      "title": "What Natural Wooden Construction Means Here",
+      "handle": "what-wooden-fishing-game-means",
+      "isPublished": true,
+      "tags": [
+        "buying guide",
+        "default variant",
+        "honest listing",
+        "kids game",
+        "natural wood listing",
+        "photo vs title",
+        "product guide",
+        "sturdy listing",
+        "Volas fishing game",
+        "wooden fishing game"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0002_c9b76e26-babf-4b94-bd21-05332606cc65.jpg?v=1789314951",
+        "altText": "Round blue tub with a white handle labelled fishing game"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

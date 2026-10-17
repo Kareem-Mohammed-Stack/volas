@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "How the Adjustable Straps Are Listed on the Walking Pillow",
+    "handle": "walking-pillow-adjustable-straps",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "The listing says adjustable straps for a snug fit. It does not show the strap path or a chest size.",
+    "tags": [
+      "adjustable walking pillow",
+      "snug fit straps",
+      "Volas walking pillow",
+      "toddler pad",
+      "how-to",
+      "listed straps",
+      "buying guide",
+      "default variant",
+      "wearable pillow",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0061_Vostara_Infant_Anti-Fall_Head_Protection_Pillow.jpg?v=1788444230",
+      "altText": "White and green turtle-shaped wearable pad with a ring head and a shell back"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/sollora-infant-anti-fall-head-protection-pillow\">Volas Infant Anti-Fall Head Protection Pillow</a> listing includes adjustable straps for a snug fit.</p>\n<p>The first photo does not show the straps clearly. Check the other images for how it sits on a child. Snug is not a measurement. An adult should fit it and stay with the child.</p>\n<p>Open the <a href=\"https://www.volas.net/products/sollora-infant-anti-fall-head-protection-pillow\">Volas walking pillow</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492628148573"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "sollora-infant-anti-fall-head-protection-pillow"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "3"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "adjustable toddler walking pillow"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-004"
+      }
+    ]
+  }
+}

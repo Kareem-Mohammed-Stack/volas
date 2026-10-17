@@ -1,0 +1,14 @@
+{
+  "blogs": {
+    "nodes": [
+      {
+        "id": "gid://shopify/Blog/125944463709",
+        "handle": "news"
+      },
+      {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides"
+      }
+    ]
+  }
+}

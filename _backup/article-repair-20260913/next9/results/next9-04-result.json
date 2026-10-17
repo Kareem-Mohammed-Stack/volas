@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010528944477",
+      "title": "Chic Everyday Look on the Jewellery Box",
+      "handle": "chic-everyday-jewelry-box",
+      "isPublished": true,
+      "tags": [
+        "accessories",
+        "black case",
+        "buying guide",
+        "chic jewellery box",
+        "default variant",
+        "everyday jewellery case",
+        "honest listing",
+        "listed look",
+        "product guide",
+        "Volas jewellery box"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0013_Gemini_Generated_Image_7rpisl7rpisl7rpi_572e39d2-2fda-4031-9fc5-fd65001b77bf.jpg?v=1789318705",
+        "altText": "Open black jewellery case with a cream lining, earring holes and ring slots"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

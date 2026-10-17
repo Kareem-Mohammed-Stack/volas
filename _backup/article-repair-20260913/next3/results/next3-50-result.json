@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010515837277",
+      "title": "Who the Volas EMS Foot Massage Pad Is For",
+      "handle": "who-the-ems-foot-pad-is-for",
+      "isPublished": true,
+      "tags": [
+        "buying guide",
+        "default variant",
+        "EMS foot massager",
+        "home foot pad",
+        "honest listing",
+        "one-touch operation",
+        "product guide",
+        "pulse listing",
+        "Volas foot pad",
+        "who needs a foot pad"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0068_Vostara_Ankle_Balance_Board_bb02c3d1-c21c-4f9f-a5ed-a25935376706.jpg?v=1789313032",
+        "altText": "Black square foot pad with two outlined foot shapes and a top button"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "What the Shampoo Brush Listing Does Not Specify",
+    "handle": "what-hair-washing-brush-listing-omits",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "No colour option, pin length, diameter or a dishwasher mark is published.",
+    "tags": [
+      "shampoo brush specifications",
+      "missing brush size",
+      "Volas shampoo brush",
+      "Best sellers",
+      "buying checklist",
+      "honest listing",
+      "default variant",
+      "silicone",
+      "scalp brush",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0022_watermarked_img_4800252094613985457.jpg?v=1788441078",
+      "altText": "Three round silicone scalp brushes in yellow, beige and dark green"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/sollora-hair-washing-brush-and-shampoo-comb-1\">Volas Hair-washing brush and shampoo comb</a> page does not list a colour option, pin length, width or a dishwasher icon.</p>\n<p>It does list silicone bristles, shampoo-time use, a non-slip handle and every-hair-type wording. Shop those facts plus the photo.</p>\n<p>Read the <a href=\"https://www.volas.net/products/sollora-hair-washing-brush-and-shampoo-comb-1\">Volas brush details</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492629655901"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "sollora-hair-washing-brush-and-shampoo-comb-1"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "9"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "shampoo brush specifications"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-007"
+      }
+    ]
+  }
+}

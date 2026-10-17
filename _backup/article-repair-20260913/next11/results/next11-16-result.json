@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010599723357",
+      "title": "How to Use the Volas Garden Tiller",
+      "handle": "how-to-use-garden-tiller",
+      "isPublished": true,
+      "tags": [
+        "buying guide",
+        "default variant",
+        "Electrics",
+        "how to use garden tiller",
+        "how-to",
+        "product guide",
+        "rechargeable",
+        "start cordless tiller",
+        "Volas garden tiller",
+        "weed removal"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0015_Gemini_Generated_Image_y16pfhy16pfhy16p_ae7a7916-94e7-42b6-b5cc-23a57bcd5628.jpg?v=1789383215",
+        "altText": "Three orange cordless garden tools including a tiller head and a long pole"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "product": {
+    "id": "gid://shopify/Product/16492628902237",
+    "options": [
+      {
+        "id": "gid://shopify/ProductOption/19427831906653",
+        "name": "color",
+        "optionValues": [
+          {
+            "id": "gid://shopify/ProductOptionValue/16160720650589",
+            "name": "white"
+          },
+          {
+            "id": "gid://shopify/ProductOptionValue/16160720683357",
+            "name": "orange"
+          }
+        ]
+      }
+    ]
+  }
+}

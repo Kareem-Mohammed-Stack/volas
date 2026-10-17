@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "Cordless Use on the Garden Tiller",
+    "handle": "cordless-garden-tiller-listing",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "The listing says powerful cordless gardening performance. A run time is not published.",
+    "tags": [
+      "cordless garden tiller",
+      "wireless weeder",
+      "Volas garden tiller",
+      "Electrics",
+      "listed cordless",
+      "buying guide",
+      "default variant",
+      "honest listing",
+      "battery pack photo",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0015_Gemini_Generated_Image_y16pfhy16pfhy16p.jpg?v=1788433953",
+      "altText": "Three orange cordless garden tools including a tiller head and a long pole"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/handheld-electric-garden-tiller-and-weeder\">Volas Handheld Electric Garden Tiller and Weeder</a> listing includes powerful cordless gardening performance.</p>\n<p>Powerful is listing copy. The first photo shows battery packs on the handles. Hours of use are not published.</p>\n<p>Read the <a href=\"https://www.volas.net/products/handheld-electric-garden-tiller-and-weeder\">Volas tiller listing</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492633588061"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "handheld-electric-garden-tiller-and-weeder"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "3"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "cordless handheld garden tiller"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-011"
+      }
+    ]
+  }
+}

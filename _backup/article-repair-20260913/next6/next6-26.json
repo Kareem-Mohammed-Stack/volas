@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "Animal-Inspired Design on This Night Light",
+    "handle": "animal-inspired-night-light-design",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "The listing says a cute and charming animal-inspired design. The first photo is a dog-like figure.",
+    "tags": [
+      "animal inspired lamp",
+      "cute night light",
+      "Volas night light",
+      "New Arrivals",
+      "listed design",
+      "buying guide",
+      "default variant",
+      "Electrics",
+      "cream lamp",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0071_Vostara_Animal_Shape_Rechargeable_Night_Light.jpg?v=1788443557",
+      "altText": "Cream dog-shaped night light lying down with closed eyes"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/sollora-animal-shape-rechargeable-night-light\">Volas Animal Shape Rechargeable Night Light</a> listing includes a cute and charming animal-inspired design.</p>\n<p>Cute is listing copy. The first photo is one cream dog-like shape. This article will not invent other animals in the box.</p>\n<p>Look at the <a href=\"https://www.volas.net/products/sollora-animal-shape-rechargeable-night-light\">Volas night light</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492629131613"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "sollora-animal-shape-rechargeable-night-light"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "9"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "animal inspired night light"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-006"
+      }
+    ]
+  }
+}

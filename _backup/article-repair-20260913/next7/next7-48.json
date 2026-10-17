@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "What the Folding Stool Listing Says",
+    "handle": "what-folding-stool-listing-says",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "The listing says portable and lightweight, adjustable telescopic height, sturdy construction, indoor and outdoor use and foldable storage.",
+    "tags": [
+      "folding stool",
+      "telescopic stool",
+      "Volas stool",
+      "portable stool",
+      "adjustable height",
+      "buying guide",
+      "default variant",
+      "foldable seat",
+      "listed sturdy",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0000s_0014_281d1cfbc36899fdd93f70c019a10f4d.jpg?v=1788454099",
+      "altText": "Cream telescopic folding stool with a black carry strap"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/medieval-style-rabbit-family-figurine\">Volas Portable Adjustable Telescopic Folding Stool</a> listing says a portable and lightweight design, adjustable telescopic height, strong and sturdy construction, indoor and outdoor activities and space-saving foldable storage.</p>\n<p>The page URL handle is medieval-style-rabbit-family-figurine. That handle does not describe this stool. Shop the title, the listing lines and the photo.</p>\n<p>See the <a href=\"https://www.volas.net/products/medieval-style-rabbit-family-figurine\">Volas folding stool page</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492630212957"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "medieval-style-rabbit-family-figurine"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "1"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "portable telescopic folding stool"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-007"
+      }
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010510987613",
+      "title": "What Sports Modes Are Listed on the Volas Smart Ring",
+      "handle": "smart-ring-sports-modes",
+      "isPublished": true,
+      "tags": [
+        "activity tracker ring",
+        "Black or Gold",
+        "Electrics",
+        "everyday sports",
+        "listed features",
+        "product guide",
+        "smart ring sports modes",
+        "Volas Smart Ring",
+        "wearable fitness",
+        "wellness ring"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0011_Gemini_Generated_Image_lgrmadlgrmadlgrm_778c95d8-5c3f-4d36-b8bf-efe3f57a3388.jpg?v=1789310706",
+        "altText": "Black and metallic smart rings standing on a studio podium"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

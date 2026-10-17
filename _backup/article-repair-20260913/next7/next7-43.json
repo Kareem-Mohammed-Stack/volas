@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "Gift and Décor Use on the Pillow Listing",
+    "handle": "patting-doll-pillow-gift-and-decor",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "The listing says it is a perfect gift and room decoration. Occasion names are not published.",
+    "tags": [
+      "plush gift pillow",
+      "room decoration plush",
+      "Volas doll pillow",
+      "New Arrivals",
+      "listed gift",
+      "buying guide",
+      "Best sellers",
+      "seal cushion",
+      "Side option",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0038_Vostara_Soothing_Patting_Doll_Pillow.jpg?v=1788440168",
+      "altText": "Cream seal plush with grey flippers and a wrap-around arm"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/vostara-soothing-patting-doll-pillow\">Volas  Soothing Patting Doll Pillow</a> listing says it is a perfect gift and room decoration.</p>\n<p>Perfect is listing copy. The first photo is a seal-shaped plush. No wrapping size is published.</p>\n<p>Read the <a href=\"https://www.volas.net/products/vostara-soothing-patting-doll-pillow\">Volas doll pillow page</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492629852509"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "vostara-soothing-patting-doll-pillow"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "6"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "seal plush gift pillow"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-007"
+      }
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010512363869",
+      "title": "Who the Volas Animal Family Figurine Is For",
+      "handle": "who-the-animal-figurine-is-for",
+      "isPublished": true,
+      "tags": [
+        "animal family",
+        "buying guide",
+        "default variant",
+        "gift ornament",
+        "home decoration",
+        "resin animals",
+        "room display",
+        "shelf decor",
+        "Volas figurine",
+        "who buys figurines"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0058_Vostara_Medieval_Style_Rabbit_Family_Figurine_251ca7ec-8410-4c14-9ee6-723f83b6735f.jpg?v=1789310937",
+        "altText": "Three small brown animal figurines on a studio stand"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

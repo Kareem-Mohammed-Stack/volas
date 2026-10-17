@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010600640861",
+      "title": "What the Pet Carrier Listing Does Not Specify",
+      "handle": "what-pet-carrier-listing-omits",
+      "isPublished": true,
+      "tags": [
+        "buying checklist",
+        "carrier specifications",
+        "default variant",
+        "honest listing",
+        "mesh",
+        "missing pet weight limit",
+        "padded straps",
+        "Pets",
+        "product guide",
+        "Volas pet carrier"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0054_Vostara_pet_Carrier_Backpack_for_Small_Dogs_cb32ee49-9de7-41cc-bd23-a5c743ecf710.jpg?v=1789383447",
+        "altText": "Cream and brown front-carry pet bag with a bear pocket and leg holes"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

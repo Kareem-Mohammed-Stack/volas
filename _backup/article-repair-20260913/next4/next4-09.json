@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "What the Volas Walking Pillow Photos Show",
+    "handle": "what-walking-pillow-photos-show",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "The first photo is a white-and-green turtle-shaped wearable: a ring at the head and a shell on the back.",
+    "tags": [
+      "walking pillow photo",
+      "turtle head pad",
+      "Volas walking pillow",
+      "what it looks like",
+      "cartoon style",
+      "buying visual",
+      "wearable pad",
+      "default variant",
+      "honest photo",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0061_Vostara_Infant_Anti-Fall_Head_Protection_Pillow.jpg?v=1788444230",
+      "altText": "White and green turtle-shaped wearable pad with a ring head and a shell back"
+    },
+    "body": "<p>The first <a href=\"https://www.volas.net/products/sollora-infant-anti-fall-head-protection-pillow\">Volas Infant Anti-Fall Head Protection Pillow</a> photo shows a turtle-shaped pad: a white ring with a hole, a small crown, and a green shell.</p>\n<p>That is a wearable walking style, not a cot mattress. Cartoon styles are listed; no extra colour option is published. Use the photo, not an invented baby-sleep scene.</p>\n<p>Look at the <a href=\"https://www.volas.net/products/sollora-infant-anti-fall-head-protection-pillow\">Volas pillow images</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492628148573"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "sollora-infant-anti-fall-head-protection-pillow"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "2"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "turtle walking pillow photo"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-004"
+      }
+    ]
+  }
+}

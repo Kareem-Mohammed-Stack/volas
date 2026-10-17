@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010513281373",
+      "title": "How to Display the Volas Animal Family Figurines",
+      "handle": "how-to-display-animal-family-figurines",
+      "isPublished": true,
+      "tags": [
+        "animal ornaments",
+        "buying guide",
+        "display figurines",
+        "home ornament",
+        "how-to",
+        "resin display",
+        "room decor",
+        "shelf decoration",
+        "three figures",
+        "Volas figurine"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0058_Vostara_Medieval_Style_Rabbit_Family_Figurine_52b89dd4-6a8c-46f4-9481-3c2f5682292a.jpg?v=1789312129",
+        "altText": "Three small brown animal figurines on a studio stand"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

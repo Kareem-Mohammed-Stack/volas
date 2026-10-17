@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010526552413",
+      "title": "How to Use the Volas Folding Stool",
+      "handle": "how-to-use-folding-stool",
+      "isPublished": true,
+      "tags": [
+        "buying guide",
+        "carry strap",
+        "default variant",
+        "how to use folding stool",
+        "how-to",
+        "indoor outdoor",
+        "open telescopic stool",
+        "portable seat",
+        "product guide",
+        "Volas stool"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0000s_0014_281d1cfbc36899fdd93f70c019a10f4d_eb685373-1a94-468b-847f-099b96521323.jpg?v=1789317453",
+        "altText": "Cream telescopic folding stool with a black carry strap"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

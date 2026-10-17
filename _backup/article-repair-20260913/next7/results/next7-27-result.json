@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010524881245",
+      "title": "How to Use the Volas Shampoo Brush",
+      "handle": "how-to-use-hair-washing-brush",
+      "isPublished": true,
+      "tags": [
+        "Best sellers",
+        "buying guide",
+        "default variant",
+        "how to use shampoo brush",
+        "how-to",
+        "product guide",
+        "shower",
+        "silicone",
+        "Volas shampoo brush",
+        "wash hair with scalp brush"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0022_watermarked_img_4800252094613985457_1900f6e6-9201-4f12-b70c-94206984674b.jpg?v=1789316601",
+        "altText": "Three round silicone scalp brushes in yellow, beige and dark green"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

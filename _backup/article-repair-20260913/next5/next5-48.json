@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "What the Volas Glass Oil Dispenser Listing Says",
+    "handle": "what-glass-oil-dispenser-listing-says",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "The listing says spray or pour from one bottle, controlled dispensing, leak-resistant construction and one-handed use.",
+    "tags": [
+      "glass oil dispenser",
+      "spray or pour bottle",
+      "Volas oil bottle",
+      "Best sellers",
+      "leak-resistant",
+      "one-handed oil",
+      "buying guide",
+      "default variant",
+      "kitchen bottle",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0020_Gemini_Generated_Image_zbo9clzbo9clzbo9.jpg?v=1788443737",
+      "altText": "Clear glass bottle with a cream spray cap and a small handle"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/sollora-glass-oil-dispenser-bottle\">Volas Glass Oil Dispenser Bottle</a> listing says spray or pour from a single bottle, controlled and accurate dispensing, spill-free leak-resistant construction, convenient one-handed operation and use for healthier everyday cooking. It is in Best sellers.</p>\n<p>Healthier cooking is listing copy, not a nutrition result. The first photo is a clear glass bottle with a cream spray cap and a small handle.</p>\n<p>See the <a href=\"https://www.volas.net/products/sollora-glass-oil-dispenser-bottle\">Volas oil dispenser page</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492628935005"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "sollora-glass-oil-dispenser-bottle"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "1"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "glass oil dispenser bottle"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-005"
+      }
+    ]
+  }
+}

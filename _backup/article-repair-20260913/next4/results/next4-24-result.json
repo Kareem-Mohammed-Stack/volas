@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010517475677",
+      "title": "Volas Slow-Feeder Bowl or Lick Pad: Which Listing Matches",
+      "handle": "slow-feeder-bowl-or-lick-pad",
+      "isPublished": true,
+      "tags": [
+        "buying comparison",
+        "default variant",
+        "food-grade PP",
+        "mealtime",
+        "Pets collection",
+        "PP bowl or silicone pad",
+        "product guide",
+        "puzzle feeder",
+        "slow feeder vs lick mat",
+        "Volas pet bowl"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0035_Vostara_Three-Layer_Slow-Feeding_Pet_Bowl_3f92b6cb-a427-467a-89ff-15b62dc82b0f.jpg?v=1789313945",
+        "altText": "Round puzzle feeder with six coloured wedges and a dimpled surface"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

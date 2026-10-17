@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "What the Volas Karaoke Listing Does Not Include",
+    "handle": "what-karaoke-listing-omits",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "No wattage, battery hours, Bluetooth version, TF size or charge-port type is published.",
+    "tags": [
+      "karaoke specifications",
+      "missing speaker details",
+      "Volas karaoke",
+      "Electrics",
+      "buying checklist",
+      "honest listing",
+      "portable speaker",
+      "default variant",
+      "IPX7",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0048_d27a10ca-ecd9-402a-b515-d6fcd676abfe.jpg?v=1788445589",
+      "altText": "Small cream speaker with a tan handle beside a matching microphone"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/sollora-portable-bluetooth-karaoke-speaker-with-microphone\">Volas Portable Bluetooth Karaoke Speaker with Microphone</a> page does not list watts, play time, a Bluetooth version, a card capacity or a USB type.</p>\n<p>It does list 360° surround wording, a wireless mic, IPX7, Bluetooth, FM, TF card and a rechargeable battery with LED lighting. Shop those facts.</p>\n<p>Open the <a href=\"https://www.volas.net/products/sollora-portable-bluetooth-karaoke-speaker-with-microphone\">Volas karaoke details</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492627853661"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "sollora-portable-bluetooth-karaoke-speaker-with-microphone"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "8"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "karaoke speaker specifications"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-003"
+      }
+    ]
+  }
+}

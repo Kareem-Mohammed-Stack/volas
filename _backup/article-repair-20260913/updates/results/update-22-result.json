@@ -1,0 +1,31 @@
+{
+  "articleUpdate": {
+    "article": {
+      "id": "gid://shopify/Article/1010507415901",
+      "title": "What the Volas 5-in-1 Breastfeeding Cover Listing Tells You",
+      "handle": "what-5-in-1-breastfeeding-cover-means",
+      "isPublished": true,
+      "tags": [
+        "5-in-1 nursing cover",
+        "Beige Black Gray",
+        "breastfeeding cover features",
+        "full coverage",
+        "lightweight nursing cover",
+        "machine washable cover",
+        "muslin nursing cover",
+        "nursing cape",
+        "product listing",
+        "Volas Breastfeeding"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/2.jpg?v=1789309763",
+        "altText": "Beige poncho-style nursing cover on a stand and worn over a top"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides"
+      }
+    },
+    "userErrors": []
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010517508445",
+      "title": "What the Volas Slow-Feeder Listing Does Not Specify",
+      "handle": "what-slow-feeder-bowl-listing-omits",
+      "isPublished": true,
+      "tags": [
+        "buying checklist",
+        "default variant",
+        "honest listing",
+        "missing bowl size",
+        "Pets collection",
+        "PP feeder",
+        "product guide",
+        "slow feeder specifications",
+        "three-level listing",
+        "Volas pet bowl"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0035_Vostara_Three-Layer_Slow-Feeding_Pet_Bowl_613d5dc7-39ac-4e14-8ce6-d13a6662ac40.jpg?v=1789313949",
+        "altText": "Round puzzle feeder with six coloured wedges and a dimpled surface"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "How to Wear the Volas Posture Corrector",
+    "handle": "how-to-wear-volas-posture-corrector",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "The listing says adjustable straps for daily wear. The first photo is a pink X-back strap with a small control pod.",
+    "tags": [
+      "how to wear a posture corrector",
+      "Volas posture corrector",
+      "adjustable straps",
+      "X-back strap",
+      "daily wear",
+      "vibration reminder",
+      "buying guide",
+      "default variant",
+      "how-to",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0012_7a3a3176-14b4-4c41-a1e8-6dbe381b3ecf.jpg?v=1788444274",
+      "altText": "Pink X-shaped back strap with a small round control at the crossing"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/sollora-posture-corrector\">Volas Posture Corrector</a> is listed with intelligent vibration reminders, support for a straighter back and spinal alignment wording, lightweight breathable daily wear, adjustable straps and a CE certified line.</p>\n<p>The first photo is a pink X-shaped strap with a round pod at the crossing. Put the X on your back as that photo suggests, then adjust the straps. No size chart is published. Alignment wording is not a medical result.</p>\n<p>See the <a href=\"https://www.volas.net/products/sollora-posture-corrector\">Volas posture corrector page</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492628410717"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "sollora-posture-corrector"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "1"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "how to wear a posture corrector"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-004"
+      }
+    ]
+  }
+}

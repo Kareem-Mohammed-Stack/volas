@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010514395485",
+      "title": "Who the Volas Electric Water Gun Is For",
+      "handle": "who-the-electric-water-gun-is-for",
+      "isPublished": true,
+      "tags": [
+        "Best sellers",
+        "buying guide",
+        "default variant",
+        "electric water blaster",
+        "LED water toy",
+        "outdoor play",
+        "product guide",
+        "summer toy",
+        "Volas water gun",
+        "who needs a water gun"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0024_6b6ebc9e-cfc2-4bad-8afc-7d46ecee48a5.jpg?v=1789312666",
+        "altText": "Clear and black pistol-shaped water blaster with a round tank in the grip"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

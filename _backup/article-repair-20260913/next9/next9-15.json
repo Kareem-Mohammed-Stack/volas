@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "Who the Faux Fur Coat Is For",
+    "handle": "who-the-girls-faux-fur-coat-is-for",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "It may suit a carer who wants the listed rabbit-ear coat and can accept a missing size chart.",
+    "tags": [
+      "who needs a toddler coat",
+      "Volas kids coat",
+      "Best sellers",
+      "buying guide",
+      "Color option",
+      "honest listing",
+      "bunny hood",
+      "babies and toddlers",
+      "faux fur",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0064_Vostara_Girls_Faux_Fur_Hooded_Coat.jpg?v=1788439011",
+      "altText": "Purple faux-fur toddler coat with a cream bunny-ear hood"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/girls-faux-fur-hooded-coat\">Volas Girls Faux Fur Hooded Coat</a> may suit you if you want the listed bunny-ear coat and the purple photo looks like the right length.</p>\n<p>It is a weaker fit if you need a published size or a named fibre. Stay with a child who can wear a tied hood safely.</p>\n<p>See the <a href=\"https://www.volas.net/products/girls-faux-fur-hooded-coat\">Volas coat listing</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492631064925"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "girls-faux-fur-hooded-coat"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "8"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "who a bunny ear coat is for"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-009"
+      }
+    ]
+  }
+}

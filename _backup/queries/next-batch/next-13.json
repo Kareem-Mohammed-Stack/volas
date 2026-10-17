@@ -1,0 +1,68 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "How to Put On and Take Off PVC Shoe Covers",
+    "handle": "how-to-put-on-pvc-shoe-covers",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "Open each Volas PVC shoe cover, slide it over the shoe you are wearing, settle the anti-slip sole, then pull it off before you go back indoors if you want a cleaner floor.",
+    "tags": [
+      "Volas Waterproof Non-Slip PVC Shoe Covers",
+      "How to put on shoe covers",
+      "How to take off shoe covers",
+      "PVC shoe covers",
+      "Anti-slip sole",
+      "Outdoor use",
+      "Blue or White",
+      "Volas",
+      "Footwear",
+      "How-to guide",
+      "Waterproof"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/9bf2221a-0fa9-48e8-827f-a66e6b43977b_7972097d-3a27-452a-a9ad-197510288f78.webp?v=1788354425",
+      "altText": "PVC shoe covers being used as a pull-on layer over existing shoes"
+    },
+    "body": "<p>Putting on the <a href=\"https://www.volas.net/products/waterproof-non-slip-pvc-shoe-covers\">Volas Waterproof Non-Slip PVC Shoe Covers</a> is a pull-over step. The listing does not include zippers, snaps, or a size chart, so the method stays simple.</p>\n<h2>Put them on</h2>\n<ol>\n<li>Stand on dry ground if you can, so the inside of the cover stays cleaner.</li>\n<li>Hold the opening and slide the cover over the toe, then the rest of the shoe.</li>\n<li>Straighten the cover so the anti-slip bottom faces the ground.</li>\n<li>Repeat for the other shoe.</li>\n</ol>\n<h2>Take them off</h2>\n<ol>\n<li>Sit or stand where you can keep your balance.</li>\n<li>Pull from the heel area so the cover comes off the shoe.</li>\n<li>Turn the covers so any outdoor dirt stays on the outside.</li>\n<li>Pack Blue or White as a pair so the next use is faster.</li>\n</ol>\n<h2>Fit notes from the listing</h2>\n<p>Only color is selectable. If a shoe is too bulky for the opening, do not tear the cover to make it fit. Reinforced construction is listed, but no stretch measurement is given.</p>\n<p>Practice the on-and-off steps at home before an outdoor trip. Then use the <a href=\"https://www.volas.net/products/waterproof-non-slip-pvc-shoe-covers\">Volas shoe cover product page</a> if you still need to choose Blue or White.</p>\n<h2>FAQ</h2>\n<h3>Do I remove my shoes first?</h3>\n<p>You can put the covers on over shoes you are already wearing. That is the usual cover method.</p>\n<h3>Should I wash them after every use?</h3>\n<p>The listing does not include a wash method. Rinse or wipe only if you choose to; this article does not invent a care cycle.</p>\n<h2>Conclusion</h2>\n<p>Slide the covers on over existing shoes, walk, then pull them off as a pair. The <a href=\"https://www.volas.net/products/waterproof-non-slip-pvc-shoe-covers\">Volas Waterproof Non-Slip PVC Shoe Covers</a> stay a two-color outdoor layer.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492626477405"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "waterproof-non-slip-pvc-shoe-covers"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "6"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "how to put on pvc shoe covers"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-001"
+      }
+    ]
+  }
+}

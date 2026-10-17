@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010600739165",
+      "title": "What the Round Pet Bed Listing Says",
+      "handle": "what-round-pet-bed-listing-says",
+      "isPublished": true,
+      "tags": [
+        "buying guide",
+        "Color option",
+        "fluffy cat bed",
+        "listed plush",
+        "non-slip bed",
+        "Pets",
+        "product guide",
+        "round plush pet bed",
+        "small dog bed",
+        "Volas pet bed"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0042_Vostara_Round_Fluffy_Plush_Pet_Bed.jpg?v=1789383462",
+        "altText": "Round grey plush pet bed with a cat lying in it"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

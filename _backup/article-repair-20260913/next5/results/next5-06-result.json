@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010519245149",
+      "title": "What the Volas Juicer Cup Listing Does Not Specify",
+      "handle": "what-juicer-cup-listing-omits",
+      "isPublished": true,
+      "tags": [
+        "18000 RPM",
+        "400ml",
+        "buying checklist",
+        "default variant",
+        "honest listing",
+        "juicer cup specifications",
+        "missing blender details",
+        "product guide",
+        "USB cup",
+        "Volas juicer"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0057_Vostara_Mini_USB_Rechargeable_Portable_Juicer_Cup_379881a6-bab9-436e-9fe1-bef4fafee72e.jpg?v=1789314878",
+        "altText": "Portable bottle blender with a cream base, loop lid and orange drink"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

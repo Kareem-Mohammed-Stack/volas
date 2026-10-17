@@ -1,0 +1,42 @@
+{%- comment -%}
+  Volas brand logo from theme assets (transparent PNG).
+  Params:
+    - logo_style: horizontal | stacked | icon (default: horizontal)
+    - light: true for white logo (transparent / dark headers)
+    - class: extra img classes
+    - width: pixel width, defaults to settings.logo_width
+{%- endcomment -%}
+{%- liquid
+  assign logo_style = logo_style | default: 'horizontal'
+  assign logo_width = width | default: settings.logo_width | default: 180
+  if logo_style == 'stacked'
+    if light
+      assign logo_file = 'volas-logo-white.png'
+    else
+      assign logo_file = 'volas-logo.png'
+    endif
+    assign logo_height = logo_width | times: 1080 | divided_by: 800
+  elsif logo_style == 'icon'
+    if light
+      assign logo_file = 'volas-icon-white.png'
+    else
+      assign logo_file = 'volas-icon.png'
+    endif
+    assign logo_height = logo_width | times: 765 | divided_by: 800
+  else
+    if light
+      assign logo_file = 'volas-logo-white-horizontal.png'
+    else
+      assign logo_file = 'volas-logo-horizontal.png'
+    endif
+    assign logo_height = logo_width | times: 342 | divided_by: 1200
+  endif
+-%}
+<img
+  src="{{ logo_file | asset_url }}"
+  alt="{{ shop.name | escape }}"
+  width="{{ logo_width }}"
+  height="{{ logo_height }}"
+  class="header__heading-logo motion-reduce {{ class }}"
+  style="width: {{ logo_width }}px; height: auto; max-width: 100%;"
+>

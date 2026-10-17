@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010601197917",
+      "title": "What the Necklace Photo Shows",
+      "handle": "what-solar-system-necklace-photos-show",
+      "isPublished": true,
+      "tags": [
+        "accessories",
+        "buying visual",
+        "Design Jupiter",
+        "honest photo",
+        "necklace photo",
+        "planet globe",
+        "product guide",
+        "silver chain",
+        "Volas necklace",
+        "what the pendant looks like"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0010_Gemini_Generated_Image_r8rnl6r8rnl6r8rn_edb460b0-33f6-4b86-a9a2-6009def28a77.jpg?v=1789383557",
+        "altText": "Round glass planet pendant on a silver chain"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

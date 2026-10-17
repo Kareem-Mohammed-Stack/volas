@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "Cordless Rechargeable Use on the Comb",
+    "handle": "cordless-rechargeable-straightening-comb",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "The listing says cordless and rechargeable hair styling. A run time is not published.",
+    "tags": [
+      "cordless hair comb",
+      "rechargeable heated brush",
+      "Volas hair comb",
+      "listed cordless",
+      "buying guide",
+      "Color option",
+      "honest listing",
+      "wireless",
+      "LCD",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0004_d5be04db-c42c-4f96-94a9-fffb9b9214fe.jpg?v=1788431848",
+      "altText": "Black cordless heated brush with a small display and a purple button"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/vostara-wireless-hair-straightening-comb-with-negative-ion-technology-1\">Volas Wireless Hair Straightening Comb with Negative Ion Technology</a> listing includes cordless and rechargeable hair styling.</p>\n<p>A charge time and a run time are not published. Use the lead in the box. The first photo does not show a cable.</p>\n<p>Open the <a href=\"https://www.volas.net/products/vostara-wireless-hair-straightening-comb-with-negative-ion-technology-1\">Volas comb</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492634964317"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "vostara-wireless-hair-straightening-comb-with-negative-ion-technology-1"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "4"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "cordless rechargeable hair comb"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "FULL-012"
+      }
+    ]
+  }
+}

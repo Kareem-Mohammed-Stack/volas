@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010602475869",
+      "title": "What the Necklace Listing Does Not Specify",
+      "handle": "what-solar-system-necklace-listing-omits",
+      "isPublished": true,
+      "tags": [
+        "accessories",
+        "buying checklist",
+        "Design option",
+        "glass globe",
+        "honest listing",
+        "listed metal",
+        "missing chain length",
+        "necklace specifications",
+        "product guide",
+        "Volas necklace"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0010_Gemini_Generated_Image_r8rnl6r8rnl6r8rn_448746a5-28b7-4ff0-af8b-7cdb6bf7d85c.jpg?v=1789384193",
+        "altText": "Round glass planet pendant on a silver chain"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

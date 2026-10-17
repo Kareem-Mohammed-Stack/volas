@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "How to Fill the Volas Pet Chew Toy Dispenser",
+    "handle": "how-to-fill-treat-dispensing-chew-toy",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "Add treats or kibble that can move through the dispenser. The listing does not name a treat size or capacity.",
+    "tags": [
+      "fill a treat dispenser",
+      "load chew toy",
+      "Volas pet chew toy",
+      "kibble dispenser",
+      "interactive feeding",
+      "Pets collection",
+      "Red Green toy",
+      "treat size",
+      "how to fill",
+      "food dispenser toy"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0053_Vostara_Pet_Chew_Toy_with_Food_Dispenser.jpg?v=1788446308",
+      "altText": "Golden puppy sitting behind red, green and orange textured chew balls"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/pet-chew-toy-with-food-dispenser\">Volas Pet Chew Toy with Food Dispenser</a> is a chew toy with a food dispenser. Filling it is the first use step.</p>\n<p>Add dry treats or kibble that can move through the opening. If nothing comes out, the pieces are probably too large. If they fall out immediately, they may be too small. The listing does not publish a capacity or a brand of treat.</p>\n<p>Offer the Red or Green toy after you fill it, and watch your pet.</p>\n<p>Open the <a href=\"https://www.volas.net/products/pet-chew-toy-with-food-dispenser\">Volas chew toy page</a> to choose a colour.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492627034461"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "pet-chew-toy-with-food-dispenser"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "5"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "how to fill a treat dispensing chew toy"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-002"
+      }
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+query ProductFacts($id: ID!) {
+  product(id: $id) {
+    id
+    title
+    handle
+    description
+    descriptionHtml
+    options {
+      name
+      values
+    }
+    variants(first: 100) {
+      nodes {
+        title
+        availableForSale
+        selectedOptions {
+          name
+          value
+        }
+      }
+    }
+    media(first: 30) {
+      nodes {
+        ... on MediaImage {
+          image {
+            url
+            altText
+          }
+        }
+      }
+    }
+  }
+}

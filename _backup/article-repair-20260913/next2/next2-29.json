@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "How to Choose a Colour for the Volas Woven Crossbody Bag",
+    "handle": "how-to-choose-woven-bag-colour",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "Colour is White, Black, Yellow or Navy. The handmade and DIY-kit lines are written for the product, not per colour.",
+    "tags": [
+      "woven bag colour",
+      "navy crossbody",
+      "yellow woven bag",
+      "black crossbody bag",
+      "white woven bag",
+      "Volas woven bag",
+      "choose bag colour",
+      "accessories",
+      "four colours",
+      "buying guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0062_Vostara_Handmade_Woven_Crossbody_Bag.jpg?v=1788445975",
+      "altText": "Small black crocheted handbag with a top handle on a studio stand"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/sollora-handmade-woven-crossbody-bag\">Volas Handmade Woven Crossbody Bag</a> has four colours: White, Black, Yellow and Navy.</p>\n<p>Pick the colour you will actually carry. The listing does not give different sizes or kit contents by colour. The handmade and DIY-kit sentences stay the same.</p>\n<p>Select a colour on the <a href=\"https://www.volas.net/products/sollora-handmade-woven-crossbody-bag\">Volas woven bag colour options</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492627460445"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "sollora-handmade-woven-crossbody-bag"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "2"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "woven bag colour options"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-002"
+      }
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010512200029",
+      "title": "When the Volas Ponytail Listing Says It Is For",
+      "handle": "when-to-wear-claw-clip-ponytail",
+      "isPublished": true,
+      "tags": [
+        "buying guide",
+        "claw clip pony",
+        "clip-on style",
+        "event hair",
+        "everyday hairpiece",
+        "hair accessory",
+        "instant volume",
+        "ponytail for occasions",
+        "Volas ponytail",
+        "wavy synthetic"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0037_Vostara_Synthetic_Hair_Ponytail_with_Claw_Clip_7c721dba-763a-4b99-a4ad-6a21ad08240d.jpg?v=1789310918",
+        "altText": "Dark wavy ponytail hairpiece with a clip at the top"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

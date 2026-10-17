@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "Drinks and Cocktails Wording on the Mould",
+    "handle": "silicone-ice-mold-drinks-and-cocktails",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "Ideal for chilled drinks, cocktails and more is listing copy. Cube size is not published.",
+    "tags": [
+      "drinks ice mould",
+      "cocktail ice listing",
+      "Volas ice mould",
+      "listed uses",
+      "buying guide",
+      "default variant",
+      "honest listing",
+      "chilled drinks",
+      "silicone",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0041_Vostara_Silicone_Ice_Cube_Mold.jpg?v=1788431623",
+      "altText": "Mint cylindrical silicone ice mould with inner compartments"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/vostara-silicone-ice-cube-mold\">Volas Silicone Ice Cube Mold</a> listing says it is ideal for chilled drinks, cocktails and more.</p>\n<p>Those uses are listing copy. This article will not invent a millilitre cube. Use the ice in drinks you already make.</p>\n<p>Look at the <a href=\"https://www.volas.net/products/vostara-silicone-ice-cube-mold\">Volas mould page</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492634767709"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "vostara-silicone-ice-cube-mold"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "6"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "ice mould for drinks"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "FULL-012"
+      }
+    ]
+  }
+}

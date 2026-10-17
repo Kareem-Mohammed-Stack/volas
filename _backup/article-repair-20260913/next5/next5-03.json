@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "What 400ml Means on the Volas Portable Juicer Cup",
+    "handle": "what-400ml-juicer-cup-means",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "The listing says a 400ml compact personal blender cup. That is the published volume.",
+    "tags": [
+      "400ml juicer cup",
+      "compact blender cup",
+      "Volas juicer",
+      "personal blender",
+      "listed volume",
+      "USB cup",
+      "buying guide",
+      "default variant",
+      "portable juicer",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0057_Vostara_Mini_USB_Rechargeable_Portable_Juicer_Cup.jpg?v=1788444160",
+      "altText": "Portable bottle blender with a cream base, loop lid and orange drink"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/sollora-mini-usb-rechargeable-portable-juicer-cup\">Volas Mini USB Rechargeable Portable Juicer Cup</a> listing includes a 400ml compact personal blender cup.</p>\n<p>400ml is the volume on the page. It does not give a fill line or a max-ice rule. The first photo is a tall bottle; judge the size from that image plus the 400ml line.</p>\n<p>Read the <a href=\"https://www.volas.net/products/sollora-mini-usb-rechargeable-portable-juicer-cup\">Volas juicer listing</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492628574557"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "sollora-mini-usb-rechargeable-portable-juicer-cup"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "6"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "400ml portable blender cup"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-005"
+      }
+    ]
+  }
+}

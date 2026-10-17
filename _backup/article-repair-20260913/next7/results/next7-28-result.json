@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010524914013",
+      "title": "What the Cinema TV Backlight Listing Says",
+      "handle": "what-tv-backlight-listing-says",
+      "isPublished": true,
+      "tags": [
+        "bias lighting",
+        "buying guide",
+        "cinema LED strip",
+        "Electrics",
+        "LED reel",
+        "listed ambiance",
+        "New Arrivals",
+        "product guide",
+        "TV backlight",
+        "Volas TV light"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0006_Gemini_Generated_Image_jo1jgdjo1jgdjo1j.jpg?v=1789316606",
+        "altText": "LED strip reel, USB cable, clip sensor and a black box labelled immersion TV backlight"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010530124125",
+      "title": "How to Use the Volas Charging Stand",
+      "handle": "how-to-use-4-in-1-charger",
+      "isPublished": true,
+      "tags": [
+        "4-in-1",
+        "buying guide",
+        "default variant",
+        "foldable",
+        "how to use charging stand",
+        "how-to",
+        "product guide",
+        "use wireless charger",
+        "Volas charger",
+        "wireless"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0005_c6a9e6e5-364e-4cf9-9228-1bd2cafc0ec6.jpg?v=1789318845",
+        "altText": "Black charging stand with a phone, a watch and a white earbud case"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "Who the Volas Animal Family Figurine Is For",
+    "handle": "who-the-animal-figurine-is-for",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "It suits someone who wants a small animal decoration and accepts the listing’s resin, gift and room-decor language plus the photo set.",
+    "tags": [
+      "who buys figurines",
+      "home decoration",
+      "Volas figurine",
+      "gift ornament",
+      "resin animals",
+      "room display",
+      "buying guide",
+      "default variant",
+      "animal family",
+      "shelf decor"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0058_Vostara_Medieval_Style_Rabbit_Family_Figurine.jpg?v=1788445873",
+      "altText": "Three small brown animal figurines on a studio stand"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/sollora-medieval-style-rabbit-family-figurine\">Volas Medieval Style Rabbit Family Figurine</a> may suit you if you want a small animal display piece and the photos look like what you want on a shelf.</p>\n<p>It is a weaker fit if you need a measured size, a strictly medieval costume set or only rabbits. The page does not give centimetres, and the first photo includes a non-rabbit figure.</p>\n<p>See the <a href=\"https://www.volas.net/products/sollora-medieval-style-rabbit-family-figurine\">Volas figurine listing</a> if the photos are enough.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492627624285"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "sollora-medieval-style-rabbit-family-figurine"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "3"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "who resin figurines are for"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-002"
+      }
+    ]
+  }
+}

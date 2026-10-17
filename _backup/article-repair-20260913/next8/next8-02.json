@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "Adjustable Telescopic Height on the Stool",
+    "handle": "adjustable-telescopic-folding-stool",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "The listing says adjustable telescopic height. Open and closed heights are not published.",
+    "tags": [
+      "adjustable height stool",
+      "telescopic folding stool",
+      "Volas stool",
+      "listed height",
+      "buying guide",
+      "default variant",
+      "portable seat",
+      "honest listing",
+      "how-to",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0000s_0014_281d1cfbc36899fdd93f70c019a10f4d.jpg?v=1788454099",
+      "altText": "Cream telescopic folding stool with a black carry strap"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/medieval-style-rabbit-family-figurine\">Volas Portable Adjustable Telescopic Folding Stool</a> listing says adjustable telescopic height.</p>\n<p>The first photo is one open cream column. This article will not invent centimetres. Extend and lock it as any booklet describes before you sit.</p>\n<p>Read the <a href=\"https://www.volas.net/products/medieval-style-rabbit-family-figurine\">Volas stool listing</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492630212957"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "medieval-style-rabbit-family-figurine"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "5"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "adjustable telescopic stool"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-008"
+      }
+    ]
+  }
+}

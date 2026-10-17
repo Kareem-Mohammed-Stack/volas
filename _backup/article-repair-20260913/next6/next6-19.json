@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "What the Animal Night Light Photo Shows",
+    "handle": "what-animal-night-light-photos-show",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "The first photo is a cream dog-shaped light on a podium. Other animal shapes are not in that frame.",
+    "tags": [
+      "night light photo",
+      "what the light looks like",
+      "Volas night light",
+      "New Arrivals",
+      "dog-shaped lamp",
+      "buying visual",
+      "default variant",
+      "Electrics",
+      "honest photo",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0071_Vostara_Animal_Shape_Rechargeable_Night_Light.jpg?v=1788443557",
+      "altText": "Cream dog-shaped night light lying down with closed eyes"
+    },
+    "body": "<p>The first <a href=\"https://www.volas.net/products/sollora-animal-shape-rechargeable-night-light\">Volas Animal Shape Rechargeable Night Light</a> photo shows a smooth cream figure with ears, a tail and a sleeping face.</p>\n<p>That is a dog-like shape. The listing says animal-inspired, not a named breed. There is one default variant. Use that photo for size and colour.</p>\n<p>Look at the <a href=\"https://www.volas.net/products/sollora-animal-shape-rechargeable-night-light\">Volas night light images</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492629131613"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "sollora-animal-shape-rechargeable-night-light"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "2"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "dog night light photo"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-006"
+      }
+    ]
+  }
+}

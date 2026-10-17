@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "What the Oil Dispenser Listing Does Not Specify",
+    "handle": "what-oil-dispenser-listing-omits",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "No millilitre volume, glass thickness or dishwasher mark is published.",
+    "tags": [
+      "oil dispenser specifications",
+      "missing bottle size",
+      "Volas oil bottle",
+      "Best sellers",
+      "buying checklist",
+      "honest listing",
+      "default variant",
+      "glass spray",
+      "kitchen bottle",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0020_Gemini_Generated_Image_zbo9clzbo9clzbo9.jpg?v=1788443737",
+      "altText": "Clear glass bottle with a cream spray cap and a small handle"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/sollora-glass-oil-dispenser-bottle\">Volas Glass Oil Dispenser Bottle</a> page does not list millilitres, glass thickness or a dishwasher icon.</p>\n<p>It does list spray or pour, controlled dispensing, leak-resistant construction and one-handed use. Shop those facts plus the photo of the clear bottle.</p>\n<p>Read the <a href=\"https://www.volas.net/products/sollora-glass-oil-dispenser-bottle\">Volas oil bottle details</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492628935005"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "sollora-glass-oil-dispenser-bottle"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "8"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "oil dispenser bottle size"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-006"
+      }
+    ]
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "Safe Materials Wording on the Toy Set",
+    "handle": "maltose-set-safe-materials",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "The listing says durable construction with safe materials. No polymer name is published.",
+    "tags": [
+      "safe material toys",
+      "durable squishy set",
+      "Volas stress toys",
+      "Pets",
+      "listed materials",
+      "buying guide",
+      "default variant",
+      "honest listing",
+      "8 toys",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0049_Vostara_Piece_Maltose_Stress_Relief_Toys_Set.jpg?v=1788439743",
+      "altText": "Purple gift box labelled squishy giftbox with eight food-shaped toys on the lid"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/piece-maltose-stress-relief-toys-set\">Volas Piece Maltose Stress Relief Toys Set</a> listing includes durable construction with safe materials.</p>\n<p>Safe is listing copy. No silicone or TPR name is published. Keep the pieces away from mouths if they can tear. They are toys, not sweets, even if the lid shows food shapes.</p>\n<p>Read the <a href=\"https://www.volas.net/products/piece-maltose-stress-relief-toys-set\">Volas toy listing</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492630311261"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "piece-maltose-stress-relief-toys-set"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "6"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "safe material squishy set"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-008"
+      }
+    ]
+  }
+}

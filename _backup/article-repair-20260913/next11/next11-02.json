@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "Foldable Storage on the Pants Hanger",
+    "handle": "foldable-pants-hanger-storage",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "The listing says a foldable design for flexible storage. A folded size is not published.",
+    "tags": [
+      "foldable pants hanger",
+      "folding closet hanger",
+      "Volas pants hanger",
+      "Best sellers",
+      "listed fold",
+      "buying guide",
+      "default variant",
+      "how-to",
+      "space-saving",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0000s_0011_483766f2-bc2d-42cd-b39f-d1e76d0af23a_1.jpg?v=1788454059",
+      "altText": "Gold folding bar hanger with two hooks and round holes"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/aluminum-alloy-folding-pants-hanger\">Volas Aluminum Alloy Folding Pants Hanger</a> listing includes a foldable design for flexible storage.</p>\n<p>The first photo is the bar open with a hook at each end. This article will not invent a hinge. Fold it as any booklet describes when the rail is empty.</p>\n<p>Read the <a href=\"https://www.volas.net/products/aluminum-alloy-folding-pants-hanger\">Volas hanger listing</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492633981277"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "aluminum-alloy-folding-pants-hanger"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "5"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "foldable closet pants hanger"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-011"
+      }
+    ]
+  }
+}

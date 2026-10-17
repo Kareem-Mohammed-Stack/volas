@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "What Food-Grade Silicone Means on the Volas Lick Pad",
+    "handle": "what-food-grade-silicone-lick-pad-means",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "The listing says premium food-grade silicone. It does not name a certification or a dishwasher cycle.",
+    "tags": [
+      "food grade silicone",
+      "silicone lick mat",
+      "Volas lick pad",
+      "pet feeding mat",
+      "Pets collection",
+      "slow feeder",
+      "material listing",
+      "reusable pad",
+      "treat mat",
+      "buying guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0040_Vostara_Silicone_Pet_Licking_Slow_Feeder_Pad.jpg?v=1788446014",
+      "altText": "Blue square silicone lick pad with textured sections on a studio stand"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/sollora-silicone-pet-licking-slow-feeder-pad\">Volas Silicone Pet Licking Slow Feeder Pad</a> listing includes premium food-grade silicone material.</p>\n<p>That is the material language on the page. No brand of silicone, BPA statement or test certificate is published. Easy to clean is a separate bullet, without a wash temperature.</p>\n<p>Open the <a href=\"https://www.volas.net/products/sollora-silicone-pet-licking-slow-feeder-pad\">Volas silicone lick pad page</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492627362141"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "sollora-silicone-pet-licking-slow-feeder-pad"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "2"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "food grade silicone lick mat"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-002"
+      }
+    ]
+  }
+}

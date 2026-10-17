@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010602934621",
+      "title": "How to Use the Volas Ice Mould",
+      "handle": "how-to-use-silicone-ice-mold",
+      "isPublished": true,
+      "tags": [
+        "buying guide",
+        "cylindrical",
+        "default variant",
+        "fill silicone ice tray",
+        "flexible silicone",
+        "freezer",
+        "how to use ice mould",
+        "how-to",
+        "product guide",
+        "Volas ice mould"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0041_Vostara_Silicone_Ice_Cube_Mold_bc9771a3-c936-4ded-9b1d-488ebb26b83d.jpg?v=1789384279",
+        "altText": "Mint cylindrical silicone ice mould with inner compartments"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

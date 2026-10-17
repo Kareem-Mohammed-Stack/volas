@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010520555869",
+      "title": "What Glow-in-the-Dark Means on This Board Listing",
+      "handle": "what-glow-drawing-board-means",
+      "isPublished": true,
+      "tags": [
+        "acrylic board",
+        "buying guide",
+        "default variant",
+        "glow drawing board",
+        "honest listing",
+        "kids art",
+        "listed glow",
+        "luminous board",
+        "product guide",
+        "Volas drawing board"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0000s_0004_46ef5f0a-8e9c-4322-9e30-2faaf579f877.jpg?v=1789315030",
+        "altText": "Dark square drawing board with a mermaid scene and a fan of marker pens"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

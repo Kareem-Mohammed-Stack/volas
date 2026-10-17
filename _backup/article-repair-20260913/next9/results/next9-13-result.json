@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010529239389",
+      "title": "Faux Fur and Plush Wording on the Coat",
+      "handle": "girls-coat-faux-fur-wording",
+      "isPublished": true,
+      "tags": [
+        "Best sellers",
+        "bunny hood",
+        "buying guide",
+        "Color option",
+        "faux fur kids coat",
+        "honest listing",
+        "listed fabric",
+        "plush toddler coat",
+        "product guide",
+        "Volas kids coat"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0064_Vostara_Girls_Faux_Fur_Hooded_Coat_8b650dd7-8187-4c3b-9cf6-6819ac9aeb1c.jpg?v=1789318744",
+        "altText": "Purple faux-fur toddler coat with a cream bunny-ear hood"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

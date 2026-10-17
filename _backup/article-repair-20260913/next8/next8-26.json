@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "How to Place the Volas Balance Board",
+    "handle": "how-to-place-ankle-balance-board",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "Open the listed folding board on a clear, dry floor. A booklet is not published on the page.",
+    "tags": [
+      "how to use balance board",
+      "place folding board",
+      "Volas board",
+      "Electrics",
+      "how-to",
+      "default variant",
+      "buying guide",
+      "clear floor",
+      "honest listing",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0000s_0016_92beaa5e-badb-455f-a03b-5640481461ea_1.jpg?v=1788454099",
+      "altText": "Folding light-wood board with two black rectangular pads"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/ankle-balance-board\">Volas Ankle Balance Board</a> is listed as a balance board. One default variant is listed.</p>\n<p>Open the hinge on a clear floor. Hold a stable surface the first time if you are unsure. The page does not give a stance diagram.</p>\n<p>Read the <a href=\"https://www.volas.net/products/ankle-balance-board\">Volas board</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492630442333"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "ankle-balance-board"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "9"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "how to use a folding balance board"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-008"
+      }
+    ]
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "Home, Office and Travel Use on the Pillow",
+    "handle": "neck-pillow-home-office-travel",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "The listing says it is ideal for home, office and travel. A bag size is not published.",
+    "tags": [
+      "travel neck pillow",
+      "office neck pillow",
+      "Volas neck pillow",
+      "Best sellers",
+      "listed uses",
+      "buying guide",
+      "default variant",
+      "home pillow",
+      "honest listing",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0026_Vostora_Adjustable_Heating_Massage_Neck_Pillow_with_Memory_Foam.jpg?v=1788433487",
+      "altText": "Grey contour neck pillow with an orange honeycomb panel"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/vostora-adjustable-heating-massage-neck-pillow-with-memory-foam\">Volas Adjustable Heating Massage Neck Pillow with Memory Foam</a> listing says it is ideal for home, office and travel.</p>\n<p>Those places are listing copy. A folded size is not published. Do not use heat in a moving car if a booklet says not to.</p>\n<p>Look at the <a href=\"https://www.volas.net/products/vostora-adjustable-heating-massage-neck-pillow-with-memory-foam\">Volas pillow page</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492634145117"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "vostora-adjustable-heating-massage-neck-pillow-with-memory-foam"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "6"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "travel heating neck pillow"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-011"
+      }
+    ]
+  }
+}

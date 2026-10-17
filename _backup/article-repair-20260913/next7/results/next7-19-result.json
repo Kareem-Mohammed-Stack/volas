@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010524619101",
+      "title": "What the Hair-Washing Brush Photos Show",
+      "handle": "what-hair-washing-brush-photos-show",
+      "isPublished": true,
+      "tags": [
+        "Best sellers",
+        "buying visual",
+        "default variant",
+        "honest photo",
+        "product guide",
+        "shampoo brush photo",
+        "silicone bristles",
+        "three brushes in photo",
+        "Volas shampoo brush",
+        "what the brush looks like"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0022_watermarked_img_4800252094613985457_dc0a05ce-0a59-4faf-8fe9-1f97bd6058ba.jpg?v=1789316563",
+        "altText": "Three round silicone scalp brushes in yellow, beige and dark green"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

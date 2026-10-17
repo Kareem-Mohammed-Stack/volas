@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "How to Use the Volas Silicone Licking Slow Feeder Pad",
+    "handle": "how-to-use-silicone-lick-pad",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "Press the suction base onto a smooth surface, add treats or food, and stay with your pet. One default variant is listed.",
+    "tags": [
+      "lick mat",
+      "slow feeder pad",
+      "how to use a lick mat",
+      "Volas lick pad",
+      "silicone feeder",
+      "Pets collection",
+      "suction lick mat",
+      "treat enrichment",
+      "food-grade silicone",
+      "pet feeding"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0040_Vostara_Silicone_Pet_Licking_Slow_Feeder_Pad.jpg?v=1788446014",
+      "altText": "Blue square silicone lick pad with textured sections on a studio stand"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/sollora-silicone-pet-licking-slow-feeder-pad\">Volas Silicone Pet Licking Slow Feeder Pad</a> is a silicone pad with a suction base, listed for treats and mealtime enrichment and described as easy to clean and reusable.</p>\n<ol>\n<li>Press the suction base onto a clean, smooth surface.</li>\n<li>Add treats or food the grooves can hold. No food type is named on the page.</li>\n<li>Stay with your pet. The listing does not replace supervision.</li>\n</ol>\n<p>See the <a href=\"https://www.volas.net/products/sollora-silicone-pet-licking-slow-feeder-pad\">Volas lick pad details</a> in Pets.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492627362141"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "sollora-silicone-pet-licking-slow-feeder-pad"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "1"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "how to use a silicone lick pad"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-002"
+      }
+    ]
+  }
+}

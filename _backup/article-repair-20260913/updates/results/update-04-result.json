@@ -1,0 +1,31 @@
+{
+  "articleUpdate": {
+    "article": {
+      "id": "gid://shopify/Article/1010506596701",
+      "title": "White or Black: Choosing a Colour for the Volas Mattress Topper",
+      "handle": "how-to-choose-mattress-topper-color",
+      "isPublished": true,
+      "tags": [
+        "bedding colour",
+        "bedroom colour",
+        "black mattress topper",
+        "choose topper colour",
+        "mattress topper colour",
+        "quilted topper",
+        "US size topper",
+        "Volas Mattress Topper",
+        "white mattress topper",
+        "White or Black"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/ChatGPT_Image_May_14_2026_04_38_14_PM_6c7678e4-e5ba-4181-a17f-9a25d6f2b466.png?v=1789309648",
+        "altText": "White quilted mattress topper on a light wood bed with two mint pillows"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides"
+      }
+    },
+    "userErrors": []
+  }
+}

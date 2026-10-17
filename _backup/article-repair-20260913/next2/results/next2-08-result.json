@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010510791005",
+      "title": "How to Use the Volas Smart Ring",
+      "handle": "how-to-use-volas-smart-ring",
+      "isPublished": true,
+      "tags": [
+        "Black or Gold",
+        "Bluetooth ring",
+        "buying guide",
+        "Electrics",
+        "everyday wearable",
+        "how to use a smart ring",
+        "smart ring",
+        "Volas Smart Ring",
+        "wearable ring",
+        "wellness tracker"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0011_Gemini_Generated_Image_lgrmadlgrmadlgrm.jpg?v=1789310681",
+        "altText": "Black and metallic smart rings standing on a studio podium"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

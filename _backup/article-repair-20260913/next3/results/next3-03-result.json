@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010513346909",
+      "title": "The Volas Figurine as a Listed Gift Choice",
+      "handle": "figurine-as-listed-gift-choice",
+      "isPublished": true,
+      "tags": [
+        "animal ornament gift",
+        "buying guide",
+        "default variant",
+        "display set",
+        "figurine gift",
+        "home decor gift",
+        "product guide",
+        "resin decoration",
+        "room gift",
+        "Volas figurine"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0058_Vostara_Medieval_Style_Rabbit_Family_Figurine_8d2a5f04-c3a9-4c18-a1e9-f6b893e1ca04.jpg?v=1789312161",
+        "altText": "Three small brown animal figurines on a studio stand"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

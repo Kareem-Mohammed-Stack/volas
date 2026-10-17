@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010518393181",
+      "title": "What the Volas Juicer Cup Photos Show",
+      "handle": "what-juicer-cup-photos-show",
+      "isPublished": true,
+      "tags": [
+        "400ml listing",
+        "buying visual",
+        "default variant",
+        "juicer cup photo",
+        "loop lid bottle",
+        "portable blender photo",
+        "product guide",
+        "USB cup",
+        "Volas juicer",
+        "what it looks like"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0057_Vostara_Mini_USB_Rechargeable_Portable_Juicer_Cup_f6035b67-b2a3-417a-a6e0-0cfaa3a76917.jpg?v=1789314055",
+        "altText": "Portable bottle blender with a cream base, loop lid and orange drink"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

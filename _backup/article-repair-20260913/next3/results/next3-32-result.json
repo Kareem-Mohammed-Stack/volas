@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010515247453",
+      "title": "The Listed Rechargeable Battery and LED Lighting",
+      "handle": "karaoke-speaker-battery-and-led",
+      "isPublished": true,
+      "tags": [
+        "buying guide",
+        "default variant",
+        "Electrics",
+        "LED speaker",
+        "listed lighting",
+        "portable battery",
+        "product guide",
+        "rechargeable karaoke speaker",
+        "Volas karaoke",
+        "wireless speaker"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0048_d40344d1-cf07-479f-a8a0-596d1ace0d81.jpg?v=1789312937",
+        "altText": "Small cream speaker with a tan handle beside a matching microphone"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

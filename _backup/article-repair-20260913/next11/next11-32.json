@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "Small Dogs on the Carrier Title",
+    "handle": "pet-carrier-for-small-dogs",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "The title says small dogs. A weight limit is not published.",
+    "tags": [
+      "small dog carrier bag",
+      "pet backpack listing",
+      "Volas pet carrier",
+      "Pets",
+      "listed small dogs",
+      "buying guide",
+      "default variant",
+      "honest listing",
+      "no weight limit",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0054_Vostara_pet_Carrier_Backpack_for_Small_Dogs.jpg?v=1788432253",
+      "altText": "Cream and brown front-carry pet bag with a bear pocket and leg holes"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/pet-carrier-backpack-for-small-dogps\">Volas pet Carrier Backpack for Small Dogs</a> title says small dogs. The listing does not give a kilogram limit.</p>\n<p>Measure your pet and the bag in later photos. This article will not invent a weight. Stay with a pet that can sit in the openings without strain.</p>\n<p>See the <a href=\"https://www.volas.net/products/pet-carrier-backpack-for-small-dogps\">Volas carrier details</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492634308957"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "pet-carrier-backpack-for-small-dogps"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "5"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "carrier backpack for small dogs"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-011"
+      }
+    ]
+  }
+}

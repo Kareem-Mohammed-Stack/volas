@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "What the Volas Posture Corrector Listing Omits",
+    "handle": "what-posture-corrector-listing-omits",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "No chest size, wear-time limit, battery type or colour picker is published.",
+    "tags": [
+      "posture corrector specifications",
+      "missing strap size",
+      "Volas posture corrector",
+      "buying checklist",
+      "honest listing",
+      "default variant",
+      "adjustable straps",
+      "CE listing",
+      "vibration strap",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0012_7a3a3176-14b4-4c41-a1e8-6dbe381b3ecf.jpg?v=1788444274",
+      "altText": "Pink X-shaped back strap with a small round control at the crossing"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/sollora-posture-corrector\">Volas Posture Corrector</a> page does not list a size name, a battery, a charge port or a maximum wear time.</p>\n<p>It does list vibration reminders, alignment wording, lightweight breathable daily wear, adjustable straps and a CE line. Shop those facts plus the photo.</p>\n<p>Read the <a href=\"https://www.volas.net/products/sollora-posture-corrector\">Volas posture corrector details</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492628410717"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "sollora-posture-corrector"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "8"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "posture corrector size"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-004"
+      }
+    ]
+  }
+}

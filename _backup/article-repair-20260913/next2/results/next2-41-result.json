@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010512036189",
+      "title": "The Listed Wavy Texture on the Volas Ponytail",
+      "handle": "volas-ponytail-wavy-texture",
+      "isPublished": true,
+      "tags": [
+        "buying guide",
+        "claw clip wave",
+        "clip-on pony",
+        "default title",
+        "hairpiece",
+        "instant style",
+        "natural looking ponytail",
+        "synthetic texture",
+        "Volas ponytail",
+        "wavy ponytail"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0037_Vostara_Synthetic_Hair_Ponytail_with_Claw_Clip_57ede6f6-268d-4c49-9e59-e11058d22e02.jpg?v=1789310878",
+        "altText": "Dark wavy ponytail hairpiece with a clip at the top"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

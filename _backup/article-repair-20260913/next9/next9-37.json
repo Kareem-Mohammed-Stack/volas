@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "Rapid Charging Wording on the Stand",
+    "handle": "4-in-1-charger-rapid-wording",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "Rapid and efficient power delivery is listing copy, not a published watt or a timed test.",
+    "tags": [
+      "rapid charger listing",
+      "efficient charging wording",
+      "Volas charger",
+      "honest listing",
+      "buying guide",
+      "default variant",
+      "4-in-1",
+      "wireless",
+      "fast charger",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0005_ca43889c-7b98-44ae-aef1-1194c3789765.jpg?v=1788438514",
+      "altText": "Black charging stand with a phone, a watch and a white earbud case"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/universal-4-in-1-wireless-fast-charger\">Volas Universal 4-in-1 Wireless Fast Charger</a> listing says rapid and efficient power delivery.</p>\n<p>Rapid is listing copy. No watt figure is published. Charge speed will depend on your own devices.</p>\n<p>Open the <a href=\"https://www.volas.net/products/universal-4-in-1-wireless-fast-charger\">Volas charger page</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492631949661"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "universal-4-in-1-wireless-fast-charger"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "10"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "rapid wireless charging listing"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-009"
+      }
+    ]
+  }
+}

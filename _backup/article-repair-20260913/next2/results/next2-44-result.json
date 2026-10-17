@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010512134493",
+      "title": "What the Volas Ponytail Listing Does Not Include",
+      "handle": "what-ponytail-listing-omits",
+      "isPublished": true,
+      "tags": [
+        "buying checklist",
+        "claw clip piece",
+        "colour not listed",
+        "default title",
+        "honest listing",
+        "missing hair length",
+        "ponytail specifications",
+        "product guide",
+        "synthetic hairpiece",
+        "Volas ponytail"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0037_Vostara_Synthetic_Hair_Ponytail_with_Claw_Clip_3944c4ab-fa48-41ee-b544-90f24585f748.jpg?v=1789310909",
+        "altText": "Dark wavy ponytail hairpiece with a clip at the top"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010517737821",
+      "title": "What CE Certified Means on This Posture Listing",
+      "handle": "what-ce-certified-posture-listing-means",
+      "isPublished": true,
+      "tags": [
+        "adjustable strap",
+        "buying guide",
+        "CE certified listing",
+        "daily wear",
+        "default variant",
+        "honest listing",
+        "listed safety wording",
+        "posture strap CE",
+        "product guide",
+        "Volas posture corrector"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0012_f32bb392-efd8-44ac-897d-342b79e0130f.jpg?v=1789313979",
+        "altText": "Pink X-shaped back strap with a small round control at the crossing"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

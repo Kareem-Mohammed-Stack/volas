@@ -1,0 +1,68 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "How to Place the MagicPro 2.0 Contacts on the Neck",
+    "handle": "how-to-place-magicpro-neck-device",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "Seat the Volas Vitality MagicPro 2.0 so the inner pads and upper contacts sit evenly on both sides of the neck, without twisting the U-shaped frame.",
+    "tags": [
+      "Volas Vitality MagicPro 2.0",
+      "Neck device placement",
+      "How to place",
+      "Wearable contacts",
+      "U-shaped frame",
+      "Home comfort",
+      "Volas",
+      "How-to guide",
+      "MagicPro 2.0",
+      "Neck wearable",
+      "Setup"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/161616.jpg?v=1788354430",
+      "altText": "Padded and rounded contacts on the Vitality MagicPro 2.0 neck frame"
+    },
+    "body": "<p>Photos of the <a href=\"https://www.volas.net/products/sollora-vitality%E2%84%A2-magicpro-2-0\">Volas Vitality™ MagicPro 2.0</a> show two kinds of contact surfaces: inner padded ovals on the lower curve and rounded contacts on the upper arms. Placement means lining those surfaces up, not forcing a medical result.</p>\n<h2>Center the frame</h2>\n<ol>\n<li>Look in a mirror or use your hands to check both sides.</li>\n<li>Keep the open U even so one arm is not higher than the other.</li>\n<li>Let the inner pads rest inward. Do not flip the device upside down.</li>\n<li>Leave the button panel on the same side you can reach.</li>\n</ol>\n<h2>What the photos do not measure</h2>\n<p>The listing does not give a neck-circumference range. The default title is the only variant. If the frame does not sit stably, do not bend the arms in ways the page does not describe.</p>\n<h2>Comfort versus treatment language</h2>\n<p>Place the device for a balanced fit. Do not treat contact pressure as a prescribed therapy. The home-comfort line is the language this guide keeps.</p>\n<p>When you want to see the contact layout again, <a href=\"https://www.volas.net/products/sollora-vitality%E2%84%A2-magicpro-2-0\">open the Volas Vitality™ MagicPro 2.0 images</a>.</p>\n<h2>FAQ</h2>\n<h3>Should the metal-looking contacts touch skin?</h3>\n<p>The photos show those contacts on the upper arms. The listing does not write a placement protocol beyond the product images.</p>\n<h3>Can I wear a collar under it?</h3>\n<p>The page does not say. If clothing changes the fit, remove the extra layer or skip the session. This is not a medical instruction.</p>\n<h2>Conclusion</h2>\n<p>Place the U evenly with contacts inward and buttons reachable. That is how to seat the <a href=\"https://www.volas.net/products/sollora-vitality%E2%84%A2-magicpro-2-0\">Volas Vitality™ MagicPro 2.0</a> using the listed photos.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492626772317"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "sollora-vitality™-magicpro-2-0"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "4"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "how to place the magicpro neck device"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-001"
+      }
+    ]
+  }
+}

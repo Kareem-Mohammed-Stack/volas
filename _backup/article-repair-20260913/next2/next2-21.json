@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "Using the Volas Lick Pad for Treats and Mealtime",
+    "handle": "lick-pad-for-treats-and-meals",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "The listing says it is ideal for treats and mealtime enrichment. No recipe or portion size is published.",
+    "tags": [
+      "lick mat treats",
+      "slow feeder meals",
+      "Volas lick pad",
+      "mealtime enrichment",
+      "Pets collection",
+      "silicone feeder",
+      "spreadable food",
+      "reusable pad",
+      "pet enrichment",
+      "how-to"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0040_Vostara_Silicone_Pet_Licking_Slow_Feeder_Pad.jpg?v=1788446014",
+      "altText": "Blue square silicone lick pad with textured sections on a studio stand"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/sollora-silicone-pet-licking-slow-feeder-pad\">Volas Silicone Pet Licking Slow Feeder Pad</a> is listed as ideal for treats and mealtime enrichment.</p>\n<p>Spread food or treats into the surface, then let your pet lick. The page does not name peanut butter, yoghurt or a freeze step. Use food that is safe for your pet; ask a veterinarian if you need diet advice. Healthier-eating marketing is not treated as a proven result here.</p>\n<p>Review the <a href=\"https://www.volas.net/products/sollora-silicone-pet-licking-slow-feeder-pad\">Volas slow feeder pad</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492627362141"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "sollora-silicone-pet-licking-slow-feeder-pad"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "4"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "lick mat for treats and meals"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-002"
+      }
+    ]
+  }
+}

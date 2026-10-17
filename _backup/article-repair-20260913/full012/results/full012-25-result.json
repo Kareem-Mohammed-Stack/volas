@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010603262301",
+      "title": "Straightening and Curling Wording on the Comb",
+      "handle": "straightening-comb-straighten-and-curl",
+      "isPublished": true,
+      "tags": [
+        "buying guide",
+        "ceramic listing",
+        "Color option",
+        "cordless",
+        "heated styling brush",
+        "honest listing",
+        "listed uses",
+        "product guide",
+        "straighten and curl comb",
+        "Volas hair comb"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0004_125d9aa8-c0e9-4c85-ae61-142fcddb4bdc.jpg?v=1789384335",
+        "altText": "Black cordless heated brush with a small display and a purple button"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

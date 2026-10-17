@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "What Portable Home Therapy Means on This Foot Pad Listing",
+    "handle": "what-home-therapy-foot-pad-means",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "Home therapy is listing language. It is not a medical treatment or a clinic device statement.",
+    "tags": [
+      "home therapy listing",
+      "portable foot pad",
+      "Volas foot pad",
+      "EMS pad",
+      "honest listing",
+      "buying guide",
+      "not a medical device",
+      "pulse massage",
+      "default variant",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0068_Vostara_Ankle_Balance_Board.jpg?v=1788444448",
+      "altText": "Black square foot pad with two outlined foot shapes and a top button"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/sollora-ems-foot-massage-pad-with-pulse-technology\">Volas EMS Foot Massage Pad with Pulse Technology</a> listing includes portable home therapy.</p>\n<p>That phrase is not used here as a diagnosis, a rehab plan or a proven medical result. The pad is a consumer product with listed EMS microcurrent, pulse massage and one-touch wording. Ask a clinician if electrical foot pads are suitable for you.</p>\n<p>Read the <a href=\"https://www.volas.net/products/sollora-ems-foot-massage-pad-with-pulse-technology\">Volas foot pad details</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492628083037"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "sollora-ems-foot-massage-pad-with-pulse-technology"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "5"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "portable home therapy foot pad"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-004"
+      }
+    ]
+  }
+}

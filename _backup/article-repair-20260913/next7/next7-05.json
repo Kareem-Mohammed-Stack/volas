@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "What the Nail Lamp Listing Does Not Specify",
+    "handle": "what-led-nail-lamp-listing-omits",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "No wattage, timer in seconds, inner width or a gel brand list is published.",
+    "tags": [
+      "nail lamp specifications",
+      "missing lamp watts",
+      "Volas nail lamp",
+      "Electrics",
+      "buying checklist",
+      "honest listing",
+      "default variant",
+      "66 LEDs",
+      "timer listing",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0059_Vostara_LED_Nail_Lamp_with_Red_Light_Technology_43c303a6-2cbb-4ddb-b163-bd53c1e02f0a.jpg?v=1788443297",
+      "altText": "Pink dome nail lamp with a digital display and lights under the rim"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/sollora-led-nail-lamp-with-red-light-technology\">Volas LED Nail Lamp with Red Light Technology</a> page does not list watts, timer seconds, the opening width or gel names.</p>\n<p>It does list rapid LED drying, 66 beads, automatic timers and red-light comfort wording. Shop those facts plus the pink dome photo.</p>\n<p>Read the <a href=\"https://www.volas.net/products/sollora-led-nail-lamp-with-red-light-technology\">Volas nail lamp details</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492629459293"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "sollora-led-nail-lamp-with-red-light-technology"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "8"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "LED nail lamp specifications"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-007"
+      }
+    ]
+  }
+}

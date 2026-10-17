@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010518131037",
+      "title": "Using the Volas Hand Massager as a Portable Device",
+      "handle": "portable-hand-massager-travel",
+      "isPublished": true,
+      "tags": [
+        "buying guide",
+        "compact design",
+        "default variant",
+        "Electrics",
+        "how-to",
+        "listed travel",
+        "portable hand massager",
+        "product guide",
+        "travel massager",
+        "Volas hand massager"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0063_Vostara_Hand_Massager_with_Heating_and_Air_Wave_Technology_761faee9-91f9-4c39-9c2d-f00a1bf138d7.jpg?v=1789314024",
+        "altText": "Cream dome-shaped hand massager with three buttons on the top"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

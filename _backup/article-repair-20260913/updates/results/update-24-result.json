@@ -1,0 +1,31 @@
+{
+  "articleUpdate": {
+    "article": {
+      "id": "gid://shopify/Article/1010507481437",
+      "title": "How the Volas Muslin Breastfeeding Cover Is Described",
+      "handle": "how-muslin-breastfeeding-covers-feel",
+      "isPublished": true,
+      "tags": [
+        "Beige Black Gray",
+        "breathable breastfeeding cover",
+        "feeding cover",
+        "full coverage",
+        "lightweight cover",
+        "muslin nursing cover",
+        "nursing fabric",
+        "poncho feel",
+        "soft muslin",
+        "Volas Breastfeeding"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/2_e501a17d-5a99-4d83-9493-8418cb50ae98.jpg?v=1789309774",
+        "altText": "Beige poncho-style nursing cover on a stand and worn over a top"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides"
+      }
+    },
+    "userErrors": []
+  }
+}

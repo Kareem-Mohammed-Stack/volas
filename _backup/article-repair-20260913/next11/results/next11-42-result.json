@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010600935773",
+      "title": "Round Nesting Shape on the Pet Bed",
+      "handle": "round-pet-bed-nesting-shape",
+      "isPublished": true,
+      "tags": [
+        "buying guide",
+        "Color option",
+        "doughnut pet bed",
+        "honest listing",
+        "listed shape",
+        "Pets",
+        "plush",
+        "product guide",
+        "round nesting pet bed",
+        "Volas pet bed"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0042_Vostara_Round_Fluffy_Plush_Pet_Bed_721a6ff7-1345-404e-8d8d-cd75c4be8961.jpg?v=1789383522",
+        "altText": "Round grey plush pet bed with a cat lying in it"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

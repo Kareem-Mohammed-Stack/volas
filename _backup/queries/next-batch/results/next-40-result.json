@@ -1,0 +1,33 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010508333405",
+      "title": "How USB Rechargeable Mini Fans Fit Everyday Use",
+      "handle": "how-usb-rechargeable-mini-fans-work",
+      "isPublished": true,
+      "tags": [
+        "Bladeless",
+        "Electrics",
+        "Everyday use",
+        "How it works",
+        "How-to guide",
+        "Low energy",
+        "Personal cooling",
+        "Travel fan",
+        "USB rechargeable fan",
+        "Volas",
+        "Volas Portable USB Rechargeable Bladeless Mini Fan"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/WhatsApp_Image_2026-06-25_at_11.58.41_PM_1_b6d581d4-0ebc-4091-ac2b-7767503248b5.jpg?v=1789308108",
+        "altText": "USB rechargeable bladeless mini fan for everyday personal cooling"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

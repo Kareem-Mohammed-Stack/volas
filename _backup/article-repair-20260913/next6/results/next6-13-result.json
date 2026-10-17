@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010521899357",
+      "title": "RGB Ambient Glow on the Volas Desk Lamp",
+      "handle": "rgb-ambient-glow-desk-lamp",
+      "isPublished": true,
+      "tags": [
+        "ambient glow lamp",
+        "buying guide",
+        "colourful lamp",
+        "default variant",
+        "Electrics",
+        "listed glow",
+        "magnetic lamp",
+        "product guide",
+        "RGB desk lamp",
+        "Volas desk lamp"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0000s_0005_Gemini_Generated_Image_utwjiutwjiutwjiu_dde9b65b-1181-4ae8-8d7b-2cb4a22d2f9d.jpg?v=1789315712",
+        "altText": "Dark spiral stand with a glowing blue sphere between two discs"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

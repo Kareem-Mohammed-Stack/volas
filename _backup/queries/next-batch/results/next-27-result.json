@@ -1,0 +1,33 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010507743581",
+      "title": "How to Carry a Breastfeeding Cover for Everyday Outings",
+      "handle": "breastfeeding-cover-for-everyday-carry",
+      "isPublished": true,
+      "tags": [
+        "Beige Black Gray",
+        "Best sellers",
+        "Carry a breastfeeding cover",
+        "Everyday nursing cover",
+        "Full coverage",
+        "How-to guide",
+        "Lightweight muslin",
+        "Machine washable",
+        "New parents",
+        "Volas",
+        "Volas Breastfeeding"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/666666_800x800_e6435719-c849-4203-acfe-560d21cc73ac.jpg?v=1789308032",
+        "altText": "Lightweight breastfeeding cover kept ready for everyday outings"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

@@ -1,0 +1,12 @@
+query PublishedProducts {
+  products(first: 250, query: "status:active") {
+    nodes {
+      id
+      title
+      handle
+      status
+      publishedAt
+      onlineStoreUrl
+    }
+  }
+}

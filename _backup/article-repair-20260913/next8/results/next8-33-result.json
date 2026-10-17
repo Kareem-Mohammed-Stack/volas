@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010527404381",
+      "title": "Comfortable Daily Use on the Wrap",
+      "handle": "therawrap-daily-use",
+      "isPublished": true,
+      "tags": [
+        "buying guide",
+        "comfortable wrap listing",
+        "daily wrist wrap",
+        "default variant",
+        "fingerless wrap",
+        "honest listing",
+        "listed comfort",
+        "product guide",
+        "TheraWrap",
+        "Volas wrap"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0036_Vostara_TheraWrap_03d08822-0c3f-4c46-a15d-eab3692ef709.jpg?v=1789317570",
+        "altText": "Black fingerless wrist wrap on an open hand"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

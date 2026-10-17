@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "What the Pet Bed Photo Shows",
+    "handle": "what-round-pet-bed-photos-show",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "The first photo is a round grey fluffy bed with a cat lying in the middle.",
+    "tags": [
+      "pet bed photo",
+      "what the bed looks like",
+      "Volas pet bed",
+      "Pets",
+      "grey round bed",
+      "buying visual",
+      "Color Gray",
+      "honest photo",
+      "cat styling",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0042_Vostara_Round_Fluffy_Plush_Pet_Bed.jpg?v=1788432185",
+      "altText": "Round grey plush pet bed with a cat lying in it"
+    },
+    "body": "<p>The first <a href=\"https://www.volas.net/products/vostara-round-fluffy-plush-pet-bed\">Volas Round Fluffy Plush Pet Bed</a> photo shows a doughnut-shaped grey plush bed and a cat resting inside.</p>\n<p>The cat is not included. Color as stored includes Gray. Check other images before you pick Brown, Beige or Green.</p>\n<p>Look at the <a href=\"https://www.volas.net/products/vostara-round-fluffy-plush-pet-bed\">Volas bed images</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492634440029"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "vostara-round-fluffy-plush-pet-bed"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "2"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "plush pet bed product photo"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-011"
+      }
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010517541213",
+      "title": "What Compact and Stable Means on the Volas Feeder",
+      "handle": "what-compact-stable-feeder-means",
+      "isPublished": true,
+      "tags": [
+        "buying guide",
+        "compact pet bowl",
+        "default variant",
+        "listed stability",
+        "mealtime",
+        "Pets collection",
+        "PP tray",
+        "product guide",
+        "stable slow feeder",
+        "Volas pet bowl"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0035_Vostara_Three-Layer_Slow-Feeding_Pet_Bowl_9b3175be-71f2-4a7f-8528-e43d22160f62.jpg?v=1789313953",
+        "altText": "Round puzzle feeder with six coloured wedges and a dimpled surface"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

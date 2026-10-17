@@ -1,0 +1,68 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "How a Mattress Topper Works With the Bedding You Already Own",
+    "handle": "mattress-topper-with-existing-bedding",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "Add the Volas Mattress Topper under your fitted sheet so you keep the current mattress and reuse the bedding you already have.",
+    "tags": [
+      "Volas Mattress Topper",
+      "Mattress toppers",
+      "Existing bedding",
+      "Fitted sheet setup",
+      "Keep your mattress",
+      "Bedroom shoppers",
+      "How-to guide",
+      "Bedding layers",
+      "Home",
+      "Volas",
+      "Sleep setup"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Untitleddesign_32.png?v=1786969586",
+      "altText": "Quilted mattress topper layered on a bed before the sheets go back on"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/bamboo-mattress-topper\">Volas Mattress Topper</a> is listed as a layer you add so you can keep the mattress you already have. That same idea applies to the bedding already on the bed.</p>\n<p>You do not need a new mattress. You do need the listed size to match the mattress, then White or Black to match how you want the bed to look.</p>\n<h2>Where the topper sits</h2>\n<p>Place the topper on the bare mattress. Put the fitted sheet over the topper and mattress together. The rest of the bedding — duvet, pillows, and any extra blanket — goes back on as usual.</p>\n<h2>Reuse the sheets you already have</h2>\n<p>The listing does not require special sheets. If your current fitted sheet already fits the mattress size, it should still be the sheet you use after the topper is in place. If the sheet is already tight, smooth the quilted surface first so the sheet can settle evenly.</p>\n<h2>What stays the same</h2>\n<ul>\n<li>The mattress stays on the frame.</li>\n<li>The six listed sizes stay the buying rule: Twin, Twin XL, Full, Queen, King, California King.</li>\n<li>White or Black remains the only color pair.</li>\n</ul>\n<h2>What the listing does not specify</h2>\n<p>There is no listed sheet pocket depth, no listed topper thickness, and no listed wash method. This article does not invent those numbers. It only describes the layer order you can see from a normal bed setup.</p>\n<ol>\n<li>Strip the bed.</li>\n<li>Center the topper on the current mattress.</li>\n<li>Add the fitted sheet over both layers.</li>\n<li>Replace the remaining bedding.</li>\n</ol>\n<p>If you still need to match a size, <a href=\"https://www.volas.net/products/bamboo-mattress-topper\">check the Volas Mattress Topper size list</a> before you change anything else on the bed.</p>\n<h2>FAQ</h2>\n<h3>Do I replace the mattress cover or the mattress?</h3>\n<p>Neither is required by the listing. The product is sold as an add-on layer for the mattress you already own.</p>\n<h3>Should decorative bedding change?</h3>\n<p>Only if you want the White or Black topper to show. Functionally, the topper sits under the fitted sheet.</p>\n<h2>Conclusion</h2>\n<p>Keep the mattress and reuse the bedding you already own. Add the <a href=\"https://www.volas.net/products/bamboo-mattress-topper\">Volas Mattress Topper</a> as the layer under the fitted sheet.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16426739499357"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "bamboo-mattress-topper"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "5"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "mattress topper with existing bedding"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-001"
+      }
+    ]
+  }
+}

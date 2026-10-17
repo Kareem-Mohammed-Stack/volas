@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010521833821",
+      "title": "15W Wireless Charging on the Volas Desk Lamp",
+      "handle": "15w-wireless-charging-desk-lamp",
+      "isPublished": true,
+      "tags": [
+        "15W wireless lamp",
+        "buying guide",
+        "default variant",
+        "desk lamp phone charging",
+        "Electrics",
+        "honest photo",
+        "LED lamp",
+        "listed charging",
+        "product guide",
+        "Volas desk lamp"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0000s_0005_Gemini_Generated_Image_utwjiutwjiutwjiu_bc221c4c-f346-4c6c-8635-6513ea7a5384.jpg?v=1789315703",
+        "altText": "Dark spiral stand with a glowing blue sphere between two discs"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

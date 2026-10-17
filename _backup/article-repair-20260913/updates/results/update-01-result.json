@@ -1,0 +1,31 @@
+{
+  "articleUpdate": {
+    "article": {
+      "id": "gid://shopify/Article/1010505351517",
+      "title": "How to Choose a Size for the Volas Mattress Topper",
+      "handle": "how-to-choose-mattress-topper-size",
+      "isPublished": true,
+      "tags": [
+        "bedroom bedding",
+        "California King topper",
+        "keep existing mattress",
+        "King mattress topper",
+        "mattress topper size",
+        "Queen mattress topper",
+        "size guide",
+        "Twin mattress topper",
+        "US bed sizes",
+        "Volas Mattress Topper"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/ChatGPT_Image_May_14_2026_04_38_14_PM_4eeee9be-1fe0-4ad6-827e-9971f018ed82.png?v=1789309626",
+        "altText": "White quilted mattress topper on a light wood bed with two mint pillows"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides"
+      }
+    },
+    "userErrors": []
+  }
+}

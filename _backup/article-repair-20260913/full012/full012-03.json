@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "Electroplated Metal Setting on the Necklace",
+    "handle": "solar-system-necklace-metal-setting",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "The listing says a strong electroplated metal alloy setting. A metal name beyond that is not published.",
+    "tags": [
+      "electroplated pendant",
+      "metal alloy necklace",
+      "Volas necklace",
+      "accessories",
+      "listed metal",
+      "buying guide",
+      "Design option",
+      "honest listing",
+      "glass globe",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0010_Gemini_Generated_Image_r8rnl6r8rnl6r8rn.jpg?v=1788431670",
+      "altText": "Round glass planet pendant on a silver chain"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/vostara-solar-system-pendant-necklace\">Volas Solar System Pendant Necklace</a> listing includes a strong electroplated metal alloy setting.</p>\n<p>Strong is listing copy. The first photo bezel looks silver-coloured. This article will not name gold or sterling.</p>\n<p>Read the <a href=\"https://www.volas.net/products/vostara-solar-system-pendant-necklace\">Volas necklace listing</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492634603869"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "vostara-solar-system-pendant-necklace"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "6"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "electroplated planet pendant"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "FULL-012"
+      }
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010521768285",
+      "title": "What the LED Desk Lamp Photo Shows",
+      "handle": "what-led-desk-lamp-photos-show",
+      "isPublished": true,
+      "tags": [
+        "blue glow",
+        "buying visual",
+        "default variant",
+        "desk lamp photo",
+        "Electrics",
+        "floating sphere lamp",
+        "honest photo",
+        "product guide",
+        "Volas desk lamp",
+        "what the lamp looks like"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0000s_0005_Gemini_Generated_Image_utwjiutwjiutwjiu_e7c0a95d-25f2-46b9-a11e-7e23c6071342.jpg?v=1789315694",
+        "altText": "Dark spiral stand with a glowing blue sphere between two discs"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "The Volas Smart Ring’s Listed 7–9 Day Battery",
+    "handle": "smart-ring-battery-life",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "The listing says long-lasting 7–9 day battery performance. Charge time and battery size are not published.",
+    "tags": [
+      "smart ring battery",
+      "7 day battery ring",
+      "Volas Smart Ring",
+      "wearable battery life",
+      "rechargeable ring",
+      "Electrics",
+      "everyday tracker",
+      "Black or Gold",
+      "battery claim",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0011_Gemini_Generated_Image_lgrmadlgrmadlgrm.jpg?v=1788446100",
+      "altText": "Black and metallic smart rings standing on a studio podium"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/smart-ring\">Volas Smart Ring</a> listing says long-lasting 7–9 day battery performance.</p>\n<p>That is a range on the page, not a lab report. Charge minutes, charger type and whether the ring can be used while charging are not listed. Colour does not change the battery sentence.</p>\n<p>See the <a href=\"https://www.volas.net/products/smart-ring\">Volas Smart Ring listing</a> if that range is enough for you.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492627263837"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "smart-ring"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "5"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "smart ring 7 to 9 day battery"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-002"
+      }
+    ]
+  }
+}

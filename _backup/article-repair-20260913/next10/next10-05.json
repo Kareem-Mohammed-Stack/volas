@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "What the Solar Lantern Listing Does Not Specify",
+    "handle": "what-solar-lantern-listing-omits",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "No hang height, lumen figure, runtime or an IP score is published.",
+    "tags": [
+      "solar lantern specifications",
+      "missing lantern size",
+      "Volas garden light",
+      "buying checklist",
+      "honest listing",
+      "default variant",
+      "solar powered",
+      "weatherproof listing",
+      "automatic night",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0039_Vostara_Solar_Powered_Outdoor_Garden_Hanging_Light.jpg?v=1788438318",
+      "altText": "Copper hanging lantern with cut-out flowers and a thin handle"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/solar-powered-outdoor-garden-hanging-light\">Volas Solar Powered Outdoor Garden Hanging Light</a> page does not list centimetres, lumens, hours after sunset or an IP name.</p>\n<p>It does list solar power, a decorative lantern, weatherproof wording and automatic night-time use. Shop those facts plus the photo.</p>\n<p>See the <a href=\"https://www.volas.net/products/solar-powered-outdoor-garden-hanging-light\">Volas lantern details</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492632244573"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "solar-powered-outdoor-garden-hanging-light"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "8"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "solar hanging light specifications"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-010"
+      }
+    ]
+  }
+}

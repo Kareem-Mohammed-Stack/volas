@@ -1,0 +1,11 @@
+{
+  "existing_posts_updated": 570,
+  "existing_update_failures": 510,
+  "image_posts_checked": 580,
+  "image_failures": 0,
+  "new_posts_created": 190,
+  "create_failures": 4,
+  "products_checked": 81,
+  "products_missing_posts": 23,
+  "failures": 514
+}

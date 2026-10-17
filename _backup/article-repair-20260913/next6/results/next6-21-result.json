@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010522161501",
+      "title": "Three Brightness Modes on the Night Light",
+      "handle": "animal-night-light-brightness-modes",
+      "isPublished": true,
+      "tags": [
+        "buying guide",
+        "default variant",
+        "dimmable night light",
+        "Electrics",
+        "listed modes",
+        "New Arrivals",
+        "product guide",
+        "three brightness modes",
+        "USB lamp",
+        "Volas night light"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0071_Vostara_Animal_Shape_Rechargeable_Night_Light_e5107623-24c4-409a-9a1e-b196fec4f773.jpg?v=1789315748",
+        "altText": "Cream dog-shaped night light lying down with closed eyes"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

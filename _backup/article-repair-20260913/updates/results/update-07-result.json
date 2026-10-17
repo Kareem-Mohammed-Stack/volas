@@ -1,0 +1,31 @@
+{
+  "articleUpdate": {
+    "article": {
+      "id": "gid://shopify/Article/1010506826077",
+      "title": "Volas Mattress Topper Sizes Compared: Twin to California King",
+      "handle": "mattress-topper-size-comparison",
+      "isPublished": true,
+      "tags": [
+        "bedroom buying guide",
+        "Full vs Queen",
+        "King vs California King",
+        "mattress topper size comparison",
+        "size list",
+        "topper variants",
+        "Twin vs Twin XL",
+        "US mattress names",
+        "Volas Mattress Topper",
+        "White Black sizes"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/ChatGPT_Image_May_14_2026_04_38_14_PM_355d882a-7cea-4f0d-87b2-db6bcdeb61cd.png?v=1789309669",
+        "altText": "White quilted mattress topper on a light wood bed with two mint pillows"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides"
+      }
+    },
+    "userErrors": []
+  }
+}

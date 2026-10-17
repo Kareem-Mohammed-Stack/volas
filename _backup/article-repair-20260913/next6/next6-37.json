@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "Projection Versus the Still Photo",
+    "handle": "starry-sky-projection-versus-photo",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "The listing describes a starry sky projection. The first photo is two cream units with no sky shown.",
+    "tags": [
+      "projection versus photo",
+      "starry sky still",
+      "Volas projector",
+      "New Arrivals",
+      "honest photo",
+      "buying visual",
+      "default variant",
+      "Electrics",
+      "cream units",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0027_Vostara_Rotating_Starry_Sky_Projection_Night_Light.jpg?v=1788443390",
+      "altText": "Two cream round projectors with perforated tops on short legs"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/sollorarotating-starry-sky-projection-night-light\">Volas starry sky night light</a> listing describes a captivating starry sky projection.</p>\n<p>Captivating is listing copy. The first photo does not show stars on a ceiling. Check later images for a sample sky before you buy for that look.</p>\n<p>Look at the <a href=\"https://www.volas.net/products/sollorarotating-starry-sky-projection-night-light\">Volas projector images</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492629262685"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "sollorarotating-starry-sky-projection-night-light"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "10"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "starry sky projection photo"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-006"
+      }
+    ]
+  }
+}

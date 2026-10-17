@@ -1,0 +1,365 @@
+{
+  "batch_id": "NEXT-005",
+  "country": "United Kingdom",
+  "language": "English",
+  "currency": "GBP",
+  "research_date": "2026-09-13",
+  "blocked": [
+    {
+      "handle": "sollora-pet-spray-massage-comb-cat-steam-comb-hair-comb",
+      "reason": "First image is a hairbrush with unrelated card text, not a pet steam comb."
+    }
+  ],
+  "articles": [
+    {
+      "file": "next5-01.json",
+      "title": "What 18,000 RPM Means on the Volas Juicer Cup",
+      "handle": "what-18000-rpm-juicer-cup-means",
+      "product": "sollora-mini-usb-rechargeable-portable-juicer-cup",
+      "slot": "4"
+    },
+    {
+      "file": "next5-02.json",
+      "title": "How USB Rechargeable Use Is Listed on the Juicer Cup",
+      "handle": "how-usb-juicer-cup-is-listed",
+      "product": "sollora-mini-usb-rechargeable-portable-juicer-cup",
+      "slot": "5"
+    },
+    {
+      "file": "next5-03.json",
+      "title": "What 400ml Means on the Volas Portable Juicer Cup",
+      "handle": "what-400ml-juicer-cup-means",
+      "product": "sollora-mini-usb-rechargeable-portable-juicer-cup",
+      "slot": "6"
+    },
+    {
+      "file": "next5-04.json",
+      "title": "What Food-Safe Materials Means on the Juicer Cup",
+      "handle": "what-food-safe-juicer-cup-means",
+      "product": "sollora-mini-usb-rechargeable-portable-juicer-cup",
+      "slot": "7"
+    },
+    {
+      "file": "next5-05.json",
+      "title": "Smoothies, Shakes and Juices on the Volas Juicer Listing",
+      "handle": "juicer-cup-for-smoothies-shakes-juices",
+      "product": "sollora-mini-usb-rechargeable-portable-juicer-cup",
+      "slot": "8"
+    },
+    {
+      "file": "next5-06.json",
+      "title": "What the Volas Juicer Cup Listing Does Not Specify",
+      "handle": "what-juicer-cup-listing-omits",
+      "product": "sollora-mini-usb-rechargeable-portable-juicer-cup",
+      "slot": "9"
+    },
+    {
+      "file": "next5-07.json",
+      "title": "Carrying the Volas Portable Juicer Cup",
+      "handle": "carrying-portable-juicer-cup",
+      "product": "sollora-mini-usb-rechargeable-portable-juicer-cup",
+      "slot": "10"
+    },
+    {
+      "file": "next5-08.json",
+      "title": "How to Use the Volas Fish-Shaped Scale Scraper",
+      "handle": "how-to-use-fish-scale-scraper",
+      "product": "sollora-creative-fish-shaped-scale-scraper",
+      "slot": "1"
+    },
+    {
+      "file": "next5-09.json",
+      "title": "What the Stainless-Steel Blade Means on This Scraper",
+      "handle": "what-stainless-blade-scraper-means",
+      "product": "sollora-creative-fish-shaped-scale-scraper",
+      "slot": "2"
+    },
+    {
+      "file": "next5-10.json",
+      "title": "The Listed Scale Container on the Volas Scraper",
+      "handle": "listed-scale-container-scraper",
+      "product": "sollora-creative-fish-shaped-scale-scraper",
+      "slot": "3"
+    },
+    {
+      "file": "next5-11.json",
+      "title": "What the Protective Cover Means on the Scraper Listing",
+      "handle": "what-scraper-protective-cover-means",
+      "product": "sollora-creative-fish-shaped-scale-scraper",
+      "slot": "4"
+    },
+    {
+      "file": "next5-12.json",
+      "title": "The Non-Slip Handle on the Volas Fish Scraper",
+      "handle": "fish-scraper-non-slip-handle",
+      "product": "sollora-creative-fish-shaped-scale-scraper",
+      "slot": "5"
+    },
+    {
+      "file": "next5-13.json",
+      "title": "Who the Volas Fish-Shaped Scraper Is For",
+      "handle": "who-the-fish-scraper-is-for",
+      "product": "sollora-creative-fish-shaped-scale-scraper",
+      "slot": "6"
+    },
+    {
+      "file": "next5-14.json",
+      "title": "What the Volas Scraper Photo Shows",
+      "handle": "what-fish-scraper-photo-shows",
+      "product": "sollora-creative-fish-shaped-scale-scraper",
+      "slot": "7"
+    },
+    {
+      "file": "next5-15.json",
+      "title": "What the Volas Scraper Listing Does Not Specify",
+      "handle": "what-fish-scraper-listing-omits",
+      "product": "sollora-creative-fish-shaped-scale-scraper",
+      "slot": "8"
+    },
+    {
+      "file": "next5-16.json",
+      "title": "Using the Volas Scraper at the Sink",
+      "handle": "using-fish-scraper-at-the-sink",
+      "product": "sollora-creative-fish-shaped-scale-scraper",
+      "slot": "9"
+    },
+    {
+      "file": "next5-17.json",
+      "title": "Effortless and Clean Is Listing Copy on This Scraper",
+      "handle": "effortless-clean-scraper-listing",
+      "product": "sollora-creative-fish-shaped-scale-scraper",
+      "slot": "10"
+    },
+    {
+      "file": "next5-18.json",
+      "title": "What the Volas Magnetic Fishing Game Listing Says",
+      "handle": "what-magnetic-fishing-game-listing-says",
+      "product": "sollora-wooden-magnetic-fishing-game-for-kids",
+      "slot": "1"
+    },
+    {
+      "file": "next5-19.json",
+      "title": "What the Fishing Game Photos Show",
+      "handle": "what-fishing-game-photos-show",
+      "product": "sollora-wooden-magnetic-fishing-game-for-kids",
+      "slot": "2"
+    },
+    {
+      "file": "next5-20.json",
+      "title": "What Magnetic Fishing Means on This Listing",
+      "handle": "what-magnetic-fishing-game-means",
+      "product": "sollora-wooden-magnetic-fishing-game-for-kids",
+      "slot": "3"
+    },
+    {
+      "file": "next5-21.json",
+      "title": "Montessori-Inspired Wording on the Fishing Game",
+      "handle": "montessori-inspired-fishing-game",
+      "product": "sollora-wooden-magnetic-fishing-game-for-kids",
+      "slot": "4"
+    },
+    {
+      "file": "next5-22.json",
+      "title": "What Natural Wooden Construction Means Here",
+      "handle": "what-wooden-fishing-game-means",
+      "product": "sollora-wooden-magnetic-fishing-game-for-kids",
+      "slot": "5"
+    },
+    {
+      "file": "next5-23.json",
+      "title": "Who the Volas Fishing Game Is For",
+      "handle": "who-the-fishing-game-is-for",
+      "product": "sollora-wooden-magnetic-fishing-game-for-kids",
+      "slot": "6"
+    },
+    {
+      "file": "next5-24.json",
+      "title": "Ocean-Themed Play on the Volas Fishing Game Listing",
+      "handle": "ocean-themed-fishing-game",
+      "product": "sollora-wooden-magnetic-fishing-game-for-kids",
+      "slot": "7"
+    },
+    {
+      "file": "next5-25.json",
+      "title": "What the Fishing Game Listing Does Not Specify",
+      "handle": "what-fishing-game-listing-omits",
+      "product": "sollora-wooden-magnetic-fishing-game-for-kids",
+      "slot": "8"
+    },
+    {
+      "file": "next5-26.json",
+      "title": "How to Start Play With the Volas Fishing Game",
+      "handle": "how-to-start-magnetic-fishing-game",
+      "product": "sollora-wooden-magnetic-fishing-game-for-kids",
+      "slot": "9"
+    },
+    {
+      "file": "next5-27.json",
+      "title": "Learning Through Play Is Listing Copy on This Game",
+      "handle": "fishing-game-learning-through-play",
+      "product": "sollora-wooden-magnetic-fishing-game-for-kids",
+      "slot": "10"
+    },
+    {
+      "file": "next5-28.json",
+      "title": "What the Volas Inflatable Lumbar Support Listing Says",
+      "handle": "what-inflatable-lumbar-listing-says",
+      "product": "sollora-inflatable-lumbar-reliever-adjustable-air-bag-waist-support-plate-to-relieve-lumbar-disc-and-waist-stretching-artifact-wholesale",
+      "slot": "1"
+    },
+    {
+      "file": "next5-29.json",
+      "title": "Gray or Blue: Choosing a Volas Lumbar Plate Colour",
+      "handle": "how-to-choose-lumbar-plate-colour",
+      "product": "sollora-inflatable-lumbar-reliever-adjustable-air-bag-waist-support-plate-to-relieve-lumbar-disc-and-waist-stretching-artifact-wholesale",
+      "slot": "2"
+    },
+    {
+      "file": "next5-30.json",
+      "title": "What Customisable Air-Filled Support Means",
+      "handle": "what-air-filled-lumbar-support-means",
+      "product": "sollora-inflatable-lumbar-reliever-adjustable-air-bag-waist-support-plate-to-relieve-lumbar-disc-and-waist-stretching-artifact-wholesale",
+      "slot": "3"
+    },
+    {
+      "file": "next5-31.json",
+      "title": "Back Discomfort Wording Is Not a Treatment Claim",
+      "handle": "lumbar-support-not-a-treatment",
+      "product": "sollora-inflatable-lumbar-reliever-adjustable-air-bag-waist-support-plate-to-relieve-lumbar-disc-and-waist-stretching-artifact-wholesale",
+      "slot": "4"
+    },
+    {
+      "file": "next5-32.json",
+      "title": "Acupressure Points on the Volas Lumbar Plate",
+      "handle": "lumbar-plate-acupressure-points",
+      "product": "sollora-inflatable-lumbar-reliever-adjustable-air-bag-waist-support-plate-to-relieve-lumbar-disc-and-waist-stretching-artifact-wholesale",
+      "slot": "5"
+    },
+    {
+      "file": "next5-33.json",
+      "title": "Seated and Reclined Use on This Lumbar Listing",
+      "handle": "lumbar-plate-seated-and-reclined",
+      "product": "sollora-inflatable-lumbar-reliever-adjustable-air-bag-waist-support-plate-to-relieve-lumbar-disc-and-waist-stretching-artifact-wholesale",
+      "slot": "6"
+    },
+    {
+      "file": "next5-34.json",
+      "title": "Who the Volas Inflatable Lumbar Plate Is For",
+      "handle": "who-the-inflatable-lumbar-is-for",
+      "product": "sollora-inflatable-lumbar-reliever-adjustable-air-bag-waist-support-plate-to-relieve-lumbar-disc-and-waist-stretching-artifact-wholesale",
+      "slot": "7"
+    },
+    {
+      "file": "next5-35.json",
+      "title": "What the Volas Lumbar Photos Show",
+      "handle": "what-lumbar-plate-photos-show",
+      "product": "sollora-inflatable-lumbar-reliever-adjustable-air-bag-waist-support-plate-to-relieve-lumbar-disc-and-waist-stretching-artifact-wholesale",
+      "slot": "8"
+    },
+    {
+      "file": "next5-36.json",
+      "title": "What the Lumbar Listing Does Not Specify",
+      "handle": "what-lumbar-listing-omits",
+      "product": "sollora-inflatable-lumbar-reliever-adjustable-air-bag-waist-support-plate-to-relieve-lumbar-disc-and-waist-stretching-artifact-wholesale",
+      "slot": "9"
+    },
+    {
+      "file": "next5-37.json",
+      "title": "Using the Volas Lumbar Plate Day to Day",
+      "handle": "using-inflatable-lumbar-day-to-day",
+      "product": "sollora-inflatable-lumbar-reliever-adjustable-air-bag-waist-support-plate-to-relieve-lumbar-disc-and-waist-stretching-artifact-wholesale",
+      "slot": "10"
+    },
+    {
+      "file": "next5-38.json",
+      "title": "How to Use the Volas Luminous Drawing Board",
+      "handle": "how-to-use-luminous-drawing-board",
+      "product": "sollora-luminous-drawing-board-for-kids",
+      "slot": "1"
+    },
+    {
+      "file": "next5-39.json",
+      "title": "What Glow-in-the-Dark Means on This Board Listing",
+      "handle": "what-glow-drawing-board-means",
+      "product": "sollora-luminous-drawing-board-for-kids",
+      "slot": "2"
+    },
+    {
+      "file": "next5-40.json",
+      "title": "Double-Sided and Erasable on the Volas Board",
+      "handle": "double-sided-erasable-drawing-board",
+      "product": "sollora-luminous-drawing-board-for-kids",
+      "slot": "3"
+    },
+    {
+      "file": "next5-41.json",
+      "title": "What Acrylic Construction Means on This Board",
+      "handle": "what-acrylic-drawing-board-means",
+      "product": "sollora-luminous-drawing-board-for-kids",
+      "slot": "4"
+    },
+    {
+      "file": "next5-42.json",
+      "title": "Pens and Practice Book on the Volas Drawing Board Listing",
+      "handle": "drawing-board-pens-and-practice-book",
+      "product": "sollora-luminous-drawing-board-for-kids",
+      "slot": "5"
+    },
+    {
+      "file": "next5-43.json",
+      "title": "Who the Volas Drawing Board Is For",
+      "handle": "who-the-luminous-drawing-board-is-for",
+      "product": "sollora-luminous-drawing-board-for-kids",
+      "slot": "6"
+    },
+    {
+      "file": "next5-44.json",
+      "title": "What the Drawing Board Photo Shows",
+      "handle": "what-drawing-board-photos-show",
+      "product": "sollora-luminous-drawing-board-for-kids",
+      "slot": "7"
+    },
+    {
+      "file": "next5-45.json",
+      "title": "What the Drawing Board Listing Does Not Specify",
+      "handle": "what-drawing-board-listing-omits",
+      "product": "sollora-luminous-drawing-board-for-kids",
+      "slot": "8"
+    },
+    {
+      "file": "next5-46.json",
+      "title": "Creativity Wording on the Volas Drawing Board",
+      "handle": "drawing-board-creativity-wording",
+      "product": "sollora-luminous-drawing-board-for-kids",
+      "slot": "9"
+    },
+    {
+      "file": "next5-47.json",
+      "title": "Wiping and Reusing the Volas Drawing Board",
+      "handle": "how-to-wipe-luminous-drawing-board",
+      "product": "sollora-luminous-drawing-board-for-kids",
+      "slot": "10"
+    },
+    {
+      "file": "next5-48.json",
+      "title": "What the Volas Glass Oil Dispenser Listing Says",
+      "handle": "what-glass-oil-dispenser-listing-says",
+      "product": "sollora-glass-oil-dispenser-bottle",
+      "slot": "1"
+    },
+    {
+      "file": "next5-49.json",
+      "title": "What the Oil Dispenser Photos Show",
+      "handle": "what-oil-dispenser-photos-show",
+      "product": "sollora-glass-oil-dispenser-bottle",
+      "slot": "2"
+    },
+    {
+      "file": "next5-50.json",
+      "title": "Who the Volas Glass Oil Dispenser Is For",
+      "handle": "who-the-glass-oil-dispenser-is-for",
+      "product": "sollora-glass-oil-dispenser-bottle",
+      "slot": "3"
+    }
+  ]
+}

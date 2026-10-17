@@ -1,0 +1,33 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010507284829",
+      "title": "What Reinforced PVC Shoe Covers Add Compared With a Thin Cover",
+      "handle": "what-reinforced-shoe-covers-add",
+      "isPublished": true,
+      "tags": [
+        "Anti-slip grip",
+        "Blue or White",
+        "Buying guide",
+        "Durable PVC",
+        "Footwear",
+        "Outdoor gear",
+        "Reinforced shoe covers",
+        "Travel",
+        "Volas",
+        "Volas Waterproof Non-Slip PVC Shoe Covers",
+        "Waterproof covers"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_-_Copy_0043_Vostara_Waterproof_Non-Slip_PVC_Shoe_Covers_bf36764f-887b-4793-b0db-12097a7ea74a.jpg?v=1789307961",
+        "altText": "Reinforced waterproof PVC shoe covers from the Volas product listing"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

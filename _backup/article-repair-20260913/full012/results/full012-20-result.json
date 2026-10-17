@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010603065693",
+      "title": "Black and White Colour Options on the Comb",
+      "handle": "wireless-straightening-comb-color-options",
+      "isPublished": true,
+      "tags": [
+        "Black White heated brush",
+        "buying guide",
+        "comb Color options",
+        "cordless",
+        "honest photo",
+        "LCD",
+        "listed Color",
+        "product guide",
+        "Volas hair comb",
+        "wireless"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0004_e99ee1ed-7abb-4315-a167-c2838d5ba123.jpg?v=1789384312",
+        "altText": "Black cordless heated brush with a small display and a purple button"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

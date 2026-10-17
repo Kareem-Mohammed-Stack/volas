@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "Mesh Ventilation on the Pet Carrier",
+    "handle": "pet-carrier-mesh-ventilation",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "The listing says airy mesh panels for better ventilation. A mesh size is not published.",
+    "tags": [
+      "mesh pet carrier",
+      "ventilated dog carrier",
+      "Volas pet carrier",
+      "Pets",
+      "listed mesh",
+      "buying guide",
+      "default variant",
+      "honest listing",
+      "small dog",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0054_Vostara_pet_Carrier_Backpack_for_Small_Dogs.jpg?v=1788432253",
+      "altText": "Cream and brown front-carry pet bag with a bear pocket and leg holes"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/pet-carrier-backpack-for-small-dogps\">Volas pet Carrier Backpack for Small Dogs</a> listing includes airy mesh panels for better ventilation.</p>\n<p>Better is listing copy. Mesh is visible on the sides in the first photo. Do not cover the mesh while a pet is inside.</p>\n<p>Read the <a href=\"https://www.volas.net/products/pet-carrier-backpack-for-small-dogps\">Volas carrier listing</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492634308957"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "pet-carrier-backpack-for-small-dogps"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "3"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "mesh pet carrier backpack"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-011"
+      }
+    ]
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "Voice Prompt in the Cleaning Brush Title",
+    "handle": "cleaning-brush-voice-prompt-title",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "Voice prompt is in the Shopify title. The description does not mention a voice feature.",
+    "tags": [
+      "voice prompt brush",
+      "title versus listing",
+      "Volas cleaning brush",
+      "Electrics",
+      "honest listing",
+      "buying guide",
+      "default variant",
+      "cordless scrubber",
+      "listed title",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0014_4aebf55f-0ef1-4716-840d-94cbb6e8c618.jpg?v=1788443229",
+      "altText": "White electric cleaning brush with pole attachments and a row of brush heads"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/sollora-multifunctional-wireless-electric-cleaning-brush-with-voice-prompt\">Volas Multifunctional Wireless Electric Cleaning Brush with Voice Prompt</a> title includes voice prompt. The written description does not.</p>\n<p>The first photo has a small display, not a speaker grille you can read. Do not shop a spoken guide unless a booklet or a later image shows it.</p>\n<p>Open the <a href=\"https://www.volas.net/products/sollora-multifunctional-wireless-electric-cleaning-brush-with-voice-prompt\">Volas cleaning brush page</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492629557597"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "sollora-multifunctional-wireless-electric-cleaning-brush-with-voice-prompt"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "10"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "electric brush voice prompt"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-007"
+      }
+    ]
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "Projection Themes on the USB Star Lamp",
+    "handle": "usb-star-lamp-projection-themes",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "The listing says multiple dreamy projection themes. Theme names are not published.",
+    "tags": [
+      "star lamp themes",
+      "dreamy projection listing",
+      "Volas star lamp",
+      "listed themes",
+      "buying guide",
+      "default variant",
+      "USB projector",
+      "honest listing",
+      "bedroom lamp",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0033_Vostara_USB_Star_Projection_Lamp.jpg?v=1788439221",
+      "altText": "White USB lamp with a hook stem and a perforated top"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/usb-star-projection-lamp\">Volas USB Star Projection Lamp</a> listing includes multiple dreamy projection themes.</p>\n<p>Dreamy is listing copy. The page does not name the themes. Check later images for sample skies.</p>\n<p>Read the <a href=\"https://www.volas.net/products/usb-star-projection-lamp\">Volas lamp listing</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492630835549"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "usb-star-projection-lamp"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "3"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "star lamp projection themes"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-008"
+      }
+    ]
+  }
+}

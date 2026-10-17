@@ -1,0 +1,381 @@
+{
+  "batch_id": "NEXT-010",
+  "country": "United Kingdom",
+  "language": "English",
+  "currency": "GBP",
+  "research_date": "2026-09-14",
+  "blocked": [
+    {
+      "handle": "orthopedic-insoles-for-plantar-fasciitis-relief",
+      "reason": "Treatment title plus third-party branded insoles on the first image."
+    },
+    {
+      "handle": "truhear™-invisible-behind-the-ears-hearing-aids",
+      "reason": "Hearing-aid medical product; listing also names another brand."
+    },
+    {
+      "handle": "rotating-suction-cup-hooks-with-adhesive-backing",
+      "reason": "Title is suction-cup hooks; first photo is decorative wall racks."
+    },
+    {
+      "handle": "sunscreen-moisturizing-cream",
+      "reason": "First image is third-party branded sunscreen packaging."
+    },
+    {
+      "handle": "cartoon-silicone-airpods-case-cover",
+      "reason": "Competitor product name in the Shopify title."
+    }
+  ],
+  "articles": [
+    {
+      "file": "next10-01.json",
+      "title": "Weatherproof Wording on the Solar Lantern",
+      "handle": "solar-lantern-weatherproof-wording",
+      "product": "solar-powered-outdoor-garden-hanging-light",
+      "slot": "4"
+    },
+    {
+      "file": "next10-02.json",
+      "title": "Automatic Night-Time Use on the Solar Light",
+      "handle": "solar-lantern-automatic-night-activation",
+      "product": "solar-powered-outdoor-garden-hanging-light",
+      "slot": "5"
+    },
+    {
+      "file": "next10-03.json",
+      "title": "Decorative Lantern Design on This Light",
+      "handle": "solar-lantern-decorative-design",
+      "product": "solar-powered-outdoor-garden-hanging-light",
+      "slot": "6"
+    },
+    {
+      "file": "next10-04.json",
+      "title": "Garden and Patio Use on the Solar Light",
+      "handle": "solar-lantern-garden-and-patio-use",
+      "product": "solar-powered-outdoor-garden-hanging-light",
+      "slot": "7"
+    },
+    {
+      "file": "next10-05.json",
+      "title": "What the Solar Lantern Listing Does Not Specify",
+      "handle": "what-solar-lantern-listing-omits",
+      "product": "solar-powered-outdoor-garden-hanging-light",
+      "slot": "8"
+    },
+    {
+      "file": "next10-06.json",
+      "title": "How to Hang the Volas Solar Lantern",
+      "handle": "how-to-hang-solar-garden-light",
+      "product": "solar-powered-outdoor-garden-hanging-light",
+      "slot": "9"
+    },
+    {
+      "file": "next10-07.json",
+      "title": "Solar Power Wording on the Garden Light",
+      "handle": "solar-powered-garden-light-wording",
+      "product": "solar-powered-outdoor-garden-hanging-light",
+      "slot": "10"
+    },
+    {
+      "file": "next10-08.json",
+      "title": "What the Luminous Beads Listing Says",
+      "handle": "what-luminous-beads-listing-says",
+      "product": "luminous-magic-beads-diy-educational-craft",
+      "slot": "1"
+    },
+    {
+      "file": "next10-09.json",
+      "title": "What the Beads Kit Photo Shows",
+      "handle": "what-luminous-beads-photos-show",
+      "product": "luminous-magic-beads-diy-educational-craft",
+      "slot": "2"
+    },
+    {
+      "file": "next10-10.json",
+      "title": "Glow-in-the-Dark Wording on the Beads",
+      "handle": "luminous-beads-glow-in-the-dark",
+      "product": "luminous-magic-beads-diy-educational-craft",
+      "slot": "3"
+    },
+    {
+      "file": "next10-11.json",
+      "title": "Educational Wording on the Beads Kit",
+      "handle": "luminous-beads-educational-wording",
+      "product": "luminous-magic-beads-diy-educational-craft",
+      "slot": "4"
+    },
+    {
+      "file": "next10-12.json",
+      "title": "Kid-Friendly Materials Wording on the Beads",
+      "handle": "luminous-beads-kid-friendly-wording",
+      "product": "luminous-magic-beads-diy-educational-craft",
+      "slot": "5"
+    },
+    {
+      "file": "next10-13.json",
+      "title": "Colour Variety on the Beads Listing",
+      "handle": "luminous-beads-colour-variety",
+      "product": "luminous-magic-beads-diy-educational-craft",
+      "slot": "6"
+    },
+    {
+      "file": "next10-14.json",
+      "title": "Who the Luminous Beads Kit Is For",
+      "handle": "who-the-luminous-beads-kit-is-for",
+      "product": "luminous-magic-beads-diy-educational-craft",
+      "slot": "7"
+    },
+    {
+      "file": "next10-15.json",
+      "title": "What the Beads Listing Does Not Specify",
+      "handle": "what-luminous-beads-listing-omits",
+      "product": "luminous-magic-beads-diy-educational-craft",
+      "slot": "8"
+    },
+    {
+      "file": "next10-16.json",
+      "title": "How to Use the Volas Beads Kit",
+      "handle": "how-to-use-luminous-beads-kit",
+      "product": "luminous-magic-beads-diy-educational-craft",
+      "slot": "9"
+    },
+    {
+      "file": "next10-17.json",
+      "title": "DIY Craft Experience on the Beads Listing",
+      "handle": "luminous-beads-diy-craft-wording",
+      "product": "luminous-magic-beads-diy-educational-craft",
+      "slot": "10"
+    },
+    {
+      "file": "next10-18.json",
+      "title": "What the Posture Brace Listing Says",
+      "handle": "what-posture-brace-listing-says",
+      "product": "posture-corrector-for-shoulder-and-back-support",
+      "slot": "1"
+    },
+    {
+      "file": "next10-19.json",
+      "title": "What the Posture Brace Photo Shows",
+      "handle": "what-posture-brace-photos-show",
+      "product": "posture-corrector-for-shoulder-and-back-support",
+      "slot": "2"
+    },
+    {
+      "file": "next10-20.json",
+      "title": "Adjustable Fit on the Posture Brace",
+      "handle": "posture-brace-adjustable-fit",
+      "product": "posture-corrector-for-shoulder-and-back-support",
+      "slot": "3"
+    },
+    {
+      "file": "next10-21.json",
+      "title": "Lightweight Everyday Wear on the Brace",
+      "handle": "posture-brace-lightweight-everyday-wear",
+      "product": "posture-corrector-for-shoulder-and-back-support",
+      "slot": "4"
+    },
+    {
+      "file": "next10-22.json",
+      "title": "Shoulder and Back Support Wording",
+      "handle": "posture-brace-support-wording",
+      "product": "posture-corrector-for-shoulder-and-back-support",
+      "slot": "5"
+    },
+    {
+      "file": "next10-23.json",
+      "title": "Who the Posture Brace Is For",
+      "handle": "who-the-posture-brace-is-for",
+      "product": "posture-corrector-for-shoulder-and-back-support",
+      "slot": "6"
+    },
+    {
+      "file": "next10-24.json",
+      "title": "What the Brace Listing Does Not Specify",
+      "handle": "what-posture-brace-listing-omits",
+      "product": "posture-corrector-for-shoulder-and-back-support",
+      "slot": "7"
+    },
+    {
+      "file": "next10-25.json",
+      "title": "How to Put On the Volas Posture Brace",
+      "handle": "how-to-put-on-posture-brace",
+      "product": "posture-corrector-for-shoulder-and-back-support",
+      "slot": "8"
+    },
+    {
+      "file": "next10-26.json",
+      "title": "Posture Wording on This Listing",
+      "handle": "posture-brace-listing-copy-not-a-result",
+      "product": "posture-corrector-for-shoulder-and-back-support",
+      "slot": "9"
+    },
+    {
+      "file": "next10-27.json",
+      "title": "Discomfort Wording on the Brace Listing",
+      "handle": "posture-brace-discomfort-wording",
+      "product": "posture-corrector-for-shoulder-and-back-support",
+      "slot": "10"
+    },
+    {
+      "file": "next10-28.json",
+      "title": "What the Hanging Sink Basket Listing Says",
+      "handle": "what-hanging-sink-basket-listing-says",
+      "product": "hanging-sink-drain-basket-for-kitchen-use",
+      "slot": "1"
+    },
+    {
+      "file": "next10-29.json",
+      "title": "What the Sink Basket Photo Shows",
+      "handle": "what-hanging-sink-basket-photos-show",
+      "product": "hanging-sink-drain-basket-for-kitchen-use",
+      "slot": "2"
+    },
+    {
+      "file": "next10-30.json",
+      "title": "Hanging Sink Design on This Basket",
+      "handle": "hanging-sink-basket-design",
+      "product": "hanging-sink-drain-basket-for-kitchen-use",
+      "slot": "3"
+    },
+    {
+      "file": "next10-31.json",
+      "title": "Drainage Wording on the Sink Basket",
+      "handle": "sink-basket-drainage-wording",
+      "product": "hanging-sink-drain-basket-for-kitchen-use",
+      "slot": "4"
+    },
+    {
+      "file": "next10-32.json",
+      "title": "Easy Install on the Sink Basket",
+      "handle": "how-easy-to-install-sink-basket",
+      "product": "hanging-sink-drain-basket-for-kitchen-use",
+      "slot": "5"
+    },
+    {
+      "file": "next10-33.json",
+      "title": "Durable Lightweight Wording on the Cup",
+      "handle": "sink-basket-durable-lightweight",
+      "product": "hanging-sink-drain-basket-for-kitchen-use",
+      "slot": "6"
+    },
+    {
+      "file": "next10-34.json",
+      "title": "Who the Hanging Sink Basket Is For",
+      "handle": "who-the-hanging-sink-basket-is-for",
+      "product": "hanging-sink-drain-basket-for-kitchen-use",
+      "slot": "7"
+    },
+    {
+      "file": "next10-35.json",
+      "title": "What the Sink Basket Listing Does Not Specify",
+      "handle": "what-hanging-sink-basket-listing-omits",
+      "product": "hanging-sink-drain-basket-for-kitchen-use",
+      "slot": "8"
+    },
+    {
+      "file": "next10-36.json",
+      "title": "How to Use the Volas Sink Basket",
+      "handle": "how-to-use-hanging-sink-basket",
+      "product": "hanging-sink-drain-basket-for-kitchen-use",
+      "slot": "9"
+    },
+    {
+      "file": "next10-37.json",
+      "title": "Organised Sink Wording on the Listing",
+      "handle": "sink-basket-organised-sink-wording",
+      "product": "hanging-sink-drain-basket-for-kitchen-use",
+      "slot": "10"
+    },
+    {
+      "file": "next10-38.json",
+      "title": "What the Handwoven Basket Listing Says",
+      "handle": "what-handwoven-basket-listing-says",
+      "product": "handwoven-storage-basket-with-removable-compartments",
+      "slot": "1"
+    },
+    {
+      "file": "next10-39.json",
+      "title": "What the Storage Basket Photo Shows",
+      "handle": "what-handwoven-basket-photos-show",
+      "product": "handwoven-storage-basket-with-removable-compartments",
+      "slot": "2"
+    },
+    {
+      "file": "next10-40.json",
+      "title": "Woven Cotton Construction on the Basket",
+      "handle": "handwoven-basket-cotton-construction",
+      "product": "handwoven-storage-basket-with-removable-compartments",
+      "slot": "3"
+    },
+    {
+      "file": "next10-41.json",
+      "title": "Removable Compartments on the Basket",
+      "handle": "handwoven-basket-removable-compartments",
+      "product": "handwoven-storage-basket-with-removable-compartments",
+      "slot": "4"
+    },
+    {
+      "file": "next10-42.json",
+      "title": "Lightweight Carry on the Storage Basket",
+      "handle": "handwoven-basket-lightweight-carry",
+      "product": "handwoven-storage-basket-with-removable-compartments",
+      "slot": "5"
+    },
+    {
+      "file": "next10-43.json",
+      "title": "Clothes, Toys and Accessories Wording",
+      "handle": "handwoven-basket-clothes-toys-accessories",
+      "product": "handwoven-storage-basket-with-removable-compartments",
+      "slot": "6"
+    },
+    {
+      "file": "next10-44.json",
+      "title": "Who the Handwoven Basket Is For",
+      "handle": "who-the-handwoven-basket-is-for",
+      "product": "handwoven-storage-basket-with-removable-compartments",
+      "slot": "7"
+    },
+    {
+      "file": "next10-45.json",
+      "title": "What the Basket Listing Does Not Specify",
+      "handle": "what-handwoven-basket-listing-omits",
+      "product": "handwoven-storage-basket-with-removable-compartments",
+      "slot": "8"
+    },
+    {
+      "file": "next10-46.json",
+      "title": "How to Use the Volas Storage Basket",
+      "handle": "how-to-use-handwoven-storage-basket",
+      "product": "handwoven-storage-basket-with-removable-compartments",
+      "slot": "9"
+    },
+    {
+      "file": "next10-47.json",
+      "title": "Stylish Storage Wording on the Basket",
+      "handle": "handwoven-basket-stylish-storage-wording",
+      "product": "handwoven-storage-basket-with-removable-compartments",
+      "slot": "10"
+    },
+    {
+      "file": "next10-48.json",
+      "title": "What the Folding Pants Hanger Listing Says",
+      "handle": "what-folding-pants-hanger-listing-says",
+      "product": "aluminum-alloy-folding-pants-hanger",
+      "slot": "1"
+    },
+    {
+      "file": "next10-49.json",
+      "title": "What the Pants Hanger Photo Shows",
+      "handle": "what-folding-pants-hanger-photos-show",
+      "product": "aluminum-alloy-folding-pants-hanger",
+      "slot": "2"
+    },
+    {
+      "file": "next10-50.json",
+      "title": "Who the Folding Pants Hanger Is For",
+      "handle": "who-the-folding-pants-hanger-is-for",
+      "product": "aluminum-alloy-folding-pants-hanger",
+      "slot": "3"
+    }
+  ]
+}

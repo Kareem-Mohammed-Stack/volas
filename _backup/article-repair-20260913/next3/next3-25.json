@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "What the Volas Water Gun Listing Does Not Specify",
+    "handle": "what-water-gun-listing-omits",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "No tank size, charge time, range, age or battery type is published.",
+    "tags": [
+      "water gun specifications",
+      "missing water gun details",
+      "Volas water gun",
+      "Best sellers",
+      "buying checklist",
+      "honest listing",
+      "electric blaster",
+      "default variant",
+      "outdoor toy",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0024_ead2b41d-bf9e-400b-8f97-7a0af3828b5a.jpg?v=1788445635",
+      "altText": "Clear and black pistol-shaped water blaster with a round tank in the grip"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/sollora-electric-water-gun-with-light-effect-1\">Volas Electric Water Gun with Light Effect</a> page does not list litres, a USB type, a spray distance, an age or a weight.</p>\n<p>It does list automatic spray, an LED flame light, self-refilling, child-safe construction and outdoor summer play. Shop those bullets and the photo.</p>\n<p>See the <a href=\"https://www.volas.net/products/sollora-electric-water-gun-with-light-effect-1\">Volas electric water gun page</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492627788125"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "sollora-electric-water-gun-with-light-effect-1"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "8"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "electric water gun specifications"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-003"
+      }
+    ]
+  }
+}

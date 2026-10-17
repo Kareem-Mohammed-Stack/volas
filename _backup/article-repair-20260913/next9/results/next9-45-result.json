@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010530582877",
+      "title": "What the Storage Box Listing Does Not Specify",
+      "handle": "what-fabric-storage-box-listing-omits",
+      "isPublished": true,
+      "tags": [
+        "Best sellers",
+        "buying checklist",
+        "default variant",
+        "dual lid",
+        "foldable",
+        "honest listing",
+        "missing box size",
+        "product guide",
+        "storage box specifications",
+        "Volas storage box"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0000s_0013_800x800_7ff9ebef-94a7-4c89-b658-19ea0ab88e63.jpg?v=1789318886",
+        "altText": "Two stacked grey fabric boxes with lids and handles"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

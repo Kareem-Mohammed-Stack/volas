@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "Wiping and Reusing the Volas Drawing Board",
+    "handle": "how-to-wipe-luminous-drawing-board",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "The listing says reusable and erasable. It does not name a cleaner or a dry-wipe cloth.",
+    "tags": [
+      "wipe drawing board",
+      "reuse erasable board",
+      "Volas drawing board",
+      "how-to",
+      "kids art",
+      "default variant",
+      "acrylic",
+      "listed reusable",
+      "buying guide",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0000s_0004_6af8fdfa-32b6-4a61-9b87-8bef2fb51a41_20a93c36-3385-4607-99e9-c5fdaada2338.jpg?v=1788454100",
+      "altText": "Dark square drawing board with a mermaid scene and a fan of marker pens"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/sollora-luminous-drawing-board-for-kids\">Volas Luminous Drawing Board for Kids</a> listing says reusable and erasable.</p>\n<p>Wipe the surface as any booklet describes. The page does not name water, alcohol or a cloth. Let it dry before the next drawing. Keep markers off clothes and walls.</p>\n<p>See the <a href=\"https://www.volas.net/products/sollora-luminous-drawing-board-for-kids\">Volas drawing board</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492628836701"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "sollora-luminous-drawing-board-for-kids"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "10"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "erase a reusable drawing board"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-005"
+      }
+    ]
+  }
+}

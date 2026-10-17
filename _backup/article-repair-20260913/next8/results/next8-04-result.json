@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010526454109",
+      "title": "Indoor and Outdoor Use on the Stool Listing",
+      "handle": "folding-stool-indoor-and-outdoor",
+      "isPublished": true,
+      "tags": [
+        "buying guide",
+        "camping stool",
+        "default variant",
+        "honest listing",
+        "indoor portable stool",
+        "listed use",
+        "outdoor folding stool",
+        "product guide",
+        "telescopic seat",
+        "Volas stool"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0000s_0014_281d1cfbc36899fdd93f70c019a10f4d_ff268c8b-a8ee-43ec-a024-99e91bafaaa9.jpg?v=1789317440",
+        "altText": "Cream telescopic folding stool with a black carry strap"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

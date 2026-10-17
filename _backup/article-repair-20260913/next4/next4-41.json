@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "What Various Settings Means on the Volas Hand Massager",
+    "handle": "hand-massager-various-settings",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "The listing says various massage settings for personalised use. Those settings are not named.",
+    "tags": [
+      "hand massager settings",
+      "personalised massage",
+      "Volas hand massager",
+      "Electrics",
+      "listed modes",
+      "buying guide",
+      "default variant",
+      "three buttons photo",
+      "portable massager",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0063_Vostara_Hand_Massager_with_Heating_and_Air_Wave_Technology.jpg?v=1788444217",
+      "altText": "Cream dome-shaped hand massager with three buttons on the top"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/sollora-hand-massager-with-heating-and-air-wave-technology\">Volas Hand Massager with Heating and Air Wave Technology</a> listing says various massage settings for personalized use.</p>\n<p>The settings are not named. The first photo shows three buttons; this article will not invent their functions. Use the booklet if one is in the box.</p>\n<p>See the <a href=\"https://www.volas.net/products/sollora-hand-massager-with-heating-and-air-wave-technology\">Volas hand massager listing</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492628509021"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "sollora-hand-massager-with-heating-and-air-wave-technology"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "4"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "hand massager settings"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-004"
+      }
+    ]
+  }
+}

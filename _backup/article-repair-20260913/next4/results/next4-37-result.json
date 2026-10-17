@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010517901661",
+      "title": "Lightweight and Breathable on This Posture Listing",
+      "handle": "posture-corrector-lightweight-breathable",
+      "isPublished": true,
+      "tags": [
+        "breathable listing",
+        "buying guide",
+        "daily wear",
+        "default variant",
+        "honest listing",
+        "lightweight posture strap",
+        "material wording",
+        "product guide",
+        "Volas posture corrector",
+        "X-back"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0012_26539c33-7bde-4bf3-a3e6-91844c70cfc9.jpg?v=1789314000",
+        "altText": "Pink X-shaped back strap with a small round control at the crossing"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

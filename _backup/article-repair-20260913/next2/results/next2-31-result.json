@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010511708509",
+      "title": "Using the Volas Woven Bag for Everyday Carry",
+      "handle": "woven-bag-for-everyday-carry",
+      "isPublished": true,
+      "tags": [
+        "accessories",
+        "buying guide",
+        "carry essentials",
+        "convenient bag",
+        "daily bag",
+        "everyday crossbody",
+        "four colours",
+        "handmade bag",
+        "lightweight woven bag",
+        "Volas woven bag"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0062_Vostara_Handmade_Woven_Crossbody_Bag_47b102b1-ab3e-40a8-a455-aebdbd055c2e.jpg?v=1789310783",
+        "altText": "Small black crocheted handbag with a top handle on a studio stand"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

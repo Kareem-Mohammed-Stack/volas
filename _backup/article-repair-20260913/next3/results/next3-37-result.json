@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010515411293",
+      "title": "Pairing the Listed Bluetooth Karaoke Speaker",
+      "handle": "pairing-volas-bluetooth-karaoke-speaker",
+      "isPublished": true,
+      "tags": [
+        "buying guide",
+        "connect karaoke speaker",
+        "Electrics",
+        "how-to",
+        "listed Bluetooth",
+        "pair Bluetooth speaker",
+        "portable speaker",
+        "product guide",
+        "Volas karaoke",
+        "wireless pairing"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0048_a21f7881-d88b-489a-9478-8d25b7d1b0a2.jpg?v=1789312963",
+        "altText": "Small cream speaker with a tan handle beside a matching microphone"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

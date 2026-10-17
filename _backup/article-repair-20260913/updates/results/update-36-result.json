@@ -1,0 +1,31 @@
+{
+  "articleUpdate": {
+    "article": {
+      "id": "gid://shopify/Article/1010508071261",
+      "title": "How to Store the Volas Vitality MagicPro 2.0",
+      "handle": "how-to-store-neck-comfort-device",
+      "isPublished": true,
+      "tags": [
+        "compact wearable",
+        "dry storage",
+        "home storage",
+        "MagicPro 2.0 care",
+        "neck device storage",
+        "no case listed",
+        "setup",
+        "store neck massager",
+        "U-shaped device",
+        "Volas Vitality"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0003_Gemini_Generated_Image_swqmcfswqmcfswqm_1ecac709-63c8-4e7f-9ffe-ef509049c81c.jpg?v=1789309841",
+        "altText": "White U-shaped wearable neck device with padded contacts and side buttons"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides"
+      }
+    },
+    "userErrors": []
+  }
+}

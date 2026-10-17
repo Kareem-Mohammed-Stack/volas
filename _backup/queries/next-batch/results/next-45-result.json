@@ -1,0 +1,33 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010508497245",
+      "title": "How to Charge a USB Rechargeable Mini Fan",
+      "handle": "how-to-charge-a-usb-mini-fan",
+      "isPublished": true,
+      "tags": [
+        "Bladeless fan",
+        "Electrics",
+        "Everyday use",
+        "How to charge",
+        "How-to guide",
+        "Personal cooling",
+        "Rechargeable fan",
+        "Travel fan",
+        "USB charging",
+        "Volas",
+        "Volas Portable USB Rechargeable Bladeless Mini Fan"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0070_Vostara_Portable_USB_Rechargeable_Bladeless_Mini_Fan_6ce0df18-3d46-43f7-977b-4ad4681b8851.jpg?v=1789308140",
+        "altText": "USB rechargeable mini fan ready to charge"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

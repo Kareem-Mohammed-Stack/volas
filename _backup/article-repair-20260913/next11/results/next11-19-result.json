@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010599821661",
+      "title": "What the Neck Pillow Photo Shows",
+      "handle": "what-neck-pillow-photos-show",
+      "isPublished": true,
+      "tags": [
+        "Best sellers",
+        "buying visual",
+        "contour pillow",
+        "default variant",
+        "grey orange pillow",
+        "honest photo",
+        "neck pillow photo",
+        "product guide",
+        "Volas neck pillow",
+        "what the pillow looks like"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0026_Vostora_Adjustable_Heating_Massage_Neck_Pillow_with_Memory_Foam_fe08d340-ace8-4fb8-bab1-3f4774fd574b.jpg?v=1789383282",
+        "altText": "Grey contour neck pillow with an orange honeycomb panel"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

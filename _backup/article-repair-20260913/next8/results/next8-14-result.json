@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010526781789",
+      "title": "Gift Wording on the Maltose Set",
+      "handle": "maltose-set-gift-wording",
+      "isPublished": true,
+      "tags": [
+        "8-piece set",
+        "buying guide",
+        "default variant",
+        "gift toy set",
+        "honest listing",
+        "listed gift",
+        "Pets",
+        "product guide",
+        "squishy gift box",
+        "Volas stress toys"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0049_Vostara_Piece_Maltose_Stress_Relief_Toys_Set_f5b65a9e-31a0-4774-b2a2-22f03d219f2b.jpg?v=1789317485",
+        "altText": "Purple gift box labelled squishy giftbox with eight food-shaped toys on the lid"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

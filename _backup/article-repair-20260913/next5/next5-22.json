@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "What Natural Wooden Construction Means Here",
+    "handle": "what-wooden-fishing-game-means",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "The listing says safe and sturdy natural wooden construction. The first photo is a plastic-looking tub.",
+    "tags": [
+      "wooden fishing game",
+      "natural wood listing",
+      "Volas fishing game",
+      "honest listing",
+      "photo vs title",
+      "buying guide",
+      "default variant",
+      "kids game",
+      "sturdy listing",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0002_bf01b366-bd6e-45be-bafe-ed927868211f.jpg?v=1788444053",
+      "altText": "Round blue tub with a white handle labelled fishing game"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/sollora-wooden-magnetic-fishing-game-for-kids\">Volas Wooden Magnetic Fishing Game for Kids</a> listing says safe and sturdy natural wooden construction.</p>\n<p>The first photo is a printed tub. Wooden pieces may be inside; this article will not invent the contents. Safe and sturdy is listing copy, not a published standard or age mark.</p>\n<p>See the <a href=\"https://www.volas.net/products/sollora-wooden-magnetic-fishing-game-for-kids\">Volas fishing game</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492628738397"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "sollora-wooden-magnetic-fishing-game-for-kids"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "5"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "wooden fishing game"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-005"
+      }
+    ]
+  }
+}

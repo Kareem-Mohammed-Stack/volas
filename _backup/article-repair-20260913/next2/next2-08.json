@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "How to Use the Volas Smart Ring",
+    "handle": "how-to-use-volas-smart-ring",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "Wear the ring, choose Black or Gold, and treat the listed heart-rate and wellness data as consumer readings, not a diagnosis.",
+    "tags": [
+      "smart ring",
+      "how to use a smart ring",
+      "Volas Smart Ring",
+      "wearable ring",
+      "Black or Gold",
+      "wellness tracker",
+      "Electrics",
+      "everyday wearable",
+      "Bluetooth ring",
+      "buying guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0011_Gemini_Generated_Image_lgrmadlgrmadlgrm.jpg?v=1788446100",
+      "altText": "Black and metallic smart rings standing on a studio podium"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/smart-ring\">Volas Smart Ring</a> is a finger wearable listed with heart-rate, blood-oxygen and wellness data, sports modes, Bluetooth 5.3, a 7–9 day battery and 5ATM water resistance. Colours are Black and Gold.</p>\n<p>Wear it on a finger where it sits securely. Pairing, app name and ring sizes are not on the page. The listed data are consumer wellness readings, not a medical diagnosis.</p>\n<p>See the <a href=\"https://www.volas.net/products/smart-ring\">Volas Smart Ring options</a> in Electrics and accessories.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492627263837"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "smart-ring"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "1"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "how to use a smart ring"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-002"
+      }
+    ]
+  }
+}

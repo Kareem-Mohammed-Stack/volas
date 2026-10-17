@@ -1,0 +1,68 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "How to Choose White, Green, or Pink for a Mini Fan",
+    "handle": "how-to-choose-mini-fan-color",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "The Volas bladeless mini fan is listed in White, Green, and Pink. Color is the only option; USB charging and quiet personal cooling stay the same.",
+    "tags": [
+      "Volas Portable USB Rechargeable Bladeless Mini Fan",
+      "Mini fan colors",
+      "White fan",
+      "Green fan",
+      "Pink fan",
+      "Buying guide",
+      "Electrics",
+      "Volas",
+      "Bladeless fan",
+      "Travel fan",
+      "Personal cooling"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_-_Copy_0015_Vostara_Portable_USB_Rechargeable_Bladeless_Mini_Fan.jpg?v=1788354433",
+      "altText": "Color options for the portable bladeless mini fan"
+    },
+    "body": "<p>Color is the only selector on the <a href=\"https://www.volas.net/products/sollora-portable-usb-rechargeable-bladeless-mini-fan\">Volas Portable USB Rechargeable Bladeless Mini Fan</a>. The values are White, Green, and Pink.</p>\n<h2>What color changes</h2>\n<p>Color changes the look of the compact fan you carry. It does not add a second listed motor, a second battery claim, or a different noise claim.</p>\n<h2>What stays the same</h2>\n<ul>\n<li>Bladeless cooling design</li>\n<li>Whisper-quiet performance for work and sleep</li>\n<li>USB rechargeable everyday use</li>\n<li>Compact, lightweight travel convenience</li>\n<li>Low-energy personal cooling language</li>\n</ul>\n<h2>A simple pick</h2>\n<ol>\n<li>Choose the color you will actually pack.</li>\n<li>Confirm you want a personal fan, not a room fan.</li>\n<li>Select the variant title White, Green, or Pink.</li>\n</ol>\n<p>The product is in <a href=\"https://www.volas.net/collections/electrics\">Electrics</a>. Open the <a href=\"https://www.volas.net/products/sollora-portable-usb-rechargeable-bladeless-mini-fan\">Volas mini fan color options</a> to choose.</p>\n<h2>FAQ</h2>\n<h3>Is there a black option?</h3>\n<p>No. Only White, Green, and Pink are listed.</p>\n<h3>Does color change charge time?</h3>\n<p>No charge time is listed for any color.</p>\n<h2>Conclusion</h2>\n<p>Pick White, Green, or Pink for appearance. The <a href=\"https://www.volas.net/products/sollora-portable-usb-rechargeable-bladeless-mini-fan\">Volas Portable USB Rechargeable Bladeless Mini Fan</a> keeps the same listed features.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492626968925"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "sollora-portable-usb-rechargeable-bladeless-mini-fan"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "2"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "how to choose mini fan color"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-001"
+      }
+    ]
+  }
+}

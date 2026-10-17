@@ -1,0 +1,33 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010507710813",
+      "title": "How to Put On a Poncho-Style Nursing Cover",
+      "handle": "how-to-put-on-nursing-poncho-cover",
+      "isPublished": true,
+      "tags": [
+        "Beige Black Gray",
+        "Best sellers",
+        "Breastfeeding cover",
+        "Full coverage",
+        "How to put on",
+        "How-to guide",
+        "Muslin",
+        "New parents",
+        "Nursing poncho",
+        "Volas",
+        "Volas Breastfeeding"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/6666_73f6c25c-4b98-4c16-85e5-7f0d06d4741c.jpg?v=1789308026",
+        "altText": "Poncho-style breastfeeding cover with a round neckline ready to pull on"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

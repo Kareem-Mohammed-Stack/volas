@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010527437149",
+      "title": "Who TheraWrap Is For",
+      "handle": "who-therawrap-is-for",
+      "isPublished": true,
+      "tags": [
+        "black wrap",
+        "buying guide",
+        "default variant",
+        "honest listing",
+        "light therapy listing",
+        "not a treatment",
+        "product guide",
+        "Volas wrap",
+        "who needs TheraWrap",
+        "wrist wrap"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0036_Vostara_TheraWrap_edc05b2d-c175-4cc1-9a44-68fa5e6160d9.jpg?v=1789317575",
+        "altText": "Black fingerless wrist wrap on an open hand"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

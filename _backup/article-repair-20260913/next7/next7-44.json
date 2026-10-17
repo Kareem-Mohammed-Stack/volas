@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "Who the Doll Pillow Is For",
+    "handle": "who-the-patting-doll-pillow-is-for",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "It may suit someone who wants the listed side-sleep plush and can accept a missing patting mechanism.",
+    "tags": [
+      "who needs a doll pillow",
+      "Volas doll pillow",
+      "New Arrivals",
+      "buying guide",
+      "Best sellers",
+      "Side option",
+      "honest listing",
+      "seal plush",
+      "side sleeping",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0038_Vostara_Soothing_Patting_Doll_Pillow.jpg?v=1788440168",
+      "altText": "Cream seal plush with grey flippers and a wrap-around arm"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/vostara-soothing-patting-doll-pillow\">Volas  Soothing Patting Doll Pillow</a> may suit you if you want a listed cuddly pillow and the seal photo looks right.</p>\n<p>It is a weaker fit if you need a published motorised pat or a size in centimetres. Patting is in the title, not in the description.</p>\n<p>Open the <a href=\"https://www.volas.net/products/vostara-soothing-patting-doll-pillow\">Volas pillow</a> in Best sellers.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492629852509"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "vostara-soothing-patting-doll-pillow"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "7"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "who a patting doll pillow is for"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-007"
+      }
+    ]
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "Gray, Brown, Beige and Green Bed Colours",
+    "handle": "round-pet-bed-color-options",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "The Color option lists Gray, Brown, Beige and Green. The first photo is grey.",
+    "tags": [
+      "pet bed Color options",
+      "Gray Brown Beige Green",
+      "Volas pet bed",
+      "Pets",
+      "listed Color",
+      "buying guide",
+      "round bed",
+      "honest photo",
+      "plush",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0042_Vostara_Round_Fluffy_Plush_Pet_Bed.jpg?v=1788432185",
+      "altText": "Round grey plush pet bed with a cat lying in it"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/vostara-round-fluffy-plush-pet-bed\">Volas Round Fluffy Plush Pet Bed</a> Color option lists Gray, Brown, Beige and Green.</p>\n<p>Those are the names as stored. The first photo is Gray. This article will not invent how Brown or Green look in a room.</p>\n<p>Read the <a href=\"https://www.volas.net/products/vostara-round-fluffy-plush-pet-bed\">Volas bed options</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492634440029"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "vostara-round-fluffy-plush-pet-bed"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "3"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "plush pet bed colour options"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-011"
+      }
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010601132381",
+      "title": "How to Choose a Pet Bed Colour",
+      "handle": "how-to-choose-pet-bed-colour",
+      "isPublished": true,
+      "tags": [
+        "buying guide",
+        "choose pet bed colour",
+        "Color Gray pet bed",
+        "how-to",
+        "listed Color",
+        "Pets",
+        "plush",
+        "product guide",
+        "round bed",
+        "Volas pet bed"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0042_Vostara_Round_Fluffy_Plush_Pet_Bed_03067f96-9501-4dfc-a491-93ba77e9bd50.jpg?v=1789383547",
+        "altText": "Round grey plush pet bed with a cat lying in it"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

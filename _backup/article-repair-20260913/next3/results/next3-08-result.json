@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010513740125",
+      "title": "How to Use the Volas Retro Digital Camera",
+      "handle": "how-to-use-volas-retro-digital-camera",
+      "isPublished": true,
+      "tags": [
+        "4K camera",
+        "buying guide",
+        "compact camera",
+        "Electrics",
+        "fill light camera",
+        "HD filters",
+        "how to use a digital camera",
+        "point and shoot",
+        "retro digital camera",
+        "Volas camera"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0000s_0001_0f750c2f-9bb8-4ab6-93d6-8e416c6390b3_copy.jpg?v=1789312435",
+        "altText": "Yellow and black compact camera with a box, strap and paper on a studio stand"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

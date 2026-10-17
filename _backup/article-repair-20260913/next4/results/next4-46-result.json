@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010518294877",
+      "title": "Tension and Fatigue Wording on the Hand Massager Page",
+      "handle": "hand-massager-tension-wording",
+      "isPublished": true,
+      "tags": [
+        "buying guide",
+        "default variant",
+        "Electrics",
+        "everyday fatigue wording",
+        "hand tension listing",
+        "heated massager",
+        "honest listing",
+        "not a treatment",
+        "product guide",
+        "Volas hand massager"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0063_Vostara_Hand_Massager_with_Heating_and_Air_Wave_Technology_73e18b4b-e9a5-41b4-b706-dc168b626193.jpg?v=1789314042",
+        "altText": "Cream dome-shaped hand massager with three buttons on the top"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

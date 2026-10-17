@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010600903005",
+      "title": "Plush Surface Wording on the Pet Bed",
+      "handle": "round-pet-bed-plush-wording",
+      "isPublished": true,
+      "tags": [
+        "buying guide",
+        "Color option",
+        "honest listing",
+        "listed plush",
+        "Pets",
+        "plush cat bed",
+        "product guide",
+        "round bed",
+        "ultra-soft pet bed",
+        "Volas pet bed"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0042_Vostara_Round_Fluffy_Plush_Pet_Bed_dcb2202c-5540-4e6a-8441-e1087019264e.jpg?v=1789383517",
+        "altText": "Round grey plush pet bed with a cat lying in it"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

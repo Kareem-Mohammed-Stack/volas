@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010599428445",
+      "title": "What the Tiller Photos Show",
+      "handle": "what-garden-tiller-photos-show",
+      "isPublished": true,
+      "tags": [
+        "buying visual",
+        "default variant",
+        "Electrics",
+        "honest photo",
+        "orange tiller",
+        "product guide",
+        "three tools in photo",
+        "tiller photo",
+        "Volas garden tiller",
+        "what the tiller looks like"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0015_Gemini_Generated_Image_y16pfhy16pfhy16p_45652017-a050-499a-b673-2ff0566bf750.jpg?v=1789383166",
+        "altText": "Three orange cordless garden tools including a tiller head and a long pole"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

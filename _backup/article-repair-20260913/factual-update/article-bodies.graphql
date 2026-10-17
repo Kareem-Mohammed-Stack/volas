@@ -1,0 +1,5 @@
+query Bodies($ids: [ID!]!) {
+  nodes(ids: $ids) {
+    ... on Article { id body image { url } }
+  }
+}

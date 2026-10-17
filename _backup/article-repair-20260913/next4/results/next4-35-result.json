@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010517836125",
+      "title": "What the Volas Posture Corrector Listing Omits",
+      "handle": "what-posture-corrector-listing-omits",
+      "isPublished": true,
+      "tags": [
+        "adjustable straps",
+        "buying checklist",
+        "CE listing",
+        "default variant",
+        "honest listing",
+        "missing strap size",
+        "posture corrector specifications",
+        "product guide",
+        "vibration strap",
+        "Volas posture corrector"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0012_2fae819c-b060-4e4e-9dab-2eecaf22761b.jpg?v=1789313992",
+        "altText": "Pink X-shaped back strap with a small round control at the crossing"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

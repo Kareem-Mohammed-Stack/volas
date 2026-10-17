@@ -1,0 +1,967 @@
+{
+  "p1": {
+    "id": "gid://shopify/Product/16492627722589",
+    "title": "Volas Retro Digital Camera with HD Filters",
+    "handle": "sollora-retro-digital-camera-with-hd-filters",
+    "status": "ACTIVE",
+    "publishedAt": "2026-09-02T13:07:19Z",
+    "onlineStoreUrl": "https://www.volas.net/products/sollora-retro-digital-camera-with-hd-filters",
+    "vendor": "Sollora",
+    "productType": "",
+    "tags": [],
+    "description": ". Timeless Retro-Inspired Classic Style . Crisp 4K Photo & Video Performance . Built-In Fill Light & Artistic Filters . Compact, Lightweight & Easy to Carry . Steady Shooting with Versatile Modes",
+    "descriptionHtml": "<div class=\"flex max-w-full flex-col gap-4 grow\">\n<div dir=\"auto\" class=\"min-h-8 text-message relative flex w-full flex-col items-end gap-2 text-start break-words whitespace-normal outline-none keyboard-focused:focus-ring [.text-message+&amp;]:mt-1\" tabindex=\"0\">\n<div class=\"flex w-full flex-col gap-1 empty:hidden\">\n<div class=\"markdown prose dark:prose-invert wrap-break-word w-full light markdown-new-styling\">\n<h3>. Timeless Retro-Inspired Classic Style</h3>\n<h3>. Crisp 4K Photo &amp; Video Performance</h3>\n<h3>. Built-In Fill Light &amp; Artistic Filters</h3>\n<h3>. Compact, Lightweight &amp; Easy to Carry</h3>\n<h3>. Steady Shooting with Versatile Modes</h3>\n</div>\n</div>\n</div>\n</div>",
+    "options": [
+      {
+        "name": "Title",
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "collections": {
+      "nodes": [
+        {
+          "title": "Electrics",
+          "handle": "electrics"
+        }
+      ]
+    },
+    "variants": {
+      "nodes": [
+        {
+          "title": "Default Title",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Title",
+              "value": "Default Title"
+            }
+          ]
+        }
+      ]
+    },
+    "metafields": {
+      "nodes": [
+        {
+          "namespace": "shopify",
+          "key": "color-pattern",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1886387405149\",\"gid://shopify/Metaobject/1863532183901\"]"
+        },
+        {
+          "namespace": "mc-facebook",
+          "key": "google_product_category",
+          "type": "string",
+          "value": "152"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "data",
+          "type": "json",
+          "value": "{\"reviews\":[],\"hasPre\":false,\"hasNext\":false,\"reviewSummary\":{\"id\":\"TvBFABKHHbklcIT2spJm\",\"shopId\":\"a7r3ctOx65BF4bo09V9f\",\"productId\":16492627722589,\"createdAt\":\"2026-09-02T13:07:21.865Z\",\"five_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"four_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"three_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"two_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"one_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0}}}"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "review_avg",
+          "type": "single_line_text_field",
+          "value": "0.0"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "review_count",
+          "type": "number_integer",
+          "value": "0"
+        },
+        {
+          "namespace": "reviews",
+          "key": "rating_count",
+          "type": "number_integer",
+          "value": "0"
+        },
+        {
+          "namespace": "custom",
+          "key": "landing_images",
+          "type": "list.file_reference",
+          "value": "[\"gid://shopify/MediaImage/77035742396765\",\"gid://shopify/MediaImage/77035742429533\",\"gid://shopify/MediaImage/77035742691677\",\"gid://shopify/MediaImage/77035742462301\"]"
+        }
+      ]
+    },
+    "featuredMedia": {
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0000s_0001_0f750c2f-9bb8-4ab6-93d6-8e416c6390b3_copy.jpg?v=1788454099",
+        "altText": "",
+        "width": 1080,
+        "height": 1080
+      }
+    },
+    "media": {
+      "nodes": [
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0000s_0001_0f750c2f-9bb8-4ab6-93d6-8e416c6390b3_copy.jpg?v=1788454099",
+            "altText": "",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/0f750c2f-9bb8-4ab6-93d6-8e416c6390b3_copy.jpg?v=1788354442",
+            "altText": "",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/0f750c2f-9bb8-4ab6-93d6-8e416c6390b3.webp?v=1788354441",
+            "altText": "",
+            "width": 800,
+            "height": 800
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/de8ea58f-dcf6-4454-b1dd-a5fb8472db16.webp?v=1788354442",
+            "altText": "",
+            "width": 800,
+            "height": 800
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/3017dd00-b31a-491d-935a-559e8fa83885.webp?v=1788354441",
+            "altText": "",
+            "width": 800,
+            "height": 800
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/79c896c5-2977-49c5-b3c4-0b10c3d28302_1.webp?v=1788354442",
+            "altText": "",
+            "width": 800,
+            "height": 800
+          }
+        }
+      ]
+    }
+  },
+  "p2": {
+    "id": "gid://shopify/Product/16492627788125",
+    "title": "Volas Electric Water Gun with Light Effect",
+    "handle": "sollora-electric-water-gun-with-light-effect-1",
+    "status": "ACTIVE",
+    "publishedAt": "2026-09-02T13:07:20Z",
+    "onlineStoreUrl": "https://www.volas.net/products/sollora-electric-water-gun-with-light-effect-1",
+    "vendor": "Sollora",
+    "productType": "",
+    "tags": [],
+    "description": ". Nonstop Automatic Water Spray Action . Eye-Catching LED Flame Light Effect . Rapid Self-Refilling Water System . Sturdy & Child-Safe Construction . Great for Exciting Outdoor Summer Play",
+    "descriptionHtml": "<div class=\"qMYqUG_convSearchResultHighlightRoot\">\n<div class=\"\">\n<section class=\"text-token-text-primary w-full focus:outline-none has-data-writing-block:pointer-events-none [&amp;:has([data-writing-block])&gt;*]:pointer-events-auto R6Vx5W_threadScrollVars scroll-mb-[calc(var(--scroll-root-safe-area-inset-bottom,0px)+var(--thread-response-height))] scroll-mt-[calc(var(--header-height)+min(200px,max(70px,20svh)))]\" dir=\"auto\">\n<div class=\"text-base my-auto mx-auto pb-10 [--thread-content-margin:var(--thread-content-margin-xs,calc(var(--spacing)*4))] @w-sm/main:[--thread-content-margin:var(--thread-content-margin-sm,calc(var(--spacing)*6))] @w-lg/main:[--thread-content-margin:var(--thread-content-margin-lg,calc(var(--spacing)*16))] px-(--thread-content-margin)\">\n<div class=\"[--thread-content-max-width:40rem] @w-lg/main:[--thread-content-max-width:48rem] mx-auto max-w-(--thread-content-max-width) flex-1 group/turn-messages focus-visible:outline-hidden relative flex w-full min-w-0 flex-col agent-turn\">\n<div class=\"flex max-w-full flex-col gap-4 grow\">\n<div dir=\"auto\" class=\"min-h-8 text-message relative flex w-full flex-col items-end gap-2 text-start break-words whitespace-normal outline-none keyboard-focused:focus-ring [.text-message+&amp;]:mt-1\" tabindex=\"0\">\n<div class=\"flex w-full flex-col gap-1 empty:hidden\">\n<div class=\"markdown prose dark:prose-invert wrap-break-word w-full light markdown-new-styling\">\n<ul>\n<li>\n<h3>. Nonstop Automatic Water Spray Action</h3>\n<h3>. Eye-Catching LED Flame Light Effect</h3>\n<h3>. Rapid Self-Refilling Water System</h3>\n<h3>. Sturdy &amp; Child-Safe Construction</h3>\n<h3>. Great for Exciting Outdoor Summer Play</h3>\n</li>\n</ul>\n</div>\n</div>\n</div>\n</div>\n<div class=\"z-0 flex min-h-[46px] justify-start\"><br></div>\n<div class=\"mt-3 w-full empty:hidden\">\n<div class=\"text-center\"><br></div>\n</div>\n</div>\n</div>\n</section>\n</div>\n</div>",
+    "options": [
+      {
+        "name": "Title",
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "collections": {
+      "nodes": [
+        {
+          "title": "Best sellers",
+          "handle": "best-sellers"
+        }
+      ]
+    },
+    "variants": {
+      "nodes": [
+        {
+          "title": "Default Title",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Title",
+              "value": "Default Title"
+            }
+          ]
+        }
+      ]
+    },
+    "metafields": {
+      "nodes": [
+        {
+          "namespace": "shopify",
+          "key": "color-pattern",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1886386913629\",\"gid://shopify/Metaobject/1863532183901\"]"
+        },
+        {
+          "namespace": "mc-facebook",
+          "key": "google_product_category",
+          "type": "string",
+          "value": "1268"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "data",
+          "type": "json",
+          "value": "{\"reviews\":[],\"hasPre\":false,\"hasNext\":false,\"reviewSummary\":{\"id\":\"BFUttQdKMCMk7a2JVqHH\",\"shopId\":\"a7r3ctOx65BF4bo09V9f\",\"productId\":16492627788125,\"createdAt\":\"2026-09-02T13:07:22.928Z\",\"five_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"four_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"three_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"two_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"one_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0}}}"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "review_avg",
+          "type": "single_line_text_field",
+          "value": "0.0"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "review_count",
+          "type": "number_integer",
+          "value": "0"
+        },
+        {
+          "namespace": "reviews",
+          "key": "rating_count",
+          "type": "number_integer",
+          "value": "0"
+        },
+        {
+          "namespace": "custom",
+          "key": "landing_images",
+          "type": "list.file_reference",
+          "value": "[\"gid://shopify/MediaImage/77000938914141\",\"gid://shopify/MediaImage/77000938946909\",\"gid://shopify/MediaImage/77000939143517\",\"gid://shopify/MediaImage/77000939176285\"]"
+        }
+      ]
+    },
+    "featuredMedia": {
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0024_ead2b41d-bf9e-400b-8f97-7a0af3828b5a.jpg?v=1788445635",
+        "altText": "",
+        "width": 1080,
+        "height": 1080
+      }
+    },
+    "media": {
+      "nodes": [
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0024_ead2b41d-bf9e-400b-8f97-7a0af3828b5a.jpg?v=1788445635",
+            "altText": "",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_-_Copy_0058_ead2b41d-bf9e-400b-8f97-7a0af3828b5a.jpg?v=1788354444",
+            "altText": "",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/6aef9016-04b4-412d-bb92-ee1dde9134b4.webp?v=1788354443",
+            "altText": "",
+            "width": 800,
+            "height": 800
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/e80ff008-7e8e-466b-adf3-f5ddfcd0fec7.webp?v=1788354444",
+            "altText": "",
+            "width": 1200,
+            "height": 1200
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/322fd094-582e-4481-a0e5-00d80dcb135a.webp?v=1788354443",
+            "altText": "",
+            "width": 1200,
+            "height": 1200
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/1c0f6544-6616-4f33-b9a8-05036ec74e04_5b21f43d-8e69-4224-846e-8f117d4b725d.webp?v=1788354444",
+            "altText": "",
+            "width": 1200,
+            "height": 1200
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/97e5b295-bc16-45cd-94ca-8689649ba2b0_f11d352c-aac7-4a90-96ab-ffd550fa3e1d.webp?v=1788354443",
+            "altText": "",
+            "width": 800,
+            "height": 800
+          }
+        }
+      ]
+    }
+  },
+  "p3": {
+    "id": "gid://shopify/Product/16492627853661",
+    "title": "Volas Portable Bluetooth Karaoke Speaker with Microphone",
+    "handle": "sollora-portable-bluetooth-karaoke-speaker-with-microphone",
+    "status": "ACTIVE",
+    "publishedAt": "2026-09-02T13:07:21Z",
+    "onlineStoreUrl": "https://www.volas.net/products/sollora-portable-bluetooth-karaoke-speaker-with-microphone",
+    "vendor": "Sollora",
+    "productType": "",
+    "tags": [],
+    "description": ". 360° Surround Sound for an Immersive Experience . Wireless Karaoke Microphone Included . IPX7 Waterproof & Durable Design . Bluetooth, FM Radio & TF Card Compatibility . Portable Rechargeable Battery with LED Lighting",
+    "descriptionHtml": "<div class=\"qMYqUG_convSearchResultHighlightRoot\">\n<div class=\"\">\n<section class=\"text-token-text-primary w-full focus:outline-none has-data-writing-block:pointer-events-none [&amp;:has([data-writing-block])&gt;*]:pointer-events-auto R6Vx5W_threadScrollVars scroll-mb-[calc(var(--scroll-root-safe-area-inset-bottom,0px)+var(--thread-response-height))] scroll-mt-[calc(var(--header-height)+min(200px,max(70px,20svh)))]\" dir=\"auto\">\n<div class=\"text-base my-auto mx-auto pb-10 [--thread-content-margin:var(--thread-content-margin-xs,calc(var(--spacing)*4))] @w-sm/main:[--thread-content-margin:var(--thread-content-margin-sm,calc(var(--spacing)*6))] @w-lg/main:[--thread-content-margin:var(--thread-content-margin-lg,calc(var(--spacing)*16))] px-(--thread-content-margin)\">\n<div class=\"[--thread-content-max-width:40rem] @w-lg/main:[--thread-content-max-width:48rem] mx-auto max-w-(--thread-content-max-width) flex-1 group/turn-messages focus-visible:outline-hidden relative flex w-full min-w-0 flex-col agent-turn\">\n<div class=\"flex max-w-full flex-col gap-4 grow\">\n<div dir=\"auto\" class=\"min-h-8 text-message relative flex w-full flex-col items-end gap-2 text-start break-words whitespace-normal outline-none keyboard-focused:focus-ring [.text-message+&amp;]:mt-1\" tabindex=\"0\">\n<div class=\"flex w-full flex-col gap-1 empty:hidden\">\n<div class=\"markdown prose dark:prose-invert wrap-break-word w-full light markdown-new-styling\">\n<h3>. 360° Surround Sound for an Immersive Experience</h3>\n<h3>. Wireless Karaoke Microphone Included</h3>\n<h3>. IPX7 Waterproof &amp; Durable Design</h3>\n<h3>. Bluetooth, FM Radio &amp; TF Card Compatibility</h3>\n<h3>. Portable Rechargeable Battery with LED Lighting</h3>\n</div>\n</div>\n</div>\n</div>\n<div class=\"mt-3 w-full empty:hidden\">\n<div class=\"text-center\"><br></div>\n</div>\n</div>\n</div>\n</section>\n</div>\n</div>",
+    "options": [
+      {
+        "name": "Title",
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "collections": {
+      "nodes": [
+        {
+          "title": "Electrics",
+          "handle": "electrics"
+        }
+      ]
+    },
+    "variants": {
+      "nodes": [
+        {
+          "title": "Default Title",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Title",
+              "value": "Default Title"
+            }
+          ]
+        }
+      ]
+    },
+    "metafields": {
+      "nodes": [
+        {
+          "namespace": "shopify",
+          "key": "color-pattern",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1702398886237\",\"gid://shopify/Metaobject/1863532249437\",\"gid://shopify/Metaobject/1886387208541\",\"gid://shopify/Metaobject/1886387143005\",\"gid://shopify/Metaobject/1886387044701\",\"gid://shopify/Metaobject/1886386880861\"]"
+        },
+        {
+          "namespace": "mc-facebook",
+          "key": "google_product_category",
+          "type": "string",
+          "value": "230"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "data",
+          "type": "json",
+          "value": "{\"reviews\":[],\"hasPre\":false,\"hasNext\":false,\"reviewSummary\":{\"id\":\"ytkNah2IOklYyLgwTxKq\",\"shopId\":\"a7r3ctOx65BF4bo09V9f\",\"productId\":16492627853661,\"createdAt\":\"2026-09-02T13:07:26.342Z\",\"five_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"four_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"three_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"two_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"one_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0}}}"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "review_avg",
+          "type": "single_line_text_field",
+          "value": "0.0"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "review_count",
+          "type": "number_integer",
+          "value": "0"
+        },
+        {
+          "namespace": "reviews",
+          "key": "rating_count",
+          "type": "number_integer",
+          "value": "0"
+        },
+        {
+          "namespace": "custom",
+          "key": "landing_images",
+          "type": "list.file_reference",
+          "value": "[\"gid://shopify/MediaImage/77028968464733\",\"gid://shopify/MediaImage/77028968497501\",\"gid://shopify/MediaImage/77028968399197\",\"gid://shopify/MediaImage/77028968366429\"]"
+        }
+      ]
+    },
+    "featuredMedia": {
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0048_d27a10ca-ecd9-402a-b515-d6fcd676abfe.jpg?v=1788445589",
+        "altText": "",
+        "width": 1080,
+        "height": 1080
+      }
+    },
+    "media": {
+      "nodes": [
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0048_d27a10ca-ecd9-402a-b515-d6fcd676abfe.jpg?v=1788445589",
+            "altText": "",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_-_Copy_0035_d27a10ca-ecd9-402a-b515-d6fcd676abfe.jpg?v=1788354445",
+            "altText": "",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/f4d499e34e0c26d00ce8886c277cb62b.webp?v=1788354444",
+            "altText": "",
+            "width": 790,
+            "height": 790
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/cbc551c30371f0f3cb5da2fc793507e1.webp?v=1788354444",
+            "altText": "",
+            "width": 800,
+            "height": 800
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/ff81619aa950cdb9b32d9e0252ff8a74_bde95396-26a0-4584-9c63-f09ebd8519b8.webp?v=1788354445",
+            "altText": "",
+            "width": 800,
+            "height": 800
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/3edf1ada39ab969f2f2fe10edc906505_0ca2364f-45a7-43c0-bbac-8b2c9264f4ae.webp?v=1788354444",
+            "altText": "",
+            "width": 800,
+            "height": 800
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/529f0124b2ca6afe85e3131feb91ec21.webp?v=1788354444",
+            "altText": "",
+            "width": 800,
+            "height": 800
+          }
+        }
+      ]
+    }
+  },
+  "p4": {
+    "id": "gid://shopify/Product/16492628017501",
+    "title": "Volas Pet Dog Rear Leg Injury Recovery Support Harness",
+    "handle": "sollora-pet-dog-rear-leg-injury-recovery-support-harness",
+    "status": "ACTIVE",
+    "publishedAt": "2026-09-02T13:07:23Z",
+    "onlineStoreUrl": "https://www.volas.net/products/sollora-pet-dog-rear-leg-injury-recovery-support-harness",
+    "vendor": "Sollora",
+    "productType": "",
+    "tags": [],
+    "description": ". Aids Hind Leg Recovery & Mobility Support . Strong Denim & Flexible Elastic Webbing . Adjustable Fit for Various Dog Sizes . Comfortable Support for Everyday Walks . Secure Assistance While Allowing Free Movement",
+    "descriptionHtml": "<h3>. Aids Hind Leg Recovery &amp; Mobility Support</h3>\n<h3>. Strong Denim &amp; Flexible Elastic Webbing</h3>\n<h3>. Adjustable Fit for Various Dog Sizes</h3>\n<h3>. Comfortable Support for Everyday Walks</h3>\n<h3>. Secure Assistance While Allowing Free Movement</h3>",
+    "options": [
+      {
+        "name": "Title",
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "collections": {
+      "nodes": [
+        {
+          "title": "Pets",
+          "handle": "pets"
+        }
+      ]
+    },
+    "variants": {
+      "nodes": [
+        {
+          "title": "Default Title",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Title",
+              "value": "Default Title"
+            }
+          ]
+        }
+      ]
+    },
+    "metafields": {
+      "nodes": [
+        {
+          "namespace": "shopify",
+          "key": "color-pattern",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1863532183901\",\"gid://shopify/Metaobject/1886387143005\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "material",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1886387732829\",\"gid://shopify/Metaobject/1702398853469\"]"
+        },
+        {
+          "namespace": "mc-facebook",
+          "key": "google_product_category",
+          "type": "string",
+          "value": "6250"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "data",
+          "type": "json",
+          "value": "{\"reviews\":[],\"hasPre\":false,\"hasNext\":false,\"reviewSummary\":{\"id\":\"RVUb7AXAYpggjuaSFx03\",\"shopId\":\"a7r3ctOx65BF4bo09V9f\",\"productId\":16492628017501,\"createdAt\":\"2026-09-02T13:07:25.371Z\",\"five_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"four_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"three_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"two_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"one_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0}}}"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "review_avg",
+          "type": "single_line_text_field",
+          "value": "0.0"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "review_count",
+          "type": "number_integer",
+          "value": "0"
+        },
+        {
+          "namespace": "reviews",
+          "key": "rating_count",
+          "type": "number_integer",
+          "value": "0"
+        },
+        {
+          "namespace": "custom",
+          "key": "landing_images",
+          "type": "list.file_reference",
+          "value": "[\"gid://shopify/MediaImage/77027766567261\",\"gid://shopify/MediaImage/77027766600029\",\"gid://shopify/MediaImage/77027766534493\",\"gid://shopify/MediaImage/77027766698333\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "animal-type",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1894485393757\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "pet-control-accessory-features",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1894485295453\"]"
+        }
+      ]
+    },
+    "featuredMedia": {
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0051_Vostara_Pet_Dog_Rear_Leg_Injury_Recovery_Support_Harness.jpg?v=1788444525",
+        "altText": "",
+        "width": 1080,
+        "height": 1080
+      }
+    },
+    "media": {
+      "nodes": [
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0051_Vostara_Pet_Dog_Rear_Leg_Injury_Recovery_Support_Harness.jpg?v=1788444525",
+            "altText": "",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_-_Copy_0025_Vostara_Pet_Dog_Rear_Leg_Injury_Recovery_Support_Harness.jpg?v=1788354447",
+            "altText": "",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/D.webp?v=1788354445",
+            "altText": "",
+            "width": 679,
+            "height": 679
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/DD.webp?v=1788354446",
+            "altText": "",
+            "width": 1200,
+            "height": 1200
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/DDDD.webp?v=1788354446",
+            "altText": "",
+            "width": 1200,
+            "height": 1200
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/DDDDD.webp?v=1788354446",
+            "altText": "",
+            "width": 1200,
+            "height": 1200
+          }
+        }
+      ]
+    }
+  },
+  "p5": {
+    "id": "gid://shopify/Product/16492628083037",
+    "title": "Volas EMS Foot Massage Pad with Pulse Technology",
+    "handle": "sollora-ems-foot-massage-pad-with-pulse-technology",
+    "status": "ACTIVE",
+    "publishedAt": "2026-09-02T13:07:24Z",
+    "onlineStoreUrl": "https://www.volas.net/products/sollora-ems-foot-massage-pad-with-pulse-technology",
+    "vendor": "Sollora",
+    "productType": "",
+    "tags": [],
+    "description": "EMS Microcurrent Technology Intelligent Pulse Massage Acupressure Foot Stimulation Portable Home Therapy Easy One-Touch Operation",
+    "descriptionHtml": "<div class=\"qMYqUG_convSearchResultHighlightRoot\">\n<div class=\"\" data-turn-id-container=\"request-WEB:dd689606-dcb1-4fc2-a1b3-610b3393e80b-9\" data-is-intersecting=\"true\">\n<section class=\"text-token-text-primary w-full focus:outline-none has-data-writing-block:pointer-events-none [&amp;:has([data-writing-block])&gt;*]:pointer-events-auto R6Vx5W_threadScrollVars scroll-mb-[calc(var(--scroll-root-safe-area-inset-bottom,0px)+var(--thread-response-height))] scroll-mt-[calc(var(--header-height)+min(200px,max(70px,20svh)))]\" dir=\"auto\" data-turn-id=\"request-WEB:dd689606-dcb1-4fc2-a1b3-610b3393e80b-9\" data-turn-id-container=\"request-WEB:dd689606-dcb1-4fc2-a1b3-610b3393e80b-9\" data-testid=\"conversation-turn-14\" data-turn=\"assistant\">\n<div class=\"text-base my-auto mx-auto pb-10 [--thread-content-margin:var(--thread-content-margin-xs,calc(var(--spacing)*4))] @w-sm/main:[--thread-content-margin:var(--thread-content-margin-sm,calc(var(--spacing)*6))] @w-lg/main:[--thread-content-margin:var(--thread-content-margin-lg,calc(var(--spacing)*16))] px-(--thread-content-margin)\">\n<div data-conversation-screenshot-content=\"\" class=\"[--thread-content-max-width:40rem] @w-lg/main:[--thread-content-max-width:48rem] mx-auto max-w-(--thread-content-max-width) flex-1 group/turn-messages focus-visible:outline-hidden relative flex w-full min-w-0 flex-col agent-turn\">\n<div class=\"flex max-w-full flex-col gap-4 grow\">\n<div data-message-author-role=\"assistant\" data-message-id=\"3e0480e1-3f46-420c-b914-4e1d943975ef\" dir=\"auto\" data-message-model-slug=\"gpt-5-5\" class=\"min-h-8 text-message relative flex w-full flex-col items-end gap-2 text-start break-words whitespace-normal outline-none keyboard-focused:focus-ring [.text-message+&amp;]:mt-1\" data-turn-start-message=\"true\" tabindex=\"0\">\n<div class=\"flex w-full flex-col gap-1 empty:hidden\">\n<div class=\"markdown prose dark:prose-invert wrap-break-word w-full light markdown-new-styling\">\n<ul data-start=\"0\" data-end=\"139\" data-is-last-node=\"\" data-is-only-node=\"\">\n<li data-section-id=\"jnb9ie\" data-start=\"0\" data-end=\"29\">EMS Microcurrent Technology<span aria-hidden=\"true\" class=\"PDq2pG_selectionAnchor\"></span>\n</li>\n<li data-section-id=\"725yu7\" data-start=\"30\" data-end=\"57\">Intelligent Pulse Massage</li>\n<li data-section-id=\"193htvz\" data-start=\"58\" data-end=\"88\">Acupressure Foot Stimulation</li>\n<li data-section-id=\"1w3glp3\" data-start=\"89\" data-end=\"112\">Portable Home Therapy</li>\n<li data-section-id=\"1npxlxb\" data-start=\"113\" data-end=\"139\" data-is-last-node=\"\">Easy One-Touch Operation</li>\n</ul>\n</div>\n</div>\n</div>\n</div>\n<div class=\"z-0 flex min-h-[46px] justify-start\"><br></div>\n<div class=\"mt-3 w-full empty:hidden\">\n<div class=\"text-center\"><br></div>\n</div>\n</div>\n</div>\n</section>\n</div>\n</div>",
+    "options": [
+      {
+        "name": "Title",
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "collections": {
+      "nodes": []
+    },
+    "variants": {
+      "nodes": [
+        {
+          "title": "Default Title",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Title",
+              "value": "Default Title"
+            }
+          ]
+        }
+      ]
+    },
+    "metafields": {
+      "nodes": [
+        {
+          "namespace": "shopify",
+          "key": "color-pattern",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1886387011933\",\"gid://shopify/Metaobject/1863532183901\",\"gid://shopify/Metaobject/1886387339613\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "material",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1886387798365\",\"gid://shopify/Metaobject/1886387896669\",\"gid://shopify/Metaobject/1702398853469\"]"
+        },
+        {
+          "namespace": "mc-facebook",
+          "key": "google_product_category",
+          "type": "string",
+          "value": "543596"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "data",
+          "type": "json",
+          "value": "{\"reviews\":[],\"hasPre\":false,\"hasNext\":false,\"reviewSummary\":{\"id\":\"l4fDnIsNXYePF9FJWEGo\",\"shopId\":\"a7r3ctOx65BF4bo09V9f\",\"productId\":16492628083037,\"createdAt\":\"2026-09-02T13:07:26.865Z\",\"five_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"four_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"three_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"two_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"one_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0}}}"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "review_avg",
+          "type": "single_line_text_field",
+          "value": "0.0"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "review_count",
+          "type": "number_integer",
+          "value": "0"
+        },
+        {
+          "namespace": "reviews",
+          "key": "rating_count",
+          "type": "number_integer",
+          "value": "0"
+        },
+        {
+          "namespace": "custom",
+          "key": "landing_images",
+          "type": "list.file_reference",
+          "value": "[\"gid://shopify/MediaImage/77000750334301\",\"gid://shopify/MediaImage/77000750760285\",\"gid://shopify/MediaImage/77000750793053\",\"gid://shopify/MediaImage/77000750825821\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "body-area",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1892903354717\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "heat-function",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1892903387485\"]"
+        }
+      ]
+    },
+    "featuredMedia": {
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0068_Vostara_Ankle_Balance_Board.jpg?v=1788444448",
+        "altText": "",
+        "width": 1080,
+        "height": 1080
+      }
+    },
+    "media": {
+      "nodes": [
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0068_Vostara_Ankle_Balance_Board.jpg?v=1788444448",
+            "altText": "",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_-_Copy_0013_Vostara_Ankle_Balance_Board.jpg?v=1788354447",
+            "altText": "",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/c518ddbc-1c6a-40f0-8192-9119fb450b81.webp?v=1788354447",
+            "altText": "",
+            "width": 800,
+            "height": 800
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/090e5e31-4925-4d92-90e0-e35b65767df4.webp?v=1788354447",
+            "altText": "",
+            "width": 800,
+            "height": 800
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/64821e92-b98c-4b1d-8b4e-fb77f923dcdf.webp?v=1788354446",
+            "altText": "",
+            "width": 800,
+            "height": 800
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/2321cb06-cb0f-4a73-bdc1-7454810d0662_82616cc5-4d5b-4581-ad45-0c2e2794a169.webp?v=1788354447",
+            "altText": "",
+            "width": 800,
+            "height": 800
+          }
+        }
+      ]
+    }
+  },
+  "p6": {
+    "id": "gid://shopify/Product/16492628148573",
+    "title": "Volas Infant Anti-Fall Head Protection Pillow",
+    "handle": "sollora-infant-anti-fall-head-protection-pillow",
+    "status": "ACTIVE",
+    "publishedAt": "2026-09-02T13:07:25Z",
+    "onlineStoreUrl": "https://www.volas.net/products/sollora-infant-anti-fall-head-protection-pillow",
+    "vendor": "Sollora",
+    "productType": "",
+    "tags": [],
+    "description": "Gentle Head & Back Protection for Toddlers . Lightweight, Airy & Comfortable Fabric . Adjustable Straps for a Snug Fit . Adorable Cartoon Styles Kids Enjoy . Perfect for Little Ones Learning to Walk",
+    "descriptionHtml": "<div class=\"qMYqUG_convSearchResultHighlightRoot\">\n<div class=\"\">\n<section class=\"text-token-text-primary w-full focus:outline-none has-data-writing-block:pointer-events-none [&amp;:has([data-writing-block])&gt;*]:pointer-events-auto R6Vx5W_threadScrollVars scroll-mb-[calc(var(--scroll-root-safe-area-inset-bottom,0px)+var(--thread-response-height))] scroll-mt-[calc(var(--header-height)+min(200px,max(70px,20svh)))]\" dir=\"auto\">\n<div class=\"text-base my-auto mx-auto pb-10 [--thread-content-margin:var(--thread-content-margin-xs,calc(var(--spacing)*4))] @w-sm/main:[--thread-content-margin:var(--thread-content-margin-sm,calc(var(--spacing)*6))] @w-lg/main:[--thread-content-margin:var(--thread-content-margin-lg,calc(var(--spacing)*16))] px-(--thread-content-margin)\">\n<div class=\"[--thread-content-max-width:40rem] @w-lg/main:[--thread-content-max-width:48rem] mx-auto max-w-(--thread-content-max-width) flex-1 group/turn-messages focus-visible:outline-hidden relative flex w-full min-w-0 flex-col agent-turn\">\n<div class=\"flex max-w-full flex-col gap-4 grow\">\n<div dir=\"auto\" class=\"min-h-8 text-message relative flex w-full flex-col items-end gap-2 text-start break-words whitespace-normal outline-none keyboard-focused:focus-ring [.text-message+&amp;]:mt-1\" tabindex=\"0\">\n<div class=\"flex w-full flex-col gap-1 empty:hidden\">\n<div class=\"markdown prose dark:prose-invert wrap-break-word w-full light markdown-new-styling\">\n<h3> Gentle Head &amp; Back Protection for Toddlers</h3>\n<h3>. Lightweight, Airy &amp; Comfortable Fabric</h3>\n<h3>. Adjustable Straps for a Snug Fit</h3>\n<h3>. Adorable Cartoon Styles Kids Enjoy</h3>\n<h3>. Perfect for Little Ones Learning to Walk</h3>\n</div>\n</div>\n</div>\n</div>\n<div class=\"z-0 flex min-h-[46px] justify-start\"><br></div>\n<div class=\"mt-3 w-full empty:hidden\">\n<div class=\"text-center\"><br></div>\n</div>\n</div>\n</div>\n</section>\n</div>\n</div>",
+    "options": [
+      {
+        "name": "Title",
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "collections": {
+      "nodes": []
+    },
+    "variants": {
+      "nodes": [
+        {
+          "title": "Default Title",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Title",
+              "value": "Default Title"
+            }
+          ]
+        }
+      ]
+    },
+    "metafields": {
+      "nodes": [
+        {
+          "namespace": "shopify",
+          "key": "material",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1886387700061\"]"
+        },
+        {
+          "namespace": "mc-facebook",
+          "key": "google_product_category",
+          "type": "string",
+          "value": "540"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "data",
+          "type": "json",
+          "value": "{\"reviews\":[],\"hasPre\":false,\"hasNext\":false,\"reviewSummary\":{\"id\":\"r5ecUcwmha192guD2Y4y\",\"shopId\":\"a7r3ctOx65BF4bo09V9f\",\"productId\":16492628148573,\"createdAt\":\"2026-09-02T13:07:27.610Z\",\"five_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"four_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"three_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"two_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"one_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0}}}"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "review_avg",
+          "type": "single_line_text_field",
+          "value": "0.0"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "review_count",
+          "type": "number_integer",
+          "value": "0"
+        },
+        {
+          "namespace": "reviews",
+          "key": "rating_count",
+          "type": "number_integer",
+          "value": "0"
+        },
+        {
+          "namespace": "custom",
+          "key": "landing_images",
+          "type": "list.file_reference",
+          "value": "[\"gid://shopify/MediaImage/77025844822365\",\"gid://shopify/MediaImage/77025844527453\",\"gid://shopify/MediaImage/77025844789597\",\"gid://shopify/MediaImage/77025844855133\"]"
+        }
+      ]
+    },
+    "featuredMedia": {
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0061_Vostara_Infant_Anti-Fall_Head_Protection_Pillow.jpg?v=1788444230",
+        "altText": "",
+        "width": 1080,
+        "height": 1080
+      }
+    },
+    "media": {
+      "nodes": [
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0061_Vostara_Infant_Anti-Fall_Head_Protection_Pillow.jpg?v=1788444230",
+            "altText": "",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_-_Copy_0006_Vostara_Infant_Anti-Fall_Head_Protection_Pillow.jpg?v=1788354448",
+            "altText": "",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/A_e8073cee-ce6b-4868-a03d-960fa6aaac00.webp?v=1788354448",
+            "altText": "",
+            "width": 1200,
+            "height": 1200
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/AAAA_b8471dea-2e04-40a9-a006-6467ac66df4f.webp?v=1788354448",
+            "altText": "",
+            "width": 683,
+            "height": 683
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/43b58460-1c2d-4ce1-af2d-badaa17cac77_d66caa63-cf77-401b-ab1b-eb60c213153d.webp?v=1788354447",
+            "altText": "",
+            "width": 674,
+            "height": 674
+          }
+        }
+      ]
+    }
+  }
+}

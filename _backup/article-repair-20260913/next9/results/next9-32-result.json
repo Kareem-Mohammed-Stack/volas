@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010529960285",
+      "title": "Safety Protection Wording on the Charger",
+      "handle": "4-in-1-charger-safety-wording",
+      "isPublished": true,
+      "tags": [
+        "4-in-1",
+        "buying guide",
+        "charger safety listing",
+        "default variant",
+        "honest listing",
+        "listed protection",
+        "product guide",
+        "protected wireless charger",
+        "Volas charger",
+        "wireless"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0005_bb5c6727-b3ca-4b4a-aa12-4c33ada77e56.jpg?v=1789318827",
+        "altText": "Black charging stand with a phone, a watch and a white earbud case"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010527175005",
+      "title": "How to Place the Volas Balance Board",
+      "handle": "how-to-place-ankle-balance-board",
+      "isPublished": true,
+      "tags": [
+        "buying guide",
+        "clear floor",
+        "default variant",
+        "Electrics",
+        "honest listing",
+        "how to use balance board",
+        "how-to",
+        "place folding board",
+        "product guide",
+        "Volas board"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0000s_0016_1_c2aa33fe-41f7-4032-97ff-07cedd1c4fff.jpg?v=1789317538",
+        "altText": "Folding light-wood board with two black rectangular pads"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

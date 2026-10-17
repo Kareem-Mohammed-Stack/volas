@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "How to Start the USB Star Lamp",
+    "handle": "how-to-start-usb-star-lamp",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "Connect the listed USB power, hang or stand the hook lamp and use the on-body control. Distance is not published.",
+    "tags": [
+      "how to use star lamp",
+      "start USB projector",
+      "Volas star lamp",
+      "how-to",
+      "default variant",
+      "buying guide",
+      "hook lamp",
+      "USB power",
+      "bedroom",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0033_Vostara_USB_Star_Projection_Lamp.jpg?v=1788439221",
+      "altText": "White USB lamp with a hook stem and a perforated top"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/usb-star-projection-lamp\">Volas USB Star Projection Lamp</a> is listed as USB powered with smart controls. One default variant is listed.</p>\n<p>Plug it in, point the perforated top at a ceiling or wall and use the button. The page does not give a hang height.</p>\n<p>Read the <a href=\"https://www.volas.net/products/usb-star-projection-lamp\">Volas star lamp</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492630835549"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "usb-star-projection-lamp"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "9"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "how to use a USB star lamp"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-008"
+      }
+    ]
+  }
+}

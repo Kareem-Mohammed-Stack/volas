@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010529698141",
+      "title": "Floating Illusion Wording on the Lamp",
+      "handle": "jellyfish-lamp-floating-illusion",
+      "isPublished": true,
+      "tags": [
+        "buying guide",
+        "cylinder lamp",
+        "default variant",
+        "Electrics",
+        "floating jellyfish listing",
+        "honest listing",
+        "illusion lamp wording",
+        "listed illusion",
+        "product guide",
+        "Volas jellyfish light"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0044_Vostara_Remote_Control_Color_Changing_Jellyfish_USB_Night_Light_67f7181a-43e0-4f12-9d23-35d17adb3611.jpg?v=1789318805",
+        "altText": "Tall clear cylinder lamp with jellyfish figures and a black base"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

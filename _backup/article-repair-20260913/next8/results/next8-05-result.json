@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010526486877",
+      "title": "Foldable Storage on the Volas Stool",
+      "handle": "foldable-storage-telescopic-stool",
+      "isPublished": true,
+      "tags": [
+        "buying guide",
+        "default variant",
+        "foldable stool storage",
+        "how-to",
+        "listed fold",
+        "portable seat",
+        "product guide",
+        "space-saving stool",
+        "telescopic",
+        "Volas stool"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0000s_0014_281d1cfbc36899fdd93f70c019a10f4d_88f7fa63-e8d9-450b-a23c-3cad7b206d57.jpg?v=1789317444",
+        "altText": "Cream telescopic folding stool with a black carry strap"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

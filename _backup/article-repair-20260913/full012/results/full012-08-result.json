@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010602574173",
+      "title": "What the Silicone Ice Mould Listing Says",
+      "handle": "what-silicone-ice-mold-listing-says",
+      "isPublished": true,
+      "tags": [
+        "BPA-free listing",
+        "buying guide",
+        "chilled drinks",
+        "compact ice maker",
+        "cylindrical ice tray",
+        "default variant",
+        "listed silicone",
+        "product guide",
+        "silicone ice mould",
+        "Volas ice mould"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0041_Vostara_Silicone_Ice_Cube_Mold.jpg?v=1789384207",
+        "altText": "Mint cylindrical silicone ice mould with inner compartments"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "Dual Lid Wording on the Storage Box",
+    "handle": "fabric-box-dual-lid",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "The listing says dust-proof dual lid protection. The first photo lids look like split tops.",
+    "tags": [
+      "dual lid storage",
+      "dust-proof box listing",
+      "Volas storage box",
+      "Best sellers",
+      "listed lid",
+      "buying guide",
+      "default variant",
+      "honest listing",
+      "fabric box",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0000s_0013_44357d59-c922-483e-bcb2-e573b146aac0_800x800_5415bb69-2a33-42ca-ad7b-3490d4384312.jpg?v=1788454099",
+      "altText": "Two stacked grey fabric boxes with lids and handles"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/foldable-fabric-storage-box-with-dividers\">Volas Foldable Fabric Storage Box with Dividers</a> listing includes dust-proof dual lid protection.</p>\n<p>Dust-proof is listing copy. The top box in the photo has a line down the lid. This article will not invent a latch.</p>\n<p>Open the <a href=\"https://www.volas.net/products/foldable-fabric-storage-box-with-dividers\">Volas storage box</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492632047965"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "foldable-fabric-storage-box-with-dividers"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "4"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "dual lid storage box"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-009"
+      }
+    ]
+  }
+}

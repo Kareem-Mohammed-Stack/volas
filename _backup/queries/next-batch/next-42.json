@@ -1,0 +1,68 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "How to Pack a Compact Travel Mini Fan",
+    "handle": "how-to-pack-a-travel-mini-fan",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "Pack the lightweight Volas bladeless mini fan and a USB charge source so personal cooling travels with you.",
+    "tags": [
+      "Volas Portable USB Rechargeable Bladeless Mini Fan",
+      "Travel mini fan",
+      "Pack a fan",
+      "Compact fan",
+      "USB travel gear",
+      "Bladeless",
+      "White Green Pink",
+      "Volas",
+      "Electrics",
+      "How-to guide",
+      "Personal cooling"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/WhatsApp_Image_2026-06-25_at_11.58.41_PM.jpg?v=1788354433",
+      "altText": "Compact bladeless mini fan packed for travel"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/sollora-portable-usb-rechargeable-bladeless-mini-fan\">Volas Portable USB Rechargeable Bladeless Mini Fan</a> listing says compact and lightweight for travel convenience. Packing is the practical reading of that line.</p>\n<h2>What to put in the bag</h2>\n<ul>\n<li>The fan in White, Green, or Pink</li>\n<li>A USB power source, because the fan is USB rechargeable. A specific cable is not named on the page.</li>\n</ul>\n<p>The listing does not include a travel case. Keep the compact body where it will not be crushed by heavier items.</p>\n<h2>Before you leave</h2>\n<ol>\n<li>Charge the fan.</li>\n<li>Confirm you want personal cooling, not room cooling.</li>\n<li>Pack it with the rest of your everyday carry.</li>\n</ol>\n<p>The product lives in <a href=\"https://www.volas.net/collections/electrics\">Electrics</a>. Choose a color on the <a href=\"https://www.volas.net/products/sollora-portable-usb-rechargeable-bladeless-mini-fan\">Volas travel mini fan page</a>.</p>\n<h2>FAQ</h2>\n<h3>Is it carry-on friendly?</h3>\n<p>The page says travel convenience. It does not publish airline rules. Follow the airline for batteries and devices.</p>\n<h3>Does travel change the quiet claim?</h3>\n<p>No. Whisper-quiet is written for work and sleep, and the fan stays the same product on a trip.</p>\n<h2>Conclusion</h2>\n<p>Pack the compact fan and a USB charge option. That is how to travel with the <a href=\"https://www.volas.net/products/sollora-portable-usb-rechargeable-bladeless-mini-fan\">Volas Portable USB Rechargeable Bladeless Mini Fan</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492626968925"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "sollora-portable-usb-rechargeable-bladeless-mini-fan"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "5"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "how to pack a travel mini fan"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-001"
+      }
+    ]
+  }
+}

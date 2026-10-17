@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "What the Starry Sky Listing Does Not Specify",
+    "handle": "what-starry-sky-listing-omits",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "No theme names, charge minutes, lumen figure or pack count is published.",
+    "tags": [
+      "star projector specifications",
+      "missing projector details",
+      "Volas projector",
+      "New Arrivals",
+      "buying checklist",
+      "honest listing",
+      "default variant",
+      "Electrics",
+      "USB powered",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0027_Vostara_Rotating_Starry_Sky_Projection_Night_Light.jpg?v=1788443390",
+      "altText": "Two cream round projectors with perforated tops on short legs"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/sollorarotating-starry-sky-projection-night-light\">Volas starry sky night light</a> page does not list theme names, charge minutes, lumens or how many units you receive.</p>\n<p>It does list a rotating starry projection, USB power with rechargeable battery options and adjustable brightness. Shop those facts plus the photos.</p>\n<p>See the <a href=\"https://www.volas.net/products/sollorarotating-starry-sky-projection-night-light\">Volas projector details</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492629262685"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "sollorarotating-starry-sky-projection-night-light"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "8"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "star projector specifications"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-006"
+      }
+    ]
+  }
+}

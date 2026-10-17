@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010520719709",
+      "title": "What the Drawing Board Photo Shows",
+      "handle": "what-drawing-board-photos-show",
+      "isPublished": true,
+      "tags": [
+        "buying visual",
+        "default variant",
+        "drawing board photo",
+        "honest photo",
+        "kids art",
+        "mermaid scene",
+        "pens in photo",
+        "product guide",
+        "Volas drawing board",
+        "what the board looks like"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0000s_0004_06ca6882-96a2-41c9-934b-c32f112349c4.jpg?v=1789315053",
+        "altText": "Dark square drawing board with a mermaid scene and a fan of marker pens"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

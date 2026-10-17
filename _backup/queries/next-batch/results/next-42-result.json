@@ -1,0 +1,33 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010508398941",
+      "title": "How to Pack a Compact Travel Mini Fan",
+      "handle": "how-to-pack-a-travel-mini-fan",
+      "isPublished": true,
+      "tags": [
+        "Bladeless",
+        "Compact fan",
+        "Electrics",
+        "How-to guide",
+        "Pack a fan",
+        "Personal cooling",
+        "Travel mini fan",
+        "USB travel gear",
+        "Volas",
+        "Volas Portable USB Rechargeable Bladeless Mini Fan",
+        "White Green Pink"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/WhatsApp_Image_2026-06-25_at_11.58.41_PM.jpg?v=1789308122",
+        "altText": "Compact bladeless mini fan packed for travel"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

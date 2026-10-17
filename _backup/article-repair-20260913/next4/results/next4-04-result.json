@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010516820317",
+      "title": "What Pulse Massage Means on the Volas Foot Pad",
+      "handle": "what-pulse-massage-foot-pad-means",
+      "isPublished": true,
+      "tags": [
+        "acupressure listing",
+        "buying guide",
+        "default variant",
+        "EMS microcurrent",
+        "foot stimulation wording",
+        "home pad",
+        "honest listing",
+        "product guide",
+        "pulse massage pad",
+        "Volas foot pad"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0068_Vostara_Ankle_Balance_Board_fbf24356-8ad1-4c30-92fc-cb18a984a3de.jpg?v=1789313856",
+        "altText": "Black square foot pad with two outlined foot shapes and a top button"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

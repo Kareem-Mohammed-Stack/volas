@@ -1,0 +1,68 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "How to Use a Portable Bladeless Mini Fan",
+    "handle": "how-to-use-bladeless-mini-fan",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "Charge the Volas USB bladeless mini fan, choose White, Green, or Pink, and place the compact fan where you want personal airflow.",
+    "tags": [
+      "Volas Portable USB Rechargeable Bladeless Mini Fan",
+      "Bladeless mini fan",
+      "How to use",
+      "USB rechargeable fan",
+      "Personal cooling",
+      "White Green Pink",
+      "Electrics",
+      "Volas",
+      "Travel fan",
+      "Quiet fan",
+      "How-to guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0070_Vostara_Portable_USB_Rechargeable_Bladeless_Mini_Fan.jpg?v=1788446993",
+      "altText": "Portable USB rechargeable bladeless mini fan from the Volas listing"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/sollora-portable-usb-rechargeable-bladeless-mini-fan\">Volas Portable USB Rechargeable Bladeless Mini Fan</a> is listed as a bladeless, quiet, USB-rechargeable, compact personal fan. It is also in the Electrics collection.</p>\n<h2>Basic use</h2>\n<ol>\n<li>Choose White, Green, or Pink.</li>\n<li>Charge it with USB, as the title and listing state. The page does not name a cable type beyond USB.</li>\n<li>Set the compact fan on a stable surface or hold it as a personal fan. The listing does not include a clip or stand spec.</li>\n<li>Use it for personal cooling. It is described as a low-energy personal cooling solution.</li>\n</ol>\n<h2>What bladeless means here</h2>\n<p>The listing calls the design safe and innovative bladeless cooling. Shop that as a bladeless housing, not as a commercial HVAC system.</p>\n<h2>Noise and place</h2>\n<p>Whisper-quiet performance is listed for work and sleep. That is a product claim without a decibel number. Use it where a small personal fan is enough.</p>\n<p>Pick a color on the <a href=\"https://www.volas.net/products/sollora-portable-usb-rechargeable-bladeless-mini-fan\">Volas bladeless mini fan page</a> and charge it before the first outing.</p>\n<h2>FAQ</h2>\n<h3>Does it use replaceable batteries?</h3>\n<p>The listing says USB rechargeable. It does not describe replaceable cells.</p>\n<h3>Are there speeds listed?</h3>\n<p>No speed list is on the page.</p>\n<h2>Conclusion</h2>\n<p>Charge it, place it, and use it as a compact personal fan. That is the listed job of the <a href=\"https://www.volas.net/products/sollora-portable-usb-rechargeable-bladeless-mini-fan\">Volas Portable USB Rechargeable Bladeless Mini Fan</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492626968925"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "sollora-portable-usb-rechargeable-bladeless-mini-fan"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "1"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "how to use a bladeless mini fan"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-001"
+      }
+    ]
+  }
+}

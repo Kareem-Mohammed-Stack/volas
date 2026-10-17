@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010529010013",
+      "title": "How to Pack the Volas Jewellery Box",
+      "handle": "how-to-pack-jewelry-storage-box",
+      "isPublished": true,
+      "tags": [
+        "accessories",
+        "buying guide",
+        "default variant",
+        "earring holes",
+        "fill jewellery case",
+        "how to pack jewellery box",
+        "how-to",
+        "product guide",
+        "travel",
+        "Volas jewellery box"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0013_Gemini_Generated_Image_7rpisl7rpisl7rpi_03216c70-2800-4681-a454-3e150df9aa07.jpg?v=1789318714",
+        "altText": "Open black jewellery case with a cream lining, earring holes and ring slots"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

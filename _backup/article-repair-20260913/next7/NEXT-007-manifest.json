@@ -1,0 +1,369 @@
+{
+  "batch_id": "NEXT-007",
+  "country": "United Kingdom",
+  "language": "English",
+  "currency": "GBP",
+  "research_date": "2026-09-13",
+  "blocked": [
+    {
+      "handle": "clearvision™-glass-oil-film-remove",
+      "reason": "First image is third-party branded packaging. Do not name that brand."
+    },
+    {
+      "handle": "retinol-seruretinol-serumm",
+      "reason": "First image is third-party branded serum packaging. Do not name that brand."
+    }
+  ],
+  "articles": [
+    {
+      "file": "next7-01.json",
+      "title": "What 66 LED Beads Means on the Nail Lamp",
+      "handle": "what-66-led-nail-lamp-means",
+      "product": "sollora-led-nail-lamp-with-red-light-technology",
+      "slot": "4"
+    },
+    {
+      "file": "next7-02.json",
+      "title": "Automatic Timer Controls on the Volas Nail Lamp",
+      "handle": "automatic-timer-led-nail-lamp",
+      "product": "sollora-led-nail-lamp-with-red-light-technology",
+      "slot": "5"
+    },
+    {
+      "file": "next7-03.json",
+      "title": "Red-Light Wording on the Volas Nail Lamp",
+      "handle": "nail-lamp-red-light-wording",
+      "product": "sollora-led-nail-lamp-with-red-light-technology",
+      "slot": "6"
+    },
+    {
+      "file": "next7-04.json",
+      "title": "Gel Polish Curing on the Nail Lamp Listing",
+      "handle": "led-nail-lamp-gel-polish-curing",
+      "product": "sollora-led-nail-lamp-with-red-light-technology",
+      "slot": "7"
+    },
+    {
+      "file": "next7-05.json",
+      "title": "What the Nail Lamp Listing Does Not Specify",
+      "handle": "what-led-nail-lamp-listing-omits",
+      "product": "sollora-led-nail-lamp-with-red-light-technology",
+      "slot": "8"
+    },
+    {
+      "file": "next7-06.json",
+      "title": "How to Use the Volas LED Nail Lamp",
+      "handle": "how-to-use-led-nail-lamp",
+      "product": "sollora-led-nail-lamp-with-red-light-technology",
+      "slot": "9"
+    },
+    {
+      "file": "next7-07.json",
+      "title": "Rapid Drying Wording on the Nail Lamp",
+      "handle": "rapid-drying-led-nail-lamp-wording",
+      "product": "sollora-led-nail-lamp-with-red-light-technology",
+      "slot": "10"
+    },
+    {
+      "file": "next7-08.json",
+      "title": "What the Electric Cleaning Brush Listing Says",
+      "handle": "what-electric-cleaning-brush-listing-says",
+      "product": "sollora-multifunctional-wireless-electric-cleaning-brush-with-voice-prompt",
+      "slot": "1"
+    },
+    {
+      "file": "next7-09.json",
+      "title": "What the Cleaning Brush Photos Show",
+      "handle": "what-electric-cleaning-brush-photos-show",
+      "product": "sollora-multifunctional-wireless-electric-cleaning-brush-with-voice-prompt",
+      "slot": "2"
+    },
+    {
+      "file": "next7-10.json",
+      "title": "What 10-in-1 Means on This Cleaning Brush",
+      "handle": "what-10-in-1-cleaning-brush-means",
+      "product": "sollora-multifunctional-wireless-electric-cleaning-brush-with-voice-prompt",
+      "slot": "3"
+    },
+    {
+      "file": "next7-11.json",
+      "title": "Rotating Scrubbing on the Volas Brush",
+      "handle": "rotating-electric-cleaning-brush",
+      "product": "sollora-multifunctional-wireless-electric-cleaning-brush-with-voice-prompt",
+      "slot": "4"
+    },
+    {
+      "file": "next7-12.json",
+      "title": "Cordless Rechargeable Use on the Cleaning Brush",
+      "handle": "cordless-rechargeable-cleaning-brush",
+      "product": "sollora-multifunctional-wireless-electric-cleaning-brush-with-voice-prompt",
+      "slot": "5"
+    },
+    {
+      "file": "next7-13.json",
+      "title": "The Extendable Handle on the Cleaning Brush",
+      "handle": "extendable-handle-cleaning-brush",
+      "product": "sollora-multifunctional-wireless-electric-cleaning-brush-with-voice-prompt",
+      "slot": "6"
+    },
+    {
+      "file": "next7-14.json",
+      "title": "Waterproof Wet and Dry Use on the Brush",
+      "handle": "waterproof-electric-cleaning-brush",
+      "product": "sollora-multifunctional-wireless-electric-cleaning-brush-with-voice-prompt",
+      "slot": "7"
+    },
+    {
+      "file": "next7-15.json",
+      "title": "Who the Electric Cleaning Brush Is For",
+      "handle": "who-the-electric-cleaning-brush-is-for",
+      "product": "sollora-multifunctional-wireless-electric-cleaning-brush-with-voice-prompt",
+      "slot": "8"
+    },
+    {
+      "file": "next7-16.json",
+      "title": "What the Cleaning Brush Listing Does Not Specify",
+      "handle": "what-cleaning-brush-listing-omits",
+      "product": "sollora-multifunctional-wireless-electric-cleaning-brush-with-voice-prompt",
+      "slot": "9"
+    },
+    {
+      "file": "next7-17.json",
+      "title": "Voice Prompt in the Cleaning Brush Title",
+      "handle": "cleaning-brush-voice-prompt-title",
+      "product": "sollora-multifunctional-wireless-electric-cleaning-brush-with-voice-prompt",
+      "slot": "10"
+    },
+    {
+      "file": "next7-18.json",
+      "title": "What the Hair-Washing Brush Listing Says",
+      "handle": "what-hair-washing-brush-listing-says",
+      "product": "sollora-hair-washing-brush-and-shampoo-comb-1",
+      "slot": "1"
+    },
+    {
+      "file": "next7-19.json",
+      "title": "What the Hair-Washing Brush Photos Show",
+      "handle": "what-hair-washing-brush-photos-show",
+      "product": "sollora-hair-washing-brush-and-shampoo-comb-1",
+      "slot": "2"
+    },
+    {
+      "file": "next7-20.json",
+      "title": "Silicone Bristles on the Volas Shampoo Brush",
+      "handle": "silicone-bristles-hair-washing-brush",
+      "product": "sollora-hair-washing-brush-and-shampoo-comb-1",
+      "slot": "3"
+    },
+    {
+      "file": "next7-21.json",
+      "title": "Scalp Massage Wording on This Brush",
+      "handle": "hair-washing-brush-scalp-massage-wording",
+      "product": "sollora-hair-washing-brush-and-shampoo-comb-1",
+      "slot": "4"
+    },
+    {
+      "file": "next7-22.json",
+      "title": "Using the Brush While You Shampoo",
+      "handle": "hair-washing-brush-during-shampooing",
+      "product": "sollora-hair-washing-brush-and-shampoo-comb-1",
+      "slot": "5"
+    },
+    {
+      "file": "next7-23.json",
+      "title": "The Non-Slip Handle on the Shampoo Brush",
+      "handle": "hair-washing-brush-non-slip-handle",
+      "product": "sollora-hair-washing-brush-and-shampoo-comb-1",
+      "slot": "6"
+    },
+    {
+      "file": "next7-24.json",
+      "title": "Every Hair Type Wording on the Brush",
+      "handle": "hair-washing-brush-every-hair-type",
+      "product": "sollora-hair-washing-brush-and-shampoo-comb-1",
+      "slot": "7"
+    },
+    {
+      "file": "next7-25.json",
+      "title": "Who the Hair-Washing Brush Is For",
+      "handle": "who-the-hair-washing-brush-is-for",
+      "product": "sollora-hair-washing-brush-and-shampoo-comb-1",
+      "slot": "8"
+    },
+    {
+      "file": "next7-26.json",
+      "title": "What the Shampoo Brush Listing Does Not Specify",
+      "handle": "what-hair-washing-brush-listing-omits",
+      "product": "sollora-hair-washing-brush-and-shampoo-comb-1",
+      "slot": "9"
+    },
+    {
+      "file": "next7-27.json",
+      "title": "How to Use the Volas Shampoo Brush",
+      "handle": "how-to-use-hair-washing-brush",
+      "product": "sollora-hair-washing-brush-and-shampoo-comb-1",
+      "slot": "10"
+    },
+    {
+      "file": "next7-28.json",
+      "title": "What the Cinema TV Backlight Listing Says",
+      "handle": "what-tv-backlight-listing-says",
+      "product": "vostora-cinema-immersion-tv-backlight",
+      "slot": "1"
+    },
+    {
+      "file": "next7-29.json",
+      "title": "What the TV Backlight Photos Show",
+      "handle": "what-tv-backlight-photos-show",
+      "product": "vostora-cinema-immersion-tv-backlight",
+      "slot": "2"
+    },
+    {
+      "file": "next7-30.json",
+      "title": "TV Backlight Lengths from 3 to 7 Metres",
+      "handle": "tv-backlight-length-options",
+      "product": "vostora-cinema-immersion-tv-backlight",
+      "slot": "3"
+    },
+    {
+      "file": "next7-31.json",
+      "title": "UK, EU and US Plugs on the TV Backlight",
+      "handle": "tv-backlight-uk-eu-us-plug",
+      "product": "vostora-cinema-immersion-tv-backlight",
+      "slot": "4"
+    },
+    {
+      "file": "next7-32.json",
+      "title": "Red, Blue and Black on the TV Backlight",
+      "handle": "tv-backlight-red-blue-black",
+      "product": "vostora-cinema-immersion-tv-backlight",
+      "slot": "5"
+    },
+    {
+      "file": "next7-33.json",
+      "title": "No Permanent Changes on the Backlight Listing",
+      "handle": "tv-backlight-no-permanent-changes",
+      "product": "vostora-cinema-immersion-tv-backlight",
+      "slot": "6"
+    },
+    {
+      "file": "next7-34.json",
+      "title": "Movie and Gaming Wording on the TV Light",
+      "handle": "tv-backlight-for-movies-and-games",
+      "product": "vostora-cinema-immersion-tv-backlight",
+      "slot": "7"
+    },
+    {
+      "file": "next7-35.json",
+      "title": "Who the Volas TV Backlight Is For",
+      "handle": "who-the-tv-backlight-is-for",
+      "product": "vostora-cinema-immersion-tv-backlight",
+      "slot": "8"
+    },
+    {
+      "file": "next7-36.json",
+      "title": "What the TV Backlight Listing Does Not Specify",
+      "handle": "what-tv-backlight-listing-omits",
+      "product": "vostora-cinema-immersion-tv-backlight",
+      "slot": "9"
+    },
+    {
+      "file": "next7-37.json",
+      "title": "How to Choose a Volas TV Backlight Length",
+      "handle": "how-to-choose-tv-backlight-length",
+      "product": "vostora-cinema-immersion-tv-backlight",
+      "slot": "10"
+    },
+    {
+      "file": "next7-38.json",
+      "title": "What the Patting Doll Pillow Listing Says",
+      "handle": "what-patting-doll-pillow-listing-says",
+      "product": "vostara-soothing-patting-doll-pillow",
+      "slot": "1"
+    },
+    {
+      "file": "next7-39.json",
+      "title": "What the Doll Pillow Photo Shows",
+      "handle": "what-patting-doll-pillow-photos-show",
+      "product": "vostara-soothing-patting-doll-pillow",
+      "slot": "2"
+    },
+    {
+      "file": "next7-40.json",
+      "title": "Side-Sleeping Support on the Doll Pillow",
+      "handle": "doll-pillow-side-sleeping-support",
+      "product": "vostara-soothing-patting-doll-pillow",
+      "slot": "3"
+    },
+    {
+      "file": "next7-41.json",
+      "title": "Ultra-Soft Wording on the Volas Plush",
+      "handle": "ultra-soft-patting-doll-pillow",
+      "product": "vostara-soothing-patting-doll-pillow",
+      "slot": "4"
+    },
+    {
+      "file": "next7-42.json",
+      "title": "Calming Wording on the Doll Pillow",
+      "handle": "patting-doll-pillow-calming-wording",
+      "product": "vostara-soothing-patting-doll-pillow",
+      "slot": "5"
+    },
+    {
+      "file": "next7-43.json",
+      "title": "Gift and Décor Use on the Pillow Listing",
+      "handle": "patting-doll-pillow-gift-and-decor",
+      "product": "vostara-soothing-patting-doll-pillow",
+      "slot": "6"
+    },
+    {
+      "file": "next7-44.json",
+      "title": "Who the Doll Pillow Is For",
+      "handle": "who-the-patting-doll-pillow-is-for",
+      "product": "vostara-soothing-patting-doll-pillow",
+      "slot": "7"
+    },
+    {
+      "file": "next7-45.json",
+      "title": "What the Doll Pillow Listing Does Not Specify",
+      "handle": "what-patting-doll-pillow-listing-omits",
+      "product": "vostara-soothing-patting-doll-pillow",
+      "slot": "8"
+    },
+    {
+      "file": "next7-46.json",
+      "title": "Patting in the Title Versus the Listing",
+      "handle": "patting-in-doll-pillow-title",
+      "product": "vostara-soothing-patting-doll-pillow",
+      "slot": "9"
+    },
+    {
+      "file": "next7-47.json",
+      "title": "Using the Volas Doll Pillow Day to Day",
+      "handle": "using-patting-doll-pillow-day-to-day",
+      "product": "vostara-soothing-patting-doll-pillow",
+      "slot": "10"
+    },
+    {
+      "file": "next7-48.json",
+      "title": "What the Folding Stool Listing Says",
+      "handle": "what-folding-stool-listing-says",
+      "product": "medieval-style-rabbit-family-figurine",
+      "slot": "1"
+    },
+    {
+      "file": "next7-49.json",
+      "title": "What the Folding Stool Photo Shows",
+      "handle": "what-folding-stool-photos-show",
+      "product": "medieval-style-rabbit-family-figurine",
+      "slot": "2"
+    },
+    {
+      "file": "next7-50.json",
+      "title": "Who the Volas Folding Stool Is For",
+      "handle": "who-the-folding-stool-is-for",
+      "product": "medieval-style-rabbit-family-figurine",
+      "slot": "3"
+    }
+  ]
+}

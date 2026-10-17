@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010524389725",
+      "title": "Cordless Rechargeable Use on the Cleaning Brush",
+      "handle": "cordless-rechargeable-cleaning-brush",
+      "isPublished": true,
+      "tags": [
+        "buying guide",
+        "cordless cleaning brush",
+        "default variant",
+        "Electrics",
+        "Electrics kit",
+        "listed battery",
+        "product guide",
+        "rechargeable scrubber",
+        "Volas cleaning brush",
+        "wireless brush"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0014_a273da86-a455-4a1a-a142-151260fc5126.jpg?v=1789316528",
+        "altText": "White electric cleaning brush with pole attachments and a row of brush heads"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

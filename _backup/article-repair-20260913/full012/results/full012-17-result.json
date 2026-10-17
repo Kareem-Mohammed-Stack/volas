@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010602967389",
+      "title": "Generous Capacity Wording on the Ice Mould",
+      "handle": "silicone-ice-mold-generous-capacity",
+      "isPublished": true,
+      "tags": [
+        "buying guide",
+        "cylindrical",
+        "default variant",
+        "generous ice mould",
+        "honest listing",
+        "listed capacity",
+        "multiple ice cubes listing",
+        "product guide",
+        "silicone",
+        "Volas ice mould"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0041_Vostara_Silicone_Ice_Cube_Mold_ab2f7000-1cef-4c85-bb4f-6eef3793e307.jpg?v=1789384283",
+        "altText": "Mint cylindrical silicone ice mould with inner compartments"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010515181917",
+      "title": "Bluetooth, FM and TF Card on the Volas Karaoke Speaker",
+      "handle": "karaoke-speaker-bluetooth-fm-tf",
+      "isPublished": true,
+      "tags": [
+        "Bluetooth karaoke",
+        "buying guide",
+        "Electrics",
+        "FM radio speaker",
+        "listed inputs",
+        "portable speaker",
+        "product guide",
+        "TF card speaker",
+        "Volas karaoke",
+        "wireless speaker"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0048_c8f3f6e2-9c31-4bd8-8ff0-eca561a721a8.jpg?v=1789312932",
+        "altText": "Small cream speaker with a tan handle beside a matching microphone"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

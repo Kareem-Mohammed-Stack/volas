@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "Who the Luminous Beads Kit Is For",
+    "handle": "who-the-luminous-beads-kit-is-for",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "It may suit a carer who wants the listed DIY kit and can sit with a child using small beads.",
+    "tags": [
+      "who needs a beads kit",
+      "Volas craft beads",
+      "buying guide",
+      "DIY kit",
+      "default variant",
+      "honest listing",
+      "glow in the dark",
+      "kid-friendly listing",
+      "small beads",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0016_Gemini_Generated_Image_mkizlrmkizlrmkiz.jpg?v=1788437909",
+      "altText": "Open purple bead case with colourful beads and sample figures"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/luminous-magic-beads-diy-educational-craft\">Volas Luminous Magic Beads DIY Educational Craft</a> may suit you if you want the listed craft kit and the purple case looks like the size you want.</p>\n<p>It is a weaker fit if you need a published age, a bead count or named sample figures. Stay with a child around small parts.</p>\n<p>Read the <a href=\"https://www.volas.net/products/luminous-magic-beads-diy-educational-craft\">Volas beads page</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492632572253"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "luminous-magic-beads-diy-educational-craft"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "7"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "who a magic beads kit is for"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-010"
+      }
+    ]
+  }
+}

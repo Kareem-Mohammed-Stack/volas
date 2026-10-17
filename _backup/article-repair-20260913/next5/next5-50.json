@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "Who the Volas Glass Oil Dispenser Is For",
+    "handle": "who-the-glass-oil-dispenser-is-for",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "It may suit someone who wants a listed spray-or-pour glass bottle and can accept a missing volume in millilitres.",
+    "tags": [
+      "who needs an oil dispenser",
+      "Volas oil bottle",
+      "Best sellers",
+      "buying guide",
+      "spray bottle",
+      "default variant",
+      "glass kitchen",
+      "honest listing",
+      "one-handed",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0020_Gemini_Generated_Image_zbo9clzbo9clzbo9.jpg?v=1788443737",
+      "altText": "Clear glass bottle with a cream spray cap and a small handle"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/sollora-glass-oil-dispenser-bottle\">Volas Glass Oil Dispenser Bottle</a> may suit you if you want the listed spray-or-pour bottle and the photo cap looks usable.</p>\n<p>It is a weaker fit if you need a published millilitre size or a dishwasher mark. Those are not on the page. Leak-resistant is listing copy, not a drop-test score.</p>\n<p>Open the <a href=\"https://www.volas.net/products/sollora-glass-oil-dispenser-bottle\">Volas oil dispenser</a> in Best sellers.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492628935005"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "sollora-glass-oil-dispenser-bottle"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "3"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "who a glass oil dispenser is for"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-005"
+      }
+    ]
+  }
+}

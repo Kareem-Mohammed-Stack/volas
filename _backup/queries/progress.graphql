@@ -1,0 +1,30 @@
+query Progress {
+  blog(id: "gid://shopify/Blog/134276481373") {
+    id
+    handle
+    title
+    articles(first: 250) {
+      nodes {
+        id
+        title
+        handle
+        isPublished
+        tags
+        image { url altText }
+        metafields(first: 20) {
+          nodes { namespace key value }
+        }
+      }
+    }
+  }
+  products(first: 250, query: "status:active") {
+    nodes {
+      id
+      title
+      handle
+      status
+      publishedAt
+      onlineStoreUrl
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010511315293",
+      "title": "How to Clean the Volas Easy-Clean Lick Pad",
+      "handle": "how-to-clean-silicone-lick-pad",
+      "isPublished": true,
+      "tags": [
+        "after feeding",
+        "clean a lick mat",
+        "easy clean pad",
+        "food-grade silicone",
+        "how-to",
+        "Pets collection",
+        "reusable lick mat",
+        "slow feeder care",
+        "Volas lick pad",
+        "wash silicone feeder"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0040_Vostara_Silicone_Pet_Licking_Slow_Feeder_Pad_49646ce4-4da2-4947-92fb-b360126f78fe.jpg?v=1789310742",
+        "altText": "Blue square silicone lick pad with textured sections on a studio stand"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

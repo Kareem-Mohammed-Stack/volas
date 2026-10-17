@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010522456413",
+      "title": "What the Starry Sky Photos Show",
+      "handle": "what-starry-sky-night-light-photos-show",
+      "isPublished": true,
+      "tags": [
+        "buying visual",
+        "cream projector",
+        "default variant",
+        "Electrics",
+        "honest photo",
+        "New Arrivals",
+        "product guide",
+        "star projector photo",
+        "Volas projector",
+        "what the projector looks like"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0027_Vostara_Rotating_Starry_Sky_Projection_Night_Light_c9f89b12-7783-417e-bc8c-f743679a5f16.jpg?v=1789315784",
+        "altText": "Two cream round projectors with perforated tops on short legs"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

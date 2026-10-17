@@ -1,0 +1,29 @@
+query VerifyThree {
+  a1: article(id: "gid://shopify/Article/1010505351517") {
+    id
+    title
+    handle
+    isPublished
+    tags
+    image { url altText }
+    blog { handle title }
+  }
+  a2: article(id: "gid://shopify/Article/1010505515357") {
+    id
+    title
+    handle
+    isPublished
+    tags
+    image { url altText }
+    blog { handle title }
+  }
+  a3: article(id: "gid://shopify/Article/1010505580893") {
+    id
+    title
+    handle
+    isPublished
+    tags
+    image { url altText }
+    blog { handle title }
+  }
+}

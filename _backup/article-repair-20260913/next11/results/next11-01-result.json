@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010598936925",
+      "title": "Aluminium Alloy Build on the Pants Hanger",
+      "handle": "pants-hanger-aluminium-alloy-build",
+      "isPublished": true,
+      "tags": [
+        "alloy closet hanger",
+        "aluminium pants hanger",
+        "Best sellers",
+        "buying guide",
+        "default variant",
+        "gold hanger",
+        "honest listing",
+        "listed alloy",
+        "product guide",
+        "Volas pants hanger"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0000s_0011_1_99fb165d-fdc2-4990-904f-8b8eb298ddac.jpg?v=1789383080",
+        "altText": "Gold folding bar hanger with two hooks and round holes"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

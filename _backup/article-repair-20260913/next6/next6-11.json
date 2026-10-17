@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "15W Wireless Charging on the Volas Desk Lamp",
+    "handle": "15w-wireless-charging-desk-lamp",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "The listing says convenient 15W wireless phone charging. The first photo does not show a phone on the base.",
+    "tags": [
+      "15W wireless lamp",
+      "desk lamp phone charging",
+      "Volas desk lamp",
+      "Electrics",
+      "listed charging",
+      "buying guide",
+      "default variant",
+      "LED lamp",
+      "honest photo",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0000s_0005_Gemini_Generated_Image_utwjiutwjiutwjiu.jpg?v=1788454099",
+      "altText": "Dark spiral stand with a glowing blue sphere between two discs"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/sollora-led-desk-lamp\">Volas LED Desk Lamp</a> listing includes convenient 15W wireless phone charging.</p>\n<p>15W is the figure on the page. It does not name phone models or a Qi mark. The first photo does not show a pad in use. Check the other images and any in-box card before you rest a phone on it.</p>\n<p>Open the <a href=\"https://www.volas.net/products/sollora-led-desk-lamp\">Volas desk lamp listing</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492629000541"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "sollora-led-desk-lamp"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "4"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "15W wireless charging lamp"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-006"
+      }
+    ]
+  }
+}

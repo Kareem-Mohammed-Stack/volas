@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "What the Tiller Photos Show",
+    "handle": "what-garden-tiller-photos-show",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "The first photo is three orange cordless tools with battery packs, including a bladed tiller head and a long pole.",
+    "tags": [
+      "tiller photo",
+      "what the tiller looks like",
+      "Volas garden tiller",
+      "Electrics",
+      "three tools in photo",
+      "buying visual",
+      "default variant",
+      "honest photo",
+      "orange tiller",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0015_Gemini_Generated_Image_y16pfhy16pfhy16p.jpg?v=1788433953",
+      "altText": "Three orange cordless garden tools including a tiller head and a long pole"
+    },
+    "body": "<p>The first <a href=\"https://www.volas.net/products/handheld-electric-garden-tiller-and-weeder\">Volas Handheld Electric Garden Tiller and Weeder</a> photo shows an orange tiller with metal blades, a second orange body with a pointed bit and a third on a long black pole.</p>\n<p>The page lists one default variant. This article will not invent a three-tool kit. Check later images for what arrives in the box.</p>\n<p>Look at the <a href=\"https://www.volas.net/products/handheld-electric-garden-tiller-and-weeder\">Volas tiller images</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492633588061"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "handheld-electric-garden-tiller-and-weeder"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "2"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "cordless tiller product photo"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-011"
+      }
+    ]
+  }
+}

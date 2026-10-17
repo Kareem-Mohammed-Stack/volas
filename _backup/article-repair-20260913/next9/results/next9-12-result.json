@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010529206621",
+      "title": "Girls Title Versus Babies and Toddlers",
+      "handle": "girls-coat-babies-and-toddlers",
+      "isPublished": true,
+      "tags": [
+        "baby coat wording",
+        "Best sellers",
+        "buying guide",
+        "Color option",
+        "honest listing",
+        "no size chart",
+        "product guide",
+        "title versus listing",
+        "toddler coat listing",
+        "Volas kids coat"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0064_Vostara_Girls_Faux_Fur_Hooded_Coat_753a6754-3f49-4387-8982-25fbee5b75ad.jpg?v=1789318740",
+        "altText": "Purple faux-fur toddler coat with a cream bunny-ear hood"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

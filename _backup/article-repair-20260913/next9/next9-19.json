@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "What the Jellyfish Lamp Photo Shows",
+    "handle": "what-jellyfish-night-light-photos-show",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "The first photo is a clear cylinder with several jellyfish figures and two buttons on the black base.",
+    "tags": [
+      "jellyfish lamp photo",
+      "what the lamp looks like",
+      "Volas jellyfish light",
+      "Electrics",
+      "cylinder lamp",
+      "buying visual",
+      "default variant",
+      "honest photo",
+      "USB lamp",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0044_Vostara_Remote_Control_Color_Changing_Jellyfish_USB_Night_Light.jpg?v=1788438857",
+      "altText": "Tall clear cylinder lamp with jellyfish figures and a black base"
+    },
+    "body": "<p>The first <a href=\"https://www.volas.net/products/remote-control-color-changing-jellyfish-usb-night-light\">Volas Remote Control Color Changing Jellyfish USB Night Light</a> photo shows a tank-like lamp with pink and blue jellyfish shapes inside.</p>\n<p>Those figures are part of the lamp, not live animals. A remote is not in the frame. There is one default variant.</p>\n<p>Look at the <a href=\"https://www.volas.net/products/remote-control-color-changing-jellyfish-usb-night-light\">Volas lamp images</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492631392605"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "remote-control-color-changing-jellyfish-usb-night-light"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "2"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "jellyfish lamp product photo"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-009"
+      }
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010517770589",
+      "title": "Who the Volas Posture Corrector Is For",
+      "handle": "who-the-posture-corrector-is-for",
+      "isPublished": true,
+      "tags": [
+        "adjustable straps",
+        "buying guide",
+        "daily wear",
+        "default variant",
+        "honest listing",
+        "product guide",
+        "vibration reminder",
+        "Volas posture corrector",
+        "who needs a posture strap",
+        "X-back strap"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0012_bfc96013-c036-4083-9f10-56c113c6c2a9.jpg?v=1789313983",
+        "altText": "Pink X-shaped back strap with a small round control at the crossing"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "What the Volas Posture Corrector Photo Shows",
+    "handle": "what-posture-corrector-photo-shows",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "The first photo is a pink X-back strap with a small screen-like pod at the centre.",
+    "tags": [
+      "posture strap photo",
+      "pink posture corrector",
+      "Volas posture corrector",
+      "X-back photo",
+      "buying visual",
+      "default variant",
+      "vibration pod",
+      "what it looks like",
+      "daily wear",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0012_7a3a3176-14b4-4c41-a1e8-6dbe381b3ecf.jpg?v=1788444274",
+      "altText": "Pink X-shaped back strap with a small round control at the crossing"
+    },
+    "body": "<p>The first <a href=\"https://www.volas.net/products/sollora-posture-corrector\">Volas Posture Corrector</a> photo shows a pink X-shaped strap and a round pod with a small display at the crossing.</p>\n<p>There is no colour option on the page. The photo is the colour you can see. The pod matches the listed vibration-reminder idea; the page does not name the screen functions.</p>\n<p>Look at the <a href=\"https://www.volas.net/products/sollora-posture-corrector\">Volas posture corrector image</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492628410717"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "sollora-posture-corrector"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "7"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "posture corrector photo"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-004"
+      }
+    ]
+  }
+}

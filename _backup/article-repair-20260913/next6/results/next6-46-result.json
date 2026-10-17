@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010523177309",
+      "title": "What the Ankle Wrap Listing Does Not Specify",
+      "handle": "what-ankle-wrap-listing-omits",
+      "isPublished": true,
+      "tags": [
+        "ankle wrap specifications",
+        "Best sellers",
+        "buying checklist",
+        "default variant",
+        "electric wrap",
+        "graphene listing",
+        "honest listing",
+        "missing wrap size",
+        "product guide",
+        "Volas ankle wrap"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0065_Vostara_Electric_Heating_Ankle_Protector_with_Vibration_Massage_and_Graphene_Technology_ee513548-6010-4a20-97b9-8a4955afd52d.jpg?v=1789315861",
+        "altText": "Dark grey wrap with a black control panel showing 38"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010527994205",
+      "title": "What the Jewellery Box Photo Shows",
+      "handle": "what-jewelry-box-photos-show",
+      "isPublished": true,
+      "tags": [
+        "accessories",
+        "buying visual",
+        "cream lining",
+        "default variant",
+        "honest photo",
+        "jewellery box photo",
+        "open case",
+        "product guide",
+        "Volas jewellery box",
+        "what the case looks like"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0013_Gemini_Generated_Image_7rpisl7rpisl7rpi_b10593c1-cfe0-42cc-b3f1-491039dd4449.jpg?v=1789317642",
+        "altText": "Open black jewellery case with a cream lining, earring holes and ring slots"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

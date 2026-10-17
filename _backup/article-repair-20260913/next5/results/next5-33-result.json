@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010520359261",
+      "title": "Seated and Reclined Use on This Lumbar Listing",
+      "handle": "lumbar-plate-seated-and-reclined",
+      "isPublished": true,
+      "tags": [
+        "air bag",
+        "Best sellers",
+        "buying guide",
+        "Gray Blue",
+        "how-to",
+        "listed positions",
+        "product guide",
+        "reclined back plate",
+        "seated lumbar support",
+        "Volas lumbar"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/115009e8-ca3b-400c-bdb9-08117c0cc9ba_c0cca773-03b8-4a70-9454-cbbd03e53da9.jpg?v=1789315002",
+        "altText": "White arched back plate with a raised centre and small nubs on the surface"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

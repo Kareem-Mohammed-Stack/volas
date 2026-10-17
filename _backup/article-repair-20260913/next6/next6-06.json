@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "How to Use the Volas Glass Oil Dispenser",
+    "handle": "how-to-use-glass-oil-dispenser",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "Fill the glass bottle, fit the cream cap and use the listed spray or pour action. Volume is not published.",
+    "tags": [
+      "how to use oil dispenser",
+      "fill oil spray bottle",
+      "Volas oil bottle",
+      "Best sellers",
+      "how-to",
+      "default variant",
+      "glass kitchen",
+      "listed spray",
+      "buying guide",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0020_Gemini_Generated_Image_zbo9clzbo9clzbo9.jpg?v=1788443737",
+      "altText": "Clear glass bottle with a cream spray cap and a small handle"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/sollora-glass-oil-dispenser-bottle\">Volas Glass Oil Dispenser Bottle</a> is listed as a spray-or-pour bottle. One default variant is listed.</p>\n<p>Fill it with the oil you already cook with, seat the cap and try a short spray over a bowl. The page does not give a fill line. Wipe the nozzle and store it upright.</p>\n<p>Open the <a href=\"https://www.volas.net/products/sollora-glass-oil-dispenser-bottle\">Volas oil dispenser</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492628935005"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "sollora-glass-oil-dispenser-bottle"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "9"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "how to use a glass oil dispenser"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-006"
+      }
+    ]
+  }
+}

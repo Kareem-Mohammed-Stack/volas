@@ -1,0 +1,22 @@
+query KneeMetaobjects {
+  closure: metaobject(id: "gid://shopify/Metaobject/1892919935325") {
+    type
+    displayName
+    fields { key value }
+  }
+  bodySide: metaobject(id: "gid://shopify/Metaobject/1892919968093") {
+    type
+    displayName
+    fields { key value }
+  }
+  style: metaobject(id: "gid://shopify/Metaobject/1892920033629") {
+    type
+    displayName
+    fields { key value }
+  }
+  patella: metaobject(id: "gid://shopify/Metaobject/1892920000861") {
+    type
+    displayName
+    fields { key value }
+  }
+}

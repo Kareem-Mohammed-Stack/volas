@@ -1,0 +1,33 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010506760541",
+      "title": "How to Unpack, Smooth, and Store a Mattress Topper",
+      "handle": "how-to-unpack-and-store-mattress-topper",
+      "isPublished": true,
+      "tags": [
+        "Bedding care",
+        "Bedroom setup",
+        "Home",
+        "How-to guide",
+        "Keep your mattress",
+        "Mattress toppers",
+        "Quilted surface",
+        "Store a topper",
+        "Unpack a topper",
+        "Volas",
+        "Volas Mattress Topper"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Untitleddesign_30.png?v=1789307721",
+        "altText": "Mattress topper laid flat so the quilted surface can smooth out"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

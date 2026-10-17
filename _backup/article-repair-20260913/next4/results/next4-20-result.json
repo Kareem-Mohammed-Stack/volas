@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010517344605",
+      "title": "What Food-Grade PP Means on the Volas Pet Bowl",
+      "handle": "what-food-grade-pp-bowl-means",
+      "isPublished": true,
+      "tags": [
+        "buying guide",
+        "default variant",
+        "food-grade PP",
+        "material listing",
+        "Pets collection",
+        "plastic feeder",
+        "PP pet bowl",
+        "product guide",
+        "slow feeder",
+        "Volas pet bowl"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0035_Vostara_Three-Layer_Slow-Feeding_Pet_Bowl_d8699c73-f3b2-4283-8931-ac9a345ee6ec.jpg?v=1789313926",
+        "altText": "Round puzzle feeder with six coloured wedges and a dimpled surface"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

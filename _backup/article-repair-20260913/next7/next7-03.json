@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "Red-Light Wording on the Volas Nail Lamp",
+    "handle": "nail-lamp-red-light-wording",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "Gentle red-light comfort technology is listing copy, not a skin or nail result.",
+    "tags": [
+      "red light nail lamp",
+      "comfort listing",
+      "Volas nail lamp",
+      "Electrics",
+      "honest listing",
+      "buying guide",
+      "default variant",
+      "LED lamp",
+      "gel polish",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0059_Vostara_LED_Nail_Lamp_with_Red_Light_Technology_43c303a6-2cbb-4ddb-b163-bd53c1e02f0a.jpg?v=1788443297",
+      "altText": "Pink dome nail lamp with a digital display and lights under the rim"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/sollora-led-nail-lamp-with-red-light-technology\">Volas LED Nail Lamp with Red Light Technology</a> listing includes gentle red-light comfort technology.</p>\n<p>Comfort is listing copy. This article will not claim a skin, pain or healing result. The first photo shows white-looking lights under the rim, not a red glow.</p>\n<p>Open the <a href=\"https://www.volas.net/products/sollora-led-nail-lamp-with-red-light-technology\">Volas nail lamp page</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492629459293"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "sollora-led-nail-lamp-with-red-light-technology"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "6"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "red light nail lamp listing"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-007"
+      }
+    ]
+  }
+}

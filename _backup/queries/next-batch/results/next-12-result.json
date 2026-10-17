@@ -1,0 +1,33 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010507186525",
+      "title": "What Waterproof Shoe Covers Protect on Outdoor Walks",
+      "handle": "what-waterproof-shoe-covers-protect",
+      "isPublished": true,
+      "tags": [
+        "Anti-slip",
+        "Blue or White",
+        "Buying guide",
+        "Footwear",
+        "Outdoor",
+        "Outdoor shoe covers",
+        "PVC protection",
+        "Travel footwear",
+        "Volas",
+        "Volas Waterproof Non-Slip PVC Shoe Covers",
+        "Waterproof protection"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/23f1f1c2-34c1-4d37-aff6-76dcd972565e_5b39712d-7f82-4dbe-9dcf-eca07498760d.webp?v=1789307943",
+        "altText": "Waterproof PVC shoe covers used as a barrier over regular shoes"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

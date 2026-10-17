@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "USB Power on the Jellyfish Night Light",
+    "handle": "usb-jellyfish-night-light",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "The listing says USB powered with energy-saving performance. Cable type is not published.",
+    "tags": [
+      "USB jellyfish lamp",
+      "energy-saving listing",
+      "Volas jellyfish light",
+      "Electrics",
+      "listed USB",
+      "buying guide",
+      "default variant",
+      "night light",
+      "honest listing",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0044_Vostara_Remote_Control_Color_Changing_Jellyfish_USB_Night_Light.jpg?v=1788438857",
+      "altText": "Tall clear cylinder lamp with jellyfish figures and a black base"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/remote-control-color-changing-jellyfish-usb-night-light\">Volas Remote Control Color Changing Jellyfish USB Night Light</a> listing says USB powered with energy-saving performance.</p>\n<p>Energy-saving is listing copy. No watt figure or a cable name is published. Use the lead in the box.</p>\n<p>See the <a href=\"https://www.volas.net/products/remote-control-color-changing-jellyfish-usb-night-light\">Volas lamp details</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492631392605"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "remote-control-color-changing-jellyfish-usb-night-light"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "5"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "USB powered jellyfish lamp"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-009"
+      }
+    ]
+  }
+}

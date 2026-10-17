@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010520392029",
+      "title": "Who the Volas Inflatable Lumbar Plate Is For",
+      "handle": "who-the-inflatable-lumbar-is-for",
+      "isPublished": true,
+      "tags": [
+        "adjustable support",
+        "air bag plate",
+        "Best sellers",
+        "buying guide",
+        "Gray Blue",
+        "honest listing",
+        "product guide",
+        "seated support",
+        "Volas lumbar",
+        "who needs lumbar support"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/115009e8-ca3b-400c-bdb9-08117c0cc9ba_7c1fe131-8321-426d-bab7-1c36dd1786b0.jpg?v=1789315006",
+        "altText": "White arched back plate with a raised centre and small nubs on the surface"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

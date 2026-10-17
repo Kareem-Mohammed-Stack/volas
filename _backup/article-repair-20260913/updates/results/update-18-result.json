@@ -1,0 +1,31 @@
+{
+  "articleUpdate": {
+    "article": {
+      "id": "gid://shopify/Article/1010507284829",
+      "title": "What “Reinforced” Means on Volas PVC Shoe Covers",
+      "handle": "what-reinforced-shoe-covers-add",
+      "isPublished": true,
+      "tags": [
+        "anti-slip construction",
+        "Blue White covers",
+        "buying guide",
+        "durable PVC covers",
+        "outdoor durability",
+        "reinforced shoe covers",
+        "shoe cover materials",
+        "travel PVC",
+        "Volas shoe covers",
+        "waterproof reinforced"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0030_Vostara_Waterproof_Non-Slip_PVC_Shoe_Covers_14a87a29-3bf2-42fa-93f3-8228dca87588.jpg?v=1789309741",
+        "altText": "Pair of waterproof PVC shoe covers shown on a studio stand"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides"
+      }
+    },
+    "userErrors": []
+  }
+}

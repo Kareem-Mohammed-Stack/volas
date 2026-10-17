@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010514329949",
+      "title": "What Self-Refilling Means on the Volas Water Gun",
+      "handle": "what-self-refilling-water-gun-means",
+      "isPublished": true,
+      "tags": [
+        "automatic refill",
+        "Best sellers",
+        "buying guide",
+        "electric blaster",
+        "listed system",
+        "outdoor water toy",
+        "product guide",
+        "refill water blaster",
+        "self-refilling water gun",
+        "Volas water gun"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0024_1a68696f-0a20-4405-ae42-7e85c42be303.jpg?v=1789312633",
+        "altText": "Clear and black pistol-shaped water blaster with a round tank in the grip"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

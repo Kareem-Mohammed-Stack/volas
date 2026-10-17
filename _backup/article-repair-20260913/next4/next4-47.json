@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "Using the Volas Hand Massager Day to Day",
+    "handle": "using-hand-massager-day-to-day",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "Use it as a compact Electrics product with the listed warmth and air-pressure lines. No daily schedule is published.",
+    "tags": [
+      "everyday hand massager",
+      "use a hand massager",
+      "Volas hand massager",
+      "Electrics",
+      "how-to",
+      "portable",
+      "warmth listing",
+      "air pressure",
+      "default variant",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0063_Vostara_Hand_Massager_with_Heating_and_Air_Wave_Technology.jpg?v=1788444217",
+      "altText": "Cream dome-shaped hand massager with three buttons on the top"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/sollora-hand-massager-with-heating-and-air-wave-technology\">Volas Hand Massager with Heating and Air Wave Technology</a> is framed for everyday comfort and travel.</p>\n<p>Sit down, use the in-box steps for the three buttons, and stop if heat or pressure feels wrong. The page does not set minutes per day. Keep it dry unless a booklet says otherwise.</p>\n<p>See the <a href=\"https://www.volas.net/products/sollora-hand-massager-with-heating-and-air-wave-technology\">Volas hand massager</a> in Electrics.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492628509021"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "sollora-hand-massager-with-heating-and-air-wave-technology"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "10"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "everyday hand massager"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-004"
+      }
+    ]
+  }
+}

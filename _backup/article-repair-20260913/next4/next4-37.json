@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "Lightweight and Breathable on This Posture Listing",
+    "handle": "posture-corrector-lightweight-breathable",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "Lightweight and breathable are listed. No fabric name or gram weight is published.",
+    "tags": [
+      "lightweight posture strap",
+      "breathable listing",
+      "Volas posture corrector",
+      "material wording",
+      "buying guide",
+      "default variant",
+      "daily wear",
+      "X-back",
+      "honest listing",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0012_7a3a3176-14b4-4c41-a1e8-6dbe381b3ecf.jpg?v=1788444274",
+      "altText": "Pink X-shaped back strap with a small round control at the crossing"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/sollora-posture-corrector\">Volas Posture Corrector</a> listing says lightweight and breathable.</p>\n<p>The page does not name a mesh, an elastane or a weight. Use the pink strap in the photo to judge the look. Breathable is not a lab score.</p>\n<p>Open the <a href=\"https://www.volas.net/products/sollora-posture-corrector\">Volas posture corrector listing</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492628410717"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "sollora-posture-corrector"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "10"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "lightweight breathable posture corrector"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-004"
+      }
+    ]
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "How to Use the Volas Storage Basket",
+    "handle": "how-to-use-handwoven-storage-basket",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "Fill the listed compartments and carry it by the handles. A weight limit is not published.",
+    "tags": [
+      "how to use storage basket",
+      "fill woven basket",
+      "Volas storage basket",
+      "Best sellers",
+      "how-to",
+      "default variant",
+      "buying guide",
+      "handles",
+      "compartments",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0000s_0008_db6d6d2c456b4520cd2735f1bb750bb5.jpg?v=1788454099",
+      "altText": "Two-tone woven basket with handles and a striped lining"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/handwoven-storage-basket-with-removable-compartments\">Volas Handwoven Storage Basket with Removable Compartments</a> is listed as a lightweight organiser. One default variant is listed.</p>\n<p>Set it where you want it, fill the compartments and lift both handles together. Remove a divider only if it lifts out as labelled.</p>\n<p>See the <a href=\"https://www.volas.net/products/handwoven-storage-basket-with-removable-compartments\">Volas basket</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492633850205"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "handwoven-storage-basket-with-removable-compartments"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "9"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "how to use a woven storage basket"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-010"
+      }
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010508661085",
+      "title": "How a Treat-Dispensing Chew Toy Works During Play",
+      "handle": "how-a-treat-dispensing-chew-toy-works",
+      "isPublished": true,
+      "tags": [
+        "Bite-resistant",
+        "Buying guide",
+        "Food dispenser",
+        "How it works",
+        "Interactive play",
+        "Pet play",
+        "Pets collection",
+        "Red or Green",
+        "Treat dispensing toy",
+        "Volas",
+        "Volas Pet Chew Toy with Food Dispenser"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/ChatGPTImageJun23_2026_12_58_04AM_13bd3657-dc5a-44b3-95e1-dc29678d4a5c.png?v=1789308171",
+        "altText": "Treat-dispensing chew toy used during interactive play"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

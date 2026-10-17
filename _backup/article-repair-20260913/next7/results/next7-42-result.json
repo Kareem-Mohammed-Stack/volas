@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010525372765",
+      "title": "Calming Wording on the Doll Pillow",
+      "handle": "patting-doll-pillow-calming-wording",
+      "isPublished": true,
+      "tags": [
+        "Best sellers",
+        "buying guide",
+        "calming pillow listing",
+        "honest listing",
+        "New Arrivals",
+        "not a treatment",
+        "plush gift",
+        "product guide",
+        "stress-relieving wording",
+        "Volas doll pillow"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0038_Vostara_Soothing_Patting_Doll_Pillow_3cc2540c-41a1-444b-a0e3-7a82a35d7dfb.jpg?v=1789316671",
+        "altText": "Cream seal plush with grey flippers and a wrap-around arm"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

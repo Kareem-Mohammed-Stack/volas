@@ -1,0 +1,31 @@
+{
+  "articleUpdate": {
+    "article": {
+      "id": "gid://shopify/Article/1010506695005",
+      "title": "Using the Volas Mattress Topper With the Bedding You Already Have",
+      "handle": "mattress-topper-with-existing-bedding",
+      "isPublished": true,
+      "tags": [
+        "bedding setup",
+        "bedroom layers",
+        "existing bedding",
+        "fitted sheet over topper",
+        "keep current mattress",
+        "make the bed",
+        "mattress topper with sheets",
+        "quilted topper",
+        "Volas Mattress Topper",
+        "White Black options"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/ChatGPT_Image_May_14_2026_04_38_14_PM_03d44ca5-41ab-4ad2-a486-e59a26dfc9ed.png?v=1789309655",
+        "altText": "White quilted mattress topper on a light wood bed with two mint pillows"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides"
+      }
+    },
+    "userErrors": []
+  }
+}

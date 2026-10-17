@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "What the TV Backlight Listing Does Not Specify",
+    "handle": "what-tv-backlight-listing-omits",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "No screen-size chart, LED count, wattage or tape type is published.",
+    "tags": [
+      "TV backlight specifications",
+      "missing LED details",
+      "Volas TV light",
+      "New Arrivals",
+      "buying checklist",
+      "honest listing",
+      "Electrics",
+      "Size option",
+      "USB strip",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0006_Gemini_Generated_Image_jo1jgdjo1jgdjo1j.jpg?v=1788440238",
+      "altText": "LED strip reel, USB cable, clip sensor and a black box labelled immersion TV backlight"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/vostora-cinema-immersion-tv-backlight\">Volas Cinema Immersion TV Backlight</a> page does not list a screen size, an LED count, watts or a tape name.</p>\n<p>It does list Size from 3 to 7 Metres, Plug as US, UK and EU, and Color as Red, Blue and Black. Shop those facts plus the photo.</p>\n<p>Read the <a href=\"https://www.volas.net/products/vostora-cinema-immersion-tv-backlight\">Volas backlight details</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492629754205"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "vostora-cinema-immersion-tv-backlight"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "9"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "TV backlight specifications"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-007"
+      }
+    ]
+  }
+}

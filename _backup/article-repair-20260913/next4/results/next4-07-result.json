@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010516918621",
+      "title": "Who Should Treat the Volas Foot Pad as a Weak Fit",
+      "handle": "when-ems-foot-pad-is-a-weak-fit",
+      "isPublished": true,
+      "tags": [
+        "buying guide",
+        "consumer pad",
+        "default variant",
+        "EMS pad limits",
+        "home therapy wording",
+        "honest listing",
+        "missing programmes",
+        "product guide",
+        "Volas foot pad",
+        "who should skip"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0068_Vostara_Ankle_Balance_Board_47cebb9c-c4bb-460a-a13b-dfa2b454fec6.jpg?v=1789313870",
+        "altText": "Black square foot pad with two outlined foot shapes and a top button"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

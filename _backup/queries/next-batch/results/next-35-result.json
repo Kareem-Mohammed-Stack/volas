@@ -1,0 +1,33 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010508169565",
+      "title": "How to Put On the U-Shaped Vitality Neck Device",
+      "handle": "how-to-put-on-u-shaped-neck-device",
+      "isPublished": true,
+      "tags": [
+        "Everyday device",
+        "Home comfort",
+        "How to put on",
+        "How-to guide",
+        "MagicPro 2.0",
+        "Neck wearable",
+        "Setup steps",
+        "U-shaped neck device",
+        "Volas",
+        "Volas Vitality MagicPro 2.0",
+        "Wearable setup"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/161616_6b54c535-4dff-4cdf-9c71-81f530b288d4.jpg?v=1789308078",
+        "altText": "U-shaped Vitality neck device ready to lower onto the shoulders"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

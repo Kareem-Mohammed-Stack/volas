@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010511806813",
+      "title": "White, Black, Yellow or Navy on the Volas Woven Bag",
+      "handle": "woven-bag-white-black-yellow-navy",
+      "isPublished": true,
+      "tags": [
+        "accessories",
+        "bag colours",
+        "black woven bag",
+        "buying guide",
+        "colour options",
+        "everyday colours",
+        "navy woven bag",
+        "Volas woven bag",
+        "white crossbody",
+        "yellow crossbody"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0062_Vostara_Handmade_Woven_Crossbody_Bag_bab54b1f-619a-46d0-8dda-52db91b762cd.jpg?v=1789310842",
+        "altText": "Small black crocheted handbag with a top handle on a studio stand"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

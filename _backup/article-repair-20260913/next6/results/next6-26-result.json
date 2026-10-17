@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010522358109",
+      "title": "Animal-Inspired Design on This Night Light",
+      "handle": "animal-inspired-night-light-design",
+      "isPublished": true,
+      "tags": [
+        "animal inspired lamp",
+        "buying guide",
+        "cream lamp",
+        "cute night light",
+        "default variant",
+        "Electrics",
+        "listed design",
+        "New Arrivals",
+        "product guide",
+        "Volas night light"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0071_Vostara_Animal_Shape_Rechargeable_Night_Light_3a1a8d4a-1fee-40b2-92e1-245e0d18d9f3.jpg?v=1789315771",
+        "altText": "Cream dog-shaped night light lying down with closed eyes"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

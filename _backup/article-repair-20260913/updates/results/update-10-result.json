@@ -1,0 +1,31 @@
+{
+  "articleUpdate": {
+    "article": {
+      "id": "gid://shopify/Article/1010507022685",
+      "title": "How to Stop the Volas Mattress Topper From Shifting",
+      "handle": "how-to-keep-mattress-topper-in-place",
+      "isPublished": true,
+      "tags": [
+        "bed making",
+        "bedroom how-to",
+        "centre the topper",
+        "fitted sheet grip",
+        "keep topper in place",
+        "mattress topper slipping",
+        "no straps listed",
+        "quilted layer",
+        "US mattress size",
+        "Volas Mattress Topper"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/ChatGPT_Image_May_14_2026_04_38_14_PM_cf02776f-b6af-4d8e-ab44-52db7c809e5b.png?v=1789309690",
+        "altText": "White quilted mattress topper on a light wood bed with two mint pillows"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides"
+      }
+    },
+    "userErrors": []
+  }
+}

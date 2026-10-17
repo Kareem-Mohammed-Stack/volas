@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "What the Jewellery Box Photo Shows",
+    "handle": "what-jewelry-box-photos-show",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "The first photo is an open black case with earring holes, ring slots and necklace channels. Pieces in the tray are styling.",
+    "tags": [
+      "jewellery box photo",
+      "what the case looks like",
+      "Volas jewellery box",
+      "accessories",
+      "open case",
+      "buying visual",
+      "default variant",
+      "cream lining",
+      "honest photo",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0013_Gemini_Generated_Image_7rpisl7rpisl7rpi.jpg?v=1788439103",
+      "altText": "Open black jewellery case with a cream lining, earring holes and ring slots"
+    },
+    "body": "<p>The first <a href=\"https://www.volas.net/products/portable-dual-layer-jewelry-storage-box\">Volas Portable Dual Layer Jewelry Storage Box</a> photo shows a zip-around black lid, a cream insert, a row of earring holes and ring rolls.</p>\n<p>Earrings and beads in the tray are display pieces, not a published jewellery set. There is one default variant.</p>\n<p>Look at the <a href=\"https://www.volas.net/products/portable-dual-layer-jewelry-storage-box\">Volas box images</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492630966621"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "portable-dual-layer-jewelry-storage-box"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "2"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "jewellery case product photo"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-008"
+      }
+    ]
+  }
+}

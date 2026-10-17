@@ -1,0 +1,33 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010505515357",
+      "title": "How to Put a Mattress Topper on Your Current Bed",
+      "handle": "how-to-put-on-a-mattress-topper",
+      "isPublished": true,
+      "tags": [
+        "Bedding setup",
+        "Bedroom setup",
+        "Home",
+        "Home shoppers",
+        "How to put on a topper",
+        "How-to guide",
+        "Keep your current mattress",
+        "Mattress toppers",
+        "Quilted sleep surface",
+        "Volas",
+        "Volas Mattress Topper"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Untitleddesign_31.png?v=1789306261",
+        "altText": "Hand pressing into a white quilted mattress topper"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "Who the Volas Fishing Game Is For",
+    "handle": "who-the-fishing-game-is-for",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "It may suit a carer who wants a listed magnetic ocean playset and will check the photos for wood versus the tub.",
+    "tags": [
+      "who needs a fishing game",
+      "Volas fishing game",
+      "buying guide",
+      "kids playset",
+      "magnetic toy",
+      "default variant",
+      "honest listing",
+      "ocean game",
+      "Montessori wording",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0002_bf01b366-bd6e-45be-bafe-ed927868211f.jpg?v=1788444053",
+      "altText": "Round blue tub with a white handle labelled fishing game"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/sollora-wooden-magnetic-fishing-game-for-kids\">Volas Wooden Magnetic Fishing Game for Kids</a> may suit you if you want the listed magnetic fishing play and have checked every image.</p>\n<p>It is a weaker fit if you need a published age, a piece count or a guarantee the first photo shows loose wooden fish. Those are not on the page.</p>\n<p>Open the <a href=\"https://www.volas.net/products/sollora-wooden-magnetic-fishing-game-for-kids\">Volas fishing game page</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492628738397"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "sollora-wooden-magnetic-fishing-game-for-kids"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "6"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "who a magnetic fishing game is for"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-005"
+      }
+    ]
+  }
+}

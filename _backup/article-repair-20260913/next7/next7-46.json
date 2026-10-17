@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "Patting in the Title Versus the Listing",
+    "handle": "patting-in-doll-pillow-title",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "The Shopify title says patting. The description does not describe a patting action.",
+    "tags": [
+      "patting title",
+      "title versus listing",
+      "Volas doll pillow",
+      "New Arrivals",
+      "honest listing",
+      "buying guide",
+      "Best sellers",
+      "seal plush",
+      "Side option",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0038_Vostara_Soothing_Patting_Doll_Pillow.jpg?v=1788440168",
+      "altText": "Cream seal plush with grey flippers and a wrap-around arm"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/vostara-soothing-patting-doll-pillow\">Volas  Soothing Patting Doll Pillow</a> title includes patting. The written listing does not describe a tap, a motor or a sound.</p>\n<p>The first photo is a still plush. Do not shop a moving pat unless a later image or a booklet shows it.</p>\n<p>Read the <a href=\"https://www.volas.net/products/vostara-soothing-patting-doll-pillow\">Volas doll pillow listing</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492629852509"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "vostara-soothing-patting-doll-pillow"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "9"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "patting doll pillow title"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-007"
+      }
+    ]
+  }
+}

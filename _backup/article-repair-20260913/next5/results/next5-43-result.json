@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010520686941",
+      "title": "Who the Volas Drawing Board Is For",
+      "handle": "who-the-luminous-drawing-board-is-for",
+      "isPublished": true,
+      "tags": [
+        "acrylic",
+        "buying guide",
+        "default variant",
+        "erasable board",
+        "glow board",
+        "honest listing",
+        "kids art",
+        "product guide",
+        "Volas drawing board",
+        "who needs a drawing board"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0000s_0004_75029aaa-9a56-4af9-8851-878cc66e7946.jpg?v=1789315048",
+        "altText": "Dark square drawing board with a mermaid scene and a fan of marker pens"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

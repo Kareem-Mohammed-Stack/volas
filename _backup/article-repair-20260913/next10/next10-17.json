@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "DIY Craft Experience on the Beads Listing",
+    "handle": "luminous-beads-diy-craft-wording",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "Fun and creative DIY craft experience is listing copy for the bead kit.",
+    "tags": [
+      "DIY beads listing",
+      "creative craft kit",
+      "Volas craft beads",
+      "honest listing",
+      "buying guide",
+      "default variant",
+      "listed DIY",
+      "colourful beads",
+      "glow in the dark",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0016_Gemini_Generated_Image_mkizlrmkizlrmkiz.jpg?v=1788437909",
+      "altText": "Open purple bead case with colourful beads and sample figures"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/luminous-magic-beads-diy-educational-craft\">Volas Luminous Magic Beads DIY Educational Craft</a> listing says a fun and creative DIY craft experience.</p>\n<p>Fun is listing copy. The first photo figures are samples. This article will not invent a finished-project list.</p>\n<p>Look at the <a href=\"https://www.volas.net/products/luminous-magic-beads-diy-educational-craft\">Volas beads images</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492632572253"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "luminous-magic-beads-diy-educational-craft"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "10"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "DIY luminous beads craft"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-010"
+      }
+    ]
+  }
+}

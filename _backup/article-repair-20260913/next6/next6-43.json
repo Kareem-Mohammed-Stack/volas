@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "Ankle Title Versus Multiple Body Areas",
+    "handle": "ankle-wrap-multiple-body-areas",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "The title says ankle protector. The listing also says targeted comfort for multiple body areas.",
+    "tags": [
+      "ankle wrap listing",
+      "multiple body areas",
+      "Volas ankle wrap",
+      "Best sellers",
+      "honest listing",
+      "buying guide",
+      "default variant",
+      "heated wrap",
+      "title versus copy",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0065_Vostara_Electric_Heating_Ankle_Protector_with_Vibration_Massage_and_Graphene_Technology.jpg?v=1788443354",
+      "altText": "Dark grey wrap with a black control panel showing 38"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/sollora-electric-heating-ankle-protector-with-vibration-massage-and-graphene-technology\">Volas Electric Heating Ankle Protector with Vibration Massage and Graphene Technology</a> title names an ankle protector. The listing also says targeted comfort for multiple body areas.</p>\n<p>Shop both lines. The first photo is a short wrap, not a full-leg sleeve. This article will not invent knee or wrist use beyond what the page writes.</p>\n<p>Read the <a href=\"https://www.volas.net/products/sollora-electric-heating-ankle-protector-with-vibration-massage-and-graphene-technology\">Volas wrap page</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492629360989"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "sollora-electric-heating-ankle-protector-with-vibration-massage-and-graphene-technology"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "6"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "heated wrap for more than ankles"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-006"
+      }
+    ]
+  }
+}

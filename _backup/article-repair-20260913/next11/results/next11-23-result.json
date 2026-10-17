@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010599985501",
+      "title": "Home, Office and Travel Use on the Pillow",
+      "handle": "neck-pillow-home-office-travel",
+      "isPublished": true,
+      "tags": [
+        "Best sellers",
+        "buying guide",
+        "default variant",
+        "home pillow",
+        "honest listing",
+        "listed uses",
+        "office neck pillow",
+        "product guide",
+        "travel neck pillow",
+        "Volas neck pillow"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0026_Vostora_Adjustable_Heating_Massage_Neck_Pillow_with_Memory_Foam_d7c78185-3249-4fbb-90c1-785ae3dfd30a.jpg?v=1789383316",
+        "altText": "Grey contour neck pillow with an orange honeycomb panel"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

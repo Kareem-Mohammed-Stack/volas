@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "Calming Glow Wording on the Jellyfish Lamp",
+    "handle": "jellyfish-lamp-calming-glow-wording",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "Calming ambient glow for any space is listing copy, not a sleep result.",
+    "tags": [
+      "calming lamp listing",
+      "ambient jellyfish light",
+      "Volas jellyfish light",
+      "Electrics",
+      "honest listing",
+      "buying guide",
+      "default variant",
+      "USB lamp",
+      "not a result",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0044_Vostara_Remote_Control_Color_Changing_Jellyfish_USB_Night_Light.jpg?v=1788438857",
+      "altText": "Tall clear cylinder lamp with jellyfish figures and a black base"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/remote-control-color-changing-jellyfish-usb-night-light\">Volas Remote Control Color Changing Jellyfish USB Night Light</a> listing says a calming ambient glow for any space.</p>\n<p>Calming is listing copy. This article will not claim better sleep. Place it where a child cannot pull it over.</p>\n<p>Read the <a href=\"https://www.volas.net/products/remote-control-color-changing-jellyfish-usb-night-light\">Volas lamp page</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492631392605"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "remote-control-color-changing-jellyfish-usb-night-light"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "6"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "calming jellyfish night light"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-009"
+      }
+    ]
+  }
+}

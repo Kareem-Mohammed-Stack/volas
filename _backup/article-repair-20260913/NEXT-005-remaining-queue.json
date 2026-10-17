@@ -1,0 +1,44 @@
+{
+  "after_batch": "NEXT-005",
+  "live_published": 253,
+  "required_total": 800,
+  "remaining": 547,
+  "blocked_not_to_retry": [
+    {
+      "handle": "sollora-rainbow-teenie-stress-relief-ball",
+      "product_id": "gid://shopify/Product/16492628312413",
+      "reason": "First image is third-party branded packaging (NeeDoh / Schylling). Do not name those brands."
+    },
+    {
+      "handle": "sollora-pet-spray-massage-comb-cat-steam-comb-hair-comb",
+      "product_id": "gid://shopify/Product/16492628902237",
+      "reason": "First image is a human hairbrush plus GREENPLANTSTDS card, not a pet steam comb. Do not use to fill a batch."
+    }
+  ],
+  "next_resume": {
+    "product_id": "gid://shopify/Product/16492628935005",
+    "handle": "sollora-glass-oil-dispenser-bottle",
+    "title": "Volas Glass Oil Dispenser Bottle",
+    "done_slots": [1, 2, 3],
+    "resume_slot": 4,
+    "remaining_slots": 7
+  },
+  "next_products_after_oil": [
+    {
+      "product_id": "gid://shopify/Product/16492629000541",
+      "handle": "sollora-led-desk-lamp",
+      "title": "Volas LED Desk Lamp"
+    },
+    {
+      "product_id": "gid://shopify/Product/16492629066077",
+      "handle": "sollora-hair-washing-brush-and-shampoo-comb",
+      "title": "Volas Neakasa P1 Pro Pet Grooming Clipper",
+      "note": "Inspect before writing. Title and handle do not match. Soft-pedal or block if unsafe or unidentifiable."
+    },
+    {
+      "product_id": "gid://shopify/Product/16492629131613",
+      "handle": "sollora-animal-shape-rechargeable-night-light",
+      "title": "Volas Animal Shape Rechargeable Night Light"
+    }
+  ]
+}

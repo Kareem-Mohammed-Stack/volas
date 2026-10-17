@@ -1,0 +1,33 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010508628317",
+      "title": "How to Choose Red or Green for a Treat-Dispensing Chew Toy",
+      "handle": "how-to-choose-chew-toy-color",
+      "isPublished": true,
+      "tags": [
+        "Bite-resistant",
+        "Buying guide",
+        "Color options",
+        "Green chew toy",
+        "Interactive toy",
+        "Pet toy colors",
+        "Pets",
+        "Red chew toy",
+        "Treat dispenser",
+        "Volas",
+        "Volas Pet Chew Toy with Food Dispenser"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_-_Copy_0027_Vostara_Pet_Chew_Toy_with_Food_Dispenser.jpg?v=1789308164",
+        "altText": "Red and green color options for the treat-dispensing chew toy"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

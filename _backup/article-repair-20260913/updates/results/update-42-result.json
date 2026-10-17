@@ -1,0 +1,31 @@
+{
+  "articleUpdate": {
+    "article": {
+      "id": "gid://shopify/Article/1010508300637",
+      "title": "White, Green or Pink: Choosing a Volas Mini Fan Colour",
+      "handle": "how-to-choose-mini-fan-color",
+      "isPublished": true,
+      "tags": [
+        "choose fan colour",
+        "Electrics",
+        "green portable fan",
+        "mini fan colour",
+        "personal fan",
+        "pink USB fan",
+        "rechargeable fan",
+        "travel fan colours",
+        "Volas mini fan",
+        "white bladeless fan"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0070_Vostara_Portable_USB_Rechargeable_Bladeless_Mini_Fan.jpg?v=1789309874",
+        "altText": "Compact round bladeless mini fan with a carry clip on a studio stand"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides"
+      }
+    },
+    "userErrors": []
+  }
+}

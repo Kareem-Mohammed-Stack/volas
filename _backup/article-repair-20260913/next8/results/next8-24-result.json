@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010527109469",
+      "title": "Who the Ankle Balance Board Is For",
+      "handle": "who-the-ankle-balance-board-is-for",
+      "isPublished": true,
+      "tags": [
+        "buying guide",
+        "default variant",
+        "Electrics",
+        "folding board",
+        "honest listing",
+        "not a treatment",
+        "product guide",
+        "Volas board",
+        "who needs a balance board",
+        "wood board"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0000s_0016_1_a52d2b75-7633-4f4f-bf3c-ffabb7cac41b.jpg?v=1789317529",
+        "altText": "Folding light-wood board with two black rectangular pads"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

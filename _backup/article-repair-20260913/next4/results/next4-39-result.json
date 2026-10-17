@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010517967197",
+      "title": "What Soothing Warmth Means on the Volas Hand Massager",
+      "handle": "what-hand-massager-warmth-means",
+      "isPublished": true,
+      "tags": [
+        "air wave",
+        "buying guide",
+        "default variant",
+        "Electrics",
+        "heated hand massager",
+        "listed heat",
+        "portable massager",
+        "product guide",
+        "soothing warmth",
+        "Volas hand massager"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0063_Vostara_Hand_Massager_with_Heating_and_Air_Wave_Technology_9b9551dd-3735-4a45-9329-1260421f3ba1.jpg?v=1789314012",
+        "altText": "Cream dome-shaped hand massager with three buttons on the top"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

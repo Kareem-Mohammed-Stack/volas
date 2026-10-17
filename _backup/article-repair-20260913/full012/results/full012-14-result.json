@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010602803549",
+      "title": "Who the Silicone Ice Mould Is For",
+      "handle": "who-the-silicone-ice-mold-is-for",
+      "isPublished": true,
+      "tags": [
+        "BPA-free listing",
+        "buying guide",
+        "cylindrical",
+        "default variant",
+        "freezer",
+        "honest listing",
+        "product guide",
+        "silicone",
+        "Volas ice mould",
+        "who needs an ice mould"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0041_Vostara_Silicone_Ice_Cube_Mold_f966e9c4-3fa6-4edc-b8cd-e690d1a982cd.jpg?v=1789384253",
+        "altText": "Mint cylindrical silicone ice mould with inner compartments"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

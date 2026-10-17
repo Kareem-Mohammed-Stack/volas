@@ -1,0 +1,24 @@
+query GetWestmoreVariants {
+  productByIdentifier(identifier: { handle: "westmore-beauty-body-coverage" }) {
+    title
+    options {
+      name
+      values
+    }
+    variants(first: 20) {
+      nodes {
+        id
+        title
+        availableForSale
+        selectedOptions {
+          name
+          value
+        }
+        image {
+          url(transform: { maxWidth: 200 })
+          altText
+        }
+      }
+    }
+  }
+}

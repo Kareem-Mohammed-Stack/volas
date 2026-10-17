@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010524586333",
+      "title": "What the Hair-Washing Brush Listing Says",
+      "handle": "what-hair-washing-brush-listing-says",
+      "isPublished": true,
+      "tags": [
+        "Best sellers",
+        "buying guide",
+        "default variant",
+        "hair washing brush",
+        "listed bristles",
+        "non-slip handle",
+        "product guide",
+        "shampoo comb",
+        "silicone scalp brush",
+        "Volas shampoo brush"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0022_watermarked_img_4800252094613985457.jpg?v=1789316558",
+        "altText": "Three round silicone scalp brushes in yellow, beige and dark green"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

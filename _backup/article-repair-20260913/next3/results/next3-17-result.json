@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010514166109",
+      "title": "What Retro-Inspired Style Means on the Volas Camera",
+      "handle": "what-retro-style-volas-camera-means",
+      "isPublished": true,
+      "tags": [
+        "4K digital",
+        "buying guide",
+        "classic style camera",
+        "compact body",
+        "digital retro look",
+        "Electrics",
+        "product guide",
+        "product photo",
+        "retro inspired camera",
+        "Volas camera"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0000s_0001_copy_a55fe679-d251-4774-93f8-f9ac29e3fe22.jpg?v=1789312580",
+        "altText": "Yellow and black compact camera with a box, strap and paper on a studio stand"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010512167261",
+      "title": "How the Claw-Clip Attachment Is Listed to Work",
+      "handle": "how-claw-clip-ponytail-attaches",
+      "isPublished": true,
+      "tags": [
+        "claw clip attachment",
+        "easy clip-on",
+        "hairpiece",
+        "how it attaches",
+        "how-to",
+        "instant ponytail",
+        "secure ponytail clip",
+        "synthetic piece",
+        "Volas ponytail",
+        "wavy pony"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0037_Vostara_Synthetic_Hair_Ponytail_with_Claw_Clip_8210b757-6a8b-4b30-a74f-db0f4badd430.jpg?v=1789310914",
+        "altText": "Dark wavy ponytail hairpiece with a clip at the top"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010524291421",
+      "title": "What the Cleaning Brush Photos Show",
+      "handle": "what-electric-cleaning-brush-photos-show",
+      "isPublished": true,
+      "tags": [
+        "brush heads",
+        "buying visual",
+        "cleaning brush photo",
+        "default variant",
+        "Electrics",
+        "extendable pole",
+        "honest photo",
+        "product guide",
+        "Volas cleaning brush",
+        "what the scrubber looks like"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0014_d3e4e664-7581-4283-ab96-2fc6e42d167e.jpg?v=1789316515",
+        "altText": "White electric cleaning brush with pole attachments and a row of brush heads"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

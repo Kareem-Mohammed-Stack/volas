@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010529108317",
+      "title": "What the Faux Fur Coat Photo Shows",
+      "handle": "what-girls-faux-fur-coat-photos-show",
+      "isPublished": true,
+      "tags": [
+        "Best sellers",
+        "bunny hood",
+        "buying visual",
+        "coat photo",
+        "Color Purple",
+        "honest photo",
+        "product guide",
+        "purple coat",
+        "Volas kids coat",
+        "what the coat looks like"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0064_Vostara_Girls_Faux_Fur_Hooded_Coat_69934865-289e-43aa-8f59-3659bf0fbf57.jpg?v=1789318727",
+        "altText": "Purple faux-fur toddler coat with a cream bunny-ear hood"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

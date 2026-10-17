@@ -1,0 +1,31 @@
+{
+  "articleUpdate": {
+    "article": {
+      "id": "gid://shopify/Article/1010507841885",
+      "title": "How to Use the Vitality MagicPro 2.0 Controls",
+      "handle": "how-to-use-magicpro-2-0-controls",
+      "isPublished": true,
+      "tags": [
+        "device buttons",
+        "home comfort device",
+        "how to use neck massager",
+        "MagicPro 2.0 buttons",
+        "neck massager controls",
+        "neck wearable",
+        "product guide",
+        "U-shaped massager",
+        "Volas Vitality",
+        "wearable controls"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0003_Gemini_Generated_Image_swqmcfswqmcfswqm.jpg?v=1789309818",
+        "altText": "White U-shaped wearable neck device with padded contacts and side buttons"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides"
+      }
+    },
+    "userErrors": []
+  }
+}

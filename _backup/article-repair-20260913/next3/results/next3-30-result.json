@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010515050845",
+      "title": "What IPX7 Means on the Volas Karaoke Speaker Listing",
+      "handle": "what-ipx7-means-karaoke-speaker",
+      "isPublished": true,
+      "tags": [
+        "buying guide",
+        "durable speaker",
+        "Electrics",
+        "honest listing",
+        "IPX7 speaker",
+        "listed water rating",
+        "portable speaker",
+        "product guide",
+        "Volas karaoke",
+        "waterproof karaoke speaker"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0048_370d5f4e-87f4-4853-a39b-4a0609c30941.jpg?v=1789312926",
+        "altText": "Small cream speaker with a tan handle beside a matching microphone"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

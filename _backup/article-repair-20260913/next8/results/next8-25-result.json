@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010527142237",
+      "title": "What the Balance Board Listing Does Not Specify",
+      "handle": "what-ankle-balance-board-listing-omits",
+      "isPublished": true,
+      "tags": [
+        "balance board specifications",
+        "buying checklist",
+        "default variant",
+        "Electrics",
+        "folding board",
+        "honest listing",
+        "missing board size",
+        "product guide",
+        "Volas board",
+        "wood pads"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0000s_0016_1_6d6e8928-c828-45a1-9b95-c0f17b0fc274.jpg?v=1789317534",
+        "altText": "Folding light-wood board with two black rectangular pads"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

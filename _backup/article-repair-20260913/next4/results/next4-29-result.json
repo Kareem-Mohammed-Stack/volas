@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010517639517",
+      "title": "What Vibration Reminders Mean on the Volas Posture Strap",
+      "handle": "what-posture-vibration-reminders-mean",
+      "isPublished": true,
+      "tags": [
+        "buying guide",
+        "daily wear",
+        "default variant",
+        "honest listing",
+        "intelligent vibration",
+        "listed feature",
+        "posture reminder",
+        "product guide",
+        "vibration posture strap",
+        "Volas posture corrector"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0012_261a7623-bc24-427a-bf23-be489a920881.jpg?v=1789313966",
+        "altText": "Pink X-shaped back strap with a small round control at the crossing"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

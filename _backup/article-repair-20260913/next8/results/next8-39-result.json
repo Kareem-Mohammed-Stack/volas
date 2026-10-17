@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010527600989",
+      "title": "What the USB Star Lamp Photo Shows",
+      "handle": "what-usb-star-lamp-photos-show",
+      "isPublished": true,
+      "tags": [
+        "buying visual",
+        "default variant",
+        "honest photo",
+        "hook lamp",
+        "perforated top",
+        "product guide",
+        "star lamp photo",
+        "USB lamp",
+        "Volas star lamp",
+        "what the lamp looks like"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0033_Vostara_USB_Star_Projection_Lamp_f23093e5-5943-4d65-b4f3-4b44fab18c19.jpg?v=1789317597",
+        "altText": "White USB lamp with a hook stem and a perforated top"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

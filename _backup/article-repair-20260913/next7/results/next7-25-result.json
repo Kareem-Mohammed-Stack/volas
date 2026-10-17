@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010524815709",
+      "title": "Who the Hair-Washing Brush Is For",
+      "handle": "who-the-hair-washing-brush-is-for",
+      "isPublished": true,
+      "tags": [
+        "Best sellers",
+        "buying guide",
+        "default variant",
+        "honest listing",
+        "product guide",
+        "scalp brush",
+        "shower tool",
+        "silicone brush",
+        "Volas shampoo brush",
+        "who needs a shampoo brush"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0022_watermarked_img_4800252094613985457_74d18418-7a2e-4770-9e58-d8fbc54e6c97.jpg?v=1789316592",
+        "altText": "Three round silicone scalp brushes in yellow, beige and dark green"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

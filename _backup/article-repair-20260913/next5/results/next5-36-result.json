@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010520457565",
+      "title": "What the Lumbar Listing Does Not Specify",
+      "handle": "what-lumbar-listing-omits",
+      "isPublished": true,
+      "tags": [
+        "air bag",
+        "Best sellers",
+        "buying checklist",
+        "Gray Blue",
+        "honest listing",
+        "lumbar specifications",
+        "missing support size",
+        "product guide",
+        "seated plate",
+        "Volas lumbar"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/115009e8-ca3b-400c-bdb9-08117c0cc9ba_d7034e31-49fa-4689-ada1-78bd84442a0c.jpg?v=1789315015",
+        "altText": "White arched back plate with a raised centre and small nubs on the surface"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

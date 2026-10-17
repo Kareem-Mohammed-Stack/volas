@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "Girls Title Versus Babies and Toddlers",
+    "handle": "girls-coat-babies-and-toddlers",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "The title says girls. The listing says babies and growing toddlers. No size chart is published.",
+    "tags": [
+      "toddler coat listing",
+      "baby coat wording",
+      "Volas kids coat",
+      "Best sellers",
+      "title versus listing",
+      "buying guide",
+      "honest listing",
+      "Color option",
+      "no size chart",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0064_Vostara_Girls_Faux_Fur_Hooded_Coat.jpg?v=1788439011",
+      "altText": "Purple faux-fur toddler coat with a cream bunny-ear hood"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/girls-faux-fur-hooded-coat\">Volas Girls Faux Fur Hooded Coat</a> title says girls. The listing says it is ideal for babies and growing toddlers.</p>\n<p>Shop both lines. No chest or age size is published. Measure the child and compare later photos, not an invented centimetre chart.</p>\n<p>See the <a href=\"https://www.volas.net/products/girls-faux-fur-hooded-coat\">Volas coat details</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492631064925"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "girls-faux-fur-hooded-coat"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "5"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "toddler faux fur coat"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-009"
+      }
+    ]
+  }
+}

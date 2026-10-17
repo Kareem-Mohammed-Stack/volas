@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "What the Balance Board Listing Does Not Specify",
+    "handle": "what-ankle-balance-board-listing-omits",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "No length, tilt angle, weight limit or a wobble height is published.",
+    "tags": [
+      "balance board specifications",
+      "missing board size",
+      "Volas board",
+      "Electrics",
+      "buying checklist",
+      "honest listing",
+      "default variant",
+      "folding board",
+      "wood pads",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0000s_0016_92beaa5e-badb-455f-a03b-5640481461ea_1.jpg?v=1788454099",
+      "altText": "Folding light-wood board with two black rectangular pads"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/ankle-balance-board\">Volas Ankle Balance Board</a> page does not list centimetres, a tilt angle or a kilogram limit.</p>\n<p>It does list balance wording, recovery wording and posture wording. Shop those lines plus the folding photo, not an invented spec sheet.</p>\n<p>See the <a href=\"https://www.volas.net/products/ankle-balance-board\">Volas board details</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492630442333"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "ankle-balance-board"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "8"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "ankle balance board specifications"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-008"
+      }
+    ]
+  }
+}

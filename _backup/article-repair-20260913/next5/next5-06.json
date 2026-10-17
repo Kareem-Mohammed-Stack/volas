@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "What the Volas Juicer Cup Listing Does Not Specify",
+    "handle": "what-juicer-cup-listing-omits",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "No charge minutes, wattage, dishwasher mark or spare-cup option is published.",
+    "tags": [
+      "juicer cup specifications",
+      "missing blender details",
+      "Volas juicer",
+      "buying checklist",
+      "honest listing",
+      "default variant",
+      "USB cup",
+      "400ml",
+      "18000 RPM",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0057_Vostara_Mini_USB_Rechargeable_Portable_Juicer_Cup.jpg?v=1788444160",
+      "altText": "Portable bottle blender with a cream base, loop lid and orange drink"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/sollora-mini-usb-rechargeable-portable-juicer-cup\">Volas Mini USB Rechargeable Portable Juicer Cup</a> page does not list charge time, watts, a dishwasher icon or a second cup.</p>\n<p>It does list 6-blade 18,000 RPM blending, USB rechargeable use, 400ml, food-safe materials and smoothies, shakes and juices. Shop those facts plus the photo.</p>\n<p>Read the <a href=\"https://www.volas.net/products/sollora-mini-usb-rechargeable-portable-juicer-cup\">Volas juicer cup page</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492628574557"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "sollora-mini-usb-rechargeable-portable-juicer-cup"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "9"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "portable juicer specifications"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-005"
+      }
+    ]
+  }
+}

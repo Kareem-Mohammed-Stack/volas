@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "How to Use the Volas Electric Water Gun",
+    "handle": "how-to-use-electric-water-gun",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "Fill it as a water blaster, use it outdoors as listed, and treat child-safe construction as listing copy, not an age mark.",
+    "tags": [
+      "electric water gun",
+      "how to use a water blaster",
+      "Volas water gun",
+      "automatic water spray",
+      "outdoor summer play",
+      "Best sellers",
+      "LED water gun",
+      "self-refill",
+      "buying guide",
+      "water toy"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0024_ead2b41d-bf9e-400b-8f97-7a0af3828b5a.jpg?v=1788445635",
+      "altText": "Clear and black pistol-shaped water blaster with a round tank in the grip"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/sollora-electric-water-gun-with-light-effect-1\">Volas Electric Water Gun with Light Effect</a> is listed with nonstop automatic water spray, an LED flame light effect, a rapid self-refilling system, sturdy child-safe construction and outdoor summer play. There is one default variant.</p>\n<p>Use it with clean water outdoors. The page does not name a tank size, a charge time or an age. Child-safe construction is a listing phrase, not a published standard.</p>\n<p>See the <a href=\"https://www.volas.net/products/sollora-electric-water-gun-with-light-effect-1\">Volas electric water gun</a> in Best sellers.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492627788125"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "sollora-electric-water-gun-with-light-effect-1"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "1"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "how to use an electric water gun"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-003"
+      }
+    ]
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "What the Volas Synthetic Claw-Clip Ponytail Is",
+    "handle": "what-synthetic-claw-clip-ponytail-is",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "It is a synthetic wavy hairpiece with a claw clip, listed to add length and volume. No centimetre length is published.",
+    "tags": [
+      "synthetic ponytail",
+      "claw clip hairpiece",
+      "Volas ponytail",
+      "wavy ponytail",
+      "instant volume",
+      "hair extension clip",
+      "heat-resistant synthetic",
+      "default variant",
+      "buying guide",
+      "ponytail piece"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0037_Vostara_Synthetic_Hair_Ponytail_with_Claw_Clip.jpg?v=1788445930",
+      "altText": "Dark wavy ponytail hairpiece with a clip at the top"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/sollora-synthetic-hair-ponytail-with-claw-clip\">Volas Synthetic Hair Ponytail with Claw Clip</a> is a synthetic hair ponytail with a claw clip. The listing says it instantly boosts length and volume, looks wavy and is heat-resistant synthetic hair.</p>\n<p>Those are product-page claims, not measured inches. There is no colour selector. Shop the photos for the shade and wave you see.</p>\n<p>Open the <a href=\"https://www.volas.net/products/sollora-synthetic-hair-ponytail-with-claw-clip\">Volas ponytail listing</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492627525981"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "sollora-synthetic-hair-ponytail-with-claw-clip"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "2"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "synthetic claw clip ponytail"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-002"
+      }
+    ]
+  }
+}

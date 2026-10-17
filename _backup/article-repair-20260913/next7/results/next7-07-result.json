@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010524225885",
+      "title": "Rapid Drying Wording on the Nail Lamp",
+      "handle": "rapid-drying-led-nail-lamp-wording",
+      "isPublished": true,
+      "tags": [
+        "66 beads",
+        "buying guide",
+        "default variant",
+        "Electrics",
+        "gel lamp",
+        "honest listing",
+        "LED nail drying",
+        "product guide",
+        "rapid drying listing",
+        "Volas nail lamp"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0059_Vostara_LED_Nail_Lamp_with_Red_Light_Technology_d3a99e5c-f602-4b7d-8d54-4602a13b3a4f.jpg?v=1789316506",
+        "altText": "Pink dome nail lamp with a digital display and lights under the rim"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

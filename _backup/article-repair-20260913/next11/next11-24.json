@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "Who the Neck Pillow Is For",
+    "handle": "who-the-neck-pillow-is-for",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "It may suit someone who wants the listed pillow and can accept a missing size.",
+    "tags": [
+      "who needs a neck pillow",
+      "Volas neck pillow",
+      "Best sellers",
+      "buying guide",
+      "memory foam",
+      "default variant",
+      "honest listing",
+      "adjustable",
+      "heating listing",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0026_Vostora_Adjustable_Heating_Massage_Neck_Pillow_with_Memory_Foam.jpg?v=1788433487",
+      "altText": "Grey contour neck pillow with an orange honeycomb panel"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/vostora-adjustable-heating-massage-neck-pillow-with-memory-foam\">Volas Adjustable Heating Massage Neck Pillow with Memory Foam</a> may suit you if you want the listed contour pillow and the grey photo looks like the shape you want.</p>\n<p>It is a weaker fit if you need a published size or a named heat setting. This article will not say it fixes a neck condition.</p>\n<p>Read the <a href=\"https://www.volas.net/products/vostora-adjustable-heating-massage-neck-pillow-with-memory-foam\">Volas pillow listing</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492634145117"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "vostora-adjustable-heating-massage-neck-pillow-with-memory-foam"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "7"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "who a heating neck pillow is for"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-011"
+      }
+    ]
+  }
+}

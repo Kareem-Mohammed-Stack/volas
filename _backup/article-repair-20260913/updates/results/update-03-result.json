@@ -1,0 +1,31 @@
+{
+  "articleUpdate": {
+    "article": {
+      "id": "gid://shopify/Article/1010505580893",
+      "title": "What the Volas Mattress Topper Changes on Your Current Mattress",
+      "handle": "what-a-mattress-topper-changes",
+      "isPublished": true,
+      "tags": [
+        "add a topper",
+        "bedding change",
+        "bedroom layer",
+        "keep your mattress",
+        "mattress topper vs mattress",
+        "quilted sleep surface",
+        "sleep surface",
+        "US mattress sizes",
+        "Volas Mattress Topper",
+        "White Black topper"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/ChatGPT_Image_May_14_2026_04_38_14_PM_a8abee32-880a-41c1-b50c-5d50437c194b.png?v=1789309641",
+        "altText": "White quilted mattress topper on a light wood bed with two mint pillows"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides"
+      }
+    },
+    "userErrors": []
+  }
+}

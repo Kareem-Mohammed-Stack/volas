@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "How to Use the Volas Retro Digital Camera",
+    "handle": "how-to-use-volas-retro-digital-camera",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "The listing says it is compact, lightweight and easy to carry, with 4K photo and video, a fill light, filters and versatile modes. No button map is published.",
+    "tags": [
+      "retro digital camera",
+      "how to use a digital camera",
+      "Volas camera",
+      "4K camera",
+      "Electrics",
+      "compact camera",
+      "HD filters",
+      "fill light camera",
+      "buying guide",
+      "point and shoot"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0000s_0001_0f750c2f-9bb8-4ab6-93d6-8e416c6390b3_copy.jpg?v=1788454099",
+      "altText": "Yellow and black compact camera with a box, strap and paper on a studio stand"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/sollora-retro-digital-camera-with-hd-filters\">Volas Retro Digital Camera with HD Filters</a> is listed with timeless retro-inspired style, crisp 4K photo and video, a built-in fill light and artistic filters, compact lightweight carry and steady shooting with versatile modes. There is one default variant.</p>\n<p>The page does not name a power button, a menu or a memory-card type. Use any booklet in the box for the controls. Do not invent a resolution beyond the listed 4K line.</p>\n<p>See the <a href=\"https://www.volas.net/products/sollora-retro-digital-camera-with-hd-filters\">Volas retro camera</a> in Electrics.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492627722589"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "sollora-retro-digital-camera-with-hd-filters"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "1"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "how to use a retro digital camera"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-003"
+      }
+    ]
+  }
+}

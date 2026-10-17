@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "Ankle Title Versus the Folding Photo",
+    "handle": "ankle-title-versus-folding-board-photo",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "The title says ankle balance board. The first photo is a folding two-pad board.",
+    "tags": [
+      "ankle title",
+      "title versus photo",
+      "Volas board",
+      "Electrics",
+      "honest photo",
+      "buying visual",
+      "default variant",
+      "folding board",
+      "two pads",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0000s_0016_92beaa5e-badb-455f-a03b-5640481461ea_1.jpg?v=1788454099",
+      "altText": "Folding light-wood board with two black rectangular pads"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/ankle-balance-board\">Volas Ankle Balance Board</a> title names an ankle board. The first photo is a hinged pair of pads.</p>\n<p>Shop both. This article will not invent a strap or a circular rocker that is not in that frame. Check later images for how a foot sits on it.</p>\n<p>Look at the <a href=\"https://www.volas.net/products/ankle-balance-board\">Volas board images</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492630442333"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "ankle-balance-board"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "10"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "ankle board versus photo"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-008"
+      }
+    ]
+  }
+}

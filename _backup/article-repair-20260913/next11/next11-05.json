@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "What the Pants Hanger Listing Does Not Specify",
+    "handle": "what-pants-hanger-listing-omits",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "No bar length, hole count in writing or a weight limit is published.",
+    "tags": [
+      "hanger specifications",
+      "missing hanger size",
+      "Volas pants hanger",
+      "Best sellers",
+      "buying checklist",
+      "honest listing",
+      "default variant",
+      "aluminium alloy",
+      "foldable",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0000s_0011_483766f2-bc2d-42cd-b39f-d1e76d0af23a_1.jpg?v=1788454059",
+      "altText": "Gold folding bar hanger with two hooks and round holes"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/aluminum-alloy-folding-pants-hanger\">Volas Aluminum Alloy Folding Pants Hanger</a> page does not list centimetres, a written hole count or a kilogram limit.</p>\n<p>It does list aluminium alloy, a foldable design, multiple garments and space-saving closet use. Shop those facts plus the photo.</p>\n<p>See the <a href=\"https://www.volas.net/products/aluminum-alloy-folding-pants-hanger\">Volas hanger details</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492633981277"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "aluminum-alloy-folding-pants-hanger"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "8"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "folding pants hanger specifications"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-011"
+      }
+    ]
+  }
+}

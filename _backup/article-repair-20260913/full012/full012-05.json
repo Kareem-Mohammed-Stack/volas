@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "What the Necklace Listing Does Not Specify",
+    "handle": "what-solar-system-necklace-listing-omits",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "No chain length, pendant millimetres or a clasp name is published.",
+    "tags": [
+      "necklace specifications",
+      "missing chain length",
+      "Volas necklace",
+      "accessories",
+      "buying checklist",
+      "honest listing",
+      "Design option",
+      "glass globe",
+      "listed metal",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0010_Gemini_Generated_Image_r8rnl6r8rnl6r8rn.jpg?v=1788431670",
+      "altText": "Round glass planet pendant on a silver chain"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/vostara-solar-system-pendant-necklace\">Volas Solar System Pendant Necklace</a> page does not list centimetres for the chain, millimetres for the globe or a clasp type.</p>\n<p>It does list a glass globe, an electroplated alloy setting, a lightweight design and the Design names. Shop those facts plus the photo.</p>\n<p>See the <a href=\"https://www.volas.net/products/vostara-solar-system-pendant-necklace\">Volas necklace details</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492634603869"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "vostara-solar-system-pendant-necklace"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "8"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "planet necklace specifications"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "FULL-012"
+      }
+    ]
+  }
+}

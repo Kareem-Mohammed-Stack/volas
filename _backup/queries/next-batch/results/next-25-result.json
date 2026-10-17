@@ -1,0 +1,33 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010507645277",
+      "title": "Who a Generous-Coverage Breastfeeding Cover Is For",
+      "handle": "who-a-breastfeeding-cover-is-for",
+      "isPublished": true,
+      "tags": [
+        "Beige Black Gray",
+        "Best sellers",
+        "Buying guide",
+        "Full coverage",
+        "Lightweight",
+        "Machine washable",
+        "Muslin cover",
+        "New parents",
+        "Volas",
+        "Volas Breastfeeding",
+        "Who a nursing cover is for"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_-_Copy_0018_Group_2_c76e7356-5a3c-42aa-9fd9-118a674f7dc5.jpg?v=1789308020",
+        "altText": "Poncho-style breastfeeding cover for shoppers who want listed full coverage"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

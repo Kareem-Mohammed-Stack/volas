@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010599002461",
+      "title": "Foldable Storage on the Pants Hanger",
+      "handle": "foldable-pants-hanger-storage",
+      "isPublished": true,
+      "tags": [
+        "Best sellers",
+        "buying guide",
+        "default variant",
+        "foldable pants hanger",
+        "folding closet hanger",
+        "how-to",
+        "listed fold",
+        "product guide",
+        "space-saving",
+        "Volas pants hanger"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0000s_0011_1_300fac4c-391b-4221-8e65-9cc4002ac35d.jpg?v=1789383085",
+        "altText": "Gold folding bar hanger with two hooks and round holes"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

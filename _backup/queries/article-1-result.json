@@ -1,0 +1,33 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010505351517",
+      "title": "How to Choose a Mattress Topper Size Without Replacing Your Mattress",
+      "handle": "how-to-choose-mattress-topper-size",
+      "isPublished": true,
+      "tags": [
+        "Bedding",
+        "Bedroom shoppers",
+        "Buying guide",
+        "Home",
+        "Keep your current mattress",
+        "Mattress size guide",
+        "Mattress toppers",
+        "Twin to California King",
+        "Volas",
+        "Volas Mattress Topper",
+        "White or Black"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Untitleddesign_33.png?v=1789306206",
+        "altText": "Woman sleeping on a white quilted mattress topper with bamboo printed along the side"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

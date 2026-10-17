@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010526978397",
+      "title": "Balance Wording on This Board",
+      "handle": "ankle-board-balance-wording",
+      "isPublished": true,
+      "tags": [
+        "balance listing",
+        "buying guide",
+        "coordination wording",
+        "default variant",
+        "Electrics",
+        "folding board",
+        "honest listing",
+        "not a result",
+        "product guide",
+        "Volas board"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0000s_0016_1_8c6d7dde-de0e-4c46-8c1d-268cdb35b8a9.jpg?v=1789317511",
+        "altText": "Folding light-wood board with two black rectangular pads"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

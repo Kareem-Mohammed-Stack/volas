@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010529894749",
+      "title": "Foldable Storage on the Charger",
+      "handle": "foldable-4-in-1-charger",
+      "isPublished": true,
+      "tags": [
+        "4-in-1",
+        "buying guide",
+        "default variant",
+        "foldable charger",
+        "how-to",
+        "listed fold",
+        "product guide",
+        "space-saving charging stand",
+        "Volas charger",
+        "wireless"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0005_745654ea-d228-45b8-b045-72cc0ebe4ae3.jpg?v=1789318823",
+        "altText": "Black charging stand with a phone, a watch and a white earbud case"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

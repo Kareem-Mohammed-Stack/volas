@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010517279069",
+      "title": "How to Use the Volas Slow-Feeding Pet Bowl",
+      "handle": "how-to-use-three-layer-slow-feeder",
+      "isPublished": true,
+      "tags": [
+        "buying guide",
+        "default variant",
+        "food-grade PP",
+        "how to use a slow feeder",
+        "interactive feeding",
+        "mealtime bowl",
+        "Pets collection",
+        "product guide",
+        "slow feeder bowl",
+        "Volas pet bowl"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0035_Vostara_Three-Layer_Slow-Feeding_Pet_Bowl.jpg?v=1789313917",
+        "altText": "Round puzzle feeder with six coloured wedges and a dimpled surface"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

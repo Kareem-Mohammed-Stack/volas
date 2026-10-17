@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010518065501",
+      "title": "What Various Settings Means on the Volas Hand Massager",
+      "handle": "hand-massager-various-settings",
+      "isPublished": true,
+      "tags": [
+        "buying guide",
+        "default variant",
+        "Electrics",
+        "hand massager settings",
+        "listed modes",
+        "personalised massage",
+        "portable massager",
+        "product guide",
+        "three buttons photo",
+        "Volas hand massager"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0063_Vostara_Hand_Massager_with_Heating_and_Air_Wave_Technology_d59f941a-b812-4222-8ff1-b159ec46b1d0.jpg?v=1789314020",
+        "altText": "Cream dome-shaped hand massager with three buttons on the top"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

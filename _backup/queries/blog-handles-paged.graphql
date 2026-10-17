@@ -1,0 +1,19 @@
+query BlogHandles($after: String) {
+  blog(id: "gid://shopify/Blog/134276481373") {
+    id
+    handle
+    articles(first: 250, after: $after) {
+      pageInfo {
+        hasNextPage
+        endCursor
+      }
+      nodes {
+        id
+        title
+        handle
+        isPublished
+        tags
+      }
+    }
+  }
+}

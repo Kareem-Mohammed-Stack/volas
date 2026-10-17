@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010515738973",
+      "title": "Secure Assistance and Free Movement on the Listing",
+      "handle": "harness-secure-assistance-free-movement",
+      "isPublished": true,
+      "tags": [
+        "adjustable harness",
+        "buying guide",
+        "everyday walks",
+        "free movement harness",
+        "listed assistance",
+        "mobility wording",
+        "Pets collection",
+        "product guide",
+        "secure dog harness",
+        "Volas dog harness"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0051_Vostara_Pet_Dog_Rear_Leg_Injury_Recovery_Support_Harness_9886d0c3-391a-475d-be8d-8d5d0a3d5068.jpg?v=1789313014",
+        "altText": "Golden retriever standing with a wide grey band around its midsection"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

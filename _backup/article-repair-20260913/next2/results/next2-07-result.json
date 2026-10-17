@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010510758237",
+      "title": "What the Volas Chew Toy Listing Does Not Specify",
+      "handle": "what-chew-toy-listing-does-not-specify",
+      "isPublished": true,
+      "tags": [
+        "buying checklist",
+        "chew toy specifications",
+        "honest listing",
+        "interactive toy",
+        "missing product details",
+        "pet toy guide",
+        "Pets collection",
+        "Red Green options",
+        "treat dispenser limits",
+        "Volas pet chew toy"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0053_Vostara_Pet_Chew_Toy_with_Food_Dispenser_2deefc80-1a32-4c3f-affc-84643bb5f4d7.jpg?v=1789310677",
+        "altText": "Golden puppy sitting behind red, green and orange textured chew balls"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

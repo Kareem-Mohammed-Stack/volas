@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010511446365",
+      "title": "What the Volas Lick Pad Listing Does Not Specify",
+      "handle": "what-lick-pad-listing-omits",
+      "isPublished": true,
+      "tags": [
+        "buying checklist",
+        "honest listing",
+        "lick mat specifications",
+        "missing details",
+        "Pets collection",
+        "product guide",
+        "silicone pad",
+        "slow feeder limits",
+        "treat mat",
+        "Volas lick pad"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0040_Vostara_Silicone_Pet_Licking_Slow_Feeder_Pad_f9926852-2fb3-48d2-9b9b-6af25136e843.jpg?v=1789310755",
+        "altText": "Blue square silicone lick pad with textured sections on a studio stand"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

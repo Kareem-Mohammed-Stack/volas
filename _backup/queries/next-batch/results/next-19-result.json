@@ -1,0 +1,33 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010507415901",
+      "title": "What a 5-in-1 Breastfeeding Cover Listing Actually Tells You",
+      "handle": "what-5-in-1-breastfeeding-cover-means",
+      "isPublished": true,
+      "tags": [
+        "5-in-1 breastfeeding cover",
+        "Best sellers",
+        "Buying guide",
+        "Full coverage",
+        "Machine washable",
+        "Muslin fabric",
+        "New parents",
+        "Nursing cover",
+        "Product listing",
+        "Volas",
+        "Volas Breastfeeding"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_-_Copy_0018_Group_2.jpg?v=1789307984",
+        "altText": "Volas breastfeeding cover product photo used to explain the 5-in-1 listing"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

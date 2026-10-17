@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010528878941",
+      "title": "Travel Use on the Volas Jewellery Box",
+      "handle": "travel-jewelry-storage-box",
+      "isPublished": true,
+      "tags": [
+        "accessories",
+        "buying guide",
+        "compact case",
+        "default variant",
+        "how-to",
+        "listed travel",
+        "portable jewellery case",
+        "product guide",
+        "travel jewellery box",
+        "Volas jewellery box"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0013_Gemini_Generated_Image_7rpisl7rpisl7rpi_d3fb9bc0-8ba1-4de3-99e5-862bc9d7ab01.jpg?v=1789318697",
+        "altText": "Open black jewellery case with a cream lining, earring holes and ring slots"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

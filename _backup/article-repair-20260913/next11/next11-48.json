@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "What the Solar System Necklace Listing Says",
+    "handle": "what-solar-system-necklace-listing-says",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "The listing says a galaxy-inspired pendant, a glass globe, an electroplated metal setting, a lightweight everyday design and a gift for space fans.",
+    "tags": [
+      "solar system necklace",
+      "galaxy pendant",
+      "Volas necklace",
+      "accessories",
+      "Design option",
+      "buying guide",
+      "glass globe",
+      "listed metal",
+      "astronomy gift listing",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0010_Gemini_Generated_Image_r8rnl6r8rnl6r8rn.jpg?v=1788431670",
+      "altText": "Round glass planet pendant on a silver chain"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/vostara-solar-system-pendant-necklace\">Volas Solar System Pendant Necklace</a> listing says a stunning galaxy-inspired pendant, a transparent glass globe with intricate details, a strong electroplated metal alloy setting, a lightweight design for everyday use, and a thoughtful gift for astronomy and space fans. It is in accessories.</p>\n<p>The Design option lists Earth, Moon, Sun, Jupiter, Red Planet, Orange Planet, Galaxy, Saturn and Blue Planet. The first photo is a banded planet globe on a silver chain.</p>\n<p>See the <a href=\"https://www.volas.net/products/vostara-solar-system-pendant-necklace\">Volas necklace page</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492634603869"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "vostara-solar-system-pendant-necklace"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "1"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "solar system pendant necklace"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-011"
+      }
+    ]
+  }
+}

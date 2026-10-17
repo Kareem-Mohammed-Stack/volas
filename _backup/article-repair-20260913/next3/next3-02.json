@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "What Resin Craftsmanship Means on the Volas Figurine Listing",
+    "handle": "what-resin-figurine-listing-means",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "The listing says high-quality resin craftsmanship. It does not name a finish, weight or a care method.",
+    "tags": [
+      "resin figurine",
+      "resin ornament",
+      "Volas figurine",
+      "animal decoration",
+      "material listing",
+      "home ornament",
+      "gift figurine",
+      "buying guide",
+      "default variant",
+      "display piece"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0058_Vostara_Medieval_Style_Rabbit_Family_Figurine.jpg?v=1788445873",
+      "altText": "Three small brown animal figurines on a studio stand"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/sollora-medieval-style-rabbit-family-figurine\">Volas Medieval Style Rabbit Family Figurine</a> listing includes high-quality resin craftsmanship.</p>\n<p>That is the material language on the page. No paint type, weight or wipe-clean method is published. The first photo looks like smooth brown figures; do not invent wood from the look alone.</p>\n<p>Read the <a href=\"https://www.volas.net/products/sollora-medieval-style-rabbit-family-figurine\">Volas figurine details</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492627624285"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "sollora-medieval-style-rabbit-family-figurine"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "5"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "resin animal figurine listing"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-003"
+      }
+    ]
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "Digestion and Safer Eating Are Listing Copy",
+    "handle": "slow-feeder-digestion-listing-copy",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "Better digestion and safer eating are on the page. They are not used here as proven results.",
+    "tags": [
+      "slow feeder digestion",
+      "safer eating listing",
+      "Volas pet bowl",
+      "Pets collection",
+      "honest listing",
+      "buying guide",
+      "interactive feeding",
+      "default variant",
+      "mealtime",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0035_Vostara_Three-Layer_Slow-Feeding_Pet_Bowl.jpg?v=1788444299",
+      "altText": "Round puzzle feeder with six coloured wedges and a dimpled surface"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/sollora-three-layer-slow-feeding-pet-bowl\">Volas Three-Layer Slow-Feeding Pet Bowl</a> listing says it supports better digestion and safer eating, and encourages mental stimulation at mealtime.</p>\n<p>Those are merchant lines, not a veterinary study. Use the feeder as a slower mealtime surface if that is what you want. Ask a veterinarian about your own pet’s diet.</p>\n<p>Open the <a href=\"https://www.volas.net/products/sollora-three-layer-slow-feeding-pet-bowl\">Volas slow feeder listing</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492628345181"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "sollora-three-layer-slow-feeding-pet-bowl"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "4"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "slow feeder digestion claim"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-004"
+      }
+    ]
+  }
+}

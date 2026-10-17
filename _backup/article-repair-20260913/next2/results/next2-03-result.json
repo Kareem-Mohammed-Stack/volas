@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010510627165",
+      "title": "How to Supervise Play With the Volas Chew Toy",
+      "handle": "how-to-supervise-chew-toy-play",
+      "isPublished": true,
+      "tags": [
+        "bite-resistant",
+        "damaged toy",
+        "how-to",
+        "interactive toy safety",
+        "pet play",
+        "Pets collection",
+        "safe chew play",
+        "supervise chew toy",
+        "treat dispenser",
+        "Volas pet chew toy"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0053_Vostara_Pet_Chew_Toy_with_Food_Dispenser_20b06b0a-3a18-4268-bf24-0093d21a093b.jpg?v=1789310656",
+        "altText": "Golden puppy sitting behind red, green and orange textured chew balls"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

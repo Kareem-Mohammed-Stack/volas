@@ -1,0 +1,400 @@
+.volas-footer {
+  position: relative;
+  background: #1a1a2e;
+  color: #e0e0e0;
+}
+
+.volas-footer::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, #6c63ff 0%, #02d9fd 100%);
+}
+
+.volas-footer .footer__content-top {
+  padding-bottom: 4rem;
+}
+
+.volas-footer .footer__blocks-wrapper.volas-footer__grid,
+.volas-footer .volas-footer__grid.grid {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 1fr;
+  gap: 4rem 4rem;
+  margin: 0;
+  width: 100%;
+}
+
+.volas-footer .footer-block--menu {
+  min-width: 0;
+}
+
+.volas-footer .volas-footer__grid .grid__item,
+.volas-footer .volas-footer__grid .footer-block.grid__item,
+.volas-footer .footer-block:only-child:last-child {
+  max-width: none !important;
+  width: auto !important;
+  margin: 0;
+  text-align: left;
+  min-width: 0;
+  padding: 0;
+  flex: none;
+}
+
+.volas-footer .footer-block__heading {
+  margin: 0 0 1.8rem;
+  font-size: 1.4rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #ffffff;
+  word-break: normal;
+}
+
+.volas-footer .volas-footer__logo {
+  display: inline-block;
+  line-height: 0;
+}
+
+.volas-footer .volas-footer__logo img {
+  display: block;
+  width: 14rem;
+  max-width: 100%;
+  height: auto;
+}
+
+.volas-footer .volas-footer__tagline {
+  margin: 1.4rem 0 0;
+  max-width: 28rem;
+  font-size: 1.4rem;
+  line-height: 1.7;
+  color: rgba(224, 224, 224, 0.65);
+}
+
+.volas-footer .volas-footer__email {
+  display: inline-block;
+  margin: 1.2rem 0 0;
+  font-size: 1.4rem;
+  line-height: 1.5;
+  color: rgba(224, 224, 224, 0.7);
+  text-decoration: none;
+  word-break: break-word;
+  transition: color 0.2s;
+}
+
+.volas-footer .volas-footer__email:hover {
+  color: #02d9fd;
+}
+
+.volas-footer .volas-footer__social {
+  margin-top: 1.4rem;
+}
+
+.volas-footer .volas-footer__social .footer__list-social.list-social {
+  justify-content: flex-start;
+  margin: 0 -0.5rem;
+}
+
+.volas-footer .volas-footer__social .list-social__link {
+  padding: 0.4rem 0.5rem;
+  color: rgba(224, 224, 224, 0.75);
+}
+
+.volas-footer .volas-footer__social .list-social__link:hover {
+  color: #02d9fd;
+}
+
+.volas-footer .volas-footer__social .list-social__item .icon {
+  height: 2rem;
+  width: 2rem;
+}
+
+.volas-footer .footer-block--newsletter:not(:has(.footer-block__newsletter, .footer__follow-on-shop)) {
+  display: none;
+}
+
+.volas-footer .footer-block__details-content {
+  margin: 0;
+}
+
+.volas-footer .footer-block__details-content > li {
+  margin: 0;
+}
+
+.volas-footer .footer-block__details-content > li + li {
+  margin-top: 0.9rem;
+}
+
+.volas-footer .footer-block--menu .list-menu__item--link,
+.volas-footer .footer-block__details-content a {
+  display: inline-block;
+  padding: 0;
+  font-size: 1.4rem;
+  line-height: 1.5;
+  color: rgba(224, 224, 224, 0.7);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.volas-footer .footer-block--menu .list-menu__item--link:hover,
+.volas-footer .footer-block__details-content a:hover {
+  color: #02d9fd;
+}
+
+.volas-footer .footer-block--newsletter:empty,
+.volas-footer .footer-block--newsletter:not(:has(*)) {
+  display: none;
+}
+
+.volas-footer .footer__follow-on-shop {
+  display: none;
+}
+
+.volas-footer .footer__content-bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  padding-top: 2.2rem;
+}
+
+.volas-footer .footer__content-bottom-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+}
+
+.volas-footer .footer__content-bottom-wrapper--center {
+  justify-content: center;
+}
+
+.volas-footer .footer__column--info {
+  align-items: center;
+  padding: 0;
+  width: 100%;
+}
+
+.volas-footer .footer__payment {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+
+@media screen and (min-width: 750px) {
+  .volas-footer .footer__content-bottom-wrapper:not(.footer__content-bottom-wrapper--center) {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+    align-items: center;
+    justify-content: initial;
+  }
+
+  .volas-footer .footer__localization {
+    justify-self: start;
+  }
+
+  .volas-footer .footer__column--info {
+    justify-self: center;
+    align-items: center;
+    width: auto;
+    padding: 0;
+  }
+
+  .volas-footer .footer__payment,
+  .volas-footer .list-payment-footer {
+    justify-content: center;
+    margin-top: 0;
+    margin-inline: auto;
+  }
+}
+
+.volas-footer .footer__copyright {
+  width: 100%;
+  text-align: center;
+}
+
+.volas-footer .footer__localization {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 0;
+}
+
+.volas-footer .copyright__content,
+.volas-footer .copyright__content a {
+  font-size: 1.2rem;
+  color: rgba(224, 224, 224, 0.45);
+  text-decoration: none;
+}
+
+.volas-footer .copyright__content a:hover {
+  color: #fff;
+}
+
+.volas-footer .list-payment,
+.volas-footer .list-payment-footer {
+  justify-content: center;
+  width: 100%;
+}
+
+@media screen and (max-width: 989px) {
+  .volas-footer .footer__blocks-wrapper.volas-footer__grid,
+  .volas-footer .volas-footer__grid.grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem 2.4rem;
+  }
+
+  .volas-footer .volas-footer__brand {
+    grid-column: 1 / -1;
+  }
+
+  .volas-footer .volas-footer__grid .footer-block.grid__item.volas-footer__brand .volas-footer__logo {
+    display: block;
+    width: fit-content;
+    max-width: 100%;
+    margin-inline: auto;
+  }
+}
+
+@media screen and (max-width: 749px) {
+  .volas-footer .footer__content-top {
+    padding: 0 2.4rem 0.8rem;
+  }
+
+  .volas-footer .footer__blocks-wrapper.volas-footer__grid,
+  .volas-footer .volas-footer__grid.grid {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+  }
+
+  .volas-footer .volas-footer__grid .footer-block.grid__item.volas-footer__brand {
+    grid-column: auto;
+    width: 100%;
+    margin: 0 0 1.2rem;
+    padding-bottom: 2.4rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    text-align: center;
+  }
+
+  .volas-footer .volas-footer__grid .footer-block.grid__item.volas-footer__brand .volas-footer__logo {
+    display: block;
+    width: fit-content;
+    max-width: 100%;
+    margin-inline: auto;
+  }
+
+  .volas-footer .volas-footer__tagline {
+    margin: 1.2rem auto 0;
+    max-width: 32rem;
+    font-size: 1.35rem;
+    line-height: 1.65;
+    text-align: center;
+  }
+
+  .volas-footer .volas-footer__email {
+    display: block;
+    margin: 1rem auto 0;
+    text-align: center;
+    font-size: 1.35rem;
+  }
+
+  .volas-footer .volas-footer__social {
+    margin-top: 1.2rem;
+  }
+
+  .volas-footer .volas-footer__social .footer__list-social.list-social {
+    justify-content: center;
+    margin: 0;
+  }
+
+  .volas-footer .footer-block.grid__item,
+  .volas-footer .grid .footer-block.grid__item {
+    width: 100% !important;
+    max-width: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  .volas-footer .footer-block__heading {
+    font-size: 1.3rem;
+    letter-spacing: 0.12em;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  }
+
+  .volas-footer .footer-block__details-content > li + li {
+    margin-top: 1rem;
+  }
+
+  .volas-footer .footer-block--menu .list-menu__item--link,
+  .volas-footer .footer-block__details-content a {
+    font-size: 1.45rem;
+    padding: 0.2rem 0;
+  }
+
+  .volas-footer .footer__content-bottom {
+    margin-top: 1.2rem;
+    padding: 2.4rem 2.4rem 2rem;
+    text-align: center;
+  }
+
+  .volas-footer .footer__content-bottom-wrapper {
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1.6rem;
+    width: 100%;
+  }
+
+  .volas-footer .footer__column,
+  .volas-footer .footer__column--info {
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    padding: 0;
+  }
+
+  .volas-footer .footer__localization:not(:has(form, localization-form, noscript select)) {
+    display: none;
+  }
+
+  .volas-footer .list-payment,
+  .volas-footer .list-payment-footer {
+    justify-content: center;
+    align-items: center;
+    gap: 0.4rem 0.6rem;
+    max-width: 26rem;
+    margin: 0 auto;
+    padding-top: 0;
+  }
+
+  .volas-footer .list-payment__item {
+    padding: 0.25rem;
+  }
+
+  .volas-footer .list-payment__item svg {
+    height: 2.2rem;
+    width: auto;
+  }
+
+  .volas-footer .footer__copyright {
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: center;
+    align-items: baseline;
+    gap: 0.35rem;
+    margin-top: 0.4rem;
+    text-align: center;
+    white-space: nowrap;
+  }
+
+  .volas-footer .copyright__content {
+    display: inline;
+    line-height: 1.5;
+    font-size: 1rem;
+    white-space: nowrap;
+  }
+
+  html.has-sticky-atc .volas-footer {
+    padding-bottom: 9rem;
+  }
+}

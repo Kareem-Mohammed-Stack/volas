@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010599952733",
+      "title": "Heating and Massage Wording on the Pillow",
+      "handle": "neck-pillow-heating-massage-wording",
+      "isPublished": true,
+      "tags": [
+        "Best sellers",
+        "buying guide",
+        "default variant",
+        "heating massage pillow",
+        "honest listing",
+        "listed heat",
+        "not a result",
+        "product guide",
+        "relaxing pillow listing",
+        "Volas neck pillow"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0026_Vostora_Adjustable_Heating_Massage_Neck_Pillow_with_Memory_Foam_d2c7ad33-1ff7-4208-bca9-6c57a1cfc194.jpg?v=1789383312",
+        "altText": "Grey contour neck pillow with an orange honeycomb panel"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

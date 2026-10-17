@@ -1,0 +1,12 @@
+query GetCategoryCollections {
+  electrics: collectionByHandle(handle: "electrics") {
+    id
+    title
+    handle
+  }
+  cosmetics: collectionByHandle(handle: "cosmetics") {
+    id
+    title
+    handle
+  }
+}

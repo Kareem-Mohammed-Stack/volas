@@ -1,0 +1,33 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010507579741",
+      "title": "How to Pack a Lightweight Breastfeeding Cover",
+      "handle": "how-to-pack-a-nursing-cover",
+      "isPublished": true,
+      "tags": [
+        "Beige Black Gray",
+        "Best sellers",
+        "Easy to carry",
+        "How-to guide",
+        "Lightweight breastfeeding cover",
+        "Muslin",
+        "New parents",
+        "Pack a nursing cover",
+        "Travel with a cover",
+        "Volas",
+        "Volas Breastfeeding"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/2_36edab09-88eb-4625-b02c-9d1ac1775d67.jpg?v=1789308014",
+        "altText": "Lightweight breastfeeding cover folded for everyday carry"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

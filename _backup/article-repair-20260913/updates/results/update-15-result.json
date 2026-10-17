@@ -1,0 +1,31 @@
+{
+  "articleUpdate": {
+    "article": {
+      "id": "gid://shopify/Article/1010507186525",
+      "title": "What Volas Waterproof Shoe Covers Protect",
+      "handle": "what-waterproof-shoe-covers-protect",
+      "isPublished": true,
+      "tags": [
+        "anti-slip layer",
+        "Blue White covers",
+        "outdoor shoe covers",
+        "protect shoes from rain",
+        "PVC shoe covers",
+        "reinforced PVC",
+        "shoe cover use",
+        "Volas waterproof covers",
+        "waterproof shoe protection",
+        "wet ground"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0030_Vostara_Waterproof_Non-Slip_PVC_Shoe_Covers_5bbe8d55-6adb-48ff-b4cd-beb751d7a75b.jpg?v=1789309721",
+        "altText": "Pair of waterproof PVC shoe covers shown on a studio stand"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides"
+      }
+    },
+    "userErrors": []
+  }
+}

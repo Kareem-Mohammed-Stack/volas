@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010525208925",
+      "title": "How to Choose a Volas TV Backlight Length",
+      "handle": "how-to-choose-tv-backlight-length",
+      "isPublished": true,
+      "tags": [
+        "3.8 metres",
+        "buying guide",
+        "choose TV strip length",
+        "Electrics",
+        "how-to",
+        "measure for backlight",
+        "New Arrivals",
+        "product guide",
+        "Size option",
+        "Volas TV light"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0006_Gemini_Generated_Image_jo1jgdjo1jgdjo1j_504c2194-ce56-46af-8e89-ad9e90227caf.jpg?v=1789316648",
+        "altText": "LED strip reel, USB cable, clip sensor and a black box labelled immersion TV backlight"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "Electrics Collection on a Wood Board",
+    "handle": "ankle-board-in-electrics",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "The product sits in Electrics. The first photo is a wood board with no plug visible.",
+    "tags": [
+      "Electrics board",
+      "collection versus photo",
+      "Volas board",
+      "honest listing",
+      "buying guide",
+      "default variant",
+      "folding board",
+      "wood board",
+      "listed collection",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0000s_0016_92beaa5e-badb-455f-a03b-5640481461ea_1.jpg?v=1788454099",
+      "altText": "Folding light-wood board with two black rectangular pads"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/ankle-balance-board\">Volas Ankle Balance Board</a> is in Electrics. The first photo is a wood folding board with fabric-looking pads.</p>\n<p>No cable or a battery is in that still. Shop the photo and the written board lines, not an invented motor.</p>\n<p>Read the <a href=\"https://www.volas.net/products/ankle-balance-board\">Volas board page</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492630442333"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "ankle-balance-board"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "6"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "balance board Electrics collection"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-008"
+      }
+    ]
+  }
+}

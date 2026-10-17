@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010521637213",
+      "title": "What the Oil Dispenser Listing Does Not Specify",
+      "handle": "what-oil-dispenser-listing-omits",
+      "isPublished": true,
+      "tags": [
+        "Best sellers",
+        "buying checklist",
+        "default variant",
+        "glass spray",
+        "honest listing",
+        "kitchen bottle",
+        "missing bottle size",
+        "oil dispenser specifications",
+        "product guide",
+        "Volas oil bottle"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0020_Gemini_Generated_Image_zbo9clzbo9clzbo9_52482815-0cd4-458d-90bb-d74ed9399cc9.jpg?v=1789315676",
+        "altText": "Clear glass bottle with a cream spray cap and a small handle"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "Drainage Wording on the Sink Basket",
+    "handle": "sink-basket-drainage-wording",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "Quick drainage and effective food waste filtering is listing copy. Hole size is not published.",
+    "tags": [
+      "drain basket listing",
+      "food waste filter cup",
+      "Volas sink basket",
+      "listed drainage",
+      "buying guide",
+      "default variant",
+      "honest listing",
+      "kitchen sink",
+      "how-to",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0000s_0015_95e81bcd-4e58-4ea7-b4b1-856da682f294_jpeg.jpg?v=1788454098",
+      "altText": "Olive hanging cup with a long hook for a sink rim"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/hanging-sink-drain-basket-for-kitchen-use\">Volas Hanging Sink Drain Basket for Kitchen Use</a> listing says quick drainage and effective food waste filtering.</p>\n<p>Effective is listing copy. Check later images for holes. Empty the cup often. This article will not claim it clears a blocked pipe.</p>\n<p>Open the <a href=\"https://www.volas.net/products/hanging-sink-drain-basket-for-kitchen-use\">Volas sink basket</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492633031005"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "hanging-sink-drain-basket-for-kitchen-use"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "4"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "kitchen drain basket listing"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-010"
+      }
+    ]
+  }
+}

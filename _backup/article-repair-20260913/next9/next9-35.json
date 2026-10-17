@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "What the Charger Listing Does Not Specify",
+    "handle": "what-4-in-1-charger-listing-omits",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "No wattage, pad map or a fold size is published.",
+    "tags": [
+      "charger specifications",
+      "missing charger watts",
+      "Volas charger",
+      "buying checklist",
+      "honest listing",
+      "default variant",
+      "4-in-1",
+      "wireless",
+      "foldable",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0005_ca43889c-7b98-44ae-aef1-1194c3789765.jpg?v=1788438514",
+      "altText": "Black charging stand with a phone, a watch and a white earbud case"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/universal-4-in-1-wireless-fast-charger\">Volas Universal 4-in-1 Wireless Fast Charger</a> page does not list watts, a pad diagram or a folded size.</p>\n<p>It does list an all-in-one station, rapid power wording, multiple devices, safety wording and a foldable design. Shop those facts plus the photo.</p>\n<p>See the <a href=\"https://www.volas.net/products/universal-4-in-1-wireless-fast-charger\">Volas charger details</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492631949661"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "universal-4-in-1-wireless-fast-charger"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "8"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "4-in-1 charger specifications"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-009"
+      }
+    ]
+  }
+}

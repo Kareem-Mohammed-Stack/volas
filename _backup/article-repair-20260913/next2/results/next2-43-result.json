@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010512101725",
+      "title": "How to Take Off and Store the Volas Ponytail",
+      "handle": "how-to-store-claw-clip-ponytail",
+      "isPublished": true,
+      "tags": [
+        "claw clip",
+        "default variant",
+        "hair accessory",
+        "hairpiece care",
+        "how-to",
+        "store ponytail extension",
+        "synthetic storage",
+        "take off claw clip ponytail",
+        "Volas ponytail",
+        "wavy ponytail"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0037_Vostara_Synthetic_Hair_Ponytail_with_Claw_Clip_c38d6dd7-4547-4ad2-9820-facd7c83ca9d.jpg?v=1789310905",
+        "altText": "Dark wavy ponytail hairpiece with a clip at the top"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

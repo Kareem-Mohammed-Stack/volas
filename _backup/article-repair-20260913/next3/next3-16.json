@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "Carrying the Volas Compact Retro Camera",
+    "handle": "carrying-volas-compact-retro-camera",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "The listing says easy to carry. The first photo includes a thin strap. No bag or case is listed.",
+    "tags": [
+      "carry a compact camera",
+      "lightweight retro camera",
+      "Volas camera",
+      "Electrics",
+      "travel camera",
+      "wrist strap photo",
+      "how-to",
+      "everyday camera",
+      "default variant",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0000s_0001_0f750c2f-9bb8-4ab6-93d6-8e416c6390b3_copy.jpg?v=1788454099",
+      "altText": "Yellow and black compact camera with a box, strap and paper on a studio stand"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/sollora-retro-digital-camera-with-hd-filters\">Volas Retro Digital Camera with HD Filters</a> is listed as compact, lightweight and easy to carry.</p>\n<p>The first photo includes a thin black strap. The page does not say the strap is a wrist strap, a neck strap or in every box. No case is listed. Use a pocket or bag that fits the body you see in the photo.</p>\n<p>See the <a href=\"https://www.volas.net/products/sollora-retro-digital-camera-with-hd-filters\">Volas retro camera page</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492627722589"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "sollora-retro-digital-camera-with-hd-filters"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "9"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "carry a compact digital camera"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-003"
+      }
+    ]
+  }
+}

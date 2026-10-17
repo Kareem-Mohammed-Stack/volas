@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010603000157",
+      "title": "What the Wireless Straightening Comb Listing Says",
+      "handle": "what-wireless-straightening-comb-listing-says",
+      "isPublished": true,
+      "tags": [
+        "3 heat settings",
+        "buying guide",
+        "ceramic heating listing",
+        "Color option",
+        "cordless heated brush",
+        "listed LCD",
+        "negative ion listing",
+        "product guide",
+        "Volas hair comb",
+        "wireless straightening comb"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0004_d5be04db-c42c-4f96-94a9-fffb9b9214fe.jpg?v=1789384303",
+        "altText": "Black cordless heated brush with a small display and a purple button"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

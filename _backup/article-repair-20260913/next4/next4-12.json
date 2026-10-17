@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "This Volas Pillow Is Not Listed as a Sleep Cushion",
+    "handle": "walking-pillow-not-a-sleep-cushion",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "The listing is for little ones learning to walk. It does not say cot, Moses basket or overnight sleep.",
+    "tags": [
+      "not a sleep pillow",
+      "walking pad not crib",
+      "Volas walking pillow",
+      "learning to walk",
+      "honest listing",
+      "toddler wearable",
+      "buying caution",
+      "default variant",
+      "head and back pad",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0061_Vostara_Infant_Anti-Fall_Head_Protection_Pillow.jpg?v=1788444230",
+      "altText": "White and green turtle-shaped wearable pad with a ring head and a shell back"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/sollora-infant-anti-fall-head-protection-pillow\">Volas Infant Anti-Fall Head Protection Pillow</a> listing points to learning to walk, straps and cartoon styles.</p>\n<p>It does not say to put this in a cot or to use it for sleep. The first photo is a wearable turtle pad. Do not treat it as a baby sleep pillow.</p>\n<p>See the <a href=\"https://www.volas.net/products/sollora-infant-anti-fall-head-protection-pillow\">Volas walking pillow details</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492628148573"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "sollora-infant-anti-fall-head-protection-pillow"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "5"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "not a crib pillow"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-004"
+      }
+    ]
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "Who the Volas Posture Corrector Is For",
+    "handle": "who-the-posture-corrector-is-for",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "It may suit someone who wants a listed vibration strap and can accept missing size and colour options.",
+    "tags": [
+      "who needs a posture strap",
+      "Volas posture corrector",
+      "buying guide",
+      "vibration reminder",
+      "adjustable straps",
+      "default variant",
+      "daily wear",
+      "honest listing",
+      "X-back strap",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0012_7a3a3176-14b4-4c41-a1e8-6dbe381b3ecf.jpg?v=1788444274",
+      "altText": "Pink X-shaped back strap with a small round control at the crossing"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/sollora-posture-corrector\">Volas Posture Corrector</a> may suit you if you want the listed vibration reminders and adjustable X-back, and the pink photo is acceptable.</p>\n<p>It is a weaker fit if you need a published size, a second colour or a medical-device claim. Those are not on the page.</p>\n<p>Open the <a href=\"https://www.volas.net/products/sollora-posture-corrector\">Volas posture corrector page</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492628410717"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "sollora-posture-corrector"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "6"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "who a posture corrector is for"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-004"
+      }
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010600870237",
+      "title": "Gray, Brown, Beige and Green Bed Colours",
+      "handle": "round-pet-bed-color-options",
+      "isPublished": true,
+      "tags": [
+        "buying guide",
+        "Gray Brown Beige Green",
+        "honest photo",
+        "listed Color",
+        "pet bed Color options",
+        "Pets",
+        "plush",
+        "product guide",
+        "round bed",
+        "Volas pet bed"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0042_Vostara_Round_Fluffy_Plush_Pet_Bed_249814f9-6da5-4c26-8b61-13e1013296a8.jpg?v=1789383512",
+        "altText": "Round grey plush pet bed with a cat lying in it"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

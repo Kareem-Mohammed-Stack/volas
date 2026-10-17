@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010517180765",
+      "title": "What the Volas Walking Pillow Listing Does Not Specify",
+      "handle": "what-walking-pillow-listing-omits",
+      "isPublished": true,
+      "tags": [
+        "adjustable straps",
+        "buying checklist",
+        "default variant",
+        "honest listing",
+        "listed fabric",
+        "missing pillow size",
+        "product guide",
+        "toddler pad",
+        "Volas walking pillow",
+        "walking pillow specifications"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0061_Vostara_Infant_Anti-Fall_Head_Protection_Pillow_1e22addf-e702-46b0-a23e-94375117bd24.jpg?v=1789313904",
+        "altText": "White and green turtle-shaped wearable pad with a ring head and a shell back"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

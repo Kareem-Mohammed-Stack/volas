@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010525405533",
+      "title": "Gift and Décor Use on the Pillow Listing",
+      "handle": "patting-doll-pillow-gift-and-decor",
+      "isPublished": true,
+      "tags": [
+        "Best sellers",
+        "buying guide",
+        "listed gift",
+        "New Arrivals",
+        "plush gift pillow",
+        "product guide",
+        "room decoration plush",
+        "seal cushion",
+        "Side option",
+        "Volas doll pillow"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0038_Vostara_Soothing_Patting_Doll_Pillow_e5712968-a73d-44ff-ae54-388df3e352bc.jpg?v=1789316676",
+        "altText": "Cream seal plush with grey flippers and a wrap-around arm"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

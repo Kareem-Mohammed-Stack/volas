@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010518163805",
+      "title": "Who the Volas Hand Massager Is For",
+      "handle": "who-the-hand-massager-is-for",
+      "isPublished": true,
+      "tags": [
+        "air wave",
+        "buying guide",
+        "default variant",
+        "Electrics",
+        "heated massager",
+        "honest listing",
+        "portable",
+        "product guide",
+        "Volas hand massager",
+        "who needs a hand massager"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0063_Vostara_Hand_Massager_with_Heating_and_Air_Wave_Technology_1797fcbf-81cf-45a7-82c6-056fe7564449.jpg?v=1789314029",
+        "altText": "Cream dome-shaped hand massager with three buttons on the top"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

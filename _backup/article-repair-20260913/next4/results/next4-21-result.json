@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010517377373",
+      "title": "Digestion and Safer Eating Are Listing Copy",
+      "handle": "slow-feeder-digestion-listing-copy",
+      "isPublished": true,
+      "tags": [
+        "buying guide",
+        "default variant",
+        "honest listing",
+        "interactive feeding",
+        "mealtime",
+        "Pets collection",
+        "product guide",
+        "safer eating listing",
+        "slow feeder digestion",
+        "Volas pet bowl"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0035_Vostara_Three-Layer_Slow-Feeding_Pet_Bowl_e4423928-b261-442b-80eb-32283d7edbbb.jpg?v=1789313931",
+        "altText": "Round puzzle feeder with six coloured wedges and a dimpled surface"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

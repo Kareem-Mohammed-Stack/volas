@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "Who the Wireless Comb Is For",
+    "handle": "who-the-wireless-straightening-comb-is-for",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "It may suit someone who wants the listed cordless brush and can accept a missing run time.",
+    "tags": [
+      "who needs a heated comb",
+      "Volas hair comb",
+      "buying guide",
+      "Color option",
+      "cordless",
+      "honest listing",
+      "3 heat settings",
+      "LCD",
+      "rechargeable",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0004_d5be04db-c42c-4f96-94a9-fffb9b9214fe.jpg?v=1788431848",
+      "altText": "Black cordless heated brush with a small display and a purple button"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/vostara-wireless-hair-straightening-comb-with-negative-ion-technology-1\">Volas Wireless Hair Straightening Comb with Negative Ion Technology</a> may suit you if you want the listed wireless comb and the black photo looks like the size you can hold.</p>\n<p>It is a weaker fit if you need published temperatures or hours of use. Keep it away from water as labelled.</p>\n<p>See the <a href=\"https://www.volas.net/products/vostara-wireless-hair-straightening-comb-with-negative-ion-technology-1\">Volas comb</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492634964317"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "vostara-wireless-hair-straightening-comb-with-negative-ion-technology-1"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "9"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "who a cordless heated comb is for"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "FULL-012"
+      }
+    ]
+  }
+}

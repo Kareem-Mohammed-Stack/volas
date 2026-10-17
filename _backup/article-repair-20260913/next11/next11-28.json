@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "What the Pet Carrier Listing Says",
+    "handle": "what-pet-carrier-backpack-listing-says",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "The listing says a cozy secure fit, mesh panels, padded straps, a lightweight build and use for walks and trips.",
+    "tags": [
+      "pet carrier backpack",
+      "small dog carrier",
+      "Volas pet carrier",
+      "Pets",
+      "listed mesh",
+      "buying guide",
+      "default variant",
+      "padded straps",
+      "walks and trips",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0054_Vostara_pet_Carrier_Backpack_for_Small_Dogs.jpg?v=1788432253",
+      "altText": "Cream and brown front-carry pet bag with a bear pocket and leg holes"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/pet-carrier-backpack-for-small-dogps\">Volas pet Carrier Backpack for Small Dogs</a> listing says a cozy and secure pet-fit design, airy mesh panels, padded adjustable shoulder straps, a strong yet lightweight build, and use for walks, trips and everyday adventures. It is in Pets.</p>\n<p>The first photo is a cream and brown front-carry bag with a bear pocket and leg holes, not a boxed backpack in that still.</p>\n<p>See the <a href=\"https://www.volas.net/products/pet-carrier-backpack-for-small-dogps\">Volas carrier page</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492634308957"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "pet-carrier-backpack-for-small-dogps"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "1"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "pet carrier backpack small dogs"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-011"
+      }
+    ]
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "after_batch": "NEXT-010",
+  "live_published": 503,
+  "required_total": 800,
+  "remaining": 297,
+  "blocked_not_to_retry": [
+    {
+      "handle": "sollora-rainbow-teenie-stress-relief-ball",
+      "reason": "Third-party branded packaging."
+    },
+    {
+      "handle": "sollora-pet-spray-massage-comb-cat-steam-comb-hair-comb",
+      "reason": "First image is a human hairbrush, not a pet steam comb."
+    },
+    {
+      "handle": "sollora-hair-washing-brush-and-shampoo-comb",
+      "reason": "Third-party brand in title; handle mismatch."
+    },
+    {
+      "handle": "clearvision™-glass-oil-film-remove",
+      "reason": "Third-party branded packaging."
+    },
+    {
+      "handle": "retinol-seruretinol-serumm",
+      "reason": "Third-party branded serum packaging."
+    },
+    {
+      "handle": "nox™-instant-sinus-amp-pressure-relief",
+      "reason": "Title is sinus relief; first photo is earplugs. Unidentifiable plus treatment title."
+    },
+    {
+      "handle": "vitamin",
+      "reason": "Generic title; first image is third-party supplement packaging."
+    },
+    {
+      "handle": "advanced-joint-support-formula",
+      "reason": "First image is third-party supplement packaging."
+    },
+    {
+      "handle": "best-natures-cosmetics-organic-soursop-oil",
+      "reason": "Shopify title uses a third-party cosmetics brand."
+    },
+    {
+      "handle": "cordless-turbo-jet-leaf-blower",
+      "reason": "First image is third-party branded packaging and batteries."
+    },
+    {
+      "handle": "haisstronica-340pcs-solder",
+      "reason": "Third-party brand in title and on the first photo."
+    },
+    {
+      "handle": "electric-toothbrush",
+      "reason": "First image is third-party branded packaging."
+    },
+    {
+      "handle": "fat-burning-machine",
+      "reason": "Title is a fat-burning treatment claim."
+    },
+    {
+      "handle": "knee-compression",
+      "reason": "First image includes third-party branded packaging."
+    },
+    {
+      "handle": "orthopedic-insoles-for-plantar-fasciitis-relief",
+      "reason": "Treatment title plus third-party branded insoles on the first image."
+    },
+    {
+      "handle": "truhear™-invisible-behind-the-ears-hearing-aids",
+      "reason": "Hearing-aid medical product; listing also names another brand."
+    },
+    {
+      "handle": "rotating-suction-cup-hooks-with-adhesive-backing",
+      "reason": "Title is suction-cup hooks; first photo is decorative wall racks."
+    },
+    {
+      "handle": "sunscreen-moisturizing-cream",
+      "reason": "First image is third-party branded sunscreen packaging."
+    },
+    {
+      "handle": "cartoon-silicone-airpods-case-cover",
+      "reason": "Competitor product name in the Shopify title."
+    }
+  ],
+  "next_resume": {
+    "product_id": "gid://shopify/Product/16492633981277",
+    "handle": "aluminum-alloy-folding-pants-hanger",
+    "title": "Volas Aluminum Alloy Folding Pants Hanger",
+    "done_slots": [1, 2, 3],
+    "resume_slot": 4,
+    "remaining_slots": 7
+  },
+  "next_products_after_hanger": [
+    {
+      "product_id": "gid://shopify/Product/16492633391453",
+      "handle": "grabora-eye-red-light-therapy-glasses",
+      "title": "Volas Eye Red Light Therapy Glasses",
+      "note": "Inspect or block. Therapy title; handle uses another brand name."
+    },
+    {
+      "product_id": "gid://shopify/Product/16492633588061",
+      "handle": "handheld-electric-garden-tiller-and-weeder",
+      "title": "Volas Handheld Electric Garden Tiller and Weeder",
+      "note": "Inspect again. First photo shows three orange cordless tools including a tiller head."
+    },
+    {
+      "product_id": "gid://shopify/Product/16492634145117",
+      "handle": "vostora-adjustable-heating-massage-neck-pillow-with-memory-foam",
+      "title": "Volas Adjustable Heating Massage Neck Pillow with Memory Foam",
+      "note": "Inspect or block. Handle uses another brand name."
+    }
+  ]
+}

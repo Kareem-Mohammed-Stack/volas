@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010525700445",
+      "title": "Who the Volas Folding Stool Is For",
+      "handle": "who-the-folding-stool-is-for",
+      "isPublished": true,
+      "tags": [
+        "buying guide",
+        "default variant",
+        "foldable",
+        "honest listing",
+        "indoor outdoor",
+        "portable seat",
+        "product guide",
+        "telescopic",
+        "Volas stool",
+        "who needs a folding stool"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0000s_0014_281d1cfbc36899fdd93f70c019a10f4d_33ba84a9-2043-4265-9baf-37ed09584e6d.jpg?v=1789316707",
+        "altText": "Cream telescopic folding stool with a black carry strap"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

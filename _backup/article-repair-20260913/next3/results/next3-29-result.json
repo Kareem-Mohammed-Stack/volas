@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010514952541",
+      "title": "The Wireless Microphone Included With the Volas Karaoke Speaker",
+      "handle": "wireless-microphone-included-karaoke",
+      "isPublished": true,
+      "tags": [
+        "Bluetooth karaoke",
+        "buying guide",
+        "default variant",
+        "Electrics",
+        "included microphone",
+        "portable karaoke",
+        "product guide",
+        "speaker with mic",
+        "Volas karaoke",
+        "wireless karaoke microphone"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0048_8c515ee3-4198-4007-93d5-192a9b060140.jpg?v=1789312922",
+        "altText": "Small cream speaker with a tan handle beside a matching microphone"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

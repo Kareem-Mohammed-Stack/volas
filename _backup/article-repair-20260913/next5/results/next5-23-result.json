@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010519966045",
+      "title": "Who the Volas Fishing Game Is For",
+      "handle": "who-the-fishing-game-is-for",
+      "isPublished": true,
+      "tags": [
+        "buying guide",
+        "default variant",
+        "honest listing",
+        "kids playset",
+        "magnetic toy",
+        "Montessori wording",
+        "ocean game",
+        "product guide",
+        "Volas fishing game",
+        "who needs a fishing game"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0002_5329cebd-5470-4637-9106-2a72b0ebc0f0.jpg?v=1789314956",
+        "altText": "Round blue tub with a white handle labelled fishing game"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

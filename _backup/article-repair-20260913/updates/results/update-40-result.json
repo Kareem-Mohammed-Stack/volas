@@ -1,0 +1,31 @@
+{
+  "articleUpdate": {
+    "article": {
+      "id": "gid://shopify/Article/1010508235101",
+      "title": "Using the Volas Vitality MagicPro 2.0 While Sitting",
+      "handle": "how-to-use-neck-device-at-a-desk",
+      "isPublished": true,
+      "tags": [
+        "home comfort",
+        "home desk use",
+        "how to use",
+        "MagicPro 2.0",
+        "neck massager at desk",
+        "quiet sitting",
+        "seated neck device",
+        "U-shaped frame",
+        "Volas Vitality",
+        "wearable at rest"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0003_Gemini_Generated_Image_swqmcfswqmcfswqm_b3aa03ef-6682-489d-af8c-73800acb7e22.jpg?v=1789309863",
+        "altText": "White U-shaped wearable neck device with padded contacts and side buttons"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides"
+      }
+    },
+    "userErrors": []
+  }
+}

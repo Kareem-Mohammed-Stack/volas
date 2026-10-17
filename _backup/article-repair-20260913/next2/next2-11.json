@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "What Bluetooth 5.3 Means on the Volas Smart Ring",
+    "handle": "smart-ring-bluetooth-5-3",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "The listing says fast Bluetooth 5.3 wireless connectivity. It does not name a phone app or compatible operating systems.",
+    "tags": [
+      "Bluetooth 5.3 ring",
+      "smart ring connectivity",
+      "Volas Smart Ring",
+      "wireless wearable",
+      "pair a smart ring",
+      "Electrics",
+      "phone connection",
+      "Black Gold ring",
+      "wearable tech",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0011_Gemini_Generated_Image_lgrmadlgrmadlgrm.jpg?v=1788446100",
+      "altText": "Black and metallic smart rings standing on a studio podium"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/smart-ring\">Volas Smart Ring</a> listing includes fast Bluetooth 5.3 wireless connectivity.</p>\n<p>That tells you the radio version named on the page. It does not name an app, a phone brand or iOS/Android support. If you need those details before you buy, they are not published here.</p>\n<p>Open the <a href=\"https://www.volas.net/products/smart-ring\">Volas Smart Ring page</a> for the written bullets.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492627263837"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "smart-ring"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "4"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "smart ring Bluetooth 5.3"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-002"
+      }
+    ]
+  }
+}

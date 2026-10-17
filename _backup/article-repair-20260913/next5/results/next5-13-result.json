@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010519540061",
+      "title": "Who the Volas Fish-Shaped Scraper Is For",
+      "handle": "who-the-fish-scraper-is-for",
+      "isPublished": true,
+      "tags": [
+        "Best sellers",
+        "buying guide",
+        "default variant",
+        "honest listing",
+        "kitchen tool",
+        "New Arrivals",
+        "product guide",
+        "stainless scaler",
+        "Volas scraper",
+        "who needs a fish scraper"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0066_Vostara_Creative_Fish_Shaped_Scale_Scraper_a7efa7cb-6ebe-498e-bc71-56ce938a58ec.jpg?v=1789314910",
+        "altText": "Green fish-shaped scraper with a metal blade in a slot on the body"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

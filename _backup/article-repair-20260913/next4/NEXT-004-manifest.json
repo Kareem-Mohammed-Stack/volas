@@ -1,0 +1,965 @@
+{
+  "batch_id": "NEXT-004",
+  "country": "United Kingdom",
+  "language": "English",
+  "currency": "GBP",
+  "research_date": "2026-09-13",
+  "blocked": [
+    {
+      "handle": "sollora-rainbow-teenie-stress-relief-ball",
+      "reason": "First image is third-party branded packaging; not used to fill the 50."
+    }
+  ],
+  "articles": [
+    {
+      "file": "next4-01.json",
+      "title": "What One-Touch Operation Means on the Volas Foot Pad",
+      "handle": "what-one-touch-foot-pad-means",
+      "product": "sollora-ems-foot-massage-pad-with-pulse-technology",
+      "slot": "4",
+      "tags": [
+        "one-touch foot pad",
+        "EMS foot pad",
+        "Volas foot pad",
+        "easy operation",
+        "pulse pad",
+        "buying guide",
+        "default variant",
+        "listed controls",
+        "home foot pad",
+        "product guide"
+      ]
+    },
+    {
+      "file": "next4-02.json",
+      "title": "What Portable Home Therapy Means on This Foot Pad Listing",
+      "handle": "what-home-therapy-foot-pad-means",
+      "product": "sollora-ems-foot-massage-pad-with-pulse-technology",
+      "slot": "5",
+      "tags": [
+        "home therapy listing",
+        "portable foot pad",
+        "Volas foot pad",
+        "EMS pad",
+        "honest listing",
+        "buying guide",
+        "not a medical device",
+        "pulse massage",
+        "default variant",
+        "product guide"
+      ]
+    },
+    {
+      "file": "next4-03.json",
+      "title": "Placing Your Feet on the Volas EMS Pad",
+      "handle": "placing-feet-on-ems-pad",
+      "product": "sollora-ems-foot-massage-pad-with-pulse-technology",
+      "slot": "6",
+      "tags": [
+        "place feet on pad",
+        "EMS foot pad use",
+        "Volas foot pad",
+        "foot outlines",
+        "how-to",
+        "one-touch pad",
+        "home foot pad",
+        "pulse pad",
+        "default variant",
+        "product guide"
+      ]
+    },
+    {
+      "file": "next4-04.json",
+      "title": "What Pulse Massage Means on the Volas Foot Pad",
+      "handle": "what-pulse-massage-foot-pad-means",
+      "product": "sollora-ems-foot-massage-pad-with-pulse-technology",
+      "slot": "7",
+      "tags": [
+        "pulse massage pad",
+        "acupressure listing",
+        "Volas foot pad",
+        "EMS microcurrent",
+        "honest listing",
+        "buying guide",
+        "foot stimulation wording",
+        "default variant",
+        "home pad",
+        "product guide"
+      ]
+    },
+    {
+      "file": "next4-05.json",
+      "title": "What the Volas EMS Foot Pad Listing Does Not Specify",
+      "handle": "what-ems-foot-pad-listing-omits",
+      "product": "sollora-ems-foot-massage-pad-with-pulse-technology",
+      "slot": "8",
+      "tags": [
+        "foot pad specifications",
+        "missing EMS details",
+        "Volas foot pad",
+        "buying checklist",
+        "honest listing",
+        "default variant",
+        "one-touch pad",
+        "pulse listing",
+        "home use",
+        "product guide"
+      ]
+    },
+    {
+      "file": "next4-06.json",
+      "title": "Using the Volas Foot Pad at Home",
+      "handle": "using-ems-foot-pad-at-home",
+      "product": "sollora-ems-foot-massage-pad-with-pulse-technology",
+      "slot": "9",
+      "tags": [
+        "home foot pad",
+        "use EMS pad",
+        "Volas foot pad",
+        "how-to",
+        "seated use",
+        "one-touch",
+        "portable pad",
+        "buying guide",
+        "default variant",
+        "product guide"
+      ]
+    },
+    {
+      "file": "next4-07.json",
+      "title": "Who Should Treat the Volas Foot Pad as a Weak Fit",
+      "handle": "when-ems-foot-pad-is-a-weak-fit",
+      "product": "sollora-ems-foot-massage-pad-with-pulse-technology",
+      "slot": "10",
+      "tags": [
+        "EMS pad limits",
+        "who should skip",
+        "Volas foot pad",
+        "buying guide",
+        "honest listing",
+        "missing programmes",
+        "default variant",
+        "home therapy wording",
+        "product guide",
+        "consumer pad"
+      ]
+    },
+    {
+      "file": "next4-08.json",
+      "title": "What the Volas Walking Pillow Listing Actually Says",
+      "handle": "what-walking-pillow-listing-says",
+      "product": "sollora-infant-anti-fall-head-protection-pillow",
+      "slot": "1",
+      "tags": [
+        "walking pillow",
+        "toddler head pad",
+        "Volas walking pillow",
+        "adjustable straps",
+        "learning to walk",
+        "cartoon pillow",
+        "honest listing",
+        "buying guide",
+        "default variant",
+        "product guide"
+      ]
+    },
+    {
+      "file": "next4-09.json",
+      "title": "What the Volas Walking Pillow Photos Show",
+      "handle": "what-walking-pillow-photos-show",
+      "product": "sollora-infant-anti-fall-head-protection-pillow",
+      "slot": "2",
+      "tags": [
+        "walking pillow photo",
+        "turtle head pad",
+        "Volas walking pillow",
+        "what it looks like",
+        "cartoon style",
+        "buying visual",
+        "wearable pad",
+        "default variant",
+        "honest photo",
+        "product guide"
+      ]
+    },
+    {
+      "file": "next4-10.json",
+      "title": "How the Adjustable Straps Are Listed on the Walking Pillow",
+      "handle": "walking-pillow-adjustable-straps",
+      "product": "sollora-infant-anti-fall-head-protection-pillow",
+      "slot": "3",
+      "tags": [
+        "adjustable walking pillow",
+        "snug fit straps",
+        "Volas walking pillow",
+        "toddler pad",
+        "how-to",
+        "listed straps",
+        "buying guide",
+        "default variant",
+        "wearable pillow",
+        "product guide"
+      ]
+    },
+    {
+      "file": "next4-11.json",
+      "title": "Anti-Fall Wording Is Not a Safety Guarantee",
+      "handle": "walking-pillow-not-a-safety-guarantee",
+      "product": "sollora-infant-anti-fall-head-protection-pillow",
+      "slot": "4",
+      "tags": [
+        "anti-fall listing",
+        "not a guarantee",
+        "Volas walking pillow",
+        "honest listing",
+        "toddler pad",
+        "buying caution",
+        "supervise walking",
+        "default variant",
+        "head pad",
+        "product guide"
+      ]
+    },
+    {
+      "file": "next4-12.json",
+      "title": "This Volas Pillow Is Not Listed as a Sleep Cushion",
+      "handle": "walking-pillow-not-a-sleep-cushion",
+      "product": "sollora-infant-anti-fall-head-protection-pillow",
+      "slot": "5",
+      "tags": [
+        "not a sleep pillow",
+        "walking pad not crib",
+        "Volas walking pillow",
+        "learning to walk",
+        "honest listing",
+        "toddler wearable",
+        "buying caution",
+        "default variant",
+        "head and back pad",
+        "product guide"
+      ]
+    },
+    {
+      "file": "next4-13.json",
+      "title": "Who the Volas Walking Pillow Is For",
+      "handle": "who-the-walking-pillow-is-for",
+      "product": "sollora-infant-anti-fall-head-protection-pillow",
+      "slot": "6",
+      "tags": [
+        "who needs a walking pillow",
+        "toddler head pad",
+        "Volas walking pillow",
+        "buying guide",
+        "learning to walk",
+        "adjustable straps",
+        "default variant",
+        "honest listing",
+        "cartoon pad",
+        "product guide"
+      ]
+    },
+    {
+      "file": "next4-14.json",
+      "title": "What Cartoon Styles Means on the Volas Walking Pillow",
+      "handle": "walking-pillow-cartoon-styles",
+      "product": "sollora-infant-anti-fall-head-protection-pillow",
+      "slot": "7",
+      "tags": [
+        "cartoon walking pillow",
+        "turtle pillow",
+        "Volas walking pillow",
+        "listed styles",
+        "default variant",
+        "buying guide",
+        "toddler pad",
+        "honest listing",
+        "wearable pillow",
+        "product guide"
+      ]
+    },
+    {
+      "file": "next4-15.json",
+      "title": "What the Volas Walking Pillow Listing Does Not Specify",
+      "handle": "what-walking-pillow-listing-omits",
+      "product": "sollora-infant-anti-fall-head-protection-pillow",
+      "slot": "8",
+      "tags": [
+        "walking pillow specifications",
+        "missing pillow size",
+        "Volas walking pillow",
+        "buying checklist",
+        "honest listing",
+        "default variant",
+        "adjustable straps",
+        "toddler pad",
+        "listed fabric",
+        "product guide"
+      ]
+    },
+    {
+      "file": "next4-16.json",
+      "title": "The Listed Fabric on the Volas Walking Pillow",
+      "handle": "walking-pillow-listed-fabric",
+      "product": "sollora-infant-anti-fall-head-protection-pillow",
+      "slot": "9",
+      "tags": [
+        "lightweight walking pillow",
+        "airy fabric listing",
+        "Volas walking pillow",
+        "comfortable pad",
+        "buying guide",
+        "toddler wearable",
+        "default variant",
+        "listed material",
+        "cartoon pillow",
+        "product guide"
+      ]
+    },
+    {
+      "file": "next4-17.json",
+      "title": "Putting the Volas Walking Pillow On for a Walk",
+      "handle": "how-to-put-on-walking-pillow",
+      "product": "sollora-infant-anti-fall-head-protection-pillow",
+      "slot": "10",
+      "tags": [
+        "put on walking pillow",
+        "fit toddler pad",
+        "Volas walking pillow",
+        "how-to",
+        "adjustable straps",
+        "supervise walking",
+        "cartoon pad",
+        "default variant",
+        "learning to walk",
+        "product guide"
+      ]
+    },
+    {
+      "file": "next4-18.json",
+      "title": "How to Use the Volas Slow-Feeding Pet Bowl",
+      "handle": "how-to-use-three-layer-slow-feeder",
+      "product": "sollora-three-layer-slow-feeding-pet-bowl",
+      "slot": "1",
+      "tags": [
+        "slow feeder bowl",
+        "how to use a slow feeder",
+        "Volas pet bowl",
+        "Pets collection",
+        "food-grade PP",
+        "interactive feeding",
+        "default variant",
+        "buying guide",
+        "mealtime bowl",
+        "product guide"
+      ]
+    },
+    {
+      "file": "next4-19.json",
+      "title": "Three-Layer Listing vs the Volas Feeder Photo",
+      "handle": "three-layer-bowl-vs-photo",
+      "product": "sollora-three-layer-slow-feeding-pet-bowl",
+      "slot": "2",
+      "tags": [
+        "three-layer feeder",
+        "slow feeder photo",
+        "Volas pet bowl",
+        "Pets collection",
+        "honest listing",
+        "puzzle feeder",
+        "buying visual",
+        "default variant",
+        "what you get",
+        "product guide"
+      ]
+    },
+    {
+      "file": "next4-20.json",
+      "title": "What Food-Grade PP Means on the Volas Pet Bowl",
+      "handle": "what-food-grade-pp-bowl-means",
+      "product": "sollora-three-layer-slow-feeding-pet-bowl",
+      "slot": "3",
+      "tags": [
+        "food-grade PP",
+        "PP pet bowl",
+        "Volas pet bowl",
+        "Pets collection",
+        "plastic feeder",
+        "material listing",
+        "buying guide",
+        "slow feeder",
+        "default variant",
+        "product guide"
+      ]
+    },
+    {
+      "file": "next4-21.json",
+      "title": "Digestion and Safer Eating Are Listing Copy",
+      "handle": "slow-feeder-digestion-listing-copy",
+      "product": "sollora-three-layer-slow-feeding-pet-bowl",
+      "slot": "4",
+      "tags": [
+        "slow feeder digestion",
+        "safer eating listing",
+        "Volas pet bowl",
+        "Pets collection",
+        "honest listing",
+        "buying guide",
+        "interactive feeding",
+        "default variant",
+        "mealtime",
+        "product guide"
+      ]
+    },
+    {
+      "file": "next4-22.json",
+      "title": "How to Clean the Listed Simple-to-Clean Bowl",
+      "handle": "how-to-clean-slow-feeder-bowl",
+      "product": "sollora-three-layer-slow-feeding-pet-bowl",
+      "slot": "5",
+      "tags": [
+        "clean a slow feeder",
+        "wash pet bowl",
+        "Volas pet bowl",
+        "Pets collection",
+        "simple to clean",
+        "PP plastic",
+        "how-to",
+        "default variant",
+        "food-grade bowl",
+        "product guide"
+      ]
+    },
+    {
+      "file": "next4-23.json",
+      "title": "Who the Volas Slow-Feeding Bowl Is For",
+      "handle": "who-the-slow-feeder-bowl-is-for",
+      "product": "sollora-three-layer-slow-feeding-pet-bowl",
+      "slot": "6",
+      "tags": [
+        "who needs a slow feeder",
+        "Volas pet bowl",
+        "Pets collection",
+        "buying guide",
+        "puzzle feeder",
+        "default variant",
+        "food-grade PP",
+        "honest listing",
+        "mealtime",
+        "product guide"
+      ]
+    },
+    {
+      "file": "next4-24.json",
+      "title": "Volas Slow-Feeder Bowl or Lick Pad: Which Listing Matches",
+      "handle": "slow-feeder-bowl-or-lick-pad",
+      "product": "sollora-three-layer-slow-feeding-pet-bowl",
+      "slot": "7",
+      "tags": [
+        "slow feeder vs lick mat",
+        "PP bowl or silicone pad",
+        "Volas pet bowl",
+        "Pets collection",
+        "buying comparison",
+        "puzzle feeder",
+        "mealtime",
+        "default variant",
+        "food-grade PP",
+        "product guide"
+      ]
+    },
+    {
+      "file": "next4-25.json",
+      "title": "What the Volas Slow-Feeder Listing Does Not Specify",
+      "handle": "what-slow-feeder-bowl-listing-omits",
+      "product": "sollora-three-layer-slow-feeding-pet-bowl",
+      "slot": "8",
+      "tags": [
+        "slow feeder specifications",
+        "missing bowl size",
+        "Volas pet bowl",
+        "Pets collection",
+        "buying checklist",
+        "honest listing",
+        "default variant",
+        "PP feeder",
+        "three-level listing",
+        "product guide"
+      ]
+    },
+    {
+      "file": "next4-26.json",
+      "title": "What Compact and Stable Means on the Volas Feeder",
+      "handle": "what-compact-stable-feeder-means",
+      "product": "sollora-three-layer-slow-feeding-pet-bowl",
+      "slot": "9",
+      "tags": [
+        "compact pet bowl",
+        "stable slow feeder",
+        "Volas pet bowl",
+        "Pets collection",
+        "listed stability",
+        "buying guide",
+        "default variant",
+        "PP tray",
+        "mealtime",
+        "product guide"
+      ]
+    },
+    {
+      "file": "next4-27.json",
+      "title": "Using the Volas Feeder for Mealtime Enrichment",
+      "handle": "slow-feeder-for-mealtime-enrichment",
+      "product": "sollora-three-layer-slow-feeding-pet-bowl",
+      "slot": "10",
+      "tags": [
+        "interactive slow feeding",
+        "mealtime enrichment",
+        "Volas pet bowl",
+        "Pets collection",
+        "how-to",
+        "puzzle feeder",
+        "mental stimulation listing",
+        "default variant",
+        "food-grade PP",
+        "product guide"
+      ]
+    },
+    {
+      "file": "next4-28.json",
+      "title": "How to Wear the Volas Posture Corrector",
+      "handle": "how-to-wear-volas-posture-corrector",
+      "product": "sollora-posture-corrector",
+      "slot": "1",
+      "tags": [
+        "how to wear a posture corrector",
+        "Volas posture corrector",
+        "adjustable straps",
+        "X-back strap",
+        "daily wear",
+        "vibration reminder",
+        "buying guide",
+        "default variant",
+        "how-to",
+        "product guide"
+      ]
+    },
+    {
+      "file": "next4-29.json",
+      "title": "What Vibration Reminders Mean on the Volas Posture Strap",
+      "handle": "what-posture-vibration-reminders-mean",
+      "product": "sollora-posture-corrector",
+      "slot": "2",
+      "tags": [
+        "vibration posture strap",
+        "posture reminder",
+        "Volas posture corrector",
+        "intelligent vibration",
+        "buying guide",
+        "default variant",
+        "listed feature",
+        "daily wear",
+        "honest listing",
+        "product guide"
+      ]
+    },
+    {
+      "file": "next4-30.json",
+      "title": "Spinal Alignment Wording Is Not a Treatment Claim",
+      "handle": "posture-corrector-not-a-treatment",
+      "product": "sollora-posture-corrector",
+      "slot": "3",
+      "tags": [
+        "not a treatment",
+        "spinal alignment listing",
+        "Volas posture corrector",
+        "honest listing",
+        "buying caution",
+        "adjustable strap",
+        "default variant",
+        "vibration strap",
+        "daily wear",
+        "product guide"
+      ]
+    },
+    {
+      "file": "next4-31.json",
+      "title": "Adjustable Straps on the Volas Posture Corrector",
+      "handle": "posture-corrector-adjustable-straps",
+      "product": "sollora-posture-corrector",
+      "slot": "4",
+      "tags": [
+        "adjustable posture strap",
+        "secure fit listing",
+        "Volas posture corrector",
+        "how-to",
+        "X-back",
+        "buying guide",
+        "default variant",
+        "daily wear",
+        "listed straps",
+        "product guide"
+      ]
+    },
+    {
+      "file": "next4-32.json",
+      "title": "What CE Certified Means on This Posture Listing",
+      "handle": "what-ce-certified-posture-listing-means",
+      "product": "sollora-posture-corrector",
+      "slot": "5",
+      "tags": [
+        "CE certified listing",
+        "posture strap CE",
+        "Volas posture corrector",
+        "honest listing",
+        "buying guide",
+        "default variant",
+        "listed safety wording",
+        "daily wear",
+        "adjustable strap",
+        "product guide"
+      ]
+    },
+    {
+      "file": "next4-33.json",
+      "title": "Who the Volas Posture Corrector Is For",
+      "handle": "who-the-posture-corrector-is-for",
+      "product": "sollora-posture-corrector",
+      "slot": "6",
+      "tags": [
+        "who needs a posture strap",
+        "Volas posture corrector",
+        "buying guide",
+        "vibration reminder",
+        "adjustable straps",
+        "default variant",
+        "daily wear",
+        "honest listing",
+        "X-back strap",
+        "product guide"
+      ]
+    },
+    {
+      "file": "next4-34.json",
+      "title": "What the Volas Posture Corrector Photo Shows",
+      "handle": "what-posture-corrector-photo-shows",
+      "product": "sollora-posture-corrector",
+      "slot": "7",
+      "tags": [
+        "posture strap photo",
+        "pink posture corrector",
+        "Volas posture corrector",
+        "X-back photo",
+        "buying visual",
+        "default variant",
+        "vibration pod",
+        "what it looks like",
+        "daily wear",
+        "product guide"
+      ]
+    },
+    {
+      "file": "next4-35.json",
+      "title": "What the Volas Posture Corrector Listing Omits",
+      "handle": "what-posture-corrector-listing-omits",
+      "product": "sollora-posture-corrector",
+      "slot": "8",
+      "tags": [
+        "posture corrector specifications",
+        "missing strap size",
+        "Volas posture corrector",
+        "buying checklist",
+        "honest listing",
+        "default variant",
+        "adjustable straps",
+        "CE listing",
+        "vibration strap",
+        "product guide"
+      ]
+    },
+    {
+      "file": "next4-36.json",
+      "title": "Daily Wear Language on the Volas Posture Strap",
+      "handle": "posture-corrector-daily-wear",
+      "product": "sollora-posture-corrector",
+      "slot": "9",
+      "tags": [
+        "daily wear posture strap",
+        "breathable corrector",
+        "Volas posture corrector",
+        "lightweight strap",
+        "buying guide",
+        "how-to",
+        "default variant",
+        "adjustable fit",
+        "listed comfort",
+        "product guide"
+      ]
+    },
+    {
+      "file": "next4-37.json",
+      "title": "Lightweight and Breathable on This Posture Listing",
+      "handle": "posture-corrector-lightweight-breathable",
+      "product": "sollora-posture-corrector",
+      "slot": "10",
+      "tags": [
+        "lightweight posture strap",
+        "breathable listing",
+        "Volas posture corrector",
+        "material wording",
+        "buying guide",
+        "default variant",
+        "daily wear",
+        "X-back",
+        "honest listing",
+        "product guide"
+      ]
+    },
+    {
+      "file": "next4-38.json",
+      "title": "How to Use the Volas Hand Massager",
+      "handle": "how-to-use-volas-hand-massager",
+      "product": "sollora-hand-massager-with-heating-and-air-wave-technology",
+      "slot": "1",
+      "tags": [
+        "how to use a hand massager",
+        "Volas hand massager",
+        "heated hand massager",
+        "air wave massager",
+        "Electrics",
+        "portable massager",
+        "buying guide",
+        "default variant",
+        "how-to",
+        "product guide"
+      ]
+    },
+    {
+      "file": "next4-39.json",
+      "title": "What Soothing Warmth Means on the Volas Hand Massager",
+      "handle": "what-hand-massager-warmth-means",
+      "product": "sollora-hand-massager-with-heating-and-air-wave-technology",
+      "slot": "2",
+      "tags": [
+        "heated hand massager",
+        "soothing warmth",
+        "Volas hand massager",
+        "Electrics",
+        "listed heat",
+        "buying guide",
+        "default variant",
+        "air wave",
+        "portable massager",
+        "product guide"
+      ]
+    },
+    {
+      "file": "next4-40.json",
+      "title": "What Air-Pressure Massage Means on This Listing",
+      "handle": "what-air-pressure-hand-massager-means",
+      "product": "sollora-hand-massager-with-heating-and-air-wave-technology",
+      "slot": "3",
+      "tags": [
+        "air pressure massager",
+        "air wave hand massager",
+        "Volas hand massager",
+        "Electrics",
+        "listed massage",
+        "buying guide",
+        "default variant",
+        "relaxing relief wording",
+        "portable",
+        "product guide"
+      ]
+    },
+    {
+      "file": "next4-41.json",
+      "title": "What Various Settings Means on the Volas Hand Massager",
+      "handle": "hand-massager-various-settings",
+      "product": "sollora-hand-massager-with-heating-and-air-wave-technology",
+      "slot": "4",
+      "tags": [
+        "hand massager settings",
+        "personalised massage",
+        "Volas hand massager",
+        "Electrics",
+        "listed modes",
+        "buying guide",
+        "default variant",
+        "three buttons photo",
+        "portable massager",
+        "product guide"
+      ]
+    },
+    {
+      "file": "next4-42.json",
+      "title": "Using the Volas Hand Massager as a Portable Device",
+      "handle": "portable-hand-massager-travel",
+      "product": "sollora-hand-massager-with-heating-and-air-wave-technology",
+      "slot": "5",
+      "tags": [
+        "portable hand massager",
+        "travel massager",
+        "Volas hand massager",
+        "Electrics",
+        "compact design",
+        "buying guide",
+        "default variant",
+        "how-to",
+        "listed travel",
+        "product guide"
+      ]
+    },
+    {
+      "file": "next4-43.json",
+      "title": "Who the Volas Hand Massager Is For",
+      "handle": "who-the-hand-massager-is-for",
+      "product": "sollora-hand-massager-with-heating-and-air-wave-technology",
+      "slot": "6",
+      "tags": [
+        "who needs a hand massager",
+        "Volas hand massager",
+        "Electrics",
+        "buying guide",
+        "heated massager",
+        "air wave",
+        "default variant",
+        "portable",
+        "honest listing",
+        "product guide"
+      ]
+    },
+    {
+      "file": "next4-44.json",
+      "title": "What the Volas Hand Massager Photo Shows",
+      "handle": "what-hand-massager-photo-shows",
+      "product": "sollora-hand-massager-with-heating-and-air-wave-technology",
+      "slot": "7",
+      "tags": [
+        "hand massager photo",
+        "what it looks like",
+        "Volas hand massager",
+        "Electrics",
+        "cream massager",
+        "three buttons",
+        "buying visual",
+        "default variant",
+        "portable shell",
+        "product guide"
+      ]
+    },
+    {
+      "file": "next4-45.json",
+      "title": "What the Volas Hand Massager Listing Omits",
+      "handle": "what-hand-massager-listing-omits",
+      "product": "sollora-hand-massager-with-heating-and-air-wave-technology",
+      "slot": "8",
+      "tags": [
+        "hand massager specifications",
+        "missing massager details",
+        "Volas hand massager",
+        "Electrics",
+        "buying checklist",
+        "honest listing",
+        "default variant",
+        "air wave",
+        "portable",
+        "product guide"
+      ]
+    },
+    {
+      "file": "next4-46.json",
+      "title": "Tension and Fatigue Wording on the Hand Massager Page",
+      "handle": "hand-massager-tension-wording",
+      "product": "sollora-hand-massager-with-heating-and-air-wave-technology",
+      "slot": "9",
+      "tags": [
+        "hand tension listing",
+        "everyday fatigue wording",
+        "Volas hand massager",
+        "Electrics",
+        "honest listing",
+        "buying guide",
+        "not a treatment",
+        "default variant",
+        "heated massager",
+        "product guide"
+      ]
+    },
+    {
+      "file": "next4-47.json",
+      "title": "Using the Volas Hand Massager Day to Day",
+      "handle": "using-hand-massager-day-to-day",
+      "product": "sollora-hand-massager-with-heating-and-air-wave-technology",
+      "slot": "10",
+      "tags": [
+        "everyday hand massager",
+        "use a hand massager",
+        "Volas hand massager",
+        "Electrics",
+        "how-to",
+        "portable",
+        "warmth listing",
+        "air pressure",
+        "default variant",
+        "product guide"
+      ]
+    },
+    {
+      "file": "next4-48.json",
+      "title": "What the Volas Portable Juicer Cup Listing Says",
+      "handle": "what-portable-juicer-cup-listing-says",
+      "product": "sollora-mini-usb-rechargeable-portable-juicer-cup",
+      "slot": "1",
+      "tags": [
+        "portable juicer cup",
+        "USB blender cup",
+        "Volas juicer",
+        "400ml blender",
+        "18000 RPM",
+        "food-safe cup",
+        "buying guide",
+        "default variant",
+        "personal blender",
+        "product guide"
+      ]
+    },
+    {
+      "file": "next4-49.json",
+      "title": "What the Volas Juicer Cup Photos Show",
+      "handle": "what-juicer-cup-photos-show",
+      "product": "sollora-mini-usb-rechargeable-portable-juicer-cup",
+      "slot": "2",
+      "tags": [
+        "juicer cup photo",
+        "portable blender photo",
+        "Volas juicer",
+        "what it looks like",
+        "loop lid bottle",
+        "buying visual",
+        "default variant",
+        "400ml listing",
+        "USB cup",
+        "product guide"
+      ]
+    },
+    {
+      "file": "next4-50.json",
+      "title": "Who the Volas Portable Juicer Cup Is For",
+      "handle": "who-the-portable-juicer-cup-is-for",
+      "product": "sollora-mini-usb-rechargeable-portable-juicer-cup",
+      "slot": "3",
+      "tags": [
+        "who needs a juicer cup",
+        "portable blender cup",
+        "Volas juicer",
+        "USB rechargeable",
+        "400ml cup",
+        "buying guide",
+        "default variant",
+        "personal blender",
+        "listed RPM",
+        "product guide"
+      ]
+    }
+  ]
+}

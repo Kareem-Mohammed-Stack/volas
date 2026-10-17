@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010520097117",
+      "title": "How to Start Play With the Volas Fishing Game",
+      "handle": "how-to-start-magnetic-fishing-game",
+      "isPublished": true,
+      "tags": [
+        "buying guide",
+        "default variant",
+        "how to play fishing game",
+        "how-to",
+        "kids game",
+        "ocean toy",
+        "product guide",
+        "start magnetic fishing",
+        "supervise play",
+        "Volas fishing game"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0002_a6df4ab2-854a-48a8-b506-281a53d09966.jpg?v=1789314969",
+        "altText": "Round blue tub with a white handle labelled fishing game"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

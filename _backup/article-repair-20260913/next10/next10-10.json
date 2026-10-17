@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "Glow-in-the-Dark Wording on the Beads",
+    "handle": "luminous-beads-glow-in-the-dark",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "Enchanting glow-in-the-dark effect is listing copy. Charge time is not published.",
+    "tags": [
+      "glow in the dark beads",
+      "luminous bead effect",
+      "Volas craft beads",
+      "listed glow",
+      "buying guide",
+      "default variant",
+      "honest listing",
+      "DIY kit",
+      "how-to",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0016_Gemini_Generated_Image_mkizlrmkizlrmkiz.jpg?v=1788437909",
+      "altText": "Open purple bead case with colourful beads and sample figures"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/luminous-magic-beads-diy-educational-craft\">Volas Luminous Magic Beads DIY Educational Craft</a> listing includes an enchanting glow-in-the-dark effect.</p>\n<p>Enchanting is listing copy. The first photo is in daylight. This article will not invent a charge time or a colour of glow.</p>\n<p>Read the <a href=\"https://www.volas.net/products/luminous-magic-beads-diy-educational-craft\">Volas beads listing</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492632572253"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "luminous-magic-beads-diy-educational-craft"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "3"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "glow in the dark craft beads"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-010"
+      }
+    ]
+  }
+}

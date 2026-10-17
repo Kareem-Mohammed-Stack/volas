@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010524455261",
+      "title": "Waterproof Wet and Dry Use on the Brush",
+      "handle": "waterproof-electric-cleaning-brush",
+      "isPublished": true,
+      "tags": [
+        "bathroom brush",
+        "buying guide",
+        "default variant",
+        "Electrics",
+        "honest listing",
+        "listed waterproof",
+        "product guide",
+        "Volas cleaning brush",
+        "waterproof cleaning brush",
+        "wet and dry scrubber"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0014_03c9c839-f7ce-4bdf-8be0-1f5b3ba3d0bf.jpg?v=1789316539",
+        "altText": "White electric cleaning brush with pole attachments and a row of brush heads"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

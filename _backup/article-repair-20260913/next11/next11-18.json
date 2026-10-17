@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "What the Neck Pillow Listing Says",
+    "handle": "what-neck-pillow-listing-says",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "The listing says ergonomic neck support, memory foam, adjustable height, heating and massage, and use at home, office and travel.",
+    "tags": [
+      "heating neck pillow",
+      "memory foam neck pillow",
+      "Volas neck pillow",
+      "Best sellers",
+      "adjustable pillow",
+      "buying guide",
+      "default variant",
+      "listed massage",
+      "travel pillow",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0026_Vostora_Adjustable_Heating_Massage_Neck_Pillow_with_Memory_Foam.jpg?v=1788433487",
+      "altText": "Grey contour neck pillow with an orange honeycomb panel"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/vostora-adjustable-heating-massage-neck-pillow-with-memory-foam\">Volas Adjustable Heating Massage Neck Pillow with Memory Foam</a> listing says ergonomic neck and cervical support, soft memory foam, adjustable height, heating and massage for relaxing comfort, and use for home, office and travel. It is in Best sellers.</p>\n<p>Relaxing is listing copy, not a result here. The first photo is a grey contour pillow with an orange honeycomb panel.</p>\n<p>See the <a href=\"https://www.volas.net/products/vostora-adjustable-heating-massage-neck-pillow-with-memory-foam\">Volas neck pillow page</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492634145117"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "vostora-adjustable-heating-massage-neck-pillow-with-memory-foam"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "1"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "adjustable heating massage neck pillow"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-011"
+      }
+    ]
+  }
+}

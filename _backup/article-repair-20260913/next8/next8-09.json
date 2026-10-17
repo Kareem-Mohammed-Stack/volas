@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "What the Maltose Toy Photos Show",
+    "handle": "what-maltose-toy-photos-show",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "The first photo is a purple box with eight food-shaped toys printed on the lid. Pieces are not shown loose.",
+    "tags": [
+      "squishy box photo",
+      "what the set looks like",
+      "Volas stress toys",
+      "Pets",
+      "8-piece box",
+      "buying visual",
+      "default variant",
+      "honest photo",
+      "food-shaped toys",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0049_Vostara_Piece_Maltose_Stress_Relief_Toys_Set.jpg?v=1788439743",
+      "altText": "Purple gift box labelled squishy giftbox with eight food-shaped toys on the lid"
+    },
+    "body": "<p>The first <a href=\"https://www.volas.net/products/piece-maltose-stress-relief-toys-set\">Volas Piece Maltose Stress Relief Toys Set</a> photo shows a closed purple box. The lid art includes cheese, a cube, a bun, an apple, a paw and other small shapes.</p>\n<p>Those pictures are box art. This article will not invent the exact pieces in the tray. Pets is an odd collection for a human toy set; shop the title and the photo.</p>\n<p>Look at the <a href=\"https://www.volas.net/products/piece-maltose-stress-relief-toys-set\">Volas set images</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492630311261"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "piece-maltose-stress-relief-toys-set"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "2"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "squishy gift box photo"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-008"
+      }
+    ]
+  }
+}

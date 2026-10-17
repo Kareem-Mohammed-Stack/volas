@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "Indoor and Outdoor Use on the Stool Listing",
+    "handle": "folding-stool-indoor-and-outdoor",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "The listing says it is ideal for indoor and outdoor activities. Weatherproofing is not published.",
+    "tags": [
+      "outdoor folding stool",
+      "indoor portable stool",
+      "Volas stool",
+      "listed use",
+      "buying guide",
+      "default variant",
+      "telescopic seat",
+      "honest listing",
+      "camping stool",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0000s_0014_281d1cfbc36899fdd93f70c019a10f4d.jpg?v=1788454099",
+      "altText": "Cream telescopic folding stool with a black carry strap"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/medieval-style-rabbit-family-figurine\">Volas Portable Adjustable Telescopic Folding Stool</a> listing says it is ideal for indoor and outdoor activities.</p>\n<p>Outdoor is listing copy, not a rain rating. Keep the lattice dry if a card does not say it can sit in wet grass. The photo is a cream plastic-looking column.</p>\n<p>See the <a href=\"https://www.volas.net/products/medieval-style-rabbit-family-figurine\">Volas stool</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492630212957"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "medieval-style-rabbit-family-figurine"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "7"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "indoor outdoor folding stool"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-008"
+      }
+    ]
+  }
+}

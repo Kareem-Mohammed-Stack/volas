@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010513871197",
+      "title": "What Versatile Modes Means on the Volas Camera",
+      "handle": "volas-camera-versatile-modes",
+      "isPublished": true,
+      "tags": [
+        "buying guide",
+        "camera modes",
+        "Electrics",
+        "listed features",
+        "photo video modes",
+        "product guide",
+        "retro digital camera",
+        "steady shooting",
+        "versatile shooting",
+        "Volas camera"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0000s_0001_copy_1b57ff64-3024-4b9d-97e1-f5ca7fd625bf.jpg?v=1789312505",
+        "altText": "Yellow and black compact camera with a box, strap and paper on a studio stand"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

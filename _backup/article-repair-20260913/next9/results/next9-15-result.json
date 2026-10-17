@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010529304925",
+      "title": "Who the Faux Fur Coat Is For",
+      "handle": "who-the-girls-faux-fur-coat-is-for",
+      "isPublished": true,
+      "tags": [
+        "babies and toddlers",
+        "Best sellers",
+        "bunny hood",
+        "buying guide",
+        "Color option",
+        "faux fur",
+        "honest listing",
+        "product guide",
+        "Volas kids coat",
+        "who needs a toddler coat"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0064_Vostara_Girls_Faux_Fur_Hooded_Coat_672000e9-db06-49b3-b589-f74f425136e0.jpg?v=1789318753",
+        "altText": "Purple faux-fur toddler coat with a cream bunny-ear hood"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

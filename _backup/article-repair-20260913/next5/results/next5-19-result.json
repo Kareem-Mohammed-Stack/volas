@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010519802205",
+      "title": "What the Fishing Game Photos Show",
+      "handle": "what-fishing-game-photos-show",
+      "isPublished": true,
+      "tags": [
+        "buying visual",
+        "closed tub",
+        "default variant",
+        "fishing game photo",
+        "honest photo",
+        "kids game",
+        "ocean toy",
+        "product guide",
+        "Volas fishing game",
+        "what is in the tub"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0002_245a1556-abb3-40fa-bc4b-17896f7896d4.jpg?v=1789314938",
+        "altText": "Round blue tub with a white handle labelled fishing game"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

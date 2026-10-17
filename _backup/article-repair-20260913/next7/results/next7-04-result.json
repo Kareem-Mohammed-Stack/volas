@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010524127581",
+      "title": "Gel Polish Curing on the Nail Lamp Listing",
+      "handle": "led-nail-lamp-gel-polish-curing",
+      "isPublished": true,
+      "tags": [
+        "66 LEDs",
+        "buying guide",
+        "default variant",
+        "Electrics",
+        "gel polish lamp",
+        "LED curing lamp",
+        "listed curing",
+        "product guide",
+        "professional-grade listing",
+        "Volas nail lamp"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0059_Vostara_LED_Nail_Lamp_with_Red_Light_Technology_9d95b94d-5ecf-45de-ab28-304ff81e9d91.jpg?v=1789316492",
+        "altText": "Pink dome nail lamp with a digital display and lights under the rim"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

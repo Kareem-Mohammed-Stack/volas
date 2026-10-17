@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "How to Start Play With the Volas Fishing Game",
+    "handle": "how-to-start-magnetic-fishing-game",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "Open the tub, use the listed magnetic pieces, and stay with the child. No rule sheet is published.",
+    "tags": [
+      "how to play fishing game",
+      "start magnetic fishing",
+      "Volas fishing game",
+      "how-to",
+      "kids game",
+      "default variant",
+      "supervise play",
+      "ocean toy",
+      "buying guide",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0002_bf01b366-bd6e-45be-bafe-ed927868211f.jpg?v=1788444053",
+      "altText": "Round blue tub with a white handle labelled fishing game"
+    },
+    "body": "<p>If you buy the <a href=\"https://www.volas.net/products/sollora-wooden-magnetic-fishing-game-for-kids\">Volas Wooden Magnetic Fishing Game for Kids</a>, open the tub, set out whatever pieces are inside, and use the magnetic fishing idea from the listing.</p>\n<p>The page does not print rules or a timer. An adult should stay nearby. Put small pieces away after play.</p>\n<p>Open the <a href=\"https://www.volas.net/products/sollora-wooden-magnetic-fishing-game-for-kids\">Volas fishing game</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492628738397"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "sollora-wooden-magnetic-fishing-game-for-kids"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "9"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "how to play a fishing game"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-005"
+      }
+    ]
+  }
+}

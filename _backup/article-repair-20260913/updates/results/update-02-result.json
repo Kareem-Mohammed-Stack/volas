@@ -1,0 +1,31 @@
+{
+  "articleUpdate": {
+    "article": {
+      "id": "gid://shopify/Article/1010505515357",
+      "title": "How to Put the Volas Mattress Topper on Your Bed",
+      "handle": "how-to-put-on-a-mattress-topper",
+      "isPublished": true,
+      "tags": [
+        "bed setup",
+        "bedroom how-to",
+        "fitted sheet",
+        "how to put on a mattress topper",
+        "keep existing mattress",
+        "make the bed",
+        "quilted topper",
+        "Twin to California King",
+        "Volas Mattress Topper",
+        "White or Black topper"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/ChatGPT_Image_May_14_2026_04_38_14_PM_e8a89bb8-6520-488d-ab23-d366d6b5a322.png?v=1789309633",
+        "altText": "White quilted mattress topper on a light wood bed with two mint pillows"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides"
+      }
+    },
+    "userErrors": []
+  }
+}

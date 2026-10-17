@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010522751325",
+      "title": "Projection Versus the Still Photo",
+      "handle": "starry-sky-projection-versus-photo",
+      "isPublished": true,
+      "tags": [
+        "buying visual",
+        "cream units",
+        "default variant",
+        "Electrics",
+        "honest photo",
+        "New Arrivals",
+        "product guide",
+        "projection versus photo",
+        "starry sky still",
+        "Volas projector"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0027_Vostara_Rotating_Starry_Sky_Projection_Night_Light_0bbc30fd-23d5-492e-a499-c770ea133135.jpg?v=1789315820",
+        "altText": "Two cream round projectors with perforated tops on short legs"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

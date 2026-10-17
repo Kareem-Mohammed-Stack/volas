@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010525634909",
+      "title": "What the Folding Stool Listing Says",
+      "handle": "what-folding-stool-listing-says",
+      "isPublished": true,
+      "tags": [
+        "adjustable height",
+        "buying guide",
+        "default variant",
+        "foldable seat",
+        "folding stool",
+        "listed sturdy",
+        "portable stool",
+        "product guide",
+        "telescopic stool",
+        "Volas stool"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0000s_0014_281d1cfbc36899fdd93f70c019a10f4d.jpg?v=1789316698",
+        "altText": "Cream telescopic folding stool with a black carry strap"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

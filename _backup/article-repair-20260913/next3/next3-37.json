@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "Pairing the Listed Bluetooth Karaoke Speaker",
+    "handle": "pairing-volas-bluetooth-karaoke-speaker",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "The listing names Bluetooth. It does not publish pairing steps, a PIN or compatible phones.",
+    "tags": [
+      "pair Bluetooth speaker",
+      "connect karaoke speaker",
+      "Volas karaoke",
+      "Electrics",
+      "wireless pairing",
+      "how-to",
+      "portable speaker",
+      "listed Bluetooth",
+      "buying guide",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0048_d27a10ca-ecd9-402a-b515-d6fcd676abfe.jpg?v=1788445589",
+      "altText": "Small cream speaker with a tan handle beside a matching microphone"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/sollora-portable-bluetooth-karaoke-speaker-with-microphone\">Volas Portable Bluetooth Karaoke Speaker with Microphone</a> listing includes Bluetooth compatibility.</p>\n<p>Turn the speaker on using any in-box control, then pair from your phone’s Bluetooth list. The page does not name iOS, Android or a PIN. If pairing fails, the listing has no extra troubleshooting steps.</p>\n<p>Read the <a href=\"https://www.volas.net/products/sollora-portable-bluetooth-karaoke-speaker-with-microphone\">Volas karaoke listing</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492627853661"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "sollora-portable-bluetooth-karaoke-speaker-with-microphone"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "10"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "pair a Bluetooth karaoke speaker"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-003"
+      }
+    ]
+  }
+}

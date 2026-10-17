@@ -1,0 +1,31 @@
+{
+  "articleUpdate": {
+    "article": {
+      "id": "gid://shopify/Article/1010508595549",
+      "title": "How to Use the Volas Pet Chew Toy With Food Dispenser",
+      "handle": "how-to-use-pet-chew-toy-food-dispenser",
+      "isPublished": true,
+      "tags": [
+        "bite-resistant toy",
+        "dog chew toy",
+        "food dispenser toy",
+        "how to use",
+        "interactive chew",
+        "Pets collection",
+        "Red or Green",
+        "supervised play",
+        "treat dispenser toy",
+        "Volas pet chew toy"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0053_Vostara_Pet_Chew_Toy_with_Food_Dispenser_1a985cd6-8411-43d4-a63d-36bb84702e7f.jpg?v=1789309925",
+        "altText": "Treat-dispensing pet chew toy shown in the product studio photo"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides"
+      }
+    },
+    "userErrors": []
+  }
+}

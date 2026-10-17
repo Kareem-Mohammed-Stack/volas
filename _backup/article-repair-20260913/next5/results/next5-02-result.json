@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010519114077",
+      "title": "How USB Rechargeable Use Is Listed on the Juicer Cup",
+      "handle": "how-usb-juicer-cup-is-listed",
+      "isPublished": true,
+      "tags": [
+        "400ml",
+        "buying guide",
+        "cord-free blender",
+        "default variant",
+        "listed USB",
+        "portable cup",
+        "product guide",
+        "rechargeable blender cup",
+        "USB juicer cup",
+        "Volas juicer"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0057_Vostara_Mini_USB_Rechargeable_Portable_Juicer_Cup_495b0398-758a-4554-bc5c-26c39015eb7c.jpg?v=1789314859",
+        "altText": "Portable bottle blender with a cream base, loop lid and orange drink"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

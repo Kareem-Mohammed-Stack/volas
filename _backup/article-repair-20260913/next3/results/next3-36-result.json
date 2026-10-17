@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010515378525",
+      "title": "Using the Volas Karaoke Speaker as a Portable Set",
+      "handle": "using-portable-karaoke-speaker",
+      "isPublished": true,
+      "tags": [
+        "carry a karaoke speaker",
+        "default variant",
+        "Electrics",
+        "handled speaker",
+        "how-to",
+        "portable karaoke set",
+        "product guide",
+        "rechargeable speaker",
+        "Volas karaoke",
+        "wireless mic"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0048_a5c45fec-273e-4cf0-8fb0-0a859b530131.jpg?v=1789312957",
+        "altText": "Small cream speaker with a tan handle beside a matching microphone"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

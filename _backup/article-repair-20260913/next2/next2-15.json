@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "Who the Volas Smart Ring Is For",
+    "handle": "who-the-volas-smart-ring-is-for",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "It suits someone who wants a Black or Gold finger wearable with the listed wellness, Bluetooth and battery lines, and can accept missing size and app details.",
+    "tags": [
+      "who needs a smart ring",
+      "Volas Smart Ring",
+      "wearable shopper",
+      "everyday tracker",
+      "Electrics",
+      "accessories",
+      "Black Gold",
+      "wellness ring",
+      "buying guide",
+      "consumer wearable"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0011_Gemini_Generated_Image_lgrmadlgrmadlgrm.jpg?v=1788446100",
+      "altText": "Black and metallic smart rings standing on a studio podium"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/smart-ring\">Volas Smart Ring</a> is for someone who wants a ring-shaped wearable and can work from the short listing.</p>\n<p>It may suit you if Black or Gold is enough, and you want the listed wellness data, Bluetooth 5.3, 7–9 day battery and 5ATM line. It is a weaker fit if you need a published ring size, an app name or medical-grade accuracy.</p>\n<p>See the <a href=\"https://www.volas.net/products/smart-ring\">Volas Smart Ring</a> if that profile is you.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492627263837"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "smart-ring"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "8"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "who a smart ring is for"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-002"
+      }
+    ]
+  }
+}

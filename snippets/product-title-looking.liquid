@@ -1,0 +1,27 @@
+{% doc %}
+Renders a random “people are looking at this” line under the product title.
+@example
+{% render 'product-title-looking', product: product %}
+{% enddoc %}
+
+{%- assign looking_id = product.id | default: section.id -%}
+<p class="product__title-looking" data-looking-id="{{ looking_id }}">
+  <span class="product__title-looking-dot" aria-hidden="true"></span>
+  <span class="product__title-looking-count" id="product-looking-{{ looking_id }}">9</span>
+  people are looking at this!
+</p>
+<script>
+  (function () {
+    var el = document.getElementById('product-looking-{{ looking_id }}');
+    if (!el) return;
+    function nextCount() {
+      var min = 6;
+      var max = 15;
+      return Math.floor(Math.random() * (max - min + 1)) + min;
+    }
+    el.textContent = nextCount();
+    setInterval(function () {
+      el.textContent = nextCount();
+    }, 4000);
+  })();
+</script>

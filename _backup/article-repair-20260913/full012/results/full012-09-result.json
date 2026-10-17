@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010602606941",
+      "title": "What the Ice Mould Photo Shows",
+      "handle": "what-silicone-ice-mold-photos-show",
+      "isPublished": true,
+      "tags": [
+        "buying visual",
+        "default variant",
+        "honest photo",
+        "ice mould photo",
+        "inner compartments",
+        "mint cylinder",
+        "product guide",
+        "silicone",
+        "Volas ice mould",
+        "what the mould looks like"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0041_Vostara_Silicone_Ice_Cube_Mold_10dbc775-36c5-4313-a019-39e4850bc908.jpg?v=1789384213",
+        "altText": "Mint cylindrical silicone ice mould with inner compartments"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010523111773",
+      "title": "Lightweight Wear on the Volas Wrap",
+      "handle": "lightweight-heating-ankle-wrap",
+      "isPublished": true,
+      "tags": [
+        "Best sellers",
+        "buying guide",
+        "comfortable wear listing",
+        "default variant",
+        "electric wrap",
+        "honest listing",
+        "lightweight ankle wrap",
+        "listed weight",
+        "product guide",
+        "Volas ankle wrap"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0065_Vostara_Electric_Heating_Ankle_Protector_with_Vibration_Massage_and_Graphene_Technology_ea3d09f7-9174-42ca-b3ca-506ec119c7c1.jpg?v=1789315852",
+        "altText": "Dark grey wrap with a black control panel showing 38"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

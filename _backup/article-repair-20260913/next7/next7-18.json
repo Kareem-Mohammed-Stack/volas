@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "What the Hair-Washing Brush Listing Says",
+    "handle": "what-hair-washing-brush-listing-says",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "The listing says a relaxing scalp massage, flexible silicone bristles, shampoo-time cleansing and a non-slip handle.",
+    "tags": [
+      "hair washing brush",
+      "silicone scalp brush",
+      "Volas shampoo brush",
+      "Best sellers",
+      "non-slip handle",
+      "buying guide",
+      "default variant",
+      "shampoo comb",
+      "listed bristles",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0022_watermarked_img_4800252094613985457.jpg?v=1788441078",
+      "altText": "Three round silicone scalp brushes in yellow, beige and dark green"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/sollora-hair-washing-brush-and-shampoo-comb-1\">Volas Hair-washing brush and shampoo comb</a> listing says a relaxing scalp massage experience, flexible and gentle silicone bristles, thorough scalp cleansing during shampooing, a comfortable ergonomic non-slip handle and use for every hair type. It is in Best sellers.</p>\n<p>Relaxing is listing copy. The first photo is three round brushes in yellow, beige and dark green.</p>\n<p>See the <a href=\"https://www.volas.net/products/sollora-hair-washing-brush-and-shampoo-comb-1\">Volas shampoo brush page</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492629655901"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "sollora-hair-washing-brush-and-shampoo-comb-1"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "1"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "silicone hair washing brush"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-007"
+      }
+    ]
+  }
+}

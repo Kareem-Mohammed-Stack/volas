@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010529141085",
+      "title": "Purple, Pink, Red and White Coat Colours",
+      "handle": "girls-coat-color-options",
+      "isPublished": true,
+      "tags": [
+        "Best sellers",
+        "bunny hood",
+        "buying guide",
+        "coat Color options",
+        "faux fur",
+        "honest photo",
+        "listed Color",
+        "product guide",
+        "Purple Pink Red White",
+        "Volas kids coat"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0064_Vostara_Girls_Faux_Fur_Hooded_Coat_b356cd80-366c-4771-8e5e-8183aea414ef.jpg?v=1789318731",
+        "altText": "Purple faux-fur toddler coat with a cream bunny-ear hood"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010523046237",
+      "title": "Temperature Settings on the Ankle Protector",
+      "handle": "ankle-wrap-temperature-settings",
+      "isPublished": true,
+      "tags": [
+        "adjustable heat wrap",
+        "Best sellers",
+        "buying guide",
+        "default variant",
+        "display 38",
+        "electric wrap",
+        "listed settings",
+        "product guide",
+        "temperature ankle wrap",
+        "Volas ankle wrap"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0065_Vostara_Electric_Heating_Ankle_Protector_with_Vibration_Massage_and_Graphene_Technology_8659962d-1026-40a4-ba97-7cd11a6760b6.jpg?v=1789315843",
+        "altText": "Dark grey wrap with a black control panel showing 38"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

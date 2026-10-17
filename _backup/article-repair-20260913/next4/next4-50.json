@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "Who the Volas Portable Juicer Cup Is For",
+    "handle": "who-the-portable-juicer-cup-is-for",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "It may suit someone who wants a listed 400ml USB cup with a 6-blade 18,000 RPM line, and can accept missing charge time.",
+    "tags": [
+      "who needs a juicer cup",
+      "portable blender cup",
+      "Volas juicer",
+      "USB rechargeable",
+      "400ml cup",
+      "buying guide",
+      "default variant",
+      "personal blender",
+      "listed RPM",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0057_Vostara_Mini_USB_Rechargeable_Portable_Juicer_Cup.jpg?v=1788444160",
+      "altText": "Portable bottle blender with a cream base, loop lid and orange drink"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/sollora-mini-usb-rechargeable-portable-juicer-cup\">Volas Mini USB Rechargeable Portable Juicer Cup</a> may suit you if a 400ml USB cup and the listed 6-blade 18,000 RPM line are enough.</p>\n<p>It is a weaker fit if you need a published charge minute, a dishwasher mark or a spare cup. Those are not on the page. Food-safe materials are listed without a named plastic.</p>\n<p>Open the <a href=\"https://www.volas.net/products/sollora-mini-usb-rechargeable-portable-juicer-cup\">Volas juicer cup</a> if that profile is you.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492628574557"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "sollora-mini-usb-rechargeable-portable-juicer-cup"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "3"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "who a portable juicer cup is for"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-004"
+      }
+    ]
+  }
+}

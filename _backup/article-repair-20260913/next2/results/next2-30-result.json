@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010511642973",
+      "title": "How to Wear the Volas Woven Crossbody Design",
+      "handle": "how-to-wear-woven-crossbody-bag",
+      "isPublished": true,
+      "tags": [
+        "accessories",
+        "everyday bag",
+        "hands-free bag",
+        "how to wear a crossbody",
+        "how-to",
+        "lightweight bag",
+        "Volas woven bag",
+        "wear a bag",
+        "White Black Yellow Navy",
+        "woven crossbody bag"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0062_Vostara_Handmade_Woven_Crossbody_Bag_37171956-f815-4586-971a-cbd6e473ab19.jpg?v=1789310778",
+        "altText": "Small black crocheted handbag with a top handle on a studio stand"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

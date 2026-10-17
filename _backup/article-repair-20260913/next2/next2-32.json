@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "Handmade Bag or DIY Crochet Kit: Reading the Volas Listing",
+    "handle": "handmade-bag-or-diy-crochet-kit",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "Both phrases appear on the same page. Do not assume one and ignore the other.",
+    "tags": [
+      "DIY crochet kit",
+      "handmade crossbody",
+      "Volas woven bag",
+      "kit or finished bag",
+      "accessories",
+      "crochet bag kit",
+      "honest product page",
+      "White Black Yellow Navy",
+      "buying caution",
+      "woven bag"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0062_Vostara_Handmade_Woven_Crossbody_Bag.jpg?v=1788445975",
+      "altText": "Small black crocheted handbag with a top handle on a studio stand"
+    },
+    "body": "<p>Two bullets on the <a href=\"https://www.volas.net/products/sollora-handmade-woven-crossbody-bag\">Volas Handmade Woven Crossbody Bag</a> sit side by side: handmade craftsmanship and complete DIY crochet kit included.</p>\n<p>Those can describe different products. Until the merchant clarifies, treat both as listed and use the photos to see whether you are looking at a finished bag, yarn and hooks, or both. This guide will not pick one story.</p>\n<p>Compare images on the <a href=\"https://www.volas.net/products/sollora-handmade-woven-crossbody-bag\">Volas woven crossbody listing</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492627460445"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "sollora-handmade-woven-crossbody-bag"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "5"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "DIY crochet kit or finished bag"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-002"
+      }
+    ]
+  }
+}

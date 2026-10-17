@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010530648413",
+      "title": "Durable and Stylish Wording on the Box",
+      "handle": "fabric-box-durable-stylish-wording",
+      "isPublished": true,
+      "tags": [
+        "Best sellers",
+        "buying guide",
+        "default variant",
+        "durable storage box",
+        "grey box",
+        "honest listing",
+        "listed look",
+        "product guide",
+        "stylish fabric box",
+        "Volas storage box"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0000s_0013_800x800_1a847053-1d4c-487c-b40c-d175969bd53f.jpg?v=1789318895",
+        "altText": "Two stacked grey fabric boxes with lids and handles"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

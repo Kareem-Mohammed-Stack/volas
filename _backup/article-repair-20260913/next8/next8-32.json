@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "Recovery Wording on TheraWrap",
+    "handle": "therawrap-recovery-wording",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "Supports wrist recovery and everyday wellness is listing copy, not a rehab plan.",
+    "tags": [
+      "recovery listing",
+      "wellness wrap wording",
+      "Volas wrap",
+      "TheraWrap",
+      "honest listing",
+      "buying guide",
+      "default variant",
+      "not a treatment",
+      "daily use",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0036_Vostara_TheraWrap.jpg?v=1788439362",
+      "altText": "Black fingerless wrist wrap on an open hand"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/therawrap%E2%84%A2\">Volas TheraWrap</a> listing includes supports wrist recovery and everyday wellness.</p>\n<p>Recovery is listing copy. Wear time and a size chart are not published. Follow any booklet and stop if the wrap feels too tight.</p>\n<p>See the <a href=\"https://www.volas.net/products/therawrap%E2%84%A2\">Volas wrap details</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492630671709"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "therawrap™"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "5"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "wrist wrap recovery listing"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-008"
+      }
+    ]
+  }
+}

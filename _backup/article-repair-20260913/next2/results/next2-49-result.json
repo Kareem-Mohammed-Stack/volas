@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010512331101",
+      "title": "What the Volas Animal Figurine Photos Show",
+      "handle": "what-figurine-photos-show",
+      "isPublished": true,
+      "tags": [
+        "animal ornaments",
+        "buying visual",
+        "display set",
+        "figurine photos",
+        "home styling",
+        "product guide",
+        "resin decoration",
+        "three figures",
+        "Volas figurine",
+        "what you get"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0058_Vostara_Medieval_Style_Rabbit_Family_Figurine_ca0f93bb-f50f-4be6-be4e-0d603f438259.jpg?v=1789310931",
+        "altText": "Three small brown animal figurines on a studio stand"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

@@ -1,0 +1,24 @@
+query StartInventory {
+  articles(first: 50) {
+    nodes {
+      id
+      title
+      handle
+      isPublished
+      blog {
+        id
+        handle
+      }
+    }
+  }
+  products(first: 250, query: "status:active") {
+    nodes {
+      id
+      title
+      handle
+      status
+      publishedAt
+      onlineStoreUrl
+    }
+  }
+}

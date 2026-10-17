@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010520916317",
+      "title": "Who the Volas Glass Oil Dispenser Is For",
+      "handle": "who-the-glass-oil-dispenser-is-for",
+      "isPublished": true,
+      "tags": [
+        "Best sellers",
+        "buying guide",
+        "default variant",
+        "glass kitchen",
+        "honest listing",
+        "one-handed",
+        "product guide",
+        "spray bottle",
+        "Volas oil bottle",
+        "who needs an oil dispenser"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0020_Gemini_Generated_Image_zbo9clzbo9clzbo9_a572e280-4e4a-44a5-a033-abe5701cfd7d.jpg?v=1789315082",
+        "altText": "Clear glass bottle with a cream spray cap and a small handle"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

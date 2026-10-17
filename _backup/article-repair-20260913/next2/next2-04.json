@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "What Bite-Resistant Means on the Volas Chew Toy",
+    "handle": "what-bite-resistant-means-chew-toy",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "The listing says durable bite-resistant material. It does not name the material or a hardness rating.",
+    "tags": [
+      "bite-resistant chew toy",
+      "durable dog toy",
+      "Volas pet chew toy",
+      "chew toy material",
+      "treat dispenser",
+      "Pets collection",
+      "not indestructible",
+      "interactive toy",
+      "Red or Green",
+      "buying guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0053_Vostara_Pet_Chew_Toy_with_Food_Dispenser.jpg?v=1788446308",
+      "altText": "Golden puppy sitting behind red, green and orange textured chew balls"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/pet-chew-toy-with-food-dispenser\">Volas Pet Chew Toy with Food Dispenser</a> listing includes durable bite-resistant material. No polymer name, thickness or test score is published.</p>\n<p>Read that as a durability claim, not a promise the toy cannot break. Colour does not change the wording. Stop play if the toy is damaged.</p>\n<p>Review the <a href=\"https://www.volas.net/products/pet-chew-toy-with-food-dispenser\">Volas chew toy listing</a> if that is the product you want.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492627034461"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "pet-chew-toy-with-food-dispenser"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "7"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "what bite-resistant means on a chew toy"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-002"
+      }
+    ]
+  }
+}

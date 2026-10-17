@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010510725469",
+      "title": "Using the Volas Chew Toy for Indoor Play",
+      "handle": "chew-toy-for-indoor-play",
+      "isPublished": true,
+      "tags": [
+        "food dispenser",
+        "home enrichment",
+        "how-to",
+        "indoor chew toy",
+        "interactive indoor play",
+        "Pets collection",
+        "Red or Green",
+        "supervised indoor",
+        "treat toy at home",
+        "Volas pet chew toy"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0053_Vostara_Pet_Chew_Toy_with_Food_Dispenser_d04f5af8-b923-47d8-870d-ae13847bc604.jpg?v=1789310672",
+        "altText": "Golden puppy sitting behind red, green and orange textured chew balls"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

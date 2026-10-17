@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "How to Use the Volas LED Nail Lamp",
+    "handle": "how-to-use-led-nail-lamp",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "Place a hand in the listed dome, pick a timer and keep fingers still. Cure times are not published.",
+    "tags": [
+      "how to use nail lamp",
+      "cure gel at home",
+      "Volas nail lamp",
+      "Electrics",
+      "how-to",
+      "default variant",
+      "timer lamp",
+      "buying guide",
+      "pink dome",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0059_Vostara_LED_Nail_Lamp_with_Red_Light_Technology_43c303a6-2cbb-4ddb-b163-bd53c1e02f0a.jpg?v=1788443297",
+      "altText": "Pink dome nail lamp with a digital display and lights under the rim"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/sollora-led-nail-lamp-with-red-light-technology\">Volas LED Nail Lamp with Red Light Technology</a> is listed as an LED drying lamp with automatic timers. One default variant is listed.</p>\n<p>Apply gel as that bottle directs, rest the hand in the dome and start a timer from any booklet. Do not stare into the lights. Unplug it when you finish if a card says so.</p>\n<p>Open the <a href=\"https://www.volas.net/products/sollora-led-nail-lamp-with-red-light-technology\">Volas nail lamp</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492629459293"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "sollora-led-nail-lamp-with-red-light-technology"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "9"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "how to use an LED nail lamp"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-007"
+      }
+    ]
+  }
+}

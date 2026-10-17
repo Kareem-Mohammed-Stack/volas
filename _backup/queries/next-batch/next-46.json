@@ -1,0 +1,68 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "What Low-Energy Personal Cooling Means on This Mini Fan",
+    "handle": "low-energy-personal-cooling-mini-fan",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "The Volas listing calls the bladeless mini fan a low-energy personal cooling solution. That describes scale and USB use, not a published watt rating.",
+    "tags": [
+      "Volas Portable USB Rechargeable Bladeless Mini Fan",
+      "Low-energy fan",
+      "Personal cooling",
+      "USB fan",
+      "Buying guide",
+      "Bladeless",
+      "Electrics",
+      "Volas",
+      "Quiet fan",
+      "Travel fan",
+      "Product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_-_Copy_0015_Vostara_Portable_USB_Rechargeable_Bladeless_Mini_Fan.jpg?v=1788354433",
+      "altText": "Low-energy personal cooling bladeless mini fan"
+    },
+    "body": "<p>The last bullet on the <a href=\"https://www.volas.net/products/sollora-portable-usb-rechargeable-bladeless-mini-fan\">Volas Portable USB Rechargeable Bladeless Mini Fan</a> says low-energy personal cooling solution. Read that as scale: one person, USB power, compact body.</p>\n<h2>Personal, not household</h2>\n<p>A low-energy personal fan is not listed as a substitute for air conditioning. Aim it at the space you occupy at work, during sleep, or while traveling.</p>\n<h2>Energy language without a number</h2>\n<p>No watt figure is published. USB rechargeable is the power method. This article will not invent a cost-per-hour or a battery graph.</p>\n<h2>How the other bullets support the same scale</h2>\n<ul>\n<li>Compact and lightweight</li>\n<li>Bladeless personal design</li>\n<li>Quiet enough, as claimed, for work and sleep</li>\n</ul>\n<ol>\n<li>Charge the fan.</li>\n<li>Use it for one-person airflow.</li>\n<li>Pick White, Green, or Pink.</li>\n</ol>\n<p>If that scale matches what you want, <a href=\"https://www.volas.net/products/sollora-portable-usb-rechargeable-bladeless-mini-fan\">see the Volas bladeless mini fan</a> in Electrics.</p>\n<h2>FAQ</h2>\n<h3>Does low-energy mean it is weak?</h3>\n<p>The listing does not rank strength. It describes personal cooling.</p>\n<h3>Does color change energy use?</h3>\n<p>No energy difference by color is listed.</p>\n<h2>Conclusion</h2>\n<p>Low-energy here means a USB personal fan, not a room system. The <a href=\"https://www.volas.net/products/sollora-portable-usb-rechargeable-bladeless-mini-fan\">Volas Portable USB Rechargeable Bladeless Mini Fan</a> is sold at that scale.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492626968925"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "sollora-portable-usb-rechargeable-bladeless-mini-fan"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "9"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "low-energy personal cooling mini fan"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-001"
+      }
+    ]
+  }
+}

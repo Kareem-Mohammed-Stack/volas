@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010601001309",
+      "title": "Non-Slip Bottom on the Pet Bed",
+      "handle": "round-pet-bed-non-slip-bottom",
+      "isPublished": true,
+      "tags": [
+        "buying guide",
+        "Color option",
+        "honest photo",
+        "listed bottom",
+        "non-slip pet bed",
+        "Pets",
+        "product guide",
+        "round bed",
+        "stable cat bed",
+        "Volas pet bed"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0042_Vostara_Round_Fluffy_Plush_Pet_Bed_11af0e87-f4b2-4603-9b7b-b014cbaadde4.jpg?v=1789383527",
+        "altText": "Round grey plush pet bed with a cat lying in it"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

@@ -1,0 +1,13 @@
+mutation CreateProductGuidesBlog {
+  blogCreate(blog: { title: "Product Guides", handle: "product-guides", commentPolicy: CLOSED }) {
+    blog {
+      id
+      title
+      handle
+    }
+    userErrors {
+      field
+      message
+    }
+  }
+}

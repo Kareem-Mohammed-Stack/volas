@@ -1,0 +1,33 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010507088221",
+      "title": "When to Wear Anti-Slip Shoe Covers Outdoors",
+      "handle": "when-to-wear-anti-slip-shoe-covers",
+      "isPublished": true,
+      "tags": [
+        "Anti-slip shoe covers",
+        "Blue or White",
+        "Footwear",
+        "Grip",
+        "How-to guide",
+        "Outdoor walking",
+        "PVC covers",
+        "Travel footwear",
+        "Volas",
+        "Volas Waterproof Non-Slip PVC Shoe Covers",
+        "Waterproof protection"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_-_Copy_0043_Vostara_Waterproof_Non-Slip_PVC_Shoe_Covers.jpg?v=1789307901",
+        "altText": "Anti-slip PVC shoe covers intended for outdoor walking"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

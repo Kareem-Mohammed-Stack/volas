@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010514297181",
+      "title": "The Listed LED Flame Light on the Volas Water Gun",
+      "handle": "volas-water-gun-led-light-effect",
+      "isPublished": true,
+      "tags": [
+        "Best sellers",
+        "buying guide",
+        "electric water toy",
+        "flame light effect",
+        "LED water gun",
+        "light up blaster",
+        "listed light",
+        "outdoor play",
+        "product guide",
+        "Volas water gun"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0024_2578d78f-29a2-4b78-95e6-32aa54405fc6.jpg?v=1789312622",
+        "altText": "Clear and black pistol-shaped water blaster with a round tank in the grip"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

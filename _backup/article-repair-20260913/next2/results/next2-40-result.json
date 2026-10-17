@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010512003421",
+      "title": "What Heat-Resistant Means on the Volas Synthetic Ponytail",
+      "handle": "what-heat-resistant-synthetic-ponytail-means",
+      "isPublished": true,
+      "tags": [
+        "buying guide",
+        "claw clip piece",
+        "default variant",
+        "hair care",
+        "hairpiece",
+        "heat-resistant synthetic hair",
+        "styling synthetic",
+        "synthetic ponytail heat",
+        "Volas ponytail",
+        "wavy ponytail"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0037_Vostara_Synthetic_Hair_Ponytail_with_Claw_Clip_d00d40df-80ec-416a-b5a8-ef038273ddec.jpg?v=1789310873",
+        "altText": "Dark wavy ponytail hairpiece with a clip at the top"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

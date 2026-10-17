@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "Red, Blue and Black on the TV Backlight",
+    "handle": "tv-backlight-red-blue-black",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "The Color option lists Red, Blue and Black. The first photo reel is multicolour LEDs.",
+    "tags": [
+      "TV backlight Color",
+      "Red Blue Black strip",
+      "Volas TV light",
+      "New Arrivals",
+      "listed Color",
+      "buying guide",
+      "LED reel",
+      "Electrics",
+      "honest photo",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0006_Gemini_Generated_Image_jo1jgdjo1jgdjo1j.jpg?v=1788440238",
+      "altText": "LED strip reel, USB cable, clip sensor and a black box labelled immersion TV backlight"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/vostora-cinema-immersion-tv-backlight\">Volas Cinema Immersion TV Backlight</a> Color option lists Red, Blue and Black.</p>\n<p>Those are the names as stored on the page. The first photo reel shows mixed LED colours. Check the other images for whether Color is the strip channel, the cable or the box.</p>\n<p>See the <a href=\"https://www.volas.net/products/vostora-cinema-immersion-tv-backlight\">Volas backlight options</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492629754205"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "vostora-cinema-immersion-tv-backlight"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "5"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "TV backlight colour options"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-007"
+      }
+    ]
+  }
+}

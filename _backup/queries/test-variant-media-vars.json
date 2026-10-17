@@ -1,0 +1,13 @@
+{
+  "productId": "gid://shopify/Product/16492626477405",
+  "variantMedia": [
+    {
+      "variantId": "gid://shopify/ProductVariant/65786912375133",
+      "mediaIds": ["gid://shopify/MediaImage/76911649423709"]
+    },
+    {
+      "variantId": "gid://shopify/ProductVariant/65786912407901",
+      "mediaIds": ["gid://shopify/MediaImage/76911649390941"]
+    }
+  ]
+}

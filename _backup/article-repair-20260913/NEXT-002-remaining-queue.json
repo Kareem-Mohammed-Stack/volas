@@ -1,0 +1,33 @@
+{
+  "after_batch": "NEXT-002",
+  "live_published": 103,
+  "required_total": 800,
+  "remaining": 697,
+  "next_resume": {
+    "product_id": "gid://shopify/Product/16492627624285",
+    "handle": "sollora-medieval-style-rabbit-family-figurine",
+    "title": "Volas Medieval Style Rabbit Family Figurine",
+    "done_slots": [1, 2, 3],
+    "resume_slot": 4,
+    "remaining_slots": 7
+  },
+  "next_products_after_figurine": [
+    {
+      "product_id": "gid://shopify/Product/16492627722589",
+      "handle": "sollora-retro-digital-camera-with-hd-filters",
+      "note": "Inspect listing and first image before writing. Not queried in NEXT-002."
+    }
+  ],
+  "completed_10_of_10": [
+    "bamboo-mattress-topper",
+    "waterproof-non-slip-pvc-shoe-covers",
+    "grabora-breastfeeding",
+    "sollora-vitality™-magicpro-2-0",
+    "sollora-portable-usb-rechargeable-bladeless-mini-fan",
+    "pet-chew-toy-with-food-dispenser",
+    "smart-ring",
+    "sollora-silicone-pet-licking-slow-feeder-pad",
+    "sollora-handmade-woven-crossbody-bag",
+    "sollora-synthetic-hair-ponytail-with-claw-clip"
+  ]
+}

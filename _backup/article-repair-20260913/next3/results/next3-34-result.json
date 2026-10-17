@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010515312989",
+      "title": "Who the Volas Karaoke Speaker Is For",
+      "handle": "who-the-karaoke-speaker-is-for",
+      "isPublished": true,
+      "tags": [
+        "Bluetooth karaoke",
+        "buying guide",
+        "default variant",
+        "Electrics",
+        "IPX7",
+        "portable karaoke",
+        "product guide",
+        "speaker with mic",
+        "Volas karaoke",
+        "who needs a karaoke speaker"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0048_2e562195-3b7c-4ed7-b4b9-ce3b0aea5ff1.jpg?v=1789312947",
+        "altText": "Small cream speaker with a tan handle beside a matching microphone"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

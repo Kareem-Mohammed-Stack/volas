@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010529042781",
+      "title": "Organised Storage on the Jewellery Listing",
+      "handle": "organized-jewelry-storage-listing",
+      "isPublished": true,
+      "tags": [
+        "accessories",
+        "buying guide",
+        "default variant",
+        "honest listing",
+        "listed organisation",
+        "neat jewellery case",
+        "organised jewellery storage",
+        "product guide",
+        "slotted tray",
+        "Volas jewellery box"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0013_Gemini_Generated_Image_7rpisl7rpisl7rpi_60529889-f40f-4651-9535-8c9c867c7c1c.jpg?v=1789318718",
+        "altText": "Open black jewellery case with a cream lining, earring holes and ring slots"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

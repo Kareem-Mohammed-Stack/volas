@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010521735517",
+      "title": "What the Volas LED Desk Lamp Listing Says",
+      "handle": "what-led-desk-lamp-listing-says",
+      "isPublished": true,
+      "tags": [
+        "15W wireless charging",
+        "buying guide",
+        "default variant",
+        "Electrics",
+        "gesture lamp",
+        "LED desk lamp",
+        "magnetic floating lamp",
+        "product guide",
+        "RGB lamp",
+        "Volas desk lamp"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0000s_0005_Gemini_Generated_Image_utwjiutwjiutwjiu.jpg?v=1789315689",
+        "altText": "Dark spiral stand with a glowing blue sphere between two discs"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

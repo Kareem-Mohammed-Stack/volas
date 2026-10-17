@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010530419037",
+      "title": "Large Capacity Wording on the Box",
+      "handle": "fabric-box-large-capacity",
+      "isPublished": true,
+      "tags": [
+        "Best sellers",
+        "buying guide",
+        "capacity listing",
+        "default variant",
+        "fabric box",
+        "foldable",
+        "honest listing",
+        "large storage box",
+        "product guide",
+        "Volas storage box"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0000s_0013_800x800_e80c6fd9-cdd9-43fe-b17c-119c525b4565.jpg?v=1789318873",
+        "altText": "Two stacked grey fabric boxes with lids and handles"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

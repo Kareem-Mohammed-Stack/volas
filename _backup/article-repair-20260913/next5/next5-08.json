@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "How to Use the Volas Fish-Shaped Scale Scraper",
+    "handle": "how-to-use-fish-scale-scraper",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "The listing describes a stainless-steel blade, a scale container, a splash cover and a non-slip handle. One default variant is listed.",
+    "tags": [
+      "fish scale scraper",
+      "how to scale a fish",
+      "Volas scraper",
+      "stainless steel blade",
+      "New Arrivals",
+      "Best sellers",
+      "fish-shaped tool",
+      "buying guide",
+      "default variant",
+      "kitchen tool"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0066_Vostara_Creative_Fish_Shaped_Scale_Scraper.jpg?v=1788444109",
+      "altText": "Green fish-shaped scraper with a metal blade in a slot on the body"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/sollora-creative-fish-shaped-scale-scraper\">Volas Creative Fish Shaped Scale Scraper</a> is listed for clean scale removal, with an integrated container, a protective cover, a stainless-steel blade and an ergonomic non-slip handle. It is in New Arrivals and Best sellers.</p>\n<p>The first photo is a green fish-shaped body with a metal blade in a slot. Hold the handle, work the blade along scales, and empty any container if one is fitted. The still photo does not show a closed container of scales.</p>\n<p>See the <a href=\"https://www.volas.net/products/sollora-creative-fish-shaped-scale-scraper\">Volas scale scraper</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492628672861"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "sollora-creative-fish-shaped-scale-scraper"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "1"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "how to use a fish scale scraper"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-005"
+      }
+    ]
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "What Compact and Stable Means on the Volas Feeder",
+    "handle": "what-compact-stable-feeder-means",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "The listing says compact, stable and simple to clean. It does not give a non-slip rating.",
+    "tags": [
+      "compact pet bowl",
+      "stable slow feeder",
+      "Volas pet bowl",
+      "Pets collection",
+      "listed stability",
+      "buying guide",
+      "default variant",
+      "PP tray",
+      "mealtime",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0035_Vostara_Three-Layer_Slow-Feeding_Pet_Bowl.jpg?v=1788444299",
+      "altText": "Round puzzle feeder with six coloured wedges and a dimpled surface"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/sollora-three-layer-slow-feeding-pet-bowl\">Volas Three-Layer Slow-Feeding Pet Bowl</a> listing includes compact, stable and simple to clean.</p>\n<p>Stable is listing copy, not a rubber-foot spec. Put the tray on a flat floor you can watch. If it slides, move it; the page does not name a mat.</p>\n<p>Open the <a href=\"https://www.volas.net/products/sollora-three-layer-slow-feeding-pet-bowl\">Volas slow feeder page</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492628345181"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "sollora-three-layer-slow-feeding-pet-bowl"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "9"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "compact stable slow feeder"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-004"
+      }
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010506924381",
+      "title": "Who a Mattress Topper Is For If You Want to Keep Your Mattress",
+      "handle": "who-a-mattress-topper-is-for",
+      "isPublished": true,
+      "tags": [
+        "Bedding",
+        "Bedroom shoppers",
+        "Buying guide",
+        "Home",
+        "Keep existing mattress",
+        "Mattress toppers",
+        "Quilted sleep surface",
+        "Volas",
+        "Volas Mattress Topper",
+        "White and Black",
+        "Who it is for"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/ChatGPT_Image_May_14_2026_04_53_59_PM_c31860eb-6128-4528-8fa3-14e230ab86bc.png?v=1789307775",
+        "altText": "Mattress topper styled as an add-on layer for a current mattress"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

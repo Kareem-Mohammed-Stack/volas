@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010519212381",
+      "title": "Smoothies, Shakes and Juices on the Volas Juicer Listing",
+      "handle": "juicer-cup-for-smoothies-shakes-juices",
+      "isPublished": true,
+      "tags": [
+        "400ml",
+        "buying guide",
+        "default variant",
+        "listed uses",
+        "portable juice cup",
+        "product guide",
+        "shakes and juices",
+        "smoothie cup blender",
+        "USB blender",
+        "Volas juicer"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0057_Vostara_Mini_USB_Rechargeable_Portable_Juicer_Cup_ada1e39b-d66d-4e28-8f8f-86616badb9f8.jpg?v=1789314873",
+        "altText": "Portable bottle blender with a cream base, loop lid and orange drink"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "What the LED Desk Lamp Photo Shows",
+    "handle": "what-led-desk-lamp-photos-show",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "The first photo is a dark spiral stand, two discs and a glowing blue sphere. Judge the lamp from that image.",
+    "tags": [
+      "desk lamp photo",
+      "what the lamp looks like",
+      "Volas desk lamp",
+      "Electrics",
+      "floating sphere lamp",
+      "buying visual",
+      "default variant",
+      "blue glow",
+      "honest photo",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0000s_0005_Gemini_Generated_Image_utwjiutwjiutwjiu.jpg?v=1788454099",
+      "altText": "Dark spiral stand with a glowing blue sphere between two discs"
+    },
+    "body": "<p>The first <a href=\"https://www.volas.net/products/sollora-led-desk-lamp\">Volas LED Desk Lamp</a> photo shows a dark stand that curves around a bright blue sphere, with a disc above and below.</p>\n<p>That matches the listed floating design. The still does not show a phone on a charging pad or a hand gesture. There is one default variant.</p>\n<p>Look at the <a href=\"https://www.volas.net/products/sollora-led-desk-lamp\">Volas desk lamp images</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492629000541"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "sollora-led-desk-lamp"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "2"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "magnetic lamp product photo"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-006"
+      }
+    ]
+  }
+}

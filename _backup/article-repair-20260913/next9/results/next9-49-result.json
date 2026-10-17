@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010530713949",
+      "title": "What the Solar Lantern Photo Shows",
+      "handle": "what-solar-garden-light-photos-show",
+      "isPublished": true,
+      "tags": [
+        "buying visual",
+        "copper lantern",
+        "default variant",
+        "flower cut-outs",
+        "hanging light",
+        "honest photo",
+        "product guide",
+        "solar lantern photo",
+        "Volas garden light",
+        "what the light looks like"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0039_Vostara_Solar_Powered_Outdoor_Garden_Hanging_Light_0f2014d4-2d1f-45d2-aaaf-28a9e8842263.jpg?v=1789318903",
+        "altText": "Copper hanging lantern with cut-out flowers and a thin handle"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

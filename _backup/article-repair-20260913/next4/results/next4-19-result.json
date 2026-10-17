@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010517311837",
+      "title": "Three-Layer Listing vs the Volas Feeder Photo",
+      "handle": "three-layer-bowl-vs-photo",
+      "isPublished": true,
+      "tags": [
+        "buying visual",
+        "default variant",
+        "honest listing",
+        "Pets collection",
+        "product guide",
+        "puzzle feeder",
+        "slow feeder photo",
+        "three-layer feeder",
+        "Volas pet bowl",
+        "what you get"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0035_Vostara_Three-Layer_Slow-Feeding_Pet_Bowl_fa3bbb15-bb40-418e-bd31-298e602562a2.jpg?v=1789313922",
+        "altText": "Round puzzle feeder with six coloured wedges and a dimpled surface"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

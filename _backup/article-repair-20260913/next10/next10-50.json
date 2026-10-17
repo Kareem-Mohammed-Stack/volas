@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "Who the Folding Pants Hanger Is For",
+    "handle": "who-the-folding-pants-hanger-is-for",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "It may suit someone who wants the listed closet hanger and can accept a missing garment count.",
+    "tags": [
+      "who needs a pants hanger",
+      "Volas pants hanger",
+      "Best sellers",
+      "buying guide",
+      "foldable",
+      "default variant",
+      "honest listing",
+      "aluminium alloy",
+      "space-saving",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0000s_0011_483766f2-bc2d-42cd-b39f-d1e76d0af23a_1.jpg?v=1788454059",
+      "altText": "Gold folding bar hanger with two hooks and round holes"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/aluminum-alloy-folding-pants-hanger\">Volas Aluminum Alloy Folding Pants Hanger</a> may suit you if you want the listed folding hanger and the gold photo looks like it will fit your rail.</p>\n<p>It is a weaker fit if you need a published length or a confirmed number of trousers. Multiple garments is listing copy, not a count.</p>\n<p>Open the <a href=\"https://www.volas.net/products/aluminum-alloy-folding-pants-hanger\">Volas hanger</a> in Best sellers.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492633981277"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "aluminum-alloy-folding-pants-hanger"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "3"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "who a folding pants hanger is for"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-010"
+      }
+    ]
+  }
+}

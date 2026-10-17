@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010520785245",
+      "title": "Creativity Wording on the Volas Drawing Board",
+      "handle": "drawing-board-creativity-wording",
+      "isPublished": true,
+      "tags": [
+        "buying guide",
+        "creativity listing",
+        "default variant",
+        "erasable",
+        "glow board",
+        "hands-on art board",
+        "honest listing",
+        "kids art",
+        "product guide",
+        "Volas drawing board"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0000s_0004_f383ae3e-6064-46ac-ba96-80750d73e1f6.jpg?v=1789315063",
+        "altText": "Dark square drawing board with a mermaid scene and a fan of marker pens"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

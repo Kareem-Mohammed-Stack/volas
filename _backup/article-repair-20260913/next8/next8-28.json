@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "What the TheraWrap Listing Says",
+    "handle": "what-therawrap-listing-says",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "The listing says circulation, stiffness, recovery, red and infrared light therapy and daily comfort. It is not care advice.",
+    "tags": [
+      "TheraWrap",
+      "wrist wrap listing",
+      "Volas wrap",
+      "light therapy listing",
+      "buying guide",
+      "default variant",
+      "honest listing",
+      "not a treatment",
+      "wrist support",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0036_Vostara_TheraWrap.jpg?v=1788439362",
+      "altText": "Black fingerless wrist wrap on an open hand"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/therawrap%E2%84%A2\">Volas TheraWrap</a> listing says it encourages better wrist circulation, helps ease wrist stiffness and discomfort, supports wrist recovery and everyday wellness, uses red and infrared light therapy technology, and is comfortable for simple daily use.</p>\n<p>Those lines are listing copy. The first photo is a plain black fingerless wrap on a hand. No lights are visible in that still.</p>\n<p>See the <a href=\"https://www.volas.net/products/therawrap%E2%84%A2\">Volas wrap page</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492630671709"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "therawrap™"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "1"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "TheraWrap wrist listing"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-008"
+      }
+    ]
+  }
+}

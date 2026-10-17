@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010511839581",
+      "title": "What the Volas Woven Bag Page Does Not Specify",
+      "handle": "what-woven-bag-listing-omits",
+      "isPublished": true,
+      "tags": [
+        "accessories",
+        "buying checklist",
+        "crossbody bag size",
+        "four colours",
+        "honest listing",
+        "missing measurements",
+        "product guide",
+        "strap length",
+        "Volas woven bag",
+        "woven bag specifications"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0062_Vostara_Handmade_Woven_Crossbody_Bag_0bb6440e-efdc-4de6-90c2-204723d9acf1.jpg?v=1789310847",
+        "altText": "Small black crocheted handbag with a top handle on a studio stand"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

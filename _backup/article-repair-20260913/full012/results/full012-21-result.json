@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010603098461",
+      "title": "Cordless Rechargeable Use on the Comb",
+      "handle": "cordless-rechargeable-straightening-comb",
+      "isPublished": true,
+      "tags": [
+        "buying guide",
+        "Color option",
+        "cordless hair comb",
+        "honest listing",
+        "LCD",
+        "listed cordless",
+        "product guide",
+        "rechargeable heated brush",
+        "Volas hair comb",
+        "wireless"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0004_86774341-2c9c-4f41-bd60-794f2775a024.jpg?v=1789384317",
+        "altText": "Black cordless heated brush with a small display and a purple button"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

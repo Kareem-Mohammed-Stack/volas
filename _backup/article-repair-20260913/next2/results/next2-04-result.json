@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010510659933",
+      "title": "What Bite-Resistant Means on the Volas Chew Toy",
+      "handle": "what-bite-resistant-means-chew-toy",
+      "isPublished": true,
+      "tags": [
+        "bite-resistant chew toy",
+        "buying guide",
+        "chew toy material",
+        "durable dog toy",
+        "interactive toy",
+        "not indestructible",
+        "Pets collection",
+        "Red or Green",
+        "treat dispenser",
+        "Volas pet chew toy"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0053_Vostara_Pet_Chew_Toy_with_Food_Dispenser_238294f8-cf22-4e98-a566-158fc8ad026f.jpg?v=1789310662",
+        "altText": "Golden puppy sitting behind red, green and orange textured chew balls"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

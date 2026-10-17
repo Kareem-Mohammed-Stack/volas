@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "What the TV Backlight Photos Show",
+    "handle": "what-tv-backlight-photos-show",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "The first photo is an LED reel, a USB lead, a clip-on sensor and a box labelled immersion TV backlight.",
+    "tags": [
+      "TV backlight photo",
+      "what the strip looks like",
+      "Volas TV light",
+      "New Arrivals",
+      "LED reel",
+      "buying visual",
+      "USB strip",
+      "Electrics",
+      "honest photo",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0006_Gemini_Generated_Image_jo1jgdjo1jgdjo1j.jpg?v=1788440238",
+      "altText": "LED strip reel, USB cable, clip sensor and a black box labelled immersion TV backlight"
+    },
+    "body": "<p>The first <a href=\"https://www.volas.net/products/vostora-cinema-immersion-tv-backlight\">Volas Cinema Immersion TV Backlight</a> photo shows a coiled colour strip, a USB plug, an inline switch, a small camera on a clip and a black retail box.</p>\n<p>That matches a TV edge light with a sensor. The still does not show the strip on a television. Judge length from the Size options, not this reel.</p>\n<p>Look at the <a href=\"https://www.volas.net/products/vostora-cinema-immersion-tv-backlight\">Volas backlight images</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492629754205"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "vostora-cinema-immersion-tv-backlight"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "2"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "TV LED strip product photo"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-007"
+      }
+    ]
+  }
+}

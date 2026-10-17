@@ -1,0 +1,68 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "How to Charge a USB Rechargeable Mini Fan",
+    "handle": "how-to-charge-a-usb-mini-fan",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "Charge the Volas bladeless mini fan with USB as listed. The page does not name a cable, runtime, or charge minute count.",
+    "tags": [
+      "Volas Portable USB Rechargeable Bladeless Mini Fan",
+      "How to charge",
+      "USB charging",
+      "Rechargeable fan",
+      "Everyday use",
+      "Electrics",
+      "Volas",
+      "How-to guide",
+      "Travel fan",
+      "Personal cooling",
+      "Bladeless fan"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0070_Vostara_Portable_USB_Rechargeable_Bladeless_Mini_Fan.jpg?v=1788446993",
+      "altText": "USB rechargeable mini fan ready to charge"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/sollora-portable-usb-rechargeable-bladeless-mini-fan\">Volas Portable USB Rechargeable Bladeless Mini Fan</a> is USB rechargeable. Charging is part of everyday use. Extra electrical specs are not on the page.</p>\n<h2>What you can do</h2>\n<ol>\n<li>Find the USB port on the fan body. The listing does not photograph a labeled port in the written description, so use the physical product.</li>\n<li>Connect a USB power source.</li>\n<li>Charge it before work, sleep, or travel use if you do not know the runtime. Runtime is not listed.</li>\n</ol>\n<h2>What this guide will not add</h2>\n<ul>\n<li>A voltage</li>\n<li>A milliamp-hour number</li>\n<li>A “full in X minutes” claim</li>\n</ul>\n<p>Low-energy personal cooling is the only energy language on the page. Color does not change it.</p>\n<p>After it is charged, use it as a bladeless personal fan. Return to the <a href=\"https://www.volas.net/products/sollora-portable-usb-rechargeable-bladeless-mini-fan\">Volas mini fan product page</a> if you still need to pick White, Green, or Pink.</p>\n<h2>FAQ</h2>\n<h3>What USB version is required?</h3>\n<p>The listing says USB only.</p>\n<h3>Can I use a power bank?</h3>\n<p>A power bank is a USB source. The page does not name one. Compatibility is not listed beyond USB.</p>\n<h2>Conclusion</h2>\n<p>Charge over USB and skip invented electrical numbers. That is how to charge the <a href=\"https://www.volas.net/products/sollora-portable-usb-rechargeable-bladeless-mini-fan\">Volas Portable USB Rechargeable Bladeless Mini Fan</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492626968925"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "sollora-portable-usb-rechargeable-bladeless-mini-fan"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "8"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "how to charge a usb mini fan"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-001"
+      }
+    ]
+  }
+}

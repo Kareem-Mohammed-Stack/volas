@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010520523101",
+      "title": "How to Use the Volas Luminous Drawing Board",
+      "handle": "how-to-use-luminous-drawing-board",
+      "isPublished": true,
+      "tags": [
+        "acrylic board",
+        "buying guide",
+        "default variant",
+        "erasable surface",
+        "glow in the dark board",
+        "how to use a drawing board",
+        "kids art",
+        "luminous drawing board",
+        "product guide",
+        "Volas drawing board"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0000s_0004_6af8fdfa-32b6-4a61-9b87-8bef2fb51a41_20a93c36-3385-4607-99e9-c5fdaada2338.jpg?v=1789315025",
+        "altText": "Dark square drawing board with a mermaid scene and a fan of marker pens"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

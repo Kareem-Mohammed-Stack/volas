@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "Children, Teens and Adults on the Set",
+    "handle": "maltose-set-for-children-teens-adults",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "The listing says it is enjoyable for children, teens and adults. A published age is not in the description.",
+    "tags": [
+      "kids squishy set",
+      "teen fidget set",
+      "Volas stress toys",
+      "Pets",
+      "listed ages",
+      "buying guide",
+      "default variant",
+      "adult fidget",
+      "honest listing",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0049_Vostara_Piece_Maltose_Stress_Relief_Toys_Set.jpg?v=1788439743",
+      "altText": "Purple gift box labelled squishy giftbox with eight food-shaped toys on the lid"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/piece-maltose-stress-relief-toys-set\">Volas Piece Maltose Stress Relief Toys Set</a> listing says it is enjoyable for children, teens and adults.</p>\n<p>The description does not give a minimum age. The box art may show a small age mark; shop that print plus supervision for small pieces. These are not listed as food.</p>\n<p>See the <a href=\"https://www.volas.net/products/piece-maltose-stress-relief-toys-set\">Volas set details</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492630311261"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "piece-maltose-stress-relief-toys-set"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "5"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "squishy set for all ages"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-008"
+      }
+    ]
+  }
+}

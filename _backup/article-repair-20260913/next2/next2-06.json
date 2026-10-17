@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "Using the Volas Chew Toy for Indoor Play",
+    "handle": "chew-toy-for-indoor-play",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "Use it as an interactive indoor treat toy. The listing does not set an outdoor or crate rule.",
+    "tags": [
+      "indoor chew toy",
+      "treat toy at home",
+      "Volas pet chew toy",
+      "interactive indoor play",
+      "Pets collection",
+      "food dispenser",
+      "Red or Green",
+      "home enrichment",
+      "supervised indoor",
+      "how-to"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0053_Vostara_Pet_Chew_Toy_with_Food_Dispenser.jpg?v=1788446308",
+      "altText": "Golden puppy sitting behind red, green and orange textured chew balls"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/pet-chew-toy-with-food-dispenser\">Volas Pet Chew Toy with Food Dispenser</a> is easy to use as an indoor interactive toy: fill it, offer it, and stay nearby.</p>\n<p>The page does not say it floats, bounces for fetch or fits a crate. Keep play on a surface you can watch. Dental and anxiety claims are not used here.</p>\n<p>Choose Red or Green on the <a href=\"https://www.volas.net/products/pet-chew-toy-with-food-dispenser\">Volas chew toy page</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492627034461"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "pet-chew-toy-with-food-dispenser"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "9"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "chew toy for indoor play"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-002"
+      }
+    ]
+  }
+}

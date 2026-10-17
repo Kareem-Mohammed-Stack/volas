@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010514231645",
+      "title": "How to Use the Volas Electric Water Gun",
+      "handle": "how-to-use-electric-water-gun",
+      "isPublished": true,
+      "tags": [
+        "automatic water spray",
+        "Best sellers",
+        "buying guide",
+        "electric water gun",
+        "how to use a water blaster",
+        "LED water gun",
+        "outdoor summer play",
+        "self-refill",
+        "Volas water gun",
+        "water toy"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0024_ead2b41d-bf9e-400b-8f97-7a0af3828b5a.jpg?v=1789312592",
+        "altText": "Clear and black pistol-shaped water blaster with a round tank in the grip"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

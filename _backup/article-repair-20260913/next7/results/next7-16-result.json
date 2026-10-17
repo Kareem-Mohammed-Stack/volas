@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010524520797",
+      "title": "What the Cleaning Brush Listing Does Not Specify",
+      "handle": "what-cleaning-brush-listing-omits",
+      "isPublished": true,
+      "tags": [
+        "10-in-1",
+        "buying checklist",
+        "cleaning brush specifications",
+        "cordless",
+        "default variant",
+        "Electrics",
+        "honest listing",
+        "missing scrubber details",
+        "product guide",
+        "Volas cleaning brush"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0014_4e6b8d38-0bec-4441-ab97-27374d970d9b.jpg?v=1789316548",
+        "altText": "White electric cleaning brush with pole attachments and a row of brush heads"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

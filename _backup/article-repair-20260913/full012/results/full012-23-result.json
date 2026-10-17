@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010603163997",
+      "title": "Negative Ion and Frizz Wording on the Comb",
+      "handle": "straightening-comb-negative-ion-wording",
+      "isPublished": true,
+      "tags": [
+        "buying guide",
+        "Color option",
+        "cordless",
+        "honest listing",
+        "listed ions",
+        "negative ion comb listing",
+        "not a result",
+        "product guide",
+        "tame frizz wording",
+        "Volas hair comb"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0004_09c88faf-de0c-4d87-9ab9-29522c2396bc.jpg?v=1789384326",
+        "altText": "Black cordless heated brush with a small display and a purple button"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

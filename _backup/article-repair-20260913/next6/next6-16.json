@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "What the Desk Lamp Listing Does Not Specify",
+    "handle": "what-led-desk-lamp-listing-omits",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "No lamp wattage, lumen figure, cable type or height in centimetres is published.",
+    "tags": [
+      "desk lamp specifications",
+      "missing lamp size",
+      "Volas desk lamp",
+      "Electrics",
+      "buying checklist",
+      "honest listing",
+      "default variant",
+      "15W listed",
+      "RGB lamp",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0000s_0005_Gemini_Generated_Image_utwjiutwjiutwjiu.jpg?v=1788454099",
+      "altText": "Dark spiral stand with a glowing blue sphere between two discs"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/sollora-led-desk-lamp\">Volas LED Desk Lamp</a> page does not list lamp watts, lumens, a cable name or height in centimetres.</p>\n<p>It does list a magnetic floating design, 15W wireless charging, gesture operation and RGB glow. Shop those facts plus the photo.</p>\n<p>Read the <a href=\"https://www.volas.net/products/sollora-led-desk-lamp\">Volas desk lamp details</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492629000541"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "sollora-led-desk-lamp"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "9"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "LED desk lamp specifications"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-006"
+      }
+    ]
+  }
+}

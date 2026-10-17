@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010512265565",
+      "title": "Blending the Volas Ponytail With Your Own Hair",
+      "handle": "blending-claw-clip-ponytail",
+      "isPublished": true,
+      "tags": [
+        "blend ponytail extension",
+        "buying guide",
+        "clip-on pony",
+        "default variant",
+        "hairpiece tips",
+        "match claw clip ponytail",
+        "natural look",
+        "synthetic shade",
+        "Volas ponytail",
+        "wavy blend"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0037_Vostara_Synthetic_Hair_Ponytail_with_Claw_Clip_daf2c024-329d-42c1-a1d6-9c99f7b2c9fa.jpg?v=1789310922",
+        "altText": "Dark wavy ponytail hairpiece with a clip at the top"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

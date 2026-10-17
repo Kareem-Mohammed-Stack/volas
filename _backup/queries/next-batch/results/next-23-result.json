@@ -1,0 +1,33 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010507546973",
+      "title": "How to Get Full Coverage From a Generous Nursing Cover",
+      "handle": "how-to-get-full-coverage-nursing-cover",
+      "isPublished": true,
+      "tags": [
+        "Beige Black Gray",
+        "Best sellers",
+        "Breastfeeding privacy",
+        "Full coverage nursing cover",
+        "Generous size",
+        "How-to guide",
+        "Muslin",
+        "New parents",
+        "Poncho cover",
+        "Volas",
+        "Volas Breastfeeding"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/O1CN01V7O6tk1zaOd7l6UDL__940256730-0-cib_2ac70b5f-62ce-462f-bc28-e8825e22af46.jpg?v=1789308008",
+        "altText": "Generous poncho-style breastfeeding cover arranged for full coverage"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

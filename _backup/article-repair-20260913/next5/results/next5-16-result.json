@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010519703901",
+      "title": "Using the Volas Scraper at the Sink",
+      "handle": "using-fish-scraper-at-the-sink",
+      "isPublished": true,
+      "tags": [
+        "Best sellers",
+        "default variant",
+        "how-to",
+        "kitchen tool",
+        "product guide",
+        "scale fish at sink",
+        "splash cover listing",
+        "stainless blade",
+        "use a fish scraper",
+        "Volas scraper"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0066_Vostara_Creative_Fish_Shaped_Scale_Scraper_626bbe75-5803-4d51-baea-c879e12ad53b.jpg?v=1789314924",
+        "altText": "Green fish-shaped scraper with a metal blade in a slot on the body"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

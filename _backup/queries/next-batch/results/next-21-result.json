@@ -1,0 +1,33 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010507481437",
+      "title": "How a Breathable Muslin Breastfeeding Cover Feels to Wear",
+      "handle": "how-muslin-breastfeeding-covers-feel",
+      "isPublished": true,
+      "tags": [
+        "Beige Black Gray",
+        "Best sellers",
+        "Breathable nursing cover",
+        "Fabric guide",
+        "Full coverage",
+        "Lightweight",
+        "Muslin breastfeeding cover",
+        "New parents",
+        "Soft muslin",
+        "Volas",
+        "Volas Breastfeeding"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/666666_800x800_3b22d5e7-f3b7-40d3-ac1f-01b22110ee43.jpg?v=1789307995",
+        "altText": "Textured poncho-style breastfeeding cover described as breathable muslin"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

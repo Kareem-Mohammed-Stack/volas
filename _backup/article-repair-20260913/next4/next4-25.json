@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "What the Volas Slow-Feeder Listing Does Not Specify",
+    "handle": "what-slow-feeder-bowl-listing-omits",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "No diameter, dishwasher mark, pet weight or colour option is published.",
+    "tags": [
+      "slow feeder specifications",
+      "missing bowl size",
+      "Volas pet bowl",
+      "Pets collection",
+      "buying checklist",
+      "honest listing",
+      "default variant",
+      "PP feeder",
+      "three-level listing",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0035_Vostara_Three-Layer_Slow-Feeding_Pet_Bowl.jpg?v=1788444299",
+      "altText": "Round puzzle feeder with six coloured wedges and a dimpled surface"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/sollora-three-layer-slow-feeding-pet-bowl\">Volas Three-Layer Slow-Feeding Pet Bowl</a> page does not list centimetres, a dishwasher icon, a pet size or a colour picker.</p>\n<p>The photo shows several wedge colours on one tray. The variants are still default title only. Shop the written PP, slow-feeding and easy-clean lines plus that photo.</p>\n<p>Read the <a href=\"https://www.volas.net/products/sollora-three-layer-slow-feeding-pet-bowl\">Volas bowl details</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492628345181"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "sollora-three-layer-slow-feeding-pet-bowl"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "8"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "slow feeder bowl size"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-004"
+      }
+    ]
+  }
+}

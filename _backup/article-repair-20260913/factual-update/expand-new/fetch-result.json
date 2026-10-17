@@ -1,0 +1,42 @@
+{
+  "nodes": [
+    {
+      "id": "gid://shopify/Article/1011497402717",
+      "handle": "haisstronica-340pcs-solder-guide-5",
+      "metafields": {
+        "nodes": [
+          {
+            "namespace": "custom",
+            "key": "content_system",
+            "value": "volas-product-guides"
+          },
+          {
+            "namespace": "custom",
+            "key": "related_product_id",
+            "value": "gid://shopify/Product/16492631720285"
+          },
+          {
+            "namespace": "custom",
+            "key": "related_product_handle",
+            "value": "haisstronica-340pcs-solder"
+          },
+          {
+            "namespace": "custom",
+            "key": "article_slot",
+            "value": "5"
+          },
+          {
+            "namespace": "custom",
+            "key": "primary_keyword",
+            "value": "Volas Haisstronica 340PCS Solder"
+          },
+          {
+            "namespace": "custom",
+            "key": "batch_id",
+            "value": "factual-fill"
+          }
+        ]
+      }
+    }
+  ]
+}

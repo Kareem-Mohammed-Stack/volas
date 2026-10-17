@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "Who the Handwoven Basket Is For",
+    "handle": "who-the-handwoven-basket-is-for",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "It may suit someone who wants the listed cotton basket and can accept a missing size.",
+    "tags": [
+      "who needs a storage basket",
+      "Volas storage basket",
+      "Best sellers",
+      "buying guide",
+      "woven cotton",
+      "default variant",
+      "honest listing",
+      "removable compartments",
+      "handles",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0000s_0008_db6d6d2c456b4520cd2735f1bb750bb5.jpg?v=1788454099",
+      "altText": "Two-tone woven basket with handles and a striped lining"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/handwoven-storage-basket-with-removable-compartments\">Volas Handwoven Storage Basket with Removable Compartments</a> may suit you if you want the listed woven basket and the two-tone photo looks like the right footprint.</p>\n<p>It is a weaker fit if you need published centimetres or a confirmed compartment count from a booklet.</p>\n<p>Read the <a href=\"https://www.volas.net/products/handwoven-storage-basket-with-removable-compartments\">Volas basket listing</a> in Best sellers.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492633850205"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "handwoven-storage-basket-with-removable-compartments"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "7"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "who a woven storage basket is for"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-010"
+      }
+    ]
+  }
+}

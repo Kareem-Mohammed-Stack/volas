@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010525307229",
+      "title": "Side-Sleeping Support on the Doll Pillow",
+      "handle": "doll-pillow-side-sleeping-support",
+      "isPublished": true,
+      "tags": [
+        "Best sellers",
+        "buying guide",
+        "honest listing",
+        "listed support",
+        "New Arrivals",
+        "product guide",
+        "seal pillow",
+        "Side option plush",
+        "side sleeping pillow",
+        "Volas doll pillow"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0038_Vostara_Soothing_Patting_Doll_Pillow_7b38cbd9-803a-46f7-b636-d7f84f8165f2.jpg?v=1789316662",
+        "altText": "Cream seal plush with grey flippers and a wrap-around arm"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

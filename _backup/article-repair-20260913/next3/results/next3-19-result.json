@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010514264413",
+      "title": "What Automatic Spray Means on the Volas Water Gun",
+      "handle": "what-automatic-spray-water-gun-means",
+      "isPublished": true,
+      "tags": [
+        "automatic water gun",
+        "Best sellers",
+        "buying guide",
+        "electric water spray",
+        "listed action",
+        "nonstop spray",
+        "outdoor toy",
+        "product guide",
+        "Volas water gun",
+        "water blaster"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0024_1ad15f4e-5595-4c1a-ac9b-f23f6b375c1a.jpg?v=1789312609",
+        "altText": "Clear and black pistol-shaped water blaster with a round tank in the grip"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010508104029",
+      "title": "Who a Compact Neck Comfort Device Is For",
+      "handle": "who-a-neck-comfort-device-is-for",
+      "isPublished": true,
+      "tags": [
+        "Buying guide",
+        "Compact neck device",
+        "Everyday device",
+        "Home shoppers",
+        "MagicPro",
+        "Product guide",
+        "U-shaped massager",
+        "Volas",
+        "Volas Vitality MagicPro 2.0",
+        "Wearable comfort",
+        "Who it is for"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/07b7a31a-0cf0-4f73-b37d-29360335639e_2f751097-eb38-4d5a-a16c-b2d7a6935c61.webp?v=1789308073",
+        "altText": "Compact wearable neck device for home comfort shoppers"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

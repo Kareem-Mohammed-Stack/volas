@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010599297373",
+      "title": "Sleek Closet Accessory Wording on the Hanger",
+      "handle": "pants-hanger-sleek-modern-wording",
+      "isPublished": true,
+      "tags": [
+        "Best sellers",
+        "buying guide",
+        "default variant",
+        "gold bar",
+        "honest listing",
+        "listed look",
+        "modern closet hanger",
+        "product guide",
+        "sleek pants hanger",
+        "Volas pants hanger"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0000s_0011_1_6cb609cd-ec77-4e98-962f-e3c079fb3ef3.jpg?v=1789383141",
+        "altText": "Gold folding bar hanger with two hooks and round holes"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

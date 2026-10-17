@@ -1,0 +1,1053 @@
+{
+  "p1": {
+    "id": "gid://shopify/Product/16492631949661",
+    "title": "Volas Universal 4-in-1 Wireless Fast Charger",
+    "handle": "universal-4-in-1-wireless-fast-charger",
+    "status": "ACTIVE",
+    "publishedAt": "2026-09-02T13:08:16Z",
+    "onlineStoreUrl": "https://www.volas.net/products/universal-4-in-1-wireless-fast-charger",
+    "vendor": "Sollora",
+    "productType": "",
+    "tags": [],
+    "description": ". All-in-One Wireless Charging Station . Rapid & Efficient Power Delivery . Compatible with Multiple Devices . Built-In Advanced Safety Protection . Foldable Design for Easy Space-Saving Storage",
+    "descriptionHtml": "<ul>\n<li>\n<h3>. All-in-One Wireless Charging Station</h3>\n<h3>. Rapid &amp; Efficient Power Delivery</h3>\n<h3>. Compatible with Multiple Devices</h3>\n<h3>. Built-In Advanced Safety Protection</h3>\n<h3>. Foldable Design for Easy Space-Saving Storage</h3>\n</li>\n</ul>",
+    "options": [
+      {
+        "name": "Title",
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "collections": {
+      "nodes": []
+    },
+    "variants": {
+      "nodes": [
+        {
+          "title": "Default Title",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Title",
+              "value": "Default Title"
+            }
+          ]
+        }
+      ]
+    },
+    "metafields": {
+      "nodes": [
+        {
+          "namespace": "shopify",
+          "key": "color-pattern",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1863532183901\",\"gid://shopify/Metaobject/1863532249437\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "material",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1886387929437\"]"
+        },
+        {
+          "namespace": "mc-facebook",
+          "key": "google_product_category",
+          "type": "string",
+          "value": "505295"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "data",
+          "type": "json",
+          "value": "{\"reviews\":[],\"hasPre\":false,\"hasNext\":false,\"reviewSummary\":{\"id\":\"WugYtto6YSnUcWHoLVsk\",\"shopId\":\"a7r3ctOx65BF4bo09V9f\",\"productId\":16492631949661,\"createdAt\":\"2026-09-02T13:08:19.150Z\",\"five_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"four_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"three_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"two_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"one_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0}}}"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "review_avg",
+          "type": "single_line_text_field",
+          "value": "0.0"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "review_count",
+          "type": "number_integer",
+          "value": "0"
+        },
+        {
+          "namespace": "reviews",
+          "key": "rating_count",
+          "type": "number_integer",
+          "value": "0"
+        },
+        {
+          "namespace": "custom",
+          "key": "landing_images",
+          "type": "list.file_reference",
+          "value": "[\"gid://shopify/MediaImage/77000690827613\",\"gid://shopify/MediaImage/77000690598237\",\"gid://shopify/MediaImage/77000690794845\",\"gid://shopify/MediaImage/77000690565469\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "mounting-type",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1892902273373\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "power-source",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1892902175069\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "compatible-device",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1892902240605\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "charging-interface-type",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1892902207837\"]"
+        }
+      ]
+    },
+    "featuredMedia": {
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0005_ca43889c-7b98-44ae-aef1-1194c3789765.jpg?v=1788438514",
+        "altText": "",
+        "width": 1080,
+        "height": 1080
+      }
+    },
+    "media": {
+      "nodes": [
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0005_ca43889c-7b98-44ae-aef1-1194c3789765.jpg?v=1788438514",
+            "altText": "",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_-_Copy_0063_d4cf838c-47bc-4fc2-955c-e0b5a4a7b5c4.jpg?v=1788354499",
+            "altText": "",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/a9d1e18b75bd8974a8f85309faa378cc_2424dbc5-05e3-478c-9008-41f6a0615b5c.jpg?v=1788354499",
+            "altText": "",
+            "width": 1000,
+            "height": 1000
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/3b32792f-27f5-4ef8-bcb7-752a656f1e49.webp?v=1788354499",
+            "altText": "",
+            "width": 1000,
+            "height": 1000
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/09bb9468-d96e-466c-be39-ec43fcadfbbf.webp?v=1788354499",
+            "altText": "",
+            "width": 1000,
+            "height": 1000
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/b0176c99-1515-4dad-84ca-2be82ee9fcca.webp?v=1788354499",
+            "altText": "",
+            "width": 1000,
+            "height": 1000
+          }
+        }
+      ]
+    }
+  },
+  "p2": {
+    "id": "gid://shopify/Product/16492632047965",
+    "title": "Volas Foldable Fabric Storage Box with Dividers",
+    "handle": "foldable-fabric-storage-box-with-dividers",
+    "status": "ACTIVE",
+    "publishedAt": "2026-09-02T13:08:17Z",
+    "onlineStoreUrl": "https://www.volas.net/products/foldable-fabric-storage-box-with-dividers",
+    "vendor": "Sollora",
+    "productType": "",
+    "tags": [],
+    "description": ". Spacious & Organized Storage . Foldable Space-Saving Design . Large Capacity Storage Solution . Dust-Proof Dual Lid Protection . Durable & Stylish Construction",
+    "descriptionHtml": "<h3>. Spacious &amp; Organized Storage</h3>\n<p>. <strong>Foldable Space-Saving Design</strong></p>\n<h3>. Large Capacity Storage Solution</h3>\n<h3>. Dust-Proof Dual Lid Protection</h3>\n<h3>. Durable &amp; Stylish Construction</h3>\n<p><br></p>",
+    "options": [
+      {
+        "name": "Title",
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "collections": {
+      "nodes": [
+        {
+          "title": "Best sellers",
+          "handle": "best-sellers"
+        }
+      ]
+    },
+    "variants": {
+      "nodes": [
+        {
+          "title": "Default Title",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Title",
+              "value": "Default Title"
+            }
+          ]
+        }
+      ]
+    },
+    "metafields": {
+      "nodes": [
+        {
+          "namespace": "shopify",
+          "key": "color-pattern",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1702398886237\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "material",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1702398853469\",\"gid://shopify/Metaobject/1894835061085\"]"
+        },
+        {
+          "namespace": "mc-facebook",
+          "key": "google_product_category",
+          "type": "string",
+          "value": "5631"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "data",
+          "type": "json",
+          "value": "{\"reviews\":[],\"hasPre\":false,\"hasNext\":false,\"reviewSummary\":{\"id\":\"d1270QBcoSlh8TZXWtlJ\",\"shopId\":\"a7r3ctOx65BF4bo09V9f\",\"productId\":16492632047965,\"createdAt\":\"2026-09-02T13:08:20.167Z\",\"five_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"four_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"three_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"two_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"one_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0}}}"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "review_avg",
+          "type": "single_line_text_field",
+          "value": "0.0"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "review_count",
+          "type": "number_integer",
+          "value": "0"
+        },
+        {
+          "namespace": "reviews",
+          "key": "rating_count",
+          "type": "number_integer",
+          "value": "0"
+        },
+        {
+          "namespace": "custom",
+          "key": "landing_images",
+          "type": "list.file_reference",
+          "value": "[\"gid://shopify/MediaImage/77036053725533\",\"gid://shopify/MediaImage/77036053856605\",\"gid://shopify/MediaImage/77036053823837\",\"gid://shopify/MediaImage/77036053791069\"]"
+        }
+      ]
+    },
+    "featuredMedia": {
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0000s_0013_44357d59-c922-483e-bcb2-e573b146aac0_800x800_5415bb69-2a33-42ca-ad7b-3490d4384312.jpg?v=1788454099",
+        "altText": "",
+        "width": 1080,
+        "height": 1080
+      }
+    },
+    "media": {
+      "nodes": [
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0000s_0013_44357d59-c922-483e-bcb2-e573b146aac0_800x800_5415bb69-2a33-42ca-ad7b-3490d4384312.jpg?v=1788454099",
+            "altText": "",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/WhatsAppImage2026-08-10at5_05_12PM_jpg.jpg?v=1788354501",
+            "altText": "",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/44357d59-c922-483e-bcb2-e573b146aac0_800x800_5415bb69-2a33-42ca-ad7b-3490d4384312.jpg?v=1788354501",
+            "altText": "",
+            "width": 800,
+            "height": 800
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/2e67a9c6-69a4-4a5d-91a4-ce8d7864ce6a.webp?v=1788354501",
+            "altText": "",
+            "width": 800,
+            "height": 800
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/e3013b5a-b9b2-44ce-9292-74adb5350043.webp?v=1788354501",
+            "altText": "",
+            "width": 800,
+            "height": 800
+          }
+        }
+      ]
+    }
+  },
+  "p3": {
+    "id": "gid://shopify/Product/16492632113501",
+    "title": "Volas Fat-Burning Machine",
+    "handle": "fat-burning-machine",
+    "status": "ACTIVE",
+    "publishedAt": "2026-09-02T13:08:19Z",
+    "onlineStoreUrl": "https://www.volas.net/products/fat-burning-machine",
+    "vendor": "Sollora",
+    "productType": "",
+    "tags": [],
+    "description": "• Promotes Body Shaping & Weight Management• Soothes Muscle & Joint Aches• Advanced Near-Infrared & Red Light Technology• Flexible & Comfortable Design• Convenient At-Home Wellness Solution",
+    "descriptionHtml": "<p>• Promotes Body Shaping &amp; Weight Management<br>• Soothes Muscle &amp; Joint Aches<br>• Advanced Near-Infrared &amp; Red Light Technology<br>• Flexible &amp; Comfortable Design<br>• Convenient At-Home Wellness Solution<br></p>",
+    "options": [
+      {
+        "name": "Title",
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "collections": {
+      "nodes": [
+        {
+          "title": "Electrics",
+          "handle": "electrics"
+        }
+      ]
+    },
+    "variants": {
+      "nodes": [
+        {
+          "title": "Default Title",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Title",
+              "value": "Default Title"
+            }
+          ]
+        }
+      ]
+    },
+    "metafields": {
+      "nodes": [
+        {
+          "namespace": "mc-facebook",
+          "key": "google_product_category",
+          "type": "string",
+          "value": "500087"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "data",
+          "type": "json",
+          "value": "{\"reviews\":[],\"hasPre\":false,\"hasNext\":false,\"reviewSummary\":{\"id\":\"ECTV4AhR15CHvSObDXcZ\",\"shopId\":\"a7r3ctOx65BF4bo09V9f\",\"productId\":16492632113501,\"createdAt\":\"2026-09-02T13:08:21.728Z\",\"five_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"four_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"three_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"two_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"one_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0}}}"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "review_avg",
+          "type": "single_line_text_field",
+          "value": "0.0"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "review_count",
+          "type": "number_integer",
+          "value": "0"
+        },
+        {
+          "namespace": "reviews",
+          "key": "rating_count",
+          "type": "number_integer",
+          "value": "0"
+        },
+        {
+          "namespace": "custom",
+          "key": "landing_images",
+          "type": "list.file_reference",
+          "value": "[\"gid://shopify/MediaImage/77000965718365\",\"gid://shopify/MediaImage/77000965751133\",\"gid://shopify/MediaImage/77000965816669\",\"gid://shopify/MediaImage/77000965783901\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "light-source",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1892913938781\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "light-spectrum",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1892913873245\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "light-therapy-device-form-factor",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1892913906013\"]"
+        }
+      ]
+    },
+    "featuredMedia": {
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0021_Gemini_Generated_Image_5fgjbq5fgjbq5fgj.jpg?v=1788438372",
+        "altText": "",
+        "width": 1080,
+        "height": 1080
+      }
+    },
+    "media": {
+      "nodes": [
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0021_Gemini_Generated_Image_5fgjbq5fgjbq5fgj.jpg?v=1788438372",
+            "altText": "",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_-_Copy_0055_Gemini_Generated_Image_5fgjbq5fgjbq5fgj.jpg?v=1788354502",
+            "altText": "",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/IMG-20260602-WA0049.jpg?v=1788354502",
+            "altText": "",
+            "width": 1033,
+            "height": 1280
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/IMG-20260602-WA0050.jpg?v=1788354502",
+            "altText": "",
+            "width": 1033,
+            "height": 1280
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/O1CN01ER8wGY1a3Xms7g0bd__2215554603274-0-cib.jpg?v=1788354502",
+            "altText": "",
+            "width": 1477,
+            "height": 1477
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/O1CN01kyU9cW1a3XgxhUPCp__2215554603274-0-cib_e517ab80-c189-44aa-9918-3444e5f5c24f.jpg?v=1788354502",
+            "altText": "",
+            "width": 800,
+            "height": 800
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/O1CN01RZDK321a3Xj1miQdv__2215554603274-0-cib.jpg?v=1788354502",
+            "altText": "",
+            "width": 1500,
+            "height": 1500
+          }
+        }
+      ]
+    }
+  },
+  "p4": {
+    "id": "gid://shopify/Product/16492632244573",
+    "title": "Volas Solar Powered Outdoor Garden Hanging Light",
+    "handle": "solar-powered-outdoor-garden-hanging-light",
+    "status": "ACTIVE",
+    "publishedAt": "2026-09-02T13:08:20Z",
+    "onlineStoreUrl": "https://www.volas.net/products/solar-powered-outdoor-garden-hanging-light",
+    "vendor": "Sollora",
+    "productType": "",
+    "tags": [],
+    "description": "• Solar-Powered Outdoor Illumination • Stylish Decorative Lantern Design • Durable & Weatherproof Construction • Automatic Nighttime Activation • Ideal for Gardens, Patios & Outdoor Spaces",
+    "descriptionHtml": "<h3>• Solar-Powered Outdoor Illumination</h3>\n<h3>• Stylish Decorative Lantern Design</h3>\n<h3>• Durable &amp; Weatherproof Construction</h3>\n<h3>• Automatic Nighttime Activation</h3>\n<h3>• Ideal for Gardens, Patios &amp; Outdoor Spaces</h3>",
+    "options": [
+      {
+        "name": "Title",
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "collections": {
+      "nodes": []
+    },
+    "variants": {
+      "nodes": [
+        {
+          "title": "Default Title",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Title",
+              "value": "Default Title"
+            }
+          ]
+        }
+      ]
+    },
+    "metafields": {
+      "nodes": [
+        {
+          "namespace": "shopify",
+          "key": "color-pattern",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1886386979165\",\"gid://shopify/Metaobject/1886387044701\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "material",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1886387798365\",\"gid://shopify/Metaobject/1886387863901\"]"
+        },
+        {
+          "namespace": "mc-facebook",
+          "key": "google_product_category",
+          "type": "string",
+          "value": "7400"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "data",
+          "type": "json",
+          "value": "{\"reviews\":[],\"hasPre\":false,\"hasNext\":false,\"reviewSummary\":{\"id\":\"kUssM8RfBCoeJNXsU4Is\",\"shopId\":\"a7r3ctOx65BF4bo09V9f\",\"productId\":16492632244573,\"createdAt\":\"2026-09-02T13:08:22.821Z\",\"five_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"four_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"three_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"two_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"one_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0}}}"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "review_avg",
+          "type": "single_line_text_field",
+          "value": "0.0"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "review_count",
+          "type": "number_integer",
+          "value": "0"
+        },
+        {
+          "namespace": "reviews",
+          "key": "rating_count",
+          "type": "number_integer",
+          "value": "0"
+        },
+        {
+          "namespace": "custom",
+          "key": "landing_images",
+          "type": "list.file_reference",
+          "value": "[\"gid://shopify/MediaImage/77001490039133\",\"gid://shopify/MediaImage/77001490071901\",\"gid://shopify/MediaImage/77001490235741\",\"gid://shopify/MediaImage/77001489973597\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "lighting-features",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1892950671709\",\"gid://shopify/Metaobject/1892908990813\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "mounting-type",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1892950704477\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "power-source",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1892950737245\"]"
+        }
+      ]
+    },
+    "featuredMedia": {
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0039_Vostara_Solar_Powered_Outdoor_Garden_Hanging_Light.jpg?v=1788438318",
+        "altText": "",
+        "width": 1080,
+        "height": 1080
+      }
+    },
+    "media": {
+      "nodes": [
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0039_Vostara_Solar_Powered_Outdoor_Garden_Hanging_Light.jpg?v=1788438318",
+            "altText": "",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_-_Copy_0040_Vostara_Solar_Powered_Outdoor_Garden_Hanging_Light.jpg?v=1788354503",
+            "altText": "",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/d9b1eda7-60c6-4e18-8aa9-cfb7dcdc8c01.jpg?v=1788354503",
+            "altText": "",
+            "width": 1200,
+            "height": 1200
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/c7c97394-be35-4dc1-b4f5-56013c56079e.webp?v=1788354503",
+            "altText": "",
+            "width": 1200,
+            "height": 1200
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/8eaf2ab1-8cf3-4527-a42a-37c08280ebbf.webp?v=1788354503",
+            "altText": "",
+            "width": 1200,
+            "height": 1200
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/4b99c648-6489-4da6-8acb-321d34cb79c6.webp?v=1788354503",
+            "altText": "",
+            "width": 1200,
+            "height": 1200
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/d34322c6-ef0c-4489-a9d9-c894da518ed9.webp?v=1788354503",
+            "altText": "",
+            "width": 1200,
+            "height": 1200
+          }
+        }
+      ]
+    }
+  },
+  "p5": {
+    "id": "gid://shopify/Product/16492632408413",
+    "title": "Volas Knee Compression",
+    "handle": "knee-compression",
+    "status": "ACTIVE",
+    "publishedAt": "2026-09-02T13:08:21Z",
+    "onlineStoreUrl": "https://www.volas.net/products/knee-compression",
+    "vendor": "Sollora",
+    "productType": "",
+    "tags": [],
+    "description": "Provides Targeted Knee Compression & Support Helps Ease Everyday Knee Discomfort Supports the Knee During Activity & Movement Soft, Breathable Fabric for Comfortable Wear Non-Slip Design for a Secure Fit",
+    "descriptionHtml": "<div class=\"\">\n<section class=\"text-token-text-primary w-full focus:outline-none has-data-writing-block:pointer-events-none [&amp;:has([data-writing-block])&gt;*]:pointer-events-auto R6Vx5W_threadScrollVars scroll-mb-[calc(var(--scroll-root-safe-area-inset-bottom,0px)+var(--thread-response-height))] scroll-mt-[calc(var(--header-height)+min(200px,max(70px,20svh)))]\" dir=\"auto\">\n<div class=\"text-base my-auto mx-auto pb-10 [--thread-content-margin:var(--thread-content-margin-xs,calc(var(--spacing)*4))] @w-sm/main:[--thread-content-margin:var(--thread-content-margin-sm,calc(var(--spacing)*6))] @w-lg/main:[--thread-content-margin:var(--thread-content-margin-lg,calc(var(--spacing)*16))] px-(--thread-content-margin)\">\n<div class=\"[--thread-content-max-width:40rem] @w-lg/main:[--thread-content-max-width:48rem] mx-auto max-w-(--thread-content-max-width) flex-1 group/turn-messages focus-visible:outline-hidden relative flex w-full min-w-0 flex-col agent-turn\">\n<div class=\"flex max-w-full flex-col gap-4 grow\">\n<div dir=\"auto\" class=\"min-h-8 text-message relative flex w-full flex-col items-end gap-2 text-start break-words whitespace-normal outline-none keyboard-focused:focus-ring [.text-message+&amp;]:mt-1\" tabindex=\"0\">\n<div class=\"flex w-full flex-col gap-1 empty:hidden\">\n<div class=\"markdown prose dark:prose-invert wrap-break-word w-full light markdown-new-styling\">\n<ul>\n<li>\n<strong>Provides Targeted Knee Compression &amp; Support</strong><span class=\"PDq2pG_selectionAnchor\"></span>\n</li>\n<li><strong>Helps Ease Everyday Knee Discomfort</strong></li>\n<li><strong>Supports the Knee During Activity &amp; Movement</strong></li>\n<li><strong>Soft, Breathable Fabric for Comfortable Wear</strong></li>\n<li><strong>Non-Slip Design for a Secure Fit</strong></li>\n</ul>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</section>\n</div>",
+    "options": [
+      {
+        "name": "Color",
+        "values": [
+          "Gray",
+          "White",
+          "Black"
+        ]
+      }
+    ],
+    "collections": {
+      "nodes": [
+        {
+          "title": "Best sellers",
+          "handle": "best-sellers"
+        }
+      ]
+    },
+    "variants": {
+      "nodes": [
+        {
+          "title": "Gray",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Color",
+              "value": "Gray"
+            }
+          ]
+        },
+        {
+          "title": "White",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Color",
+              "value": "White"
+            }
+          ]
+        },
+        {
+          "title": "Black",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Color",
+              "value": "Black"
+            }
+          ]
+        }
+      ]
+    },
+    "metafields": {
+      "nodes": [
+        {
+          "namespace": "shopify",
+          "key": "color-pattern",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1702398886237\",\"gid://shopify/Metaobject/1863532249437\",\"gid://shopify/Metaobject/1863532183901\"]"
+        },
+        {
+          "namespace": "mc-facebook",
+          "key": "google_product_category",
+          "type": "string",
+          "value": "523"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "data",
+          "type": "json",
+          "value": "{\"reviews\":[],\"hasPre\":false,\"hasNext\":false,\"reviewSummary\":{\"id\":\"UBLtKyoZUpmNQx63s8jB\",\"shopId\":\"a7r3ctOx65BF4bo09V9f\",\"productId\":16492632408413,\"createdAt\":\"2026-09-02T13:08:23.883Z\",\"five_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"four_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"three_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"two_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"one_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0}}}"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "review_avg",
+          "type": "single_line_text_field",
+          "value": "0.0"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "review_count",
+          "type": "number_integer",
+          "value": "0"
+        },
+        {
+          "namespace": "reviews",
+          "key": "rating_count",
+          "type": "number_integer",
+          "value": "0"
+        },
+        {
+          "namespace": "custom",
+          "key": "landing_images",
+          "type": "list.file_reference",
+          "value": "[\"gid://shopify/MediaImage/77001013199197\",\"gid://shopify/MediaImage/77001013166429\",\"gid://shopify/MediaImage/77001013231965\",\"gid://shopify/MediaImage/77001013133661\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "closure-type",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1892919935325\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "body-side",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1892919968093\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "knee-brace-style",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1892920033629\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "patella-opening-design",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1892920000861\"]"
+        }
+      ]
+    },
+    "featuredMedia": {
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0018_Gemini_Generated_Image_el6iquel6iquel6i.jpg?v=1788438139",
+        "altText": "",
+        "width": 1080,
+        "height": 1080
+      }
+    },
+    "media": {
+      "nodes": [
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0018_Gemini_Generated_Image_el6iquel6iquel6i.jpg?v=1788438139",
+            "altText": "",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_-_Copy_0052_Gemini_Generated_Image_el6iquel6iquel6i.jpg?v=1788354505",
+            "altText": "",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/IMG-20260602-WA0055_1.jpg?v=1788354505",
+            "altText": "",
+            "width": 1033,
+            "height": 1280
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/IMG-20260602-WA0054.jpg?v=1788354505",
+            "altText": "",
+            "width": 1033,
+            "height": 1280
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/8d18bddf-527a-494a-b725-3e94fe9c174d.webp?v=1788354504",
+            "altText": "",
+            "width": 800,
+            "height": 800
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/3cd8c639-88b4-4cfb-a6b0-d76a7c191d5d.webp?v=1788354504",
+            "altText": "",
+            "width": 800,
+            "height": 800
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/7b6771ec-d151-4e63-8923-f2501bfeb0d8.webp?v=1788354504",
+            "altText": "",
+            "width": 800,
+            "height": 800
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/7c787005-5567-4a2f-9d0c-530dcb7722d4.webp?v=1788354504",
+            "altText": "",
+            "width": 800,
+            "height": 800
+          }
+        }
+      ]
+    }
+  },
+  "p6": {
+    "id": "gid://shopify/Product/16492632572253",
+    "title": "Volas Luminous Magic Beads DIY Educational Craft",
+    "handle": "luminous-magic-beads-diy-educational-craft",
+    "status": "ACTIVE",
+    "publishedAt": "2026-09-02T13:08:23Z",
+    "onlineStoreUrl": "https://www.volas.net/products/luminous-magic-beads-diy-educational-craft",
+    "vendor": "Sollora",
+    "productType": "",
+    "tags": [],
+    "description": "Fun & Creative DIY Craft Experience Enchanting Glow-in-the-Dark Effect Educational & Creativity-Boosting Activity Safe, Non-Toxic & Kid-Friendly Materials Large Variety of Beads & Bright Colors",
+    "descriptionHtml": "<p><strong>Fun &amp; Creative DIY Craft Experience</strong></p>\n<p><strong>Enchanting Glow-in-the-Dark Effect</strong></p>\n<p><strong>Educational &amp; Creativity-Boosting Activity</strong></p>\n<p><strong></strong><strong>Safe, Non-Toxic &amp; Kid-Friendly Materials</strong></p>\n<p><strong></strong><strong>Large Variety of Beads &amp; Bright Colors</strong></p>",
+    "options": [
+      {
+        "name": "Title",
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "collections": {
+      "nodes": []
+    },
+    "variants": {
+      "nodes": [
+        {
+          "title": "Default Title",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Title",
+              "value": "Default Title"
+            }
+          ]
+        }
+      ]
+    },
+    "metafields": {
+      "nodes": [
+        {
+          "namespace": "shopify",
+          "key": "color-pattern",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1886387077469\",\"gid://shopify/Metaobject/1702398886237\",\"gid://shopify/Metaobject/1886387405149\",\"gid://shopify/Metaobject/1886387241309\",\"gid://shopify/Metaobject/1886386880861\",\"gid://shopify/Metaobject/1863532249437\"]"
+        },
+        {
+          "namespace": "mc-facebook",
+          "key": "google_product_category",
+          "type": "string",
+          "value": "3731"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "data",
+          "type": "json",
+          "value": "{\"reviews\":[],\"hasPre\":false,\"hasNext\":false,\"reviewSummary\":{\"id\":\"em5ERbp8isWkEm8D4noJ\",\"shopId\":\"a7r3ctOx65BF4bo09V9f\",\"productId\":16492632572253,\"createdAt\":\"2026-09-02T13:08:25.530Z\",\"five_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"four_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"three_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"two_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"one_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0}}}"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "review_avg",
+          "type": "single_line_text_field",
+          "value": "0.0"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "review_count",
+          "type": "number_integer",
+          "value": "0"
+        },
+        {
+          "namespace": "reviews",
+          "key": "rating_count",
+          "type": "number_integer",
+          "value": "0"
+        },
+        {
+          "namespace": "custom",
+          "key": "landing_images",
+          "type": "list.file_reference",
+          "value": "[\"gid://shopify/MediaImage/77000969388381\",\"gid://shopify/MediaImage/77000969486685\",\"gid://shopify/MediaImage/77000969421149\",\"gid://shopify/MediaImage/77000969453917\"]"
+        }
+      ]
+    },
+    "featuredMedia": {
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0016_Gemini_Generated_Image_mkizlrmkizlrmkiz.jpg?v=1788437909",
+        "altText": "",
+        "width": 1080,
+        "height": 1080
+      }
+    },
+    "media": {
+      "nodes": [
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0016_Gemini_Generated_Image_mkizlrmkizlrmkiz.jpg?v=1788437909",
+            "altText": "",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_-_Copy_0074_Gemini_Generated_Image_mkizlrmkizlrmkiz.jpg?v=1788354507",
+            "altText": "",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/9ccf88a22cd45e957f2a780aa38be56f.jpg?v=1788354506",
+            "altText": "",
+            "width": 1254,
+            "height": 1254
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/7005b121-4d55-4c09-9b66-02b6d8ac50bb_1.webp?v=1788354506",
+            "altText": "",
+            "width": 1200,
+            "height": 1200
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/7d074d1f-853f-4e4d-b2da-2144a0f3d315.webp?v=1788354507",
+            "altText": "",
+            "width": 1200,
+            "height": 1200
+          }
+        }
+      ]
+    }
+  }
+}

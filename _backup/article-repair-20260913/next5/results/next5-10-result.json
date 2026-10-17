@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010519441757",
+      "title": "The Listed Scale Container on the Volas Scraper",
+      "handle": "listed-scale-container-scraper",
+      "isPublished": true,
+      "tags": [
+        "Best sellers",
+        "buying guide",
+        "default variant",
+        "fish scraper catcher",
+        "honest photo",
+        "kitchen tool",
+        "listed container",
+        "product guide",
+        "scale container",
+        "Volas scraper"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0066_Vostara_Creative_Fish_Shaped_Scale_Scraper_3dd50475-1437-4095-b1a6-1a0afa37f08a.jpg?v=1789314896",
+        "altText": "Green fish-shaped scraper with a metal blade in a slot on the body"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

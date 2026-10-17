@@ -1,0 +1,31 @@
+{
+  "articleUpdate": {
+    "article": {
+      "id": "gid://shopify/Article/1010507252061",
+      "title": "Using Volas PVC Shoe Covers Outdoors",
+      "handle": "pvc-shoe-covers-for-outdoor-use",
+      "isPublished": true,
+      "tags": [
+        "anti-slip outdoor",
+        "Blue White outdoor",
+        "outdoor shoe covers",
+        "PVC shoe covers outdoor",
+        "reinforced covers",
+        "reusable overshoes",
+        "travel adventures",
+        "Volas outdoor covers",
+        "waterproof walking",
+        "wet path protection"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0030_Vostara_Waterproof_Non-Slip_PVC_Shoe_Covers_8d5681ff-d5be-4453-a123-900a1cb64026.jpg?v=1789309732",
+        "altText": "Pair of waterproof PVC shoe covers shown on a studio stand"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides"
+      }
+    },
+    "userErrors": []
+  }
+}

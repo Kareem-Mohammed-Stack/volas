@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "How to Put On the Volas Claw-Clip Ponytail",
+    "handle": "how-to-put-on-claw-clip-ponytail",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "Tie your hair, open the claw clip and clamp it over the base. The listing does not name a hair length.",
+    "tags": [
+      "claw clip ponytail",
+      "how to put on a ponytail extension",
+      "Volas ponytail",
+      "clip-on ponytail",
+      "synthetic ponytail",
+      "wavy hair piece",
+      "hair how-to",
+      "instant ponytail",
+      "claw clip",
+      "hairpiece"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0037_Vostara_Synthetic_Hair_Ponytail_with_Claw_Clip.jpg?v=1788445930",
+      "altText": "Dark wavy ponytail hairpiece with a clip at the top"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/sollora-synthetic-hair-ponytail-with-claw-clip\">Volas Synthetic Hair Ponytail with Claw Clip</a> is listed with a secure, easy claw-clip attachment and a natural-looking wavy texture.</p>\n<ol>\n<li>Gather your own hair and secure it.</li>\n<li>Open the claw clip.</li>\n<li>Clamp it over the base of that hair so the clip grips.</li>\n</ol>\n<p>No colour or length option is listed. There is one default title.</p>\n<p>See the <a href=\"https://www.volas.net/products/sollora-synthetic-hair-ponytail-with-claw-clip\">Volas claw-clip ponytail page</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492627525981"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "sollora-synthetic-hair-ponytail-with-claw-clip"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "1"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "how to put on a claw clip ponytail"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-002"
+      }
+    ]
+  }
+}

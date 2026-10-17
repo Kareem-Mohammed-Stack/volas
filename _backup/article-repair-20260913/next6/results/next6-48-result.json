@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010523275613",
+      "title": "What the LED Nail Lamp Listing Says",
+      "handle": "what-led-nail-lamp-listing-says",
+      "isPublished": true,
+      "tags": [
+        "66 LED beads",
+        "buying guide",
+        "default variant",
+        "Electrics",
+        "gel polish lamp",
+        "LED nail lamp",
+        "product guide",
+        "red light listing",
+        "timer nail lamp",
+        "Volas nail lamp"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0059_Vostara_LED_Nail_Lamp_with_Red_Light_Technology_43c303a6-2cbb-4ddb-b163-bd53c1e02f0a.jpg?v=1789315870",
+        "altText": "Pink dome nail lamp with a digital display and lights under the rim"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

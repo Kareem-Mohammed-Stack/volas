@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "Who the Round Pet Bed Is For",
+    "handle": "who-the-round-pet-bed-is-for",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "It may suit a cat or small-dog carer who wants the listed nest and can accept a missing diameter.",
+    "tags": [
+      "who needs a pet bed",
+      "Volas pet bed",
+      "Pets",
+      "buying guide",
+      "Color option",
+      "honest listing",
+      "round plush",
+      "cats and small dogs",
+      "non-slip listing",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0042_Vostara_Round_Fluffy_Plush_Pet_Bed.jpg?v=1788432185",
+      "altText": "Round grey plush pet bed with a cat lying in it"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/vostara-round-fluffy-plush-pet-bed\">Volas Round Fluffy Plush Pet Bed</a> may suit you if you want the listed round bed and the grey photo looks like the right footprint.</p>\n<p>It is a weaker fit if you need a published diameter or a confirmed size besides Color.</p>\n<p>See the <a href=\"https://www.volas.net/products/vostara-round-fluffy-plush-pet-bed\">Volas pet bed</a> in Pets.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492634440029"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "vostara-round-fluffy-plush-pet-bed"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "9"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "who a round plush pet bed is for"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-011"
+      }
+    ]
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "product": {
+    "id": "gid://shopify/Product/16547711975773",
+    "title": "Volas Westmore Beauty Body Coverage",
+    "handle": "westmore-beauty-body-coverage",
+    "description": "Flawless, Even-Looking Skin. Head to Toe.Westmore Beauty Body Coverage Perfector is a lightweight, buildable body makeup that instantly camouflages the appearance of blemishes, scars, stretch marks, veins, bruises, dark spots and tattoos — leaving skin with a natural, radiant finish that lasts all day.Key Benefits Full-Body Coverage — Creates a smoother, more even-looking skin tone on legs, arms, shoulders and décolletage. Buildable Formula — Sheer it out for a natural glow or layer up where you need more concealment. Natural Radiance — A luminous, skin-like finish that never feels heavy or cakey. Water & Sweat Resistant — Stays put through daily activities, water and perspiration. Transfer Resistant — Won't rub off on clothes or fabrics once set. Skin-Loving Ingredients — Formulated with hyaluronic acid, niacinamide and vitamin E. Perfect for: legs, arms, shoulders, décolletage and anywhere you want a polished, even-looking appearance.",
+    "descriptionHtml": "<h2>Flawless, Even-Looking Skin. Head to Toe.</h2><p><strong>Westmore Beauty Body Coverage Perfector</strong> is a lightweight, buildable body makeup that instantly camouflages the appearance of <strong>blemishes, scars, stretch marks, veins, bruises, dark spots and tattoos</strong> — leaving skin with a natural, radiant finish that lasts all day.</p><h3>Key Benefits</h3><ul>\n<li>\n<strong>Full-Body Coverage</strong> — Creates a smoother, more even-looking skin tone on legs, arms, shoulders and décolletage.</li>\n<li>\n<strong>Buildable Formula</strong> — Sheer it out for a natural glow or layer up where you need more concealment.</li>\n<li>\n<strong>Natural Radiance</strong> — A luminous, skin-like finish that never feels heavy or cakey.</li>\n<li>\n<strong>Water &amp; Sweat Resistant</strong> — Stays put through daily activities, water and perspiration.</li>\n<li>\n<strong>Transfer Resistant</strong> — Won't rub off on clothes or fabrics once set.</li>\n<li>\n<strong>Skin-Loving Ingredients</strong> — Formulated with hyaluronic acid, niacinamide and vitamin E.</li>\n</ul><p><strong>Perfect for:</strong> legs, arms, shoulders, décolletage and anywhere you want a polished, even-looking appearance.</p>",
+    "options": [
+      {
+        "name": "Color",
+        "values": [
+          "fair-radianceat-01",
+          "light-radiancezxg-02",
+          "warm-radiancefs-03",
+          "natural-radiancezrs-04",
+          "golden-radiancebn-05",
+          "bronze-radiancesz-06"
+        ]
+      }
+    ],
+    "variants": {
+      "nodes": [
+        {
+          "title": "fair-radianceat-01",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Color",
+              "value": "fair-radianceat-01"
+            }
+          ]
+        },
+        {
+          "title": "light-radiancezxg-02",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Color",
+              "value": "light-radiancezxg-02"
+            }
+          ]
+        },
+        {
+          "title": "warm-radiancefs-03",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Color",
+              "value": "warm-radiancefs-03"
+            }
+          ]
+        },
+        {
+          "title": "natural-radiancezrs-04",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Color",
+              "value": "natural-radiancezrs-04"
+            }
+          ]
+        },
+        {
+          "title": "golden-radiancebn-05",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Color",
+              "value": "golden-radiancebn-05"
+            }
+          ]
+        },
+        {
+          "title": "bronze-radiancesz-06",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Color",
+              "value": "bronze-radiancesz-06"
+            }
+          ]
+        }
+      ]
+    },
+    "media": {
+      "nodes": [
+        {
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Codex_Image_Sep_15_2026_05_36_36_PM.png?v=1789483061",
+            "altText": ""
+          }
+        },
+        {
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/000.jpg?v=1789482396",
+            "altText": ""
+          }
+        },
+        {
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/00000.jpg?v=1789482396",
+            "altText": ""
+          }
+        },
+        {
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/000000.jpg?v=1789482396",
+            "altText": ""
+          }
+        },
+        {
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/06-deep-radiance_afa6aabe-8d93-4e2a-84e7-f4bf94e86c0a.png?v=1789482397",
+            "altText": ""
+          }
+        },
+        {
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/01-light-radiance.png?v=1789482397",
+            "altText": ""
+          }
+        },
+        {
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/01-light-radiance_851621c5-d93b-4f4e-aaac-4a79f6159426.png?v=1789482397",
+            "altText": ""
+          }
+        },
+        {
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/03-golden-radiance.png?v=1789482397",
+            "altText": ""
+          }
+        },
+        {
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/04-natural-radiance_1.png?v=1789482397",
+            "altText": ""
+          }
+        },
+        {
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/05-bronze-radiance.png?v=1789482397",
+            "altText": ""
+          }
+        }
+      ]
+    }
+  }
+}

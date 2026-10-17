@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010515509597",
+      "title": "What Adjustable Fit Means on This Dog Harness Listing",
+      "handle": "what-adjustable-dog-harness-fit-means",
+      "isPublished": true,
+      "tags": [
+        "adjustable dog harness",
+        "buying guide",
+        "default variant",
+        "dog harness sizes",
+        "honest listing",
+        "mobility harness",
+        "Pets collection",
+        "product guide",
+        "various sizes listing",
+        "Volas dog harness"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0051_Vostara_Pet_Dog_Rear_Leg_Injury_Recovery_Support_Harness_8f8a1acc-4ea2-4331-8be9-0741d3b95f54.jpg?v=1789312978",
+        "altText": "Golden retriever standing with a wide grey band around its midsection"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "Using the Volas LED Desk Lamp Day to Day",
+    "handle": "using-led-desk-lamp-day-to-day",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "Place the stand on a level desk and use the listed gesture and RGB modes. Charging hours are not published.",
+    "tags": [
+      "how to use desk lamp",
+      "everyday LED lamp",
+      "Volas desk lamp",
+      "Electrics",
+      "how-to",
+      "default variant",
+      "gesture lamp",
+      "magnetic lamp",
+      "buying guide",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0000s_0005_Gemini_Generated_Image_utwjiutwjiutwjiu.jpg?v=1788454099",
+      "altText": "Dark spiral stand with a glowing blue sphere between two discs"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/sollora-led-desk-lamp\">Volas LED Desk Lamp</a> is listed for a desk setup. One default variant is listed.</p>\n<p>Set the stand on a level surface. Use the gesture and colour modes any booklet describes. The page does not say how long the 15W pad needs a wall supply. Keep drinks away from the base.</p>\n<p>Open the <a href=\"https://www.volas.net/products/sollora-led-desk-lamp\">Volas LED desk lamp</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492629000541"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "sollora-led-desk-lamp"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "10"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "how to use a magnetic desk lamp"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-006"
+      }
+    ]
+  }
+}

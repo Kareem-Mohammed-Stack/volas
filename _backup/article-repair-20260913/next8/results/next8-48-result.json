@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010527961437",
+      "title": "What the Jewellery Box Listing Says",
+      "handle": "what-jewelry-box-listing-says",
+      "isPublished": true,
+      "tags": [
+        "accessories",
+        "buying guide",
+        "default variant",
+        "dual layer jewellery case",
+        "jewellery storage box",
+        "listed layers",
+        "portable case",
+        "product guide",
+        "travel jewellery",
+        "Volas jewellery box"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0013_Gemini_Generated_Image_7rpisl7rpisl7rpi.jpg?v=1789317638",
+        "altText": "Open black jewellery case with a cream lining, earring holes and ring slots"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

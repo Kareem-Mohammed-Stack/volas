@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010524356957",
+      "title": "Rotating Scrubbing on the Volas Brush",
+      "handle": "rotating-electric-cleaning-brush",
+      "isPublished": true,
+      "tags": [
+        "buying guide",
+        "cordless brush",
+        "default variant",
+        "Electrics",
+        "how-to",
+        "listed rotation",
+        "powered cleaning brush",
+        "product guide",
+        "rotating scrubber",
+        "Volas cleaning brush"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0014_5eed0345-52d0-457b-9760-ed3d885f4859.jpg?v=1789316524",
+        "altText": "White electric cleaning brush with pole attachments and a row of brush heads"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

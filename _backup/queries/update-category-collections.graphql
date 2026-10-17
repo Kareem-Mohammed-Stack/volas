@@ -1,0 +1,31 @@
+mutation UpdateCategoryCollections(
+  $electricsId: ID!
+  $cosmeticsId: ID!
+) {
+  updateElectrics: collectionUpdate(
+    input: { id: $electricsId, title: "Electronics" }
+  ) {
+    collection {
+      id
+      title
+      handle
+    }
+    userErrors {
+      field
+      message
+    }
+  }
+  updateNutritionals: collectionUpdate(
+    input: { id: $cosmeticsId, title: "Cosmetics" }
+  ) {
+    collection {
+      id
+      title
+      handle
+    }
+    userErrors {
+      field
+      message
+    }
+  }
+}

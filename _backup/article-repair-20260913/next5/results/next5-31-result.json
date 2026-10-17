@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010520293725",
+      "title": "Back Discomfort Wording Is Not a Treatment Claim",
+      "handle": "lumbar-support-not-a-treatment",
+      "isPublished": true,
+      "tags": [
+        "air bag plate",
+        "back discomfort listing",
+        "Best sellers",
+        "buying caution",
+        "Gray Blue",
+        "honest listing",
+        "not a treatment",
+        "product guide",
+        "seated support",
+        "Volas lumbar"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/115009e8-ca3b-400c-bdb9-08117c0cc9ba_02d33f5a-ffdb-498f-b66c-cb075182c60f.jpg?v=1789314992",
+        "altText": "White arched back plate with a raised centre and small nubs on the surface"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

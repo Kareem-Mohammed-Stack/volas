@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010510561629",
+      "title": "Who the Volas Treat-Dispensing Chew Toy Is For",
+      "handle": "who-the-treat-dispenser-chew-toy-is-for",
+      "isPublished": true,
+      "tags": [
+        "bite-resistant toy",
+        "buying guide",
+        "food dispenser",
+        "interactive dog toy",
+        "Pets collection",
+        "Red or Green",
+        "supervised play",
+        "treat dispenser toy",
+        "Volas pet chew toy",
+        "who needs a chew toy"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0053_Vostara_Pet_Chew_Toy_with_Food_Dispenser_5365036d-abeb-480d-b9ba-4bcbe1aedb99.jpg?v=1789310645",
+        "altText": "Golden puppy sitting behind red, green and orange textured chew balls"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

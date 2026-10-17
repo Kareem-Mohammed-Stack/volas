@@ -1,0 +1,92 @@
+{
+  "after_batch": "NEXT-009",
+  "live_published": 453,
+  "required_total": 800,
+  "remaining": 347,
+  "blocked_not_to_retry": [
+    {
+      "handle": "sollora-rainbow-teenie-stress-relief-ball",
+      "reason": "Third-party branded packaging."
+    },
+    {
+      "handle": "sollora-pet-spray-massage-comb-cat-steam-comb-hair-comb",
+      "reason": "First image is a human hairbrush, not a pet steam comb."
+    },
+    {
+      "handle": "sollora-hair-washing-brush-and-shampoo-comb",
+      "reason": "Third-party brand in title; handle mismatch."
+    },
+    {
+      "handle": "clearvision™-glass-oil-film-remove",
+      "reason": "Third-party branded packaging."
+    },
+    {
+      "handle": "retinol-seruretinol-serumm",
+      "reason": "Third-party branded serum packaging."
+    },
+    {
+      "handle": "nox™-instant-sinus-amp-pressure-relief",
+      "reason": "Title is sinus relief; first photo is earplugs. Unidentifiable plus treatment title."
+    },
+    {
+      "handle": "vitamin",
+      "reason": "Generic title; first image is third-party supplement packaging."
+    },
+    {
+      "handle": "advanced-joint-support-formula",
+      "reason": "First image is third-party supplement packaging."
+    },
+    {
+      "handle": "best-natures-cosmetics-organic-soursop-oil",
+      "reason": "Shopify title uses a third-party cosmetics brand."
+    },
+    {
+      "handle": "cordless-turbo-jet-leaf-blower",
+      "reason": "First image is third-party branded packaging and batteries."
+    },
+    {
+      "handle": "haisstronica-340pcs-solder",
+      "reason": "Third-party brand in title and on the first photo."
+    },
+    {
+      "handle": "electric-toothbrush",
+      "reason": "First image is third-party branded packaging."
+    },
+    {
+      "handle": "fat-burning-machine",
+      "reason": "Title is a fat-burning treatment claim."
+    },
+    {
+      "handle": "knee-compression",
+      "reason": "First image includes third-party branded packaging."
+    }
+  ],
+  "next_resume": {
+    "product_id": "gid://shopify/Product/16492632244573",
+    "handle": "solar-powered-outdoor-garden-hanging-light",
+    "title": "Volas Solar Powered Outdoor Garden Hanging Light",
+    "done_slots": [1, 2, 3],
+    "resume_slot": 4,
+    "remaining_slots": 7
+  },
+  "next_products_after_solar": [
+    {
+      "product_id": "gid://shopify/Product/16492632572253",
+      "handle": "luminous-magic-beads-diy-educational-craft",
+      "title": "Volas Luminous Magic Beads DIY Educational Craft",
+      "note": "Inspect again. First photo has character-style bead figures; do not name third-party characters."
+    },
+    {
+      "product_id": "gid://shopify/Product/16492632670557",
+      "handle": "posture-corrector-for-shoulder-and-back-support",
+      "title": "Volas Posture Corrector for Shoulder and Back Support",
+      "note": "Inspect or block. Support / treatment-style title."
+    },
+    {
+      "product_id": "gid://shopify/Product/16492632801629",
+      "handle": "orthopedic-insoles-for-plantar-fasciitis-relief",
+      "title": "Volas Orthopedic Insoles for Plantar Fasciitis Relief",
+      "note": "Inspect or block. Relief / treatment title."
+    }
+  ]
+}

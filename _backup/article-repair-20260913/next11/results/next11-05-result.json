@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010599100765",
+      "title": "What the Pants Hanger Listing Does Not Specify",
+      "handle": "what-pants-hanger-listing-omits",
+      "isPublished": true,
+      "tags": [
+        "aluminium alloy",
+        "Best sellers",
+        "buying checklist",
+        "default variant",
+        "foldable",
+        "hanger specifications",
+        "honest listing",
+        "missing hanger size",
+        "product guide",
+        "Volas pants hanger"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0000s_0011_1_640c91f4-aef0-4503-81a5-d89d4dd9dac0.jpg?v=1789383105",
+        "altText": "Gold folding bar hanger with two hooks and round holes"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

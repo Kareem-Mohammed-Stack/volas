@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010527764829",
+      "title": "Bedrooms, Parties and Gifts on the Listing",
+      "handle": "usb-star-lamp-for-bedrooms-and-parties",
+      "isPublished": true,
+      "tags": [
+        "bedroom star lamp",
+        "buying guide",
+        "default variant",
+        "gift lamp",
+        "honest listing",
+        "listed rooms",
+        "party projector",
+        "product guide",
+        "USB projector",
+        "Volas star lamp"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0033_Vostara_USB_Star_Projection_Lamp_5ea14b56-ad7e-4f18-a047-b9ab24f18503.jpg?v=1789317615",
+        "altText": "White USB lamp with a hook stem and a perforated top"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

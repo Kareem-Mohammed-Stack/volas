@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "Foldable Design on the Storage Box",
+    "handle": "foldable-fabric-storage-box",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "The listing says a foldable space-saving design. A folded size is not published.",
+    "tags": [
+      "foldable fabric box",
+      "space-saving storage",
+      "Volas storage box",
+      "Best sellers",
+      "listed fold",
+      "buying guide",
+      "default variant",
+      "how-to",
+      "grey box",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0000s_0013_44357d59-c922-483e-bcb2-e573b146aac0_800x800_5415bb69-2a33-42ca-ad7b-3490d4384312.jpg?v=1788454099",
+      "altText": "Two stacked grey fabric boxes with lids and handles"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/foldable-fabric-storage-box-with-dividers\">Volas Foldable Fabric Storage Box with Dividers</a> listing includes a foldable space-saving design.</p>\n<p>The first photo is the boxes assembled. Collapse a box as any booklet describes when it is empty.</p>\n<p>Read the <a href=\"https://www.volas.net/products/foldable-fabric-storage-box-with-dividers\">Volas box listing</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492632047965"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "foldable-fabric-storage-box-with-dividers"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "3"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "foldable fabric box"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-009"
+      }
+    ]
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "The Non-Slip Handle on the Shampoo Brush",
+    "handle": "hair-washing-brush-non-slip-handle",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "The listing says a comfortable ergonomic non-slip handle. No grip material name is published.",
+    "tags": [
+      "non-slip shampoo brush",
+      "ergonomic scalp brush",
+      "Volas shampoo brush",
+      "Best sellers",
+      "listed handle",
+      "buying guide",
+      "default variant",
+      "shower brush",
+      "honest listing",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0022_watermarked_img_4800252094613985457.jpg?v=1788441078",
+      "altText": "Three round silicone scalp brushes in yellow, beige and dark green"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/sollora-hair-washing-brush-and-shampoo-comb-1\">Volas Hair-washing brush and shampoo comb</a> listing includes a comfortable ergonomic non-slip handle.</p>\n<p>The first photo shows a wide flat handle on each brush. Non-slip is listing copy. Wet hands can still drop a brush; hold it over the shower tray.</p>\n<p>Read the <a href=\"https://www.volas.net/products/sollora-hair-washing-brush-and-shampoo-comb-1\">Volas brush details</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492629655901"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "sollora-hair-washing-brush-and-shampoo-comb-1"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "6"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "non-slip shampoo brush handle"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-007"
+      }
+    ]
+  }
+}

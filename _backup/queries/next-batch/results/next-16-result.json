@@ -1,0 +1,33 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010507317597",
+      "title": "Who Waterproof Reusable-Style PVC Shoe Covers Are For",
+      "handle": "who-waterproof-shoe-covers-are-for",
+      "isPublished": true,
+      "tags": [
+        "Blue or White",
+        "Buying guide",
+        "Footwear",
+        "Outdoor walkers",
+        "PVC",
+        "Reusable shoe covers",
+        "Travel shoppers",
+        "Volas",
+        "Volas Waterproof Non-Slip PVC Shoe Covers",
+        "Waterproof layer",
+        "Who shoe covers are for"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/hhhh_97d9cc14-308d-4eb3-9746-d620afcfc067.webp?v=1789307967",
+        "altText": "Waterproof PVC shoe covers for shoppers who want a portable outdoor layer"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

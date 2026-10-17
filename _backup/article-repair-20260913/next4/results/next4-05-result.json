@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010516853085",
+      "title": "What the Volas EMS Foot Pad Listing Does Not Specify",
+      "handle": "what-ems-foot-pad-listing-omits",
+      "isPublished": true,
+      "tags": [
+        "buying checklist",
+        "default variant",
+        "foot pad specifications",
+        "home use",
+        "honest listing",
+        "missing EMS details",
+        "one-touch pad",
+        "product guide",
+        "pulse listing",
+        "Volas foot pad"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0068_Vostara_Ankle_Balance_Board_6daca496-720d-4fb3-9aa1-009ee7d069ff.jpg?v=1789313861",
+        "altText": "Black square foot pad with two outlined foot shapes and a top button"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

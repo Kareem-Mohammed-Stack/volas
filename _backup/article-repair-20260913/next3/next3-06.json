@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "What the Volas Figurine Listing Does Not Specify",
+    "handle": "what-figurine-listing-does-not-specify",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "No height, weight, count in writing or care method is published. The photos show three figures.",
+    "tags": [
+      "figurine specifications",
+      "missing figurine size",
+      "Volas figurine",
+      "resin ornament",
+      "buying checklist",
+      "honest listing",
+      "default variant",
+      "animal decoration",
+      "home ornament",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0058_Vostara_Medieval_Style_Rabbit_Family_Figurine.jpg?v=1788445873",
+      "altText": "Three small brown animal figurines on a studio stand"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/sollora-medieval-style-rabbit-family-figurine\">Volas Medieval Style Rabbit Family Figurine</a> page does not list centimetres, a weight, a wash method or a written count of pieces.</p>\n<p>The first photo shows three figures. The bullets list medieval style, resin, animal-family decoration, room use and a gift line. Shop those facts plus the images.</p>\n<p>Read the <a href=\"https://www.volas.net/products/sollora-medieval-style-rabbit-family-figurine\">Volas figurine details</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492627624285"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "sollora-medieval-style-rabbit-family-figurine"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "9"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "figurine measurements"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-003"
+      }
+    ]
+  }
+}

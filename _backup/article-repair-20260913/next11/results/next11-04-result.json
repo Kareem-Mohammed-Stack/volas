@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010599067997",
+      "title": "Space-Saving Closet Use on the Hanger",
+      "handle": "pants-hanger-space-saving-closet",
+      "isPublished": true,
+      "tags": [
+        "Best sellers",
+        "buying guide",
+        "closet organisation hanger",
+        "default variant",
+        "foldable",
+        "honest listing",
+        "listed space",
+        "product guide",
+        "space-saving pants hanger",
+        "Volas pants hanger"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0000s_0011_1_010fd1b0-8b09-4701-91e1-8a65746658ed.jpg?v=1789383100",
+        "altText": "Gold folding bar hanger with two hooks and round holes"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

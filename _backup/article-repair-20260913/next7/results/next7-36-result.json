@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010525176157",
+      "title": "What the TV Backlight Listing Does Not Specify",
+      "handle": "what-tv-backlight-listing-omits",
+      "isPublished": true,
+      "tags": [
+        "buying checklist",
+        "Electrics",
+        "honest listing",
+        "missing LED details",
+        "New Arrivals",
+        "product guide",
+        "Size option",
+        "TV backlight specifications",
+        "USB strip",
+        "Volas TV light"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0006_Gemini_Generated_Image_jo1jgdjo1jgdjo1j_9c98c00e-88e4-43a9-81dd-61f049a54c3a.jpg?v=1789316644",
+        "altText": "LED strip reel, USB cable, clip sensor and a black box labelled immersion TV backlight"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

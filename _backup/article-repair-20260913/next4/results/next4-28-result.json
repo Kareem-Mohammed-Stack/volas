@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010517606749",
+      "title": "How to Wear the Volas Posture Corrector",
+      "handle": "how-to-wear-volas-posture-corrector",
+      "isPublished": true,
+      "tags": [
+        "adjustable straps",
+        "buying guide",
+        "daily wear",
+        "default variant",
+        "how to wear a posture corrector",
+        "how-to",
+        "product guide",
+        "vibration reminder",
+        "Volas posture corrector",
+        "X-back strap"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0012_7a3a3176-14b4-4c41-a1e8-6dbe381b3ecf.jpg?v=1789313962",
+        "altText": "Pink X-shaped back strap with a small round control at the crossing"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010530287965",
+      "title": "What the Storage Box Photos Show",
+      "handle": "what-fabric-storage-box-photos-show",
+      "isPublished": true,
+      "tags": [
+        "Best sellers",
+        "buying visual",
+        "default variant",
+        "grey fabric",
+        "honest photo",
+        "product guide",
+        "storage box photo",
+        "two boxes in photo",
+        "Volas storage box",
+        "what the box looks like"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0000s_0013_800x800_6396eaf0-5a8b-4c07-877a-57e6b569ff6f.jpg?v=1789318858",
+        "altText": "Two stacked grey fabric boxes with lids and handles"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

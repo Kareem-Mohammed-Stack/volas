@@ -1,0 +1,31 @@
+{
+  "articleUpdate": {
+    "article": {
+      "id": "gid://shopify/Article/1010508431709",
+      "title": "What “Bladeless” Means on the Volas Mini Fan",
+      "handle": "what-a-bladeless-mini-fan-changes",
+      "isPublished": true,
+      "tags": [
+        "bladeless design",
+        "bladeless fan",
+        "buying guide",
+        "Electrics",
+        "personal fan housing",
+        "portable cooling",
+        "quiet personal fan",
+        "safe cooling design",
+        "USB bladeless",
+        "Volas mini fan"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0070_Vostara_Portable_USB_Rechargeable_Bladeless_Mini_Fan_baf09836-bc39-48cd-9273-613412b95483.jpg?v=1789309898",
+        "altText": "Compact round bladeless mini fan with a carry clip on a studio stand"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides"
+      }
+    },
+    "userErrors": []
+  }
+}

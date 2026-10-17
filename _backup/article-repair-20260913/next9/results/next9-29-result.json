@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010529829213",
+      "title": "What the 4-in-1 Charger Photo Shows",
+      "handle": "what-4-in-1-charger-photos-show",
+      "isPublished": true,
+      "tags": [
+        "4-in-1 stand",
+        "buying visual",
+        "charger photo",
+        "default variant",
+        "earbud pad",
+        "honest photo",
+        "product guide",
+        "Volas charger",
+        "watch puck",
+        "what the stand looks like"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0005_61e641f1-0c65-45dd-81d3-6f3fa9a3842f.jpg?v=1789318814",
+        "altText": "Black charging stand with a phone, a watch and a white earbud case"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

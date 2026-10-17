@@ -1,0 +1,33 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010506989917",
+      "title": "Mattress Topper vs Replacing a Mattress: What the Listing Changes",
+      "handle": "mattress-topper-vs-replacing-mattress",
+      "isPublished": true,
+      "tags": [
+        "Bedding",
+        "Bedroom shoppers",
+        "Buying decision",
+        "Home",
+        "Keep your mattress",
+        "Mattress toppers",
+        "Quilted layer",
+        "Sleep surface",
+        "Topper vs mattress",
+        "Volas",
+        "Volas Mattress Topper"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/ChatGPT_Image_May_14_2026_04_55_12_PM.png?v=1789307806",
+        "altText": "Quilted mattress topper shown instead of a full mattress replacement"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

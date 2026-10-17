@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010602869085",
+      "title": "What the Ice Mould Listing Does Not Specify",
+      "handle": "what-silicone-ice-mold-listing-omits",
+      "isPublished": true,
+      "tags": [
+        "BPA-free listing",
+        "buying checklist",
+        "cylindrical",
+        "default variant",
+        "honest listing",
+        "ice mould specifications",
+        "missing cube count",
+        "product guide",
+        "silicone",
+        "Volas ice mould"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0041_Vostara_Silicone_Ice_Cube_Mold_8df69426-0f63-4563-b2cb-9eed55547209.jpg?v=1789384274",
+        "altText": "Mint cylindrical silicone ice mould with inner compartments"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

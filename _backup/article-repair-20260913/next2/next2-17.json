@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "Wearing the Volas Smart Ring Day to Day",
+    "handle": "wearing-volas-smart-ring-day-to-day",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "Wear it as an everyday finger device. Use the listed 5ATM and battery lines without adding unlisted sport or swim rules.",
+    "tags": [
+      "everyday smart ring",
+      "wear a smart ring",
+      "Volas Smart Ring",
+      "daily wearable",
+      "Electrics",
+      "Black or Gold",
+      "7-9 day battery",
+      "5ATM everyday",
+      "wellness ring",
+      "how-to"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0011_Gemini_Generated_Image_lgrmadlgrmadlgrm.jpg?v=1788446100",
+      "altText": "Black and metallic smart rings standing on a studio podium"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/smart-ring\">Volas Smart Ring</a> is framed for everyday use: wellness data, sports modes, a multi-day battery and 5ATM for everyday activities.</p>\n<p>Put it on a finger that holds it securely. Charge it according to any booklet in the box; the page does not name a cable. Do not treat it as a clinical monitor.</p>\n<p>Choose Black or Gold on the <a href=\"https://www.volas.net/products/smart-ring\">Volas Smart Ring page</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492627263837"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "smart-ring"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "10"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "wearing a smart ring day to day"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-002"
+      }
+    ]
+  }
+}

@@ -1,0 +1,328 @@
+{
+  "blog": {
+    "id": "gid://shopify/Blog/134276481373",
+    "handle": "product-guides",
+    "articles": {
+      "nodes": [
+        {
+          "id": "gid://shopify/Article/1010505351517",
+          "title": "How to Choose a Size for the Volas Mattress Topper",
+          "handle": "how-to-choose-mattress-topper-size",
+          "isPublished": true
+        },
+        {
+          "id": "gid://shopify/Article/1010505515357",
+          "title": "How to Put the Volas Mattress Topper on Your Bed",
+          "handle": "how-to-put-on-a-mattress-topper",
+          "isPublished": true
+        },
+        {
+          "id": "gid://shopify/Article/1010505580893",
+          "title": "What the Volas Mattress Topper Changes on Your Current Mattress",
+          "handle": "what-a-mattress-topper-changes",
+          "isPublished": true
+        },
+        {
+          "id": "gid://shopify/Article/1010506596701",
+          "title": "White or Black: Choosing a Colour for the Volas Mattress Topper",
+          "handle": "how-to-choose-mattress-topper-color",
+          "isPublished": true
+        },
+        {
+          "id": "gid://shopify/Article/1010506695005",
+          "title": "Using the Volas Mattress Topper With the Bedding You Already Have",
+          "handle": "mattress-topper-with-existing-bedding",
+          "isPublished": true
+        },
+        {
+          "id": "gid://shopify/Article/1010506760541",
+          "title": "How to Unpack and Store the Volas Mattress Topper",
+          "handle": "how-to-unpack-and-store-mattress-topper",
+          "isPublished": true
+        },
+        {
+          "id": "gid://shopify/Article/1010506826077",
+          "title": "Volas Mattress Topper Sizes Compared: Twin to California King",
+          "handle": "mattress-topper-size-comparison",
+          "isPublished": true
+        },
+        {
+          "id": "gid://shopify/Article/1010506924381",
+          "title": "Who the Volas Mattress Topper Is For",
+          "handle": "who-a-mattress-topper-is-for",
+          "isPublished": true
+        },
+        {
+          "id": "gid://shopify/Article/1010506989917",
+          "title": "Mattress Topper or New Mattress: What the Volas Listing Offers",
+          "handle": "mattress-topper-vs-replacing-mattress",
+          "isPublished": true
+        },
+        {
+          "id": "gid://shopify/Article/1010507022685",
+          "title": "How to Stop the Volas Mattress Topper From Shifting",
+          "handle": "how-to-keep-mattress-topper-in-place",
+          "isPublished": true
+        },
+        {
+          "id": "gid://shopify/Article/1010507055453",
+          "title": "How to Use Volas Waterproof PVC Shoe Covers",
+          "handle": "how-to-use-waterproof-pvc-shoe-covers",
+          "isPublished": true
+        },
+        {
+          "id": "gid://shopify/Article/1010507088221",
+          "title": "When to Wear Volas Anti-Slip Shoe Covers",
+          "handle": "when-to-wear-anti-slip-shoe-covers",
+          "isPublished": true
+        },
+        {
+          "id": "gid://shopify/Article/1010507120989",
+          "title": "Blue or White Volas PVC Shoe Covers: How to Choose",
+          "handle": "how-to-choose-shoe-cover-color",
+          "isPublished": true
+        },
+        {
+          "id": "gid://shopify/Article/1010507153757",
+          "title": "How to Pack Volas Travel-Friendly PVC Shoe Covers",
+          "handle": "how-to-pack-travel-shoe-covers",
+          "isPublished": true
+        },
+        {
+          "id": "gid://shopify/Article/1010507186525",
+          "title": "What Volas Waterproof Shoe Covers Protect",
+          "handle": "what-waterproof-shoe-covers-protect",
+          "isPublished": true
+        },
+        {
+          "id": "gid://shopify/Article/1010507219293",
+          "title": "How to Put On and Take Off Volas PVC Shoe Covers",
+          "handle": "how-to-put-on-pvc-shoe-covers",
+          "isPublished": true
+        },
+        {
+          "id": "gid://shopify/Article/1010507252061",
+          "title": "Using Volas PVC Shoe Covers Outdoors",
+          "handle": "pvc-shoe-covers-for-outdoor-use",
+          "isPublished": true
+        },
+        {
+          "id": "gid://shopify/Article/1010507284829",
+          "title": "What “Reinforced” Means on Volas PVC Shoe Covers",
+          "handle": "what-reinforced-shoe-covers-add",
+          "isPublished": true
+        },
+        {
+          "id": "gid://shopify/Article/1010507317597",
+          "title": "Who Volas Waterproof Shoe Covers Are For",
+          "handle": "who-waterproof-shoe-covers-are-for",
+          "isPublished": true
+        },
+        {
+          "id": "gid://shopify/Article/1010507350365",
+          "title": "How to Store Volas PVC Shoe Covers After Outdoor Use",
+          "handle": "how-to-store-pvc-shoe-covers",
+          "isPublished": true
+        },
+        {
+          "id": "gid://shopify/Article/1010507383133",
+          "title": "How to Wear the Volas Breastfeeding Cover",
+          "handle": "how-to-wear-a-breastfeeding-cover",
+          "isPublished": true
+        },
+        {
+          "id": "gid://shopify/Article/1010507415901",
+          "title": "What the Volas 5-in-1 Breastfeeding Cover Listing Tells You",
+          "handle": "what-5-in-1-breastfeeding-cover-means",
+          "isPublished": true
+        },
+        {
+          "id": "gid://shopify/Article/1010507448669",
+          "title": "Beige, Black or Gray: Choosing a Volas Nursing Cover Colour",
+          "handle": "how-to-choose-breastfeeding-cover-color",
+          "isPublished": true
+        },
+        {
+          "id": "gid://shopify/Article/1010507481437",
+          "title": "How the Volas Muslin Breastfeeding Cover Is Described",
+          "handle": "how-muslin-breastfeeding-covers-feel",
+          "isPublished": true
+        },
+        {
+          "id": "gid://shopify/Article/1010507514205",
+          "title": "How to Wash the Volas Breastfeeding Cover",
+          "handle": "how-to-wash-breastfeeding-cover",
+          "isPublished": true
+        },
+        {
+          "id": "gid://shopify/Article/1010507546973",
+          "title": "How to Get Full Coverage From the Volas Nursing Cover",
+          "handle": "how-to-get-full-coverage-nursing-cover",
+          "isPublished": true
+        },
+        {
+          "id": "gid://shopify/Article/1010507579741",
+          "title": "How to Pack the Volas Lightweight Nursing Cover",
+          "handle": "how-to-pack-a-nursing-cover",
+          "isPublished": true
+        },
+        {
+          "id": "gid://shopify/Article/1010507645277",
+          "title": "Who the Volas Breastfeeding Cover Is For",
+          "handle": "who-a-breastfeeding-cover-is-for",
+          "isPublished": true
+        },
+        {
+          "id": "gid://shopify/Article/1010507710813",
+          "title": "How to Put On the Volas Poncho-Style Nursing Cover",
+          "handle": "how-to-put-on-nursing-poncho-cover",
+          "isPublished": true
+        },
+        {
+          "id": "gid://shopify/Article/1010507743581",
+          "title": "Carrying the Volas Breastfeeding Cover on Everyday Outings",
+          "handle": "breastfeeding-cover-for-everyday-carry",
+          "isPublished": true
+        },
+        {
+          "id": "gid://shopify/Article/1010507776349",
+          "title": "How to Wear the Volas Vitality MagicPro 2.0",
+          "handle": "how-to-wear-vitality-magicpro-2-0",
+          "isPublished": true
+        },
+        {
+          "id": "gid://shopify/Article/1010507841885",
+          "title": "How to Use the Vitality MagicPro 2.0 Controls",
+          "handle": "how-to-use-magicpro-2-0-controls",
+          "isPublished": true
+        },
+        {
+          "id": "gid://shopify/Article/1010507940189",
+          "title": "What the Volas Vitality Neck Device Is For",
+          "handle": "what-a-neck-comfort-device-is-for",
+          "isPublished": true
+        },
+        {
+          "id": "gid://shopify/Article/1010507972957",
+          "title": "How to Place the Vitality MagicPro 2.0 on Your Neck",
+          "handle": "how-to-place-magicpro-neck-device",
+          "isPublished": true
+        },
+        {
+          "id": "gid://shopify/Article/1010508005725",
+          "title": "When to Use the Volas Vitality MagicPro 2.0 at Home",
+          "handle": "when-to-use-a-neck-comfort-device",
+          "isPublished": true
+        },
+        {
+          "id": "gid://shopify/Article/1010508071261",
+          "title": "How to Store the Volas Vitality MagicPro 2.0",
+          "handle": "how-to-store-neck-comfort-device",
+          "isPublished": true
+        },
+        {
+          "id": "gid://shopify/Article/1010508104029",
+          "title": "Who the Volas Vitality MagicPro 2.0 Is For",
+          "handle": "who-a-neck-comfort-device-is-for",
+          "isPublished": true
+        },
+        {
+          "id": "gid://shopify/Article/1010508169565",
+          "title": "How to Put On the U-Shaped Vitality Neck Device",
+          "handle": "how-to-put-on-u-shaped-neck-device",
+          "isPublished": true
+        },
+        {
+          "id": "gid://shopify/Article/1010508202333",
+          "title": "What the Vitality MagicPro 2.0 Photos Show",
+          "handle": "what-magicpro-2-0-photos-show",
+          "isPublished": true
+        },
+        {
+          "id": "gid://shopify/Article/1010508235101",
+          "title": "Using the Volas Vitality MagicPro 2.0 While Sitting",
+          "handle": "how-to-use-neck-device-at-a-desk",
+          "isPublished": true
+        },
+        {
+          "id": "gid://shopify/Article/1010508267869",
+          "title": "How to Use the Volas Bladeless Mini Fan",
+          "handle": "how-to-use-bladeless-mini-fan",
+          "isPublished": true
+        },
+        {
+          "id": "gid://shopify/Article/1010508300637",
+          "title": "White, Green or Pink: Choosing a Volas Mini Fan Colour",
+          "handle": "how-to-choose-mini-fan-color",
+          "isPublished": true
+        },
+        {
+          "id": "gid://shopify/Article/1010508333405",
+          "title": "How the Volas USB Rechargeable Mini Fan Is Meant to Be Used",
+          "handle": "how-usb-rechargeable-mini-fans-work",
+          "isPublished": true
+        },
+        {
+          "id": "gid://shopify/Article/1010508366173",
+          "title": "When the Volas Quiet Mini Fan Is Listed For Work or Sleep",
+          "handle": "when-a-quiet-mini-fan-helps",
+          "isPublished": true
+        },
+        {
+          "id": "gid://shopify/Article/1010508398941",
+          "title": "How to Pack the Volas Compact Travel Mini Fan",
+          "handle": "how-to-pack-a-travel-mini-fan",
+          "isPublished": true
+        },
+        {
+          "id": "gid://shopify/Article/1010508431709",
+          "title": "What “Bladeless” Means on the Volas Mini Fan",
+          "handle": "what-a-bladeless-mini-fan-changes",
+          "isPublished": true
+        },
+        {
+          "id": "gid://shopify/Article/1010508464477",
+          "title": "Who the Volas Personal Mini Fan Is For",
+          "handle": "who-a-personal-mini-fan-is-for",
+          "isPublished": true
+        },
+        {
+          "id": "gid://shopify/Article/1010508497245",
+          "title": "How to Charge the Volas USB Mini Fan",
+          "handle": "how-to-charge-a-usb-mini-fan",
+          "isPublished": true
+        },
+        {
+          "id": "gid://shopify/Article/1010508530013",
+          "title": "What Low-Energy Personal Cooling Means on the Volas Mini Fan",
+          "handle": "low-energy-personal-cooling-mini-fan",
+          "isPublished": true
+        },
+        {
+          "id": "gid://shopify/Article/1010508562781",
+          "title": "How to Use the Volas Mini Fan While Travelling",
+          "handle": "how-to-use-a-mini-fan-while-traveling",
+          "isPublished": true
+        },
+        {
+          "id": "gid://shopify/Article/1010508595549",
+          "title": "How to Use the Volas Pet Chew Toy With Food Dispenser",
+          "handle": "how-to-use-pet-chew-toy-food-dispenser",
+          "isPublished": true
+        },
+        {
+          "id": "gid://shopify/Article/1010508628317",
+          "title": "Red or Green: Choosing a Volas Chew Toy Colour",
+          "handle": "how-to-choose-chew-toy-color",
+          "isPublished": true
+        },
+        {
+          "id": "gid://shopify/Article/1010508661085",
+          "title": "How the Volas Treat-Dispensing Chew Toy Works",
+          "handle": "how-a-treat-dispensing-chew-toy-works",
+          "isPublished": true
+        }
+      ]
+    }
+  }
+}

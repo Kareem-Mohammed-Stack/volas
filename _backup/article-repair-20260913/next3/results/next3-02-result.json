@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010513314141",
+      "title": "What Resin Craftsmanship Means on the Volas Figurine Listing",
+      "handle": "what-resin-figurine-listing-means",
+      "isPublished": true,
+      "tags": [
+        "animal decoration",
+        "buying guide",
+        "default variant",
+        "display piece",
+        "gift figurine",
+        "home ornament",
+        "material listing",
+        "resin figurine",
+        "resin ornament",
+        "Volas figurine"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0058_Vostara_Medieval_Style_Rabbit_Family_Figurine_d49a371e-8995-4929-ae97-d147a4bebed1.jpg?v=1789312151",
+        "altText": "Three small brown animal figurines on a studio stand"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

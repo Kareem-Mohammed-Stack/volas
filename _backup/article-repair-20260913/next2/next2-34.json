@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "White, Black, Yellow or Navy on the Volas Woven Bag",
+    "handle": "woven-bag-white-black-yellow-navy",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "Those four colours are the only variants. Occasion language is the same for each.",
+    "tags": [
+      "navy woven bag",
+      "yellow crossbody",
+      "black woven bag",
+      "white crossbody",
+      "Volas woven bag",
+      "bag colours",
+      "accessories",
+      "colour options",
+      "everyday colours",
+      "buying guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0062_Vostara_Handmade_Woven_Crossbody_Bag.jpg?v=1788445975",
+      "altText": "Small black crocheted handbag with a top handle on a studio stand"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/sollora-handmade-woven-crossbody-bag\">Volas Handmade Woven Crossbody Bag</a> variants are White, Black, Yellow and Navy.</p>\n<p>Perfect for every occasion is written once for the product. It does not assign Navy to evening or Yellow to summer. Choose the colour you will use most.</p>\n<p>Pick a variant on the <a href=\"https://www.volas.net/products/sollora-handmade-woven-crossbody-bag\">Volas woven crossbody options</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492627460445"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "sollora-handmade-woven-crossbody-bag"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "7"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "woven bag colours UK"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-002"
+      }
+    ]
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "articleUpdate": {
+    "article": {
+      "id": "gid://shopify/Article/1010508366173",
+      "title": "When the Volas Quiet Mini Fan Is Listed For Work or Sleep",
+      "handle": "when-a-quiet-mini-fan-helps",
+      "isPublished": true,
+      "tags": [
+        "desk fan",
+        "Electrics",
+        "fan for sleep",
+        "personal cooling",
+        "portable quiet fan",
+        "quiet mini fan",
+        "USB night fan",
+        "Volas bladeless fan",
+        "whisper-quiet fan",
+        "work fan"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0070_Vostara_Portable_USB_Rechargeable_Bladeless_Mini_Fan_c31bcba5-152e-4918-8b10-bbc301c3d372.jpg?v=1789309886",
+        "altText": "Compact round bladeless mini fan with a carry clip on a studio stand"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides"
+      }
+    },
+    "userErrors": []
+  }
+}

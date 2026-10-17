@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010511577437",
+      "title": "What the Volas Woven Crossbody Listing Actually Includes",
+      "handle": "what-woven-crossbody-listing-includes",
+      "isPublished": true,
+      "tags": [
+        "accessories",
+        "buying guide",
+        "crossbody bag",
+        "DIY crochet kit",
+        "handmade bag",
+        "honest listing",
+        "Volas woven bag",
+        "what is included",
+        "White Black Yellow Navy",
+        "woven crossbody bag"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0062_Vostara_Handmade_Woven_Crossbody_Bag.jpg?v=1789310768",
+        "altText": "Small black crocheted handbag with a top handle on a studio stand"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

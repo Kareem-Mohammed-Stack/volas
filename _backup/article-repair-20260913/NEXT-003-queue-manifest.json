@@ -1,0 +1,62 @@
+{
+  "batch_id": "NEXT-003",
+  "command": "NEXT",
+  "research_date": "2026-09-13",
+  "market": {
+    "country": "United Kingdom",
+    "language": "English",
+    "currency": "GBP",
+    "spelling": "UK"
+  },
+  "already_live_before_batch": 103,
+  "required_total": 800,
+  "remaining_before_batch": 697,
+  "plan": [
+    {
+      "product_id": "gid://shopify/Product/16492627624285",
+      "handle": "sollora-medieval-style-rabbit-family-figurine",
+      "existing_slots": [1, 2, 3],
+      "planned_slots": [4, 5, 6, 7, 8, 9, 10],
+      "status": "resume"
+    },
+    {
+      "product_id": "gid://shopify/Product/16492627722589",
+      "handle": "sollora-retro-digital-camera-with-hd-filters",
+      "planned_slots": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
+      "status": "new"
+    },
+    {
+      "product_id": "gid://shopify/Product/16492627788125",
+      "handle": "sollora-electric-water-gun-with-light-effect-1",
+      "planned_slots": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
+      "status": "new"
+    },
+    {
+      "product_id": "gid://shopify/Product/16492627853661",
+      "handle": "sollora-portable-bluetooth-karaoke-speaker-with-microphone",
+      "planned_slots": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
+      "status": "new"
+    },
+    {
+      "product_id": "gid://shopify/Product/16492628017501",
+      "handle": "sollora-pet-dog-rear-leg-injury-recovery-support-harness",
+      "planned_slots": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
+      "status": "new",
+      "warning": "First photo is a midsection band. Recovery wording treated as listing copy only."
+    },
+    {
+      "product_id": "gid://shopify/Product/16492628083037",
+      "handle": "sollora-ems-foot-massage-pad-with-pulse-technology",
+      "planned_slots": [1, 2, 3],
+      "status": "fill-to-50",
+      "warning": "Image filename says ankle balance board; visible photo is a foot pad. No medical claims."
+    }
+  ],
+  "blocked": [],
+  "deferred": [
+    {
+      "handle": "sollora-infant-anti-fall-head-protection-pillow",
+      "reason": "Not needed to fill 50. Infant/toddler fall-protection copy deferred so this batch does not invent safety results."
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010524684637",
+      "title": "Scalp Massage Wording on This Brush",
+      "handle": "hair-washing-brush-scalp-massage-wording",
+      "isPublished": true,
+      "tags": [
+        "Best sellers",
+        "buying guide",
+        "default variant",
+        "honest listing",
+        "not a treatment",
+        "product guide",
+        "scalp massage listing",
+        "shampoo brush wording",
+        "silicone brush",
+        "Volas shampoo brush"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0022_watermarked_img_4800252094613985457_2c4bda26-e1e3-48a6-9356-e0be739e9806.jpg?v=1789316572",
+        "altText": "Three round silicone scalp brushes in yellow, beige and dark green"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

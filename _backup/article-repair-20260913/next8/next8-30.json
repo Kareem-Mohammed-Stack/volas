@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "Light Therapy Wording on TheraWrap",
+    "handle": "therawrap-light-therapy-wording",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "Red and infrared light therapy technology is listing copy, not a published medical result.",
+    "tags": [
+      "light therapy listing",
+      "infrared wrap wording",
+      "Volas wrap",
+      "TheraWrap",
+      "honest listing",
+      "buying guide",
+      "default variant",
+      "not a treatment",
+      "red light listing",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0036_Vostara_TheraWrap.jpg?v=1788439362",
+      "altText": "Black fingerless wrist wrap on an open hand"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/therawrap%E2%84%A2\">Volas TheraWrap</a> listing includes red and infrared light therapy technology.</p>\n<p>Therapy is a merchant word. The first photo does not show a glow. This article will not claim a circulation or pain result.</p>\n<p>Read the <a href=\"https://www.volas.net/products/therawrap%E2%84%A2\">Volas wrap listing</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492630671709"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "therawrap™"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "3"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "red infrared wrist wrap listing"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-008"
+      }
+    ]
+  }
+}

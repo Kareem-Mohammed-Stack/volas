@@ -1,0 +1,68 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "How to Choose Red or Green for a Treat-Dispensing Chew Toy",
+    "handle": "how-to-choose-chew-toy-color",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "The Volas pet chew toy is listed in Red and Green only. Both colors share the treat dispenser and bite-resistant listing.",
+    "tags": [
+      "Volas Pet Chew Toy with Food Dispenser",
+      "Red chew toy",
+      "Green chew toy",
+      "Pet toy colors",
+      "Treat dispenser",
+      "Buying guide",
+      "Pets",
+      "Volas",
+      "Interactive toy",
+      "Bite-resistant",
+      "Color options"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_-_Copy_0027_Vostara_Pet_Chew_Toy_with_Food_Dispenser.jpg?v=1788354434",
+      "altText": "Red and green color options for the treat-dispensing chew toy"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/pet-chew-toy-with-food-dispenser\">Volas Pet Chew Toy with Food Dispenser</a> has one option: Color. The values are Red and Green.</p>\n<h2>What color changes</h2>\n<p>Color changes how the toy looks on the floor or in a photo. It does not add a second listed dispenser system.</p>\n<h2>What stays the same</h2>\n<ul>\n<li>Treat dispensing</li>\n<li>Bite-resistant material language</li>\n<li>Interactive, easy-to-use framing</li>\n<li>Placement in the Pets collection</li>\n</ul>\n<h2>How to pick</h2>\n<ol>\n<li>Choose the color you can see easily in your home if that helps you find the toy.</li>\n<li>Or choose the color your pet already ignores less. The listing does not rank colors for pets.</li>\n<li>Select the variant title Red or Green.</li>\n</ol>\n<p>Open the <a href=\"https://www.volas.net/products/pet-chew-toy-with-food-dispenser\">Volas chew toy color options</a> when you are ready to pick.</p>\n<h2>FAQ</h2>\n<h3>Is there a blue option?</h3>\n<p>No. Only Red and Green are listed.</p>\n<h3>Does color change durability?</h3>\n<p>The bite-resistant line is written for the product, not per color.</p>\n<h2>Conclusion</h2>\n<p>Pick Red or Green for visibility and preference. The <a href=\"https://www.volas.net/products/pet-chew-toy-with-food-dispenser\">Volas Pet Chew Toy with Food Dispenser</a> keeps the same listed dispenser function.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492627034461"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "pet-chew-toy-with-food-dispenser"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "2"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "how to choose chew toy color"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-001"
+      }
+    ]
+  }
+}

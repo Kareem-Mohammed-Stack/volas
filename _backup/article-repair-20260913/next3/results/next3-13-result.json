@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010513936733",
+      "title": "Who the Volas Retro Digital Camera Is For",
+      "handle": "who-the-volas-retro-camera-is-for",
+      "isPublished": true,
+      "tags": [
+        "4K point and shoot",
+        "buying guide",
+        "compact camera shopper",
+        "default variant",
+        "Electrics",
+        "everyday camera",
+        "HD filters",
+        "product guide",
+        "Volas camera",
+        "who needs a retro camera"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0000s_0001_copy_12ef7474-8d92-4801-a064-543c2727e90a.jpg?v=1789312515",
+        "altText": "Yellow and black compact camera with a box, strap and paper on a studio stand"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

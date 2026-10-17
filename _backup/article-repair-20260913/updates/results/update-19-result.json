@@ -1,0 +1,31 @@
+{
+  "articleUpdate": {
+    "article": {
+      "id": "gid://shopify/Article/1010507317597",
+      "title": "Who Volas Waterproof Shoe Covers Are For",
+      "handle": "who-waterproof-shoe-covers-are-for",
+      "isPublished": true,
+      "tags": [
+        "anti-slip covers",
+        "Blue or White",
+        "buying guide",
+        "no size chart",
+        "outdoor walkers",
+        "reusable shoe covers",
+        "travel shoppers",
+        "Volas PVC covers",
+        "waterproof shoe covers UK",
+        "who needs shoe covers"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0030_Vostara_Waterproof_Non-Slip_PVC_Shoe_Covers_f0157daf-60bf-4bab-9636-fbc49c01a5e3.jpg?v=1789309746",
+        "altText": "Pair of waterproof PVC shoe covers shown on a studio stand"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides"
+      }
+    },
+    "userErrors": []
+  }
+}

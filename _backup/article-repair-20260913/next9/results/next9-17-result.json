@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010529370461",
+      "title": "How to Choose a Coat Colour",
+      "handle": "how-to-choose-girls-coat-colour",
+      "isPublished": true,
+      "tags": [
+        "Best sellers",
+        "bunny hood",
+        "buying guide",
+        "choose coat colour",
+        "Color Purple Pink",
+        "faux fur",
+        "how-to",
+        "listed Color",
+        "product guide",
+        "Volas kids coat"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0064_Vostara_Girls_Faux_Fur_Hooded_Coat_5803b02a-49b9-4759-af03-fd9625d42e37.jpg?v=1789318761",
+        "altText": "Purple faux-fur toddler coat with a cream bunny-ear hood"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

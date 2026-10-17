@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010530681181",
+      "title": "What the Solar Garden Light Listing Says",
+      "handle": "what-solar-garden-light-listing-says",
+      "isPublished": true,
+      "tags": [
+        "automatic night light",
+        "buying guide",
+        "default variant",
+        "hanging solar lantern",
+        "listed weatherproof",
+        "patio light",
+        "product guide",
+        "solar garden light",
+        "solar powered",
+        "Volas garden light"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0039_Vostara_Solar_Powered_Outdoor_Garden_Hanging_Light.jpg?v=1789318899",
+        "altText": "Copper hanging lantern with cut-out flowers and a thin handle"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010525339997",
+      "title": "Ultra-Soft Wording on the Volas Plush",
+      "handle": "ultra-soft-patting-doll-pillow",
+      "isPublished": true,
+      "tags": [
+        "Best sellers",
+        "buying guide",
+        "honest listing",
+        "huggable doll pillow",
+        "listed fabric",
+        "New Arrivals",
+        "product guide",
+        "Side option",
+        "ultra-soft plush",
+        "Volas doll pillow"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0038_Vostara_Soothing_Patting_Doll_Pillow_65a7fbf9-1b39-4b54-8703-d6d68b86a199.jpg?v=1789316666",
+        "altText": "Cream seal plush with grey flippers and a wrap-around arm"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

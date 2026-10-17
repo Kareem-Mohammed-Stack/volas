@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010510594397",
+      "title": "How to Fill the Volas Pet Chew Toy Dispenser",
+      "handle": "how-to-fill-treat-dispensing-chew-toy",
+      "isPublished": true,
+      "tags": [
+        "fill a treat dispenser",
+        "food dispenser toy",
+        "how to fill",
+        "interactive feeding",
+        "kibble dispenser",
+        "load chew toy",
+        "Pets collection",
+        "Red Green toy",
+        "treat size",
+        "Volas pet chew toy"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0053_Vostara_Pet_Chew_Toy_with_Food_Dispenser_735c95ad-d046-44b1-8b82-7cfd5b04d52d.jpg?v=1789310651",
+        "altText": "Golden puppy sitting behind red, green and orange textured chew balls"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

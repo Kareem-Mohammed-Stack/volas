@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "Memory Foam Wording on the Neck Pillow",
+    "handle": "neck-pillow-memory-foam-wording",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "Soft memory foam for enhanced comfort is listing copy. A foam density is not published.",
+    "tags": [
+      "memory foam neck pillow",
+      "soft neck pillow listing",
+      "Volas neck pillow",
+      "Best sellers",
+      "listed foam",
+      "buying guide",
+      "default variant",
+      "honest listing",
+      "adjustable",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0026_Vostora_Adjustable_Heating_Massage_Neck_Pillow_with_Memory_Foam.jpg?v=1788433487",
+      "altText": "Grey contour neck pillow with an orange honeycomb panel"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/vostora-adjustable-heating-massage-neck-pillow-with-memory-foam\">Volas Adjustable Heating Massage Neck Pillow with Memory Foam</a> listing includes soft memory foam for enhanced comfort.</p>\n<p>Enhanced is listing copy. No density or a cover wash icon is published. Follow any care label in the box.</p>\n<p>Read the <a href=\"https://www.volas.net/products/vostora-adjustable-heating-massage-neck-pillow-with-memory-foam\">Volas pillow listing</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492634145117"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "vostora-adjustable-heating-massage-neck-pillow-with-memory-foam"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "3"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "memory foam heating neck pillow"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-011"
+      }
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010515640669",
+      "title": "How to Check the Fit of the Volas Dog Harness",
+      "handle": "how-to-check-dog-harness-fit",
+      "isPublished": true,
+      "tags": [
+        "adjust dog harness",
+        "adjustable listing",
+        "check harness fit",
+        "default variant",
+        "how-to",
+        "mobility support",
+        "pet walking",
+        "Pets collection",
+        "product guide",
+        "Volas dog harness"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0051_Vostara_Pet_Dog_Rear_Leg_Injury_Recovery_Support_Harness_72ac6f50-6878-404f-9c27-d878c08156dc.jpg?v=1789312998",
+        "altText": "Golden retriever standing with a wide grey band around its midsection"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010519769437",
+      "title": "What the Volas Magnetic Fishing Game Listing Says",
+      "handle": "what-magnetic-fishing-game-listing-says",
+      "isPublished": true,
+      "tags": [
+        "buying guide",
+        "default variant",
+        "honest listing",
+        "kids game",
+        "magnetic fishing game",
+        "Montessori listing",
+        "ocean playset",
+        "product guide",
+        "Volas fishing game",
+        "wooden fishing toy"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0002_bf01b366-bd6e-45be-bafe-ed927868211f.jpg?v=1789314933",
+        "altText": "Round blue tub with a white handle labelled fishing game"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

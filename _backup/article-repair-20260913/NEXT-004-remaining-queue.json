@@ -1,0 +1,35 @@
+{
+  "after_batch": "NEXT-004",
+  "live_published": 203,
+  "required_total": 800,
+  "remaining": 597,
+  "blocked_not_to_retry": [
+    {
+      "handle": "sollora-rainbow-teenie-stress-relief-ball",
+      "reason": "First image is third-party branded packaging."
+    }
+  ],
+  "next_resume": {
+    "product_id": "gid://shopify/Product/16492628574557",
+    "handle": "sollora-mini-usb-rechargeable-portable-juicer-cup",
+    "title": "Volas Mini USB Rechargeable Portable Juicer Cup",
+    "done_slots": [1, 2, 3],
+    "resume_slot": 4,
+    "remaining_slots": 7
+  },
+  "next_products_after_juicer": [
+    {
+      "product_id": "gid://shopify/Product/16492628672861",
+      "handle": "sollora-creative-fish-shaped-scale-scraper"
+    },
+    {
+      "product_id": "gid://shopify/Product/16492628738397",
+      "handle": "sollora-wooden-magnetic-fishing-game-for-kids"
+    },
+    {
+      "product_id": "gid://shopify/Product/16492628803933",
+      "handle": "sollora-inflatable-lumbar-reliever-adjustable-air-bag-waist-support-plate-to-relieve-lumbar-disc-and-waist-stretching-artifact-wholesale",
+      "note": "Inspect before writing. Title includes lumbar-disc relief and wholesale. Soft-pedal or block if unsafe or unidentifiable."
+    }
+  ]
+}

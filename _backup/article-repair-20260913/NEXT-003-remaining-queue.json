@@ -1,0 +1,43 @@
+{
+  "after_batch": "NEXT-003",
+  "live_published": 153,
+  "required_total": 800,
+  "remaining": 647,
+  "next_resume": {
+    "product_id": "gid://shopify/Product/16492628083037",
+    "handle": "sollora-ems-foot-massage-pad-with-pulse-technology",
+    "title": "Volas EMS Foot Massage Pad with Pulse Technology",
+    "done_slots": [1, 2, 3],
+    "resume_slot": 4,
+    "remaining_slots": 7,
+    "note": "First image filename says ankle balance board; visible photo is a foot pad. No medical claims."
+  },
+  "next_products_after_ems": [
+    {
+      "product_id": "gid://shopify/Product/16492628148573",
+      "handle": "sollora-infant-anti-fall-head-protection-pillow",
+      "note": "Inspect first image. Title says infant; listing says toddlers learning to walk. Do not invent fall-prevention results. Block if identity or safety copy cannot be honest."
+    },
+    {
+      "product_id": "gid://shopify/Product/16492628312413",
+      "handle": "sollora-rainbow-teenie-stress-relief-ball"
+    }
+  ],
+  "completed_10_of_10": [
+    "bamboo-mattress-topper",
+    "waterproof-non-slip-pvc-shoe-covers",
+    "grabora-breastfeeding",
+    "sollora-vitality™-magicpro-2-0",
+    "sollora-portable-usb-rechargeable-bladeless-mini-fan",
+    "pet-chew-toy-with-food-dispenser",
+    "smart-ring",
+    "sollora-silicone-pet-licking-slow-feeder-pad",
+    "sollora-handmade-woven-crossbody-bag",
+    "sollora-synthetic-hair-ponytail-with-claw-clip",
+    "sollora-medieval-style-rabbit-family-figurine",
+    "sollora-retro-digital-camera-with-hd-filters",
+    "sollora-electric-water-gun-with-light-effect-1",
+    "sollora-portable-bluetooth-karaoke-speaker-with-microphone",
+    "sollora-pet-dog-rear-leg-injury-recovery-support-harness"
+  ]
+}

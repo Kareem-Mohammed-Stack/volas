@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "What the Volas Chew Toy Listing Does Not Specify",
+    "handle": "what-chew-toy-listing-does-not-specify",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "No species, weight range, treat size, material name or wash method is published. Shop only what is written.",
+    "tags": [
+      "chew toy specifications",
+      "treat dispenser limits",
+      "Volas pet chew toy",
+      "missing product details",
+      "Pets collection",
+      "buying checklist",
+      "Red Green options",
+      "interactive toy",
+      "honest listing",
+      "pet toy guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0053_Vostara_Pet_Chew_Toy_with_Food_Dispenser.jpg?v=1788446308",
+      "altText": "Golden puppy sitting behind red, green and orange textured chew balls"
+    },
+    "body": "<p>Before you buy the <a href=\"https://www.volas.net/products/pet-chew-toy-with-food-dispenser\">Volas Pet Chew Toy with Food Dispenser</a>, it helps to see the gaps as well as the bullets.</p>\n<p>The page does not list a pet species or weight, a treat size, a material name, a wash method or a replacement guarantee. It does list a treat dispenser, bite-resistant language, interactive use and Red or Green.</p>\n<p>If those written facts are enough, open the <a href=\"https://www.volas.net/products/pet-chew-toy-with-food-dispenser\">Volas pet chew toy</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492627034461"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "pet-chew-toy-with-food-dispenser"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "10"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "what the chew toy listing does not specify"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-002"
+      }
+    ]
+  }
+}

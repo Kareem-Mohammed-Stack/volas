@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010514723165",
+      "title": "Filling the Volas Self-Refill Water Gun",
+      "handle": "filling-self-refill-electric-water-gun",
+      "isPublished": true,
+      "tags": [
+        "Best sellers",
+        "clean water",
+        "electric water toy",
+        "fill a water gun",
+        "grip tank photo",
+        "how-to",
+        "outdoor toy",
+        "product guide",
+        "self-refill blaster",
+        "Volas water gun"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0024_bf0dc2fa-4ca5-4f1b-bc0e-cfc6bbff1be1.jpg?v=1789312907",
+        "altText": "Clear and black pistol-shaped water blaster with a round tank in the grip"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

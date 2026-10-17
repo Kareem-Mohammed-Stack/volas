@@ -1,0 +1,1063 @@
+{
+  "p1": {
+    "id": "gid://shopify/Product/16492633981277",
+    "title": "Volas Aluminum Alloy Folding Pants Hanger",
+    "handle": "aluminum-alloy-folding-pants-hanger",
+    "status": "ACTIVE",
+    "publishedAt": "2026-09-02T13:08:38Z",
+    "onlineStoreUrl": "https://www.volas.net/products/aluminum-alloy-folding-pants-hanger",
+    "vendor": "Sollora",
+    "productType": "",
+    "tags": [],
+    "description": "Space-Saving Closet Organization Strong & Durable Aluminum Alloy Build Holds Multiple Pants & Garments Foldable Design for Flexible Storage Sleek & Modern Closet Accessory",
+    "descriptionHtml": "<div class=\"flex max-w-full flex-col gap-4 grow\">\n<div dir=\"auto\" class=\"min-h-8 text-message relative flex w-full flex-col items-end gap-2 text-start break-words whitespace-normal outline-none keyboard-focused:focus-ring [.text-message+&amp;]:mt-1\" tabindex=\"0\">\n<div class=\"flex w-full flex-col gap-1 empty:hidden\">\n<div class=\"markdown prose dark:prose-invert wrap-break-word w-full light markdown-new-styling\">\n<h3><span>Space-Saving Closet Organization</span></h3>\n<h3><span>Strong &amp; Durable Aluminum Alloy Build</span></h3>\n<h3><span>Holds Multiple Pants &amp; Garments</span></h3>\n<h3><span>Foldable Design for Flexible Storage</span></h3>\n<h3><span>Sleek &amp; Modern Closet Accessory</span></h3>\n</div>\n</div>\n</div>\n</div>\n<div class=\"z-0 flex min-h-[46px] justify-start\"><br></div>",
+    "options": [
+      {
+        "name": "Title",
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "collections": {
+      "nodes": [
+        {
+          "title": "Best sellers",
+          "handle": "best-sellers"
+        }
+      ]
+    },
+    "variants": {
+      "nodes": [
+        {
+          "title": "Default Title",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Title",
+              "value": "Default Title"
+            }
+          ]
+        }
+      ]
+    },
+    "metafields": {
+      "nodes": [
+        {
+          "namespace": "shopify",
+          "key": "color-pattern",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1886387044701\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "material",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1886387667293\"]"
+        },
+        {
+          "namespace": "mc-facebook",
+          "key": "google_product_category",
+          "type": "string",
+          "value": "631"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "data",
+          "type": "json",
+          "value": "{\"reviews\":[],\"hasPre\":false,\"hasNext\":false,\"reviewSummary\":{\"id\":\"HbGwDzsOk9CIX0slQSaA\",\"shopId\":\"a7r3ctOx65BF4bo09V9f\",\"productId\":16492633981277,\"createdAt\":\"2026-09-02T13:08:41.227Z\",\"five_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"four_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"three_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"two_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"one_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0}}}"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "review_avg",
+          "type": "single_line_text_field",
+          "value": "0.0"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "review_count",
+          "type": "number_integer",
+          "value": "0"
+        },
+        {
+          "namespace": "reviews",
+          "key": "rating_count",
+          "type": "number_integer",
+          "value": "0"
+        },
+        {
+          "namespace": "custom",
+          "key": "landing_images",
+          "type": "list.file_reference",
+          "value": "[\"gid://shopify/MediaImage/77036074271069\",\"gid://shopify/MediaImage/77036074303837\",\"gid://shopify/MediaImage/77036074336605\",\"gid://shopify/MediaImage/77036074238301\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "mounting-type",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1892925407581\",\"gid://shopify/Metaobject/1892950704477\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "hook-design",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1894837649757\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "features",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1894837616989\",\"gid://shopify/Metaobject/1894837682525\"]"
+        }
+      ]
+    },
+    "featuredMedia": {
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0000s_0011_483766f2-bc2d-42cd-b39f-d1e76d0af23a_1.jpg?v=1788454059",
+        "altText": "",
+        "width": 1080,
+        "height": 1080
+      }
+    },
+    "media": {
+      "nodes": [
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0000s_0011_483766f2-bc2d-42cd-b39f-d1e76d0af23a_1.jpg?v=1788454059",
+            "altText": "",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/WhatsApp_Image_2026-08-10_at_4_43_51_PM_jpg.jpg?v=1788354522",
+            "altText": "",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/483766f2-bc2d-42cd-b39f-d1e76d0af23a_1.webp?v=1788354521",
+            "altText": "",
+            "width": 800,
+            "height": 800
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/2019b3e0-f4fa-4f9f-b0fb-18644928b6af_1.webp?v=1788354522",
+            "altText": "",
+            "width": 800,
+            "height": 800
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/e15663206436f7778eb8e9137d8d36e2.webp?v=1788354522",
+            "altText": "",
+            "width": 800,
+            "height": 800
+          }
+        }
+      ]
+    }
+  },
+  "p2": {
+    "id": "gid://shopify/Product/16492633588061",
+    "title": "Volas Handheld Electric Garden Tiller and Weeder",
+    "handle": "handheld-electric-garden-tiller-and-weeder",
+    "status": "ACTIVE",
+    "publishedAt": "2026-09-02T13:08:34Z",
+    "onlineStoreUrl": "https://www.volas.net/products/handheld-electric-garden-tiller-and-weeder",
+    "vendor": "Sollora",
+    "productType": "",
+    "tags": [],
+    "description": "Powerful Cordless Gardening Performance Quick Soil Cultivation & Weed Removal Compact, Lightweight & Easy to Maneuver Ideal for Garden Beds, Pots & Small Areas Rechargeable Design for Convenient Gardening",
+    "descriptionHtml": "<div class=\"flex max-w-full flex-col gap-4 grow\">\n<div dir=\"auto\" class=\"min-h-8 text-message relative flex w-full flex-col items-end gap-2 text-start break-words whitespace-normal outline-none keyboard-focused:focus-ring [.text-message+&amp;]:mt-1\" tabindex=\"0\">\n<div class=\"flex w-full flex-col gap-1 empty:hidden\">\n<div class=\"markdown prose dark:prose-invert wrap-break-word w-full light markdown-new-styling\">\n<h3><span>Powerful Cordless Gardening Performance</span></h3>\n<h3><span>Quick Soil Cultivation &amp; Weed Removal</span></h3>\n<h3><span>Compact, Lightweight &amp; Easy to Maneuver</span></h3>\n<h3><span>Ideal for Garden Beds, Pots &amp; Small Areas</span></h3>\n<h3><span>Rechargeable Design for Convenient Gardening</span></h3>\n</div>\n</div>\n</div>\n</div>\n<div class=\"z-0 flex min-h-[46px] justify-start\"><br></div>",
+    "options": [
+      {
+        "name": "Title",
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "collections": {
+      "nodes": [
+        {
+          "title": "Electrics",
+          "handle": "electrics"
+        }
+      ]
+    },
+    "variants": {
+      "nodes": [
+        {
+          "title": "Default Title",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Title",
+              "value": "Default Title"
+            }
+          ]
+        }
+      ]
+    },
+    "metafields": {
+      "nodes": [
+        {
+          "namespace": "shopify",
+          "key": "color-pattern",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1886387175773\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "material",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1886387929437\",\"gid://shopify/Metaobject/1886387863901\"]"
+        },
+        {
+          "namespace": "mc-facebook",
+          "key": "google_product_category",
+          "type": "string",
+          "value": "2204"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "data",
+          "type": "json",
+          "value": "{\"reviews\":[],\"hasPre\":false,\"hasNext\":false,\"reviewSummary\":{\"id\":\"ahmokEdBlvn8LLT2tae7\",\"shopId\":\"a7r3ctOx65BF4bo09V9f\",\"productId\":16492633588061,\"createdAt\":\"2026-09-02T13:08:37.025Z\",\"five_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"four_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"three_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"two_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"one_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0}}}"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "review_avg",
+          "type": "single_line_text_field",
+          "value": "0.0"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "review_count",
+          "type": "number_integer",
+          "value": "0"
+        },
+        {
+          "namespace": "reviews",
+          "key": "rating_count",
+          "type": "number_integer",
+          "value": "0"
+        },
+        {
+          "namespace": "custom",
+          "key": "landing_images",
+          "type": "list.file_reference",
+          "value": "[\"gid://shopify/MediaImage/77001035383133\",\"gid://shopify/MediaImage/77001035284829\",\"gid://shopify/MediaImage/77001035415901\",\"gid://shopify/MediaImage/77001035350365\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "start-type",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1892922622301\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "tine-position",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1892922589533\"]"
+        }
+      ]
+    },
+    "featuredMedia": {
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0015_Gemini_Generated_Image_y16pfhy16pfhy16p.jpg?v=1788433953",
+        "altText": "",
+        "width": 1080,
+        "height": 1080
+      }
+    },
+    "media": {
+      "nodes": [
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0015_Gemini_Generated_Image_y16pfhy16pfhy16p.jpg?v=1788433953",
+            "altText": "",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_-_Copy_0073_Gemini_Generated_Image_y16pfhy16pfhy16p.jpg?v=1788354517",
+            "altText": "",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/81dbc968-327e-4699-8d85-14a3575aad87.webp?v=1788354516",
+            "altText": "",
+            "width": 800,
+            "height": 800
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/gggg.webp?v=1788354517",
+            "altText": "",
+            "width": 800,
+            "height": 800
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/4b2c3640-87f2-4752-9200-f28b35c4d81e.webp?v=1788354517",
+            "altText": "",
+            "width": 800,
+            "height": 800
+          }
+        }
+      ]
+    }
+  },
+  "p3": {
+    "id": "gid://shopify/Product/16492633293149",
+    "title": "Volas Sunscreen Moisturizing Cream",
+    "handle": "sunscreen-moisturizing-cream",
+    "status": "ACTIVE",
+    "publishedAt": "2026-09-02T13:08:31Z",
+    "onlineStoreUrl": "https://www.volas.net/products/sunscreen-moisturizing-cream",
+    "vendor": "Sollora",
+    "productType": "",
+    "tags": [],
+    "description": "Broad-Spectrum UV Protection Lightweight & Quick-Absorbing Texture Helps Brighten & Even Skin Tone Hydrating Moisture for Soft, Smooth Skin Daily Sunscreen & Moisturizer in One",
+    "descriptionHtml": "<h3>Broad-Spectrum UV Protection</h3>\n<h3>Lightweight &amp; Quick-Absorbing Texture</h3>\n<h3>Helps Brighten &amp; Even Skin Tone</h3>\n<h3>Hydrating Moisture for Soft, Smooth Skin</h3>\n<h3>Daily Sunscreen &amp; Moisturizer in One</h3>\n<p><br></p>",
+    "options": [
+      {
+        "name": "Title",
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "collections": {
+      "nodes": []
+    },
+    "variants": {
+      "nodes": [
+        {
+          "title": "Default Title",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Title",
+              "value": "Default Title"
+            }
+          ]
+        }
+      ]
+    },
+    "metafields": {
+      "nodes": [
+        {
+          "namespace": "shopify",
+          "key": "material",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1886387929437\"]"
+        },
+        {
+          "namespace": "mc-facebook",
+          "key": "google_product_category",
+          "type": "string",
+          "value": "2844"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "data",
+          "type": "json",
+          "value": "{\"reviews\":[],\"hasPre\":false,\"hasNext\":false,\"reviewSummary\":{\"id\":\"y3cikQuM0KTKbxmJNXpG\",\"shopId\":\"a7r3ctOx65BF4bo09V9f\",\"productId\":16492633293149,\"createdAt\":\"2026-09-02T13:08:33.750Z\",\"five_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"four_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"three_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"two_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"one_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0}}}"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "review_avg",
+          "type": "single_line_text_field",
+          "value": "0.0"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "review_count",
+          "type": "number_integer",
+          "value": "0"
+        },
+        {
+          "namespace": "reviews",
+          "key": "rating_count",
+          "type": "number_integer",
+          "value": "0"
+        },
+        {
+          "namespace": "custom",
+          "key": "landing_images",
+          "type": "list.file_reference",
+          "value": "[\"gid://shopify/MediaImage/77000684110173\",\"gid://shopify/MediaImage/77000684077405\",\"gid://shopify/MediaImage/77000684142941\",\"gid://shopify/MediaImage/77000684175709\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "product-form",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1892901454173\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "dispenser-type",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1892901486941\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "package-type",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1892901552477\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "skin-care-effect",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1892901519709\",\"gid://shopify/Metaobject/1892901618013\",\"gid://shopify/Metaobject/1892901683549\",\"gid://shopify/Metaobject/1892901749085\",\"gid://shopify/Metaobject/1892901781853\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "cosmetic-function",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1892901814621\",\"gid://shopify/Metaobject/1892901880157\",\"gid://shopify/Metaobject/1892901912925\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "spf-level",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1892901847389\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "skin-care-features",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1892901585245\",\"gid://shopify/Metaobject/1892901650781\",\"gid://shopify/Metaobject/1892901716317\"]"
+        }
+      ]
+    },
+    "featuredMedia": {
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0001_d1176cb4-3d41-4669-a336-e0b90feaeafe.jpg?v=1788434119",
+        "altText": "",
+        "width": 1080,
+        "height": 1080
+      }
+    },
+    "media": {
+      "nodes": [
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0001_d1176cb4-3d41-4669-a336-e0b90feaeafe.jpg?v=1788434119",
+            "altText": "",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_-_Copy_0001_d1176cb4-3d41-4669-a336-e0b90feaeafe.jpg?v=1788354514",
+            "altText": "",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/ii.webp?v=1788354513",
+            "altText": "",
+            "width": 800,
+            "height": 800
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/05d1ee32-24e1-43c1-afb7-ee125cf57372_45d5446c-be22-4057-993e-0218f65b448b.webp?v=1788354514",
+            "altText": "",
+            "width": 1200,
+            "height": 1200
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/7eeccdfa-b752-4b79-8183-a58c2c64b54f.webp?v=1788354514",
+            "altText": "",
+            "width": 800,
+            "height": 800
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/b79bc212-5467-4fd4-a796-20e49b273c91.webp?v=1788354513",
+            "altText": "",
+            "width": 800,
+            "height": 800
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/bc98af50-43f4-43d3-9893-75db31553d27.webp?v=1788354514",
+            "altText": "",
+            "width": 800,
+            "height": 800
+          }
+        }
+      ]
+    }
+  },
+  "p4": {
+    "id": "gid://shopify/Product/16492633391453",
+    "title": "Volas Eye Red Light Therapy Glasses",
+    "handle": "grabora-eye-red-light-therapy-glasses",
+    "status": "ACTIVE",
+    "publishedAt": "2026-09-02T13:08:32Z",
+    "onlineStoreUrl": "https://www.volas.net/products/grabora-eye-red-light-therapy-glasses",
+    "vendor": "Sollora",
+    "productType": "",
+    "tags": [],
+    "description": "Helps Minimize Under-Eye Puffiness & Visible BagsSupports a Fresh, Bright & Rested AppearanceSoothes Tired Eyes & Helps Ease Eye Fatigue7 LED Light Therapy Colors for Versatile CareGentle Vibration Massage for a Relaxing Experience",
+    "descriptionHtml": "<p>Helps Minimize Under-Eye Puffiness &amp; Visible Bags<br>Supports a Fresh, Bright &amp; Rested Appearance<br>Soothes Tired Eyes &amp; Helps Ease Eye Fatigue<br>7 LED Light Therapy Colors for Versatile Care<br>Gentle Vibration Massage for a Relaxing Experience</p>",
+    "options": [
+      {
+        "name": "Title",
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "collections": {
+      "nodes": [
+        {
+          "title": "Electrics",
+          "handle": "electrics"
+        }
+      ]
+    },
+    "variants": {
+      "nodes": [
+        {
+          "title": "Default Title",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Title",
+              "value": "Default Title"
+            }
+          ]
+        }
+      ]
+    },
+    "metafields": {
+      "nodes": [
+        {
+          "namespace": "shopify",
+          "key": "material",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1886387929437\"]"
+        },
+        {
+          "namespace": "mc-facebook",
+          "key": "google_product_category",
+          "type": "string",
+          "value": "233420"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "data",
+          "type": "json",
+          "value": "{\"reviews\":[],\"hasPre\":false,\"hasNext\":false,\"reviewSummary\":{\"id\":\"y9AvJxY8rgQQEndLM8vD\",\"shopId\":\"a7r3ctOx65BF4bo09V9f\",\"productId\":16492633391453,\"createdAt\":\"2026-09-02T13:08:36.220Z\",\"five_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"four_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"three_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"two_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"one_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0}}}"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "review_avg",
+          "type": "single_line_text_field",
+          "value": "0.0"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "review_count",
+          "type": "number_integer",
+          "value": "0"
+        },
+        {
+          "namespace": "reviews",
+          "key": "rating_count",
+          "type": "number_integer",
+          "value": "0"
+        },
+        {
+          "namespace": "custom",
+          "key": "landing_images",
+          "type": "list.file_reference",
+          "value": "[\"gid://shopify/MediaImage/77025746649437\",\"gid://shopify/MediaImage/77025746452829\",\"gid://shopify/MediaImage/77025746485597\",\"gid://shopify/MediaImage/77025746616669\"]"
+        }
+      ]
+    },
+    "featuredMedia": {
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0025_Gemini_Generated_Image_6y28286y28286y28.jpg?v=1788434033",
+        "altText": "",
+        "width": 1080,
+        "height": 1080
+      }
+    },
+    "media": {
+      "nodes": [
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0025_Gemini_Generated_Image_6y28286y28286y28.jpg?v=1788434033",
+            "altText": "",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_-_Copy_0059_Gemini_Generated_Image_6y28286y28286y28.jpg?v=1788354516",
+            "altText": "",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/O1CN01Vsy5aA1umh6VlqN0k__3991096080-0-cib.jpg?v=1788354515",
+            "altText": "",
+            "width": 1000,
+            "height": 1000
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/77777.jpg?v=1788354516",
+            "altText": "",
+            "width": 1033,
+            "height": 1280
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/O1CN01lunhFz1umh6Ty1yNf__3991096080-0-cib.jpg?v=1788354515",
+            "altText": "",
+            "width": 1000,
+            "height": 1000
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/O1CN01b5iSex1umh6V40IAg__3991096080-0-cib.jpg?v=1788354515",
+            "altText": "",
+            "width": 1000,
+            "height": 999
+          }
+        }
+      ]
+    }
+  },
+  "p5": {
+    "id": "gid://shopify/Product/16492633719133",
+    "title": "Volas Cartoon Silicone AirPods Case Cover",
+    "handle": "cartoon-silicone-airpods-case-cover",
+    "status": "ACTIVE",
+    "publishedAt": "2026-09-02T13:08:35Z",
+    "onlineStoreUrl": "https://www.volas.net/products/cartoon-silicone-airpods-case-cover",
+    "vendor": "Sollora",
+    "productType": "",
+    "tags": [],
+    "description": "• Cute 3D Cartoon-Inspired Design • Soft & Durable Silicone Protection • Secure Full-Coverage Case Fit • Built-In Carabiner for Easy Carrying • Compatible with Multiple AirPods Models",
+    "descriptionHtml": "<div class=\"\">\n<section class=\"text-token-text-primary w-full focus:outline-none has-data-writing-block:pointer-events-none [&amp;:has([data-writing-block])&gt;*]:pointer-events-auto R6Vx5W_threadScrollVars scroll-mb-[calc(var(--scroll-root-safe-area-inset-bottom,0px)+var(--thread-response-height))] scroll-mt-[calc(var(--header-height)+min(200px,max(70px,20svh)))]\" dir=\"auto\">\n<div class=\"text-base my-auto mx-auto pb-10 [--thread-content-margin:var(--thread-content-margin-xs,calc(var(--spacing)*4))] @w-sm/main:[--thread-content-margin:var(--thread-content-margin-sm,calc(var(--spacing)*6))] @w-lg/main:[--thread-content-margin:var(--thread-content-margin-lg,calc(var(--spacing)*16))] px-(--thread-content-margin)\">\n<div class=\"[--thread-content-max-width:40rem] @w-lg/main:[--thread-content-max-width:48rem] mx-auto max-w-(--thread-content-max-width) flex-1 group/turn-messages focus-visible:outline-hidden relative flex w-full min-w-0 flex-col agent-turn\">\n<div class=\"flex max-w-full flex-col gap-4 grow\">\n<div dir=\"auto\" class=\"min-h-8 text-message relative flex w-full flex-col items-end gap-2 text-start break-words whitespace-normal outline-none keyboard-focused:focus-ring [.text-message+&amp;]:mt-1\" tabindex=\"0\">\n<div class=\"flex w-full flex-col gap-1 empty:hidden\">\n<div class=\"markdown prose dark:prose-invert wrap-break-word w-full light markdown-new-styling\">\n<h3>• Cute 3D Cartoon-Inspired Design</h3>\n<h3>• Soft &amp; Durable Silicone Protection</h3>\n<h3>• Secure Full-Coverage Case Fit</h3>\n<h3>• Built-In Carabiner for Easy Carrying</h3>\n<h3>• Compatible with Multiple AirPods Models</h3>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</section>\n</div>",
+    "options": [
+      {
+        "name": "Cover",
+        "values": [
+          "crocodile",
+          "cow",
+          "crab"
+        ]
+      }
+    ],
+    "collections": {
+      "nodes": [
+        {
+          "title": "accessories",
+          "handle": "accessories"
+        }
+      ]
+    },
+    "variants": {
+      "nodes": [
+        {
+          "title": "crocodile",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Cover",
+              "value": "crocodile"
+            }
+          ]
+        },
+        {
+          "title": "cow",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Cover",
+              "value": "cow"
+            }
+          ]
+        },
+        {
+          "title": "crab",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Cover",
+              "value": "crab"
+            }
+          ]
+        }
+      ]
+    },
+    "metafields": {
+      "nodes": [
+        {
+          "namespace": "shopify",
+          "key": "color-pattern",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1886387077469\",\"gid://shopify/Metaobject/1863532249437\",\"gid://shopify/Metaobject/1886387175773\",\"gid://shopify/Metaobject/1892900766045\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "material",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1886388126045\"]"
+        },
+        {
+          "namespace": "mc-facebook",
+          "key": "google_product_category",
+          "type": "string",
+          "value": "505797"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "data",
+          "type": "json",
+          "value": "{\"reviews\":[],\"hasPre\":false,\"hasNext\":false,\"reviewSummary\":{\"id\":\"dEgFD3zwnKvm2ZQWkHTh\",\"shopId\":\"a7r3ctOx65BF4bo09V9f\",\"productId\":16492633719133,\"createdAt\":\"2026-09-02T13:08:38.222Z\",\"five_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"four_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"three_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"two_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"one_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0}}}"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "review_avg",
+          "type": "single_line_text_field",
+          "value": "0.0"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "review_count",
+          "type": "number_integer",
+          "value": "0"
+        },
+        {
+          "namespace": "reviews",
+          "key": "rating_count",
+          "type": "number_integer",
+          "value": "0"
+        },
+        {
+          "namespace": "custom",
+          "key": "landing_images",
+          "type": "list.file_reference",
+          "value": "[\"gid://shopify/MediaImage/77036066111837\",\"gid://shopify/MediaImage/77036066177373\",\"gid://shopify/MediaImage/77036066210141\",\"gid://shopify/MediaImage/77036066144605\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "carry-options",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1894383845725\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "compatible-device",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1894835683677\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "closure-type",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1894835716445\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "case-type",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1894835749213\"]"
+        }
+      ]
+    },
+    "featuredMedia": {
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0000s_0010_a597d798-a61e-4b5b-a0a6-f9dc20f78b77.jpg?v=1788454098",
+        "altText": "",
+        "width": 1080,
+        "height": 1080
+      }
+    },
+    "media": {
+      "nodes": [
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0000s_0010_a597d798-a61e-4b5b-a0a6-f9dc20f78b77.jpg?v=1788454098",
+            "altText": "",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/WhatsAppImage2026-08-10at4_43_51PM_1__jpg.jpg?v=1788354519",
+            "altText": "",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/a597d798-a61e-4b5b-a0a6-f9dc20f78b77.webp?v=1788354518",
+            "altText": "",
+            "width": 800,
+            "height": 800
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/wwww.webp?v=1788354518",
+            "altText": "",
+            "width": 800,
+            "height": 800
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/552abdf6-892b-4f8a-9701-da91044f1a64.webp?v=1788354518",
+            "altText": "",
+            "width": 800,
+            "height": 800
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/56524ade-0b0e-400b-aefb-8cc84a743272.webp?v=1788354518",
+            "altText": "",
+            "width": 750,
+            "height": 750
+          }
+        }
+      ]
+    }
+  },
+  "p6": {
+    "id": "gid://shopify/Product/16492634145117",
+    "title": "Volas Adjustable Heating Massage Neck Pillow with Memory Foam",
+    "handle": "vostora-adjustable-heating-massage-neck-pillow-with-memory-foam",
+    "status": "ACTIVE",
+    "publishedAt": "2026-09-02T13:08:40Z",
+    "onlineStoreUrl": "https://www.volas.net/products/vostora-adjustable-heating-massage-neck-pillow-with-memory-foam",
+    "vendor": "Sollora",
+    "productType": "",
+    "tags": [],
+    "description": "Ergonomic Neck & Cervical Support Soft Memory Foam for Enhanced Comfort Adjustable Height for a Personalized Fit Heating & Massage for Relaxing Comfort Ideal for Home, Office & Travel",
+    "descriptionHtml": "<div class=\"flex max-w-full flex-col gap-4 grow\">\n<div dir=\"auto\" class=\"min-h-8 text-message relative flex w-full flex-col items-end gap-2 text-start break-words whitespace-normal outline-none keyboard-focused:focus-ring [.text-message+&amp;]:mt-1\" tabindex=\"0\">\n<div class=\"flex w-full flex-col gap-1 empty:hidden\">\n<div class=\"markdown prose dark:prose-invert wrap-break-word w-full light markdown-new-styling\">\n<ul>\n<li><strong><span>Ergonomic Neck &amp; Cervical Support</span></strong></li>\n<li><strong><span>Soft Memory Foam for Enhanced Comfort</span></strong></li>\n<li><strong><span>Adjustable Height for a Personalized Fit</span></strong></li>\n<li><strong><span>Heating &amp; Massage for Relaxing Comfort</span></strong></li>\n<li>\n<strong><span>Ideal for Home, Office &amp; Travel</span></strong><br>\n</li>\n</ul>\n</div>\n</div>\n</div>\n</div>\n<div class=\"z-0 flex min-h-[46px] justify-start\"><br></div>",
+    "options": [
+      {
+        "name": "Title",
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "collections": {
+      "nodes": [
+        {
+          "title": "Best sellers",
+          "handle": "best-sellers"
+        }
+      ]
+    },
+    "variants": {
+      "nodes": [
+        {
+          "title": "Default Title",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Title",
+              "value": "Default Title"
+            }
+          ]
+        }
+      ]
+    },
+    "metafields": {
+      "nodes": [
+        {
+          "namespace": "shopify",
+          "key": "material",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1702398853469\"]"
+        },
+        {
+          "namespace": "mc-facebook",
+          "key": "google_product_category",
+          "type": "string",
+          "value": "543595"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "data",
+          "type": "json",
+          "value": "{\"reviews\":[],\"hasPre\":false,\"hasNext\":false,\"reviewSummary\":{\"id\":\"FpQ86ZPaKcQVxeFvFZtb\",\"shopId\":\"a7r3ctOx65BF4bo09V9f\",\"productId\":16492634145117,\"createdAt\":\"2026-09-02T13:08:43.325Z\",\"five_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"four_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"three_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"two_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"one_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0}}}"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "review_avg",
+          "type": "single_line_text_field",
+          "value": "0.0"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "review_count",
+          "type": "number_integer",
+          "value": "0"
+        },
+        {
+          "namespace": "reviews",
+          "key": "rating_count",
+          "type": "number_integer",
+          "value": "0"
+        },
+        {
+          "namespace": "custom",
+          "key": "landing_images",
+          "type": "list.file_reference",
+          "value": "[\"gid://shopify/MediaImage/77001484042589\",\"gid://shopify/MediaImage/77001484009821\",\"gid://shopify/MediaImage/77001483944285\",\"gid://shopify/MediaImage/77001483977053\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "heat-function",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1892903387485\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "treatment-objective",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1892900864349\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "body-area",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1892900897117\"]"
+        }
+      ]
+    },
+    "featuredMedia": {
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0026_Vostora_Adjustable_Heating_Massage_Neck_Pillow_with_Memory_Foam.jpg?v=1788433487",
+        "altText": "",
+        "width": 1080,
+        "height": 1080
+      }
+    },
+    "media": {
+      "nodes": [
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0026_Vostora_Adjustable_Heating_Massage_Neck_Pillow_with_Memory_Foam.jpg?v=1788433487",
+            "altText": "",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_-_Copy_0060_Vostora_Adjustable_Heating_Massage_Neck_Pillow_with_Memory_Foam.jpg?v=1788354524",
+            "altText": "",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/d7f4e284-be58-4364-a16b-ce5de7dddb04.webp?v=1788354524",
+            "altText": "",
+            "width": 1200,
+            "height": 1200
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/3fc1e487-d6fe-4fe9-b577-6b7ad5b8b3b3.webp?v=1788354523",
+            "altText": "",
+            "width": 509,
+            "height": 509
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/2f29c6a6-cca3-4d72-9dc5-caf19e717515_3d09be92-f75f-4b2f-832c-fafc7bbc2c75.webp?v=1788354524",
+            "altText": "",
+            "width": 1200,
+            "height": 1200
+          }
+        }
+      ]
+    }
+  }
+}

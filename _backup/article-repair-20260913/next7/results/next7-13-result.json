@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010524422493",
+      "title": "The Extendable Handle on the Cleaning Brush",
+      "handle": "extendable-handle-cleaning-brush",
+      "isPublished": true,
+      "tags": [
+        "buying guide",
+        "default variant",
+        "Electrics",
+        "extendable cleaning brush",
+        "floor brush",
+        "honest listing",
+        "listed handle",
+        "long handle scrubber",
+        "product guide",
+        "Volas cleaning brush"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0014_7a2f25a6-f349-4f2d-bfca-82ab2f789990.jpg?v=1789316534",
+        "altText": "White electric cleaning brush with pole attachments and a row of brush heads"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

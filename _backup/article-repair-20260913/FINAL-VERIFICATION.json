@@ -1,0 +1,238 @@
+{
+  "total_active_published_products": 80,
+  "eligible_products": 58,
+  "completed_products": 58,
+  "incomplete_products": [],
+  "skipped_blocked_products": [
+    {
+      "handle": "sollora-rainbow-teenie-stress-relief-ball",
+      "title": "Volas Rainbow Teenie Stress Relief Ball",
+      "article_count": 0,
+      "reason": "blocked / not eligible"
+    },
+    {
+      "handle": "sollora-pet-spray-massage-comb-cat-steam-comb-hair-comb",
+      "title": "Volas Pet Spray Massage Comb Cat Steam Comb Hair Comb",
+      "article_count": 0,
+      "reason": "blocked / not eligible"
+    },
+    {
+      "handle": "sollora-hair-washing-brush-and-shampoo-comb",
+      "title": "Volas Neakasa P1 Pro Pet Grooming Clipper",
+      "article_count": 0,
+      "reason": "blocked / not eligible"
+    },
+    {
+      "handle": "clearvision™-glass-oil-film-remove",
+      "title": "Volas ClearVision™ Glass Oil Film Remove",
+      "article_count": 0,
+      "reason": "blocked / not eligible"
+    },
+    {
+      "handle": "retinol-seruretinol-serumm",
+      "title": "Volas  Retinol SeruRetinol Serumm",
+      "article_count": 0,
+      "reason": "blocked / not eligible"
+    },
+    {
+      "handle": "nox™-instant-sinus-amp-pressure-relief",
+      "title": "Volas NŌX™ — Instant Sinus &amp; Pressure Relief",
+      "article_count": 0,
+      "reason": "blocked / not eligible"
+    },
+    {
+      "handle": "vitamin",
+      "title": "Volas vitamin",
+      "article_count": 0,
+      "reason": "blocked / not eligible"
+    },
+    {
+      "handle": "advanced-joint-support-formula",
+      "title": "Volas Advanced Joint Support Formula",
+      "article_count": 0,
+      "reason": "blocked / not eligible"
+    },
+    {
+      "handle": "best-natures-cosmetics-organic-soursop-oil",
+      "title": "Volas Best Nature's Cosmetics Organic Soursop Oil",
+      "article_count": 0,
+      "reason": "blocked / not eligible"
+    },
+    {
+      "handle": "cordless-turbo-jet-leaf-blower",
+      "title": "Volas Cordless Turbo Jet Leaf Blower",
+      "article_count": 0,
+      "reason": "blocked / not eligible"
+    },
+    {
+      "handle": "haisstronica-340pcs-solder",
+      "title": "Volas Haisstronica 340PCS Solder",
+      "article_count": 0,
+      "reason": "blocked / not eligible"
+    },
+    {
+      "handle": "electric-toothbrush",
+      "title": "Volas Electric Toothbrush",
+      "article_count": 0,
+      "reason": "blocked / not eligible"
+    },
+    {
+      "handle": "fat-burning-machine",
+      "title": "Volas Fat-Burning Machine",
+      "article_count": 0,
+      "reason": "blocked / not eligible"
+    },
+    {
+      "handle": "knee-compression",
+      "title": "Volas Knee Compression",
+      "article_count": 0,
+      "reason": "blocked / not eligible"
+    },
+    {
+      "handle": "orthopedic-insoles-for-plantar-fasciitis-relief",
+      "title": "Volas Orthopedic Insoles for Plantar Fasciitis Relief",
+      "article_count": 0,
+      "reason": "blocked / not eligible"
+    },
+    {
+      "handle": "truhear™-invisible-behind-the-ears-hearing-aids",
+      "title": "Volas TruHear™ | Invisible Behind The Ears Hearing Aids",
+      "article_count": 0,
+      "reason": "blocked / not eligible"
+    },
+    {
+      "handle": "rotating-suction-cup-hooks-with-adhesive-backing",
+      "title": "Volas Rotating Suction Cup Hooks with Adhesive Backing",
+      "article_count": 0,
+      "reason": "blocked / not eligible"
+    },
+    {
+      "handle": "sunscreen-moisturizing-cream",
+      "title": "Volas Sunscreen Moisturizing Cream",
+      "article_count": 0,
+      "reason": "blocked / not eligible"
+    },
+    {
+      "handle": "grabora-eye-red-light-therapy-glasses",
+      "title": "Volas Eye Red Light Therapy Glasses",
+      "article_count": 0,
+      "reason": "blocked / not eligible"
+    },
+    {
+      "handle": "cartoon-silicone-airpods-case-cover",
+      "title": "Volas Cartoon Silicone AirPods Case Cover",
+      "article_count": 0,
+      "reason": "blocked / not eligible"
+    },
+    {
+      "handle": "vostara-professional-hair-dryer-with-negative-ion-technology-1",
+      "title": "Volas Professional Hair Dryer with Negative Ion Technology",
+      "article_count": 0,
+      "reason": "blocked / not eligible"
+    },
+    {
+      "handle": "vostara-lightweight-breathable-baby-carrier",
+      "title": "Volas Lightweight Breathable Baby Carrier",
+      "article_count": 0,
+      "reason": "blocked / not eligible"
+    }
+  ],
+  "needs_merchant_information": [],
+  "total_articles": 580,
+  "published_articles": 580,
+  "duplicate_handles": [],
+  "quality_issues": [],
+  "public_url_ok": 565,
+  "public_url_fail": [
+    {
+      "url": "https://www.volas.net/blogs/product-guides/how-to-use-volas-retro-digital-camera",
+      "status": 429
+    },
+    {
+      "url": "https://www.volas.net/blogs/product-guides/compact-lightweight-retro-camera",
+      "status": 429
+    },
+    {
+      "url": "https://www.volas.net/blogs/product-guides/what-4k-means-volas-camera",
+      "status": 429
+    },
+    {
+      "url": "https://www.volas.net/blogs/product-guides/volas-camera-versatile-modes",
+      "status": 429
+    },
+    {
+      "url": "https://www.volas.net/blogs/product-guides/who-the-volas-retro-camera-is-for",
+      "status": 429
+    },
+    {
+      "url": "https://www.volas.net/blogs/product-guides/volas-camera-fill-light-and-filters",
+      "status": 429
+    },
+    {
+      "url": "https://www.volas.net/blogs/product-guides/what-volas-camera-photos-show",
+      "status": 429
+    },
+    {
+      "url": "https://www.volas.net/blogs/product-guides/what-volas-camera-listing-omits",
+      "status": 429
+    },
+    {
+      "url": "https://www.volas.net/blogs/product-guides/what-automatic-spray-water-gun-means",
+      "status": 429
+    },
+    {
+      "url": "https://www.volas.net/blogs/product-guides/carrying-volas-compact-retro-camera",
+      "status": 429
+    },
+    {
+      "url": "https://www.volas.net/blogs/product-guides/what-retro-style-volas-camera-means",
+      "status": 429
+    },
+    {
+      "url": "https://www.volas.net/blogs/product-guides/how-to-use-electric-water-gun",
+      "status": 429
+    },
+    {
+      "url": "https://www.volas.net/blogs/product-guides/volas-water-gun-led-light-effect",
+      "status": 429
+    },
+    {
+      "url": "https://www.volas.net/blogs/product-guides/what-self-refilling-water-gun-means",
+      "status": 429
+    },
+    {
+      "url": "https://www.volas.net/blogs/product-guides/water-gun-for-outdoor-summer-play",
+      "status": 429
+    }
+  ],
+  "new_articles_this_run": 27,
+  "new_article_ids": [
+    "gid://shopify/Article/1010602312029",
+    "gid://shopify/Article/1010602344797",
+    "gid://shopify/Article/1010602377565",
+    "gid://shopify/Article/1010602410333",
+    "gid://shopify/Article/1010602475869",
+    "gid://shopify/Article/1010602508637",
+    "gid://shopify/Article/1010602541405",
+    "gid://shopify/Article/1010602574173",
+    "gid://shopify/Article/1010602606941",
+    "gid://shopify/Article/1010602639709",
+    "gid://shopify/Article/1010602672477",
+    "gid://shopify/Article/1010602705245",
+    "gid://shopify/Article/1010602770781",
+    "gid://shopify/Article/1010602803549",
+    "gid://shopify/Article/1010602869085",
+    "gid://shopify/Article/1010602934621",
+    "gid://shopify/Article/1010602967389",
+    "gid://shopify/Article/1010603000157",
+    "gid://shopify/Article/1010603032925",
+    "gid://shopify/Article/1010603065693",
+    "gid://shopify/Article/1010603098461",
+    "gid://shopify/Article/1010603131229",
+    "gid://shopify/Article/1010603163997",
+    "gid://shopify/Article/1010603196765",
+    "gid://shopify/Article/1010603262301",
+    "gid://shopify/Article/1010603327837",
+    "gid://shopify/Article/1010603393373"
+  ]
+}

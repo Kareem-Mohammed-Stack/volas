@@ -1,0 +1,16 @@
+query RepairMarkets {
+  markets(first: 50) {
+    nodes {
+      id
+      name
+      handle
+      status
+      primary
+      currencySettings {
+        baseCurrency {
+          currencyCode
+        }
+      }
+    }
+  }
+}

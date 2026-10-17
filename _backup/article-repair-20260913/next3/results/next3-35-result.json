@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010515345757",
+      "title": "What the Volas Karaoke Listing Does Not Include",
+      "handle": "what-karaoke-listing-omits",
+      "isPublished": true,
+      "tags": [
+        "buying checklist",
+        "default variant",
+        "Electrics",
+        "honest listing",
+        "IPX7",
+        "karaoke specifications",
+        "missing speaker details",
+        "portable speaker",
+        "product guide",
+        "Volas karaoke"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0048_85162c45-514c-45b5-b413-c83d64c52c69.jpg?v=1789312952",
+        "altText": "Small cream speaker with a tan handle beside a matching microphone"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

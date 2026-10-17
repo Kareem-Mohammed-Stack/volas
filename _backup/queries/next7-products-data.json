@@ -1,0 +1,1899 @@
+{
+  "p1": {
+    "id": "gid://shopify/Product/16492629557597",
+    "title": "Volas Multifunctional Wireless Electric Cleaning Brush with Voice Prompt",
+    "handle": "sollora-multifunctional-wireless-electric-cleaning-brush-with-voice-prompt",
+    "status": "ACTIVE",
+    "publishedAt": "2026-09-02T13:07:48Z",
+    "onlineStoreUrl": "https://www.volas.net/products/sollora-multifunctional-wireless-electric-cleaning-brush-with-voice-prompt",
+    "vendor": "Sollora",
+    "productType": "",
+    "tags": [],
+    "description": ". Versatile 10-in-1 Cleaning for Multiple Surfaces . High-Powered Rotating Scrubbing Action . Cordless Rechargeable for Easy Handling . Extendable Handle for Flexible Reach . Waterproof Design for Wet & Dry Use",
+    "descriptionHtml": "<div class=\"qMYqUG_convSearchResultHighlightRoot\">\n<div class=\"\">\n<section class=\"text-token-text-primary w-full focus:outline-none has-data-writing-block:pointer-events-none [&amp;:has([data-writing-block])&gt;*]:pointer-events-auto R6Vx5W_threadScrollVars scroll-mb-[calc(var(--scroll-root-safe-area-inset-bottom,0px)+var(--thread-response-height))] scroll-mt-[calc(var(--header-height)+min(200px,max(70px,20svh)))]\" dir=\"auto\">\n<div class=\"text-base my-auto mx-auto pb-10 [--thread-content-margin:var(--thread-content-margin-xs,calc(var(--spacing)*4))] @w-sm/main:[--thread-content-margin:var(--thread-content-margin-sm,calc(var(--spacing)*6))] @w-lg/main:[--thread-content-margin:var(--thread-content-margin-lg,calc(var(--spacing)*16))] px-(--thread-content-margin)\">\n<div class=\"[--thread-content-max-width:40rem] @w-lg/main:[--thread-content-max-width:48rem] mx-auto max-w-(--thread-content-max-width) flex-1 group/turn-messages focus-visible:outline-hidden relative flex w-full min-w-0 flex-col agent-turn\">\n<div class=\"flex max-w-full flex-col gap-4 grow\">\n<div dir=\"auto\" class=\"min-h-8 text-message relative flex w-full flex-col items-end gap-2 text-start break-words whitespace-normal outline-none keyboard-focused:focus-ring [.text-message+&amp;]:mt-1\" tabindex=\"0\">\n<div class=\"flex w-full flex-col gap-1 empty:hidden\">\n<div class=\"streaming-animation markdown prose dark:prose-invert wrap-break-word w-full light markdown-new-styling\">\n<ul>\n<li>\n<h3>. Versatile 10-in-1 Cleaning for Multiple Surfaces</h3>\n<h3>. High-Powered Rotating Scrubbing Action</h3>\n<h3>. Cordless Rechargeable for Easy Handling</h3>\n<h3>. Extendable Handle for Flexible Reach</h3>\n<h3>. Waterproof Design for Wet &amp; Dry Use</h3>\n</li>\n</ul>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</section>\n</div>\n</div>",
+    "options": [
+      {
+        "name": "Title",
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "collections": {
+      "nodes": [
+        {
+          "title": "Electrics",
+          "handle": "electrics"
+        }
+      ]
+    },
+    "variants": {
+      "nodes": [
+        {
+          "title": "Default Title",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Title",
+              "value": "Default Title"
+            }
+          ]
+        }
+      ]
+    },
+    "metafields": {
+      "nodes": [
+        {
+          "namespace": "shopify",
+          "key": "color-pattern",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1863532249437\",\"gid://shopify/Metaobject/1702398886237\"]"
+        },
+        {
+          "namespace": "mc-facebook",
+          "key": "google_product_category",
+          "type": "string",
+          "value": "543602"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "data",
+          "type": "json",
+          "value": "{\"reviews\":[],\"hasPre\":false,\"hasNext\":false,\"reviewSummary\":{\"id\":\"6asUNP4pKGUUti0kxJ6I\",\"shopId\":\"a7r3ctOx65BF4bo09V9f\",\"productId\":16492629557597,\"createdAt\":\"2026-09-02T13:07:50.348Z\",\"five_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"four_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"three_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"two_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"one_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0}}}"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "review_avg",
+          "type": "single_line_text_field",
+          "value": "0.0"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "review_count",
+          "type": "number_integer",
+          "value": "0"
+        },
+        {
+          "namespace": "reviews",
+          "key": "rating_count",
+          "type": "number_integer",
+          "value": "0"
+        },
+        {
+          "namespace": "custom",
+          "key": "landing_images",
+          "type": "list.file_reference",
+          "value": "[\"gid://shopify/MediaImage/77001021849949\",\"gid://shopify/MediaImage/77001022013789\",\"gid://shopify/MediaImage/77001021915485\",\"gid://shopify/MediaImage/77001021981021\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "power-source",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1892908859741\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "cleaning-surfaces",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1892920852829\",\"gid://shopify/Metaobject/1892920918365\",\"gid://shopify/Metaobject/1892921049437\",\"gid://shopify/Metaobject/1892921114973\",\"gid://shopify/Metaobject/1892921147741\",\"gid://shopify/Metaobject/1892921246045\",\"gid://shopify/Metaobject/1892921311581\",\"gid://shopify/Metaobject/1892921344349\",\"gid://shopify/Metaobject/1892921409885\",\"gid://shopify/Metaobject/1892921508189\"]"
+        }
+      ]
+    },
+    "featuredMedia": {
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0014_4aebf55f-0ef1-4716-840d-94cbb6e8c618.jpg?v=1788443229",
+        "altText": "",
+        "width": 1080,
+        "height": 1080
+      }
+    },
+    "media": {
+      "nodes": [
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0014_4aebf55f-0ef1-4716-840d-94cbb6e8c618.jpg?v=1788443229",
+            "altText": "",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_-_Copy_0072_4aebf55f-0ef1-4716-840d-94cbb6e8c618.jpg?v=1788354471",
+            "altText": "",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/bbbbb_bc024d63-e4b0-4f12-ac30-410de8cd4402.webp?v=1788354471",
+            "altText": "",
+            "width": 1200,
+            "height": 1200
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/b_312ac8b4-06f7-414f-b4b9-bad370d27293.webp?v=1788354471",
+            "altText": "",
+            "width": 800,
+            "height": 800
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/bb_bb446c5b-f280-49ba-916a-a1b961b56188.webp?v=1788354471",
+            "altText": "",
+            "width": 800,
+            "height": 800
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/bbb_2927fbf5-03f5-441d-b9dc-798bdaccec95.webp?v=1788354470",
+            "altText": "",
+            "width": 800,
+            "height": 800
+          }
+        }
+      ]
+    }
+  },
+  "p2": {
+    "id": "gid://shopify/Product/16492629655901",
+    "title": "Volas Hair-washing brush and shampoo comb",
+    "handle": "sollora-hair-washing-brush-and-shampoo-comb-1",
+    "status": "ACTIVE",
+    "publishedAt": "2026-09-02T13:07:49Z",
+    "onlineStoreUrl": "https://www.volas.net/products/sollora-hair-washing-brush-and-shampoo-comb-1",
+    "vendor": "Sollora",
+    "productType": "",
+    "tags": [],
+    "description": ". Relaxing Scalp Massage Experience . Flexible & Gentle Silicone Bristles . Thorough Scalp Cleansing During Shampooing . Comfortable Ergonomic Non-Slip Handle . Ideal for Every Hair Type",
+    "descriptionHtml": "<div class=\"qMYqUG_convSearchResultHighlightRoot\">\n<div class=\"\">\n<section class=\"text-token-text-primary w-full focus:outline-none has-data-writing-block:pointer-events-none [&amp;:has([data-writing-block])&gt;*]:pointer-events-auto R6Vx5W_threadScrollVars scroll-mb-[calc(var(--scroll-root-safe-area-inset-bottom,0px)+var(--thread-response-height))] scroll-mt-[calc(var(--header-height)+min(200px,max(70px,20svh)))]\" dir=\"auto\">\n<div class=\"text-base my-auto mx-auto pb-10 [--thread-content-margin:var(--thread-content-margin-xs,calc(var(--spacing)*4))] @w-sm/main:[--thread-content-margin:var(--thread-content-margin-sm,calc(var(--spacing)*6))] @w-lg/main:[--thread-content-margin:var(--thread-content-margin-lg,calc(var(--spacing)*16))] px-(--thread-content-margin)\">\n<div class=\"[--thread-content-max-width:40rem] @w-lg/main:[--thread-content-max-width:48rem] mx-auto max-w-(--thread-content-max-width) flex-1 group/turn-messages focus-visible:outline-hidden relative flex w-full min-w-0 flex-col agent-turn\">\n<div class=\"flex max-w-full flex-col gap-4 grow\">\n<div dir=\"auto\" class=\"min-h-8 text-message relative flex w-full flex-col items-end gap-2 text-start break-words whitespace-normal outline-none keyboard-focused:focus-ring [.text-message+&amp;]:mt-1\" tabindex=\"0\">\n<div class=\"flex w-full flex-col gap-1 empty:hidden\">\n<div class=\"markdown prose dark:prose-invert wrap-break-word w-full light markdown-new-styling\">\n<h3>. Relaxing Scalp Massage Experience</h3>\n<h3>. Flexible &amp; Gentle Silicone Bristles</h3>\n<h3>. Thorough Scalp Cleansing During Shampooing</h3>\n<h3>. Comfortable Ergonomic Non-Slip Handle</h3>\n<h3>. Ideal for Every Hair Type</h3>\n</div>\n</div>\n</div>\n</div>\n<div class=\"z-0 flex min-h-[46px] justify-start\"><br></div>\n<div class=\"mt-3 w-full empty:hidden\">\n<div class=\"text-center\"><br></div>\n</div>\n</div>\n</div>\n</section>\n</div>\n</div>",
+    "options": [
+      {
+        "name": "Title",
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "collections": {
+      "nodes": [
+        {
+          "title": "Best sellers",
+          "handle": "best-sellers"
+        }
+      ]
+    },
+    "variants": {
+      "nodes": [
+        {
+          "title": "Default Title",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Title",
+              "value": "Default Title"
+            }
+          ]
+        }
+      ]
+    },
+    "metafields": {
+      "nodes": [
+        {
+          "namespace": "shopify",
+          "key": "color-pattern",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1886387405149\",\"gid://shopify/Metaobject/1886386913629\",\"gid://shopify/Metaobject/1886386880861\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "material",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1886387929437\",\"gid://shopify/Metaobject/1886388126045\"]"
+        },
+        {
+          "namespace": "mc-facebook",
+          "key": "google_product_category",
+          "type": "string",
+          "value": "487"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "data",
+          "type": "json",
+          "value": "{\"reviews\":[],\"hasPre\":false,\"hasNext\":false,\"reviewSummary\":{\"id\":\"f7ZBgYAHvFTPYrXPn7pl\",\"shopId\":\"a7r3ctOx65BF4bo09V9f\",\"productId\":16492629655901,\"createdAt\":\"2026-09-02T13:07:52.115Z\",\"five_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"four_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"three_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"two_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"one_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0}}}"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "review_avg",
+          "type": "single_line_text_field",
+          "value": "0.0"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "review_count",
+          "type": "number_integer",
+          "value": "0"
+        },
+        {
+          "namespace": "reviews",
+          "key": "rating_count",
+          "type": "number_integer",
+          "value": "0"
+        },
+        {
+          "namespace": "custom",
+          "key": "landing_images",
+          "type": "list.file_reference",
+          "value": "[\"gid://shopify/MediaImage/77001478177117\",\"gid://shopify/MediaImage/77001478144349\",\"gid://shopify/MediaImage/77001478078813\",\"gid://shopify/MediaImage/77001478111581\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "hair-styling-items-included",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1892949623133\",\"gid://shopify/Metaobject/1892949688669\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "bristle-material",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1892949655901\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "suitable-for-hair-type",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1892949721437\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "bristle-hardness",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1892949754205\"]"
+        }
+      ]
+    },
+    "featuredMedia": {
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0022_watermarked_img_4800252094613985457.jpg?v=1788441078",
+        "altText": "",
+        "width": 1080,
+        "height": 1080
+      }
+    },
+    "media": {
+      "nodes": [
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0022_watermarked_img_4800252094613985457.jpg?v=1788441078",
+            "altText": "",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_-_Copy_0056_watermarked_img_4800252094613985457_2eb2e9d4-5bec-4874-9925-19d810cf5548.jpg?v=1788354472",
+            "altText": "",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/33.webp?v=1788354471",
+            "altText": "",
+            "width": 800,
+            "height": 800
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/3_4c024d45-8f07-4e0a-b5a9-6c2b11cecf10.webp?v=1788354471",
+            "altText": "",
+            "width": 800,
+            "height": 800
+          }
+        }
+      ]
+    }
+  },
+  "p3": {
+    "id": "gid://shopify/Product/16492629754205",
+    "title": "Volas Cinema Immersion TV Backlight",
+    "handle": "vostora-cinema-immersion-tv-backlight",
+    "status": "ACTIVE",
+    "publishedAt": "2026-09-02T13:07:50Z",
+    "onlineStoreUrl": "https://www.volas.net/products/vostora-cinema-immersion-tv-backlight",
+    "vendor": "Sollora",
+    "productType": "",
+    "tags": [],
+    "description": "Transform Basic Room into Cinematic Space Create Ambiance Without Making Permanent Changes Bring the Action to Life Beyond the Screen Designed for Movie Lovers, Gamers, Entertainment Enthusiasts...",
+    "descriptionHtml": "<p>Transform Basic Room into Cinematic Space</p>\n<p>Create Ambiance Without Making Permanent Changes</p>\n<p>Bring the Action to Life Beyond the Screen</p>\n<p>Designed for Movie Lovers, Gamers, Entertainment Enthusiasts...</p>",
+    "options": [
+      {
+        "name": "Size",
+        "values": [
+          "3 Meters",
+          "3.8 Meters",
+          "5 Meters",
+          "6 Meters",
+          "7 Meters"
+        ]
+      },
+      {
+        "name": "Plug",
+        "values": [
+          "US",
+          "UK",
+          "EU"
+        ]
+      },
+      {
+        "name": "Color",
+        "values": [
+          "Red",
+          "Blue",
+          "Black"
+        ]
+      }
+    ],
+    "collections": {
+      "nodes": [
+        {
+          "title": "New Arrivals",
+          "handle": "new-arrivals"
+        },
+        {
+          "title": "Electrics",
+          "handle": "electrics"
+        }
+      ]
+    },
+    "variants": {
+      "nodes": [
+        {
+          "title": "3 Meters / US / Red",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "3 Meters"
+            },
+            {
+              "name": "Plug",
+              "value": "US"
+            },
+            {
+              "name": "Color",
+              "value": "Red"
+            }
+          ]
+        },
+        {
+          "title": "3 Meters / US / Blue",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "3 Meters"
+            },
+            {
+              "name": "Plug",
+              "value": "US"
+            },
+            {
+              "name": "Color",
+              "value": "Blue"
+            }
+          ]
+        },
+        {
+          "title": "3 Meters / US / Black",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "3 Meters"
+            },
+            {
+              "name": "Plug",
+              "value": "US"
+            },
+            {
+              "name": "Color",
+              "value": "Black"
+            }
+          ]
+        },
+        {
+          "title": "3 Meters / UK / Red",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "3 Meters"
+            },
+            {
+              "name": "Plug",
+              "value": "UK"
+            },
+            {
+              "name": "Color",
+              "value": "Red"
+            }
+          ]
+        },
+        {
+          "title": "3 Meters / UK / Blue",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "3 Meters"
+            },
+            {
+              "name": "Plug",
+              "value": "UK"
+            },
+            {
+              "name": "Color",
+              "value": "Blue"
+            }
+          ]
+        },
+        {
+          "title": "3 Meters / UK / Black",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "3 Meters"
+            },
+            {
+              "name": "Plug",
+              "value": "UK"
+            },
+            {
+              "name": "Color",
+              "value": "Black"
+            }
+          ]
+        },
+        {
+          "title": "3 Meters / EU / Red",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "3 Meters"
+            },
+            {
+              "name": "Plug",
+              "value": "EU"
+            },
+            {
+              "name": "Color",
+              "value": "Red"
+            }
+          ]
+        },
+        {
+          "title": "3 Meters / EU / Blue",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "3 Meters"
+            },
+            {
+              "name": "Plug",
+              "value": "EU"
+            },
+            {
+              "name": "Color",
+              "value": "Blue"
+            }
+          ]
+        },
+        {
+          "title": "3 Meters / EU / Black",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "3 Meters"
+            },
+            {
+              "name": "Plug",
+              "value": "EU"
+            },
+            {
+              "name": "Color",
+              "value": "Black"
+            }
+          ]
+        },
+        {
+          "title": "3.8 Meters / US / Red",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "3.8 Meters"
+            },
+            {
+              "name": "Plug",
+              "value": "US"
+            },
+            {
+              "name": "Color",
+              "value": "Red"
+            }
+          ]
+        },
+        {
+          "title": "3.8 Meters / US / Blue",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "3.8 Meters"
+            },
+            {
+              "name": "Plug",
+              "value": "US"
+            },
+            {
+              "name": "Color",
+              "value": "Blue"
+            }
+          ]
+        },
+        {
+          "title": "3.8 Meters / US / Black",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "3.8 Meters"
+            },
+            {
+              "name": "Plug",
+              "value": "US"
+            },
+            {
+              "name": "Color",
+              "value": "Black"
+            }
+          ]
+        },
+        {
+          "title": "3.8 Meters / UK / Red",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "3.8 Meters"
+            },
+            {
+              "name": "Plug",
+              "value": "UK"
+            },
+            {
+              "name": "Color",
+              "value": "Red"
+            }
+          ]
+        },
+        {
+          "title": "3.8 Meters / UK / Blue",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "3.8 Meters"
+            },
+            {
+              "name": "Plug",
+              "value": "UK"
+            },
+            {
+              "name": "Color",
+              "value": "Blue"
+            }
+          ]
+        },
+        {
+          "title": "3.8 Meters / UK / Black",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "3.8 Meters"
+            },
+            {
+              "name": "Plug",
+              "value": "UK"
+            },
+            {
+              "name": "Color",
+              "value": "Black"
+            }
+          ]
+        },
+        {
+          "title": "3.8 Meters / EU / Red",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "3.8 Meters"
+            },
+            {
+              "name": "Plug",
+              "value": "EU"
+            },
+            {
+              "name": "Color",
+              "value": "Red"
+            }
+          ]
+        },
+        {
+          "title": "3.8 Meters / EU / Blue",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "3.8 Meters"
+            },
+            {
+              "name": "Plug",
+              "value": "EU"
+            },
+            {
+              "name": "Color",
+              "value": "Blue"
+            }
+          ]
+        },
+        {
+          "title": "3.8 Meters / EU / Black",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "3.8 Meters"
+            },
+            {
+              "name": "Plug",
+              "value": "EU"
+            },
+            {
+              "name": "Color",
+              "value": "Black"
+            }
+          ]
+        },
+        {
+          "title": "5 Meters / US / Red",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "5 Meters"
+            },
+            {
+              "name": "Plug",
+              "value": "US"
+            },
+            {
+              "name": "Color",
+              "value": "Red"
+            }
+          ]
+        },
+        {
+          "title": "5 Meters / US / Blue",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "5 Meters"
+            },
+            {
+              "name": "Plug",
+              "value": "US"
+            },
+            {
+              "name": "Color",
+              "value": "Blue"
+            }
+          ]
+        },
+        {
+          "title": "5 Meters / US / Black",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "5 Meters"
+            },
+            {
+              "name": "Plug",
+              "value": "US"
+            },
+            {
+              "name": "Color",
+              "value": "Black"
+            }
+          ]
+        },
+        {
+          "title": "5 Meters / UK / Red",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "5 Meters"
+            },
+            {
+              "name": "Plug",
+              "value": "UK"
+            },
+            {
+              "name": "Color",
+              "value": "Red"
+            }
+          ]
+        },
+        {
+          "title": "5 Meters / UK / Blue",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "5 Meters"
+            },
+            {
+              "name": "Plug",
+              "value": "UK"
+            },
+            {
+              "name": "Color",
+              "value": "Blue"
+            }
+          ]
+        },
+        {
+          "title": "5 Meters / UK / Black",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "5 Meters"
+            },
+            {
+              "name": "Plug",
+              "value": "UK"
+            },
+            {
+              "name": "Color",
+              "value": "Black"
+            }
+          ]
+        },
+        {
+          "title": "5 Meters / EU / Red",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "5 Meters"
+            },
+            {
+              "name": "Plug",
+              "value": "EU"
+            },
+            {
+              "name": "Color",
+              "value": "Red"
+            }
+          ]
+        },
+        {
+          "title": "5 Meters / EU / Blue",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "5 Meters"
+            },
+            {
+              "name": "Plug",
+              "value": "EU"
+            },
+            {
+              "name": "Color",
+              "value": "Blue"
+            }
+          ]
+        },
+        {
+          "title": "5 Meters / EU / Black",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "5 Meters"
+            },
+            {
+              "name": "Plug",
+              "value": "EU"
+            },
+            {
+              "name": "Color",
+              "value": "Black"
+            }
+          ]
+        },
+        {
+          "title": "6 Meters / US / Red",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "6 Meters"
+            },
+            {
+              "name": "Plug",
+              "value": "US"
+            },
+            {
+              "name": "Color",
+              "value": "Red"
+            }
+          ]
+        },
+        {
+          "title": "6 Meters / US / Blue",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "6 Meters"
+            },
+            {
+              "name": "Plug",
+              "value": "US"
+            },
+            {
+              "name": "Color",
+              "value": "Blue"
+            }
+          ]
+        },
+        {
+          "title": "6 Meters / US / Black",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "6 Meters"
+            },
+            {
+              "name": "Plug",
+              "value": "US"
+            },
+            {
+              "name": "Color",
+              "value": "Black"
+            }
+          ]
+        },
+        {
+          "title": "6 Meters / UK / Red",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "6 Meters"
+            },
+            {
+              "name": "Plug",
+              "value": "UK"
+            },
+            {
+              "name": "Color",
+              "value": "Red"
+            }
+          ]
+        },
+        {
+          "title": "6 Meters / UK / Blue",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "6 Meters"
+            },
+            {
+              "name": "Plug",
+              "value": "UK"
+            },
+            {
+              "name": "Color",
+              "value": "Blue"
+            }
+          ]
+        },
+        {
+          "title": "6 Meters / UK / Black",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "6 Meters"
+            },
+            {
+              "name": "Plug",
+              "value": "UK"
+            },
+            {
+              "name": "Color",
+              "value": "Black"
+            }
+          ]
+        },
+        {
+          "title": "6 Meters / EU / Red",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "6 Meters"
+            },
+            {
+              "name": "Plug",
+              "value": "EU"
+            },
+            {
+              "name": "Color",
+              "value": "Red"
+            }
+          ]
+        },
+        {
+          "title": "6 Meters / EU / Blue",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "6 Meters"
+            },
+            {
+              "name": "Plug",
+              "value": "EU"
+            },
+            {
+              "name": "Color",
+              "value": "Blue"
+            }
+          ]
+        },
+        {
+          "title": "6 Meters / EU / Black",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "6 Meters"
+            },
+            {
+              "name": "Plug",
+              "value": "EU"
+            },
+            {
+              "name": "Color",
+              "value": "Black"
+            }
+          ]
+        },
+        {
+          "title": "7 Meters / US / Red",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "7 Meters"
+            },
+            {
+              "name": "Plug",
+              "value": "US"
+            },
+            {
+              "name": "Color",
+              "value": "Red"
+            }
+          ]
+        },
+        {
+          "title": "7 Meters / US / Blue",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "7 Meters"
+            },
+            {
+              "name": "Plug",
+              "value": "US"
+            },
+            {
+              "name": "Color",
+              "value": "Blue"
+            }
+          ]
+        },
+        {
+          "title": "7 Meters / US / Black",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "7 Meters"
+            },
+            {
+              "name": "Plug",
+              "value": "US"
+            },
+            {
+              "name": "Color",
+              "value": "Black"
+            }
+          ]
+        },
+        {
+          "title": "7 Meters / UK / Red",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "7 Meters"
+            },
+            {
+              "name": "Plug",
+              "value": "UK"
+            },
+            {
+              "name": "Color",
+              "value": "Red"
+            }
+          ]
+        },
+        {
+          "title": "7 Meters / UK / Blue",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "7 Meters"
+            },
+            {
+              "name": "Plug",
+              "value": "UK"
+            },
+            {
+              "name": "Color",
+              "value": "Blue"
+            }
+          ]
+        },
+        {
+          "title": "7 Meters / UK / Black",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "7 Meters"
+            },
+            {
+              "name": "Plug",
+              "value": "UK"
+            },
+            {
+              "name": "Color",
+              "value": "Black"
+            }
+          ]
+        },
+        {
+          "title": "7 Meters / EU / Red",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "7 Meters"
+            },
+            {
+              "name": "Plug",
+              "value": "EU"
+            },
+            {
+              "name": "Color",
+              "value": "Red"
+            }
+          ]
+        },
+        {
+          "title": "7 Meters / EU / Blue",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "7 Meters"
+            },
+            {
+              "name": "Plug",
+              "value": "EU"
+            },
+            {
+              "name": "Color",
+              "value": "Blue"
+            }
+          ]
+        },
+        {
+          "title": "7 Meters / EU / Black",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "7 Meters"
+            },
+            {
+              "name": "Plug",
+              "value": "EU"
+            },
+            {
+              "name": "Color",
+              "value": "Black"
+            }
+          ]
+        }
+      ]
+    },
+    "metafields": {
+      "nodes": [
+        {
+          "namespace": "shopify",
+          "key": "material",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1886387929437\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "color-pattern",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1886387306845\",\"gid://shopify/Metaobject/1886386913629\",\"gid://shopify/Metaobject/1863532183901\"]"
+        },
+        {
+          "namespace": "mc-facebook",
+          "key": "google_product_category",
+          "type": "string",
+          "value": "403"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "data",
+          "type": "json",
+          "value": "{\"reviews\":[],\"hasPre\":false,\"hasNext\":false,\"reviewSummary\":{\"id\":\"q30R024W4Qw5idGpxDWU\",\"shopId\":\"a7r3ctOx65BF4bo09V9f\",\"productId\":16492629754205,\"createdAt\":\"2026-09-02T13:07:53.470Z\",\"five_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"four_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"three_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"two_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"one_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0}}}"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "review_avg",
+          "type": "single_line_text_field",
+          "value": "0.0"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "review_count",
+          "type": "number_integer",
+          "value": "0"
+        },
+        {
+          "namespace": "reviews",
+          "key": "rating_count",
+          "type": "number_integer",
+          "value": "0"
+        },
+        {
+          "namespace": "custom",
+          "key": "landing_images",
+          "type": "list.file_reference",
+          "value": "[\"gid://shopify/MediaImage/77000692629853\",\"gid://shopify/MediaImage/77000692695389\",\"gid://shopify/MediaImage/77000692793693\",\"gid://shopify/MediaImage/77000692760925\"]"
+        }
+      ]
+    },
+    "featuredMedia": {
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0006_Gemini_Generated_Image_jo1jgdjo1jgdjo1j.jpg?v=1788440238",
+        "altText": "",
+        "width": 1080,
+        "height": 1080
+      }
+    },
+    "media": {
+      "nodes": [
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0006_Gemini_Generated_Image_jo1jgdjo1jgdjo1j.jpg?v=1788440238",
+            "altText": "",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_-_Copy_0064_Gemini_Generated_Image_jo1jgdjo1jgdjo1j_bdf2cfc2-1a11-4ff8-8d58-198040639b7f.jpg?v=1788354474",
+            "altText": "",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/TV-MainImage4_1_78107ee3-eff4-4905-bb61-b956140524c2.webp?v=1788354473",
+            "altText": "",
+            "width": 493,
+            "height": 493
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/c6.webp?v=1788354473",
+            "altText": "",
+            "width": 493,
+            "height": 493
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/unnamed2_3d2fc1b9-05c9-4755-9e69-e6300dcfa349.webp?v=1788354473",
+            "altText": "",
+            "width": 493,
+            "height": 664
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/6_4_c926a8e5-d9d3-411f-a1cd-493507e7a31b.webp?v=1788354473",
+            "altText": "",
+            "width": 493,
+            "height": 493
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/unnamed_1_2.webp?v=1788354473",
+            "altText": "",
+            "width": 493,
+            "height": 559
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/TV-MainImage2_1_e17a2514-ef5d-4f67-bfbf-e4129f8f80be.webp?v=1788354473",
+            "altText": "",
+            "width": 493,
+            "height": 493
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/MainImageTV1.1_1.webp?v=1788354473",
+            "altText": "",
+            "width": 493,
+            "height": 493
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/GIFDune_1.webp?v=1788354474",
+            "altText": "",
+            "width": 493,
+            "height": 493
+          }
+        }
+      ]
+    }
+  },
+  "p4": {
+    "id": "gid://shopify/Product/16492629852509",
+    "title": "Volas  Soothing Patting Doll Pillow",
+    "handle": "vostara-soothing-patting-doll-pillow",
+    "status": "ACTIVE",
+    "publishedAt": "2026-09-02T13:07:52Z",
+    "onlineStoreUrl": "https://www.volas.net/products/vostara-soothing-patting-doll-pillow",
+    "vendor": "Sollora",
+    "productType": "",
+    "tags": [],
+    "description": ". Cute & Cuddly Companion . Ultra-Soft & Huggable Comfort . Comfortable Side-Sleeping Support . Calming & Stress-Relieving Design . Perfect Gift & Room Decoration",
+    "descriptionHtml": "<h3>. Cute &amp; Cuddly Companion</h3>\n<h3>. Ultra-Soft &amp; Huggable Comfort</h3>\n<h3>. Comfortable Side-Sleeping Support</h3>\n<h3>. Calming &amp; Stress-Relieving Design</h3>\n<h3>. Perfect Gift &amp; Room Decoration</h3>",
+    "options": [
+      {
+        "name": "Sleeping position suitability",
+        "values": [
+          "Side"
+        ]
+      }
+    ],
+    "collections": {
+      "nodes": [
+        {
+          "title": "New Arrivals",
+          "handle": "new-arrivals"
+        },
+        {
+          "title": "Best sellers",
+          "handle": "best-sellers"
+        }
+      ]
+    },
+    "variants": {
+      "nodes": [
+        {
+          "title": "Side",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Sleeping position suitability",
+              "value": "Side"
+            }
+          ]
+        }
+      ]
+    },
+    "metafields": {
+      "nodes": [
+        {
+          "namespace": "shopify",
+          "key": "pillow-shape",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1886388224349\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "sleeping-position-suitability",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1765763055965\"]"
+        },
+        {
+          "namespace": "mc-facebook",
+          "key": "google_product_category",
+          "type": "string",
+          "value": "2700"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "data",
+          "type": "json",
+          "value": "{\"reviews\":[],\"hasPre\":false,\"hasNext\":false,\"reviewSummary\":{\"id\":\"CjG94QWNHEiTQuhmHBHD\",\"shopId\":\"a7r3ctOx65BF4bo09V9f\",\"productId\":16492629852509,\"createdAt\":\"2026-09-02T13:07:54.890Z\",\"five_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"four_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"three_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"two_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"one_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0}}}"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "review_avg",
+          "type": "single_line_text_field",
+          "value": "0.0"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "review_count",
+          "type": "number_integer",
+          "value": "0"
+        },
+        {
+          "namespace": "reviews",
+          "key": "rating_count",
+          "type": "number_integer",
+          "value": "0"
+        },
+        {
+          "namespace": "custom",
+          "key": "landing_images",
+          "type": "list.file_reference",
+          "value": "[\"gid://shopify/MediaImage/77025885225309\",\"gid://shopify/MediaImage/77025885946205\",\"gid://shopify/MediaImage/77025885913437\"]"
+        }
+      ]
+    },
+    "featuredMedia": {
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0038_Vostara_Soothing_Patting_Doll_Pillow.jpg?v=1788440168",
+        "altText": "",
+        "width": 1080,
+        "height": 1080
+      }
+    },
+    "media": {
+      "nodes": [
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0038_Vostara_Soothing_Patting_Doll_Pillow.jpg?v=1788440168",
+            "altText": "",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_-_Copy_0039_Vostara_Soothing_Patting_Doll_Pillow.jpg?v=1788354475",
+            "altText": "",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/f635fd96-a638-4404-afc5-cc89fc43e816.webp?v=1788354475",
+            "altText": "",
+            "width": 800,
+            "height": 800
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/68a57c0b-2871-4351-8d6a-d79779d78905.webp?v=1788354475",
+            "altText": "",
+            "width": 585,
+            "height": 585
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/82bf9cc3-2645-4e64-a581-fabe5315e599.webp?v=1788354475",
+            "altText": "",
+            "width": 1200,
+            "height": 1200
+          }
+        }
+      ]
+    }
+  },
+  "p5": {
+    "id": "gid://shopify/Product/16492629983581",
+    "title": "Volas ClearVision™ Glass Oil Film Remove",
+    "handle": "clearvision™-glass-oil-film-remove",
+    "status": "ACTIVE",
+    "publishedAt": "2026-09-02T13:07:54Z",
+    "onlineStoreUrl": "https://www.volas.net/products/clearvision%E2%84%A2-glass-oil-film-remove",
+    "vendor": "Sollora",
+    "productType": "",
+    "tags": [],
+    "description": ". Eliminates Greasy Film & Stubborn Dirt . Restores Clearer Glass & Better Visibility . Helps Reduce Future Residue Accumulation . Suitable for Various Glass Surfaces . Fast & Simple Application for Everyday Cleaning",
+    "descriptionHtml": "<h3>. Eliminates Greasy Film &amp; Stubborn Dirt</h3>\n<h3>. Restores Clearer Glass &amp; Better Visibility</h3>\n<h3>. Helps Reduce Future Residue Accumulation</h3>\n<h3>. Suitable for Various Glass Surfaces</h3>\n<h3>. Fast &amp; Simple Application for Everyday Cleaning</h3>",
+    "options": [
+      {
+        "name": "Title",
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "collections": {
+      "nodes": [
+        {
+          "title": "Best sellers",
+          "handle": "best-sellers"
+        }
+      ]
+    },
+    "variants": {
+      "nodes": [
+        {
+          "title": "Default Title",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Title",
+              "value": "Default Title"
+            }
+          ]
+        }
+      ]
+    },
+    "metafields": {
+      "nodes": [
+        {
+          "namespace": "shopify",
+          "key": "color-pattern",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1863532183901\"]"
+        },
+        {
+          "namespace": "mc-facebook",
+          "key": "google_product_category",
+          "type": "string",
+          "value": "2846"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "data",
+          "type": "json",
+          "value": "{\"reviews\":[],\"hasPre\":false,\"hasNext\":false,\"reviewSummary\":{\"id\":\"YuFnliPok5H0x4n4EBQL\",\"shopId\":\"a7r3ctOx65BF4bo09V9f\",\"productId\":16492629983581,\"createdAt\":\"2026-09-02T13:07:56.763Z\",\"five_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"four_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"three_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"two_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"one_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0}}}"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "review_avg",
+          "type": "single_line_text_field",
+          "value": "0.0"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "review_count",
+          "type": "number_integer",
+          "value": "0"
+        },
+        {
+          "namespace": "reviews",
+          "key": "rating_count",
+          "type": "number_integer",
+          "value": "0"
+        },
+        {
+          "namespace": "custom",
+          "key": "landing_images",
+          "type": "list.file_reference",
+          "value": "[\"gid://shopify/MediaImage/77036057461085\",\"gid://shopify/MediaImage/77036057428317\",\"gid://shopify/MediaImage/77036057493853\",\"gid://shopify/MediaImage/77036057395549\"]"
+        }
+      ]
+    },
+    "featuredMedia": {
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0000s_0012_99999_4fabdc1e-0dfc-49d9-906c-8a788f0bfda7.jpg?v=1788454099",
+        "altText": "",
+        "width": 1080,
+        "height": 1080
+      }
+    },
+    "media": {
+      "nodes": [
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0000s_0012_99999_4fabdc1e-0dfc-49d9-906c-8a788f0bfda7.jpg?v=1788454099",
+            "altText": "",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/99999_4fabdc1e-0dfc-49d9-906c-8a788f0bfda7.jpg_copy.jpg?v=1788354477",
+            "altText": "",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/99999_4fabdc1e-0dfc-49d9-906c-8a788f0bfda7.jpg?v=1788354477",
+            "altText": "",
+            "width": 1033,
+            "height": 1280
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/999_ea944afc-85e1-41bf-ac6e-9b3ede94e4e9.jpg?v=1788354477",
+            "altText": "",
+            "width": 1033,
+            "height": 1280
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/O1CN01BFBbP62DpQGuRmoQk__2219496958658-0-cib.jpg?v=1788354477",
+            "altText": "",
+            "width": 1600,
+            "height": 1600
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/O1CN01wQvtGz2DpQGoCFsDW__2219496958658-0-cib.jpg?v=1788354477",
+            "altText": "",
+            "width": 800,
+            "height": 800
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/O1CN01XESahC2DpQGtBivi4__2219496958658-0-cib.jpg?v=1788354477",
+            "altText": "",
+            "width": 1920,
+            "height": 1920
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/O1CN01PTmYas2DpQGssEbLW__2219496958658-0-cib.jpg?v=1788354478",
+            "altText": "",
+            "width": 1920,
+            "height": 1920
+          }
+        }
+      ]
+    }
+  },
+  "p6": {
+    "id": "gid://shopify/Product/16492630081885",
+    "title": "Volas  Retinol SeruRetinol Serumm",
+    "handle": "retinol-seruretinol-serumm",
+    "status": "ACTIVE",
+    "publishedAt": "2026-09-02T13:07:55Z",
+    "onlineStoreUrl": "https://www.volas.net/products/retinol-seruretinol-serumm",
+    "vendor": "Sollora",
+    "productType": "",
+    "tags": [],
+    "description": ". Powerful Retinol-Enriched Skincare Formula . Intense Moisture & Skin Nourishment . Lightweight Texture with Quick Absorption . Promotes Firmer & More Radiant-Looking Skin . Gentle Formula Suitable for All Skin Types",
+    "descriptionHtml": "<h3>. Powerful Retinol-Enriched Skincare Formula</h3>\n<h3>. Intense Moisture &amp; Skin Nourishment</h3>\n<h3>. Lightweight Texture with Quick Absorption</h3>\n<h3>. Promotes Firmer &amp; More Radiant-Looking Skin</h3>\n<h3>. Gentle Formula Suitable for All Skin Types</h3>",
+    "options": [
+      {
+        "name": "Title",
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "collections": {
+      "nodes": [
+        {
+          "title": "New Arrivals",
+          "handle": "new-arrivals"
+        },
+        {
+          "title": "Nutritionals",
+          "handle": "cosmetics"
+        }
+      ]
+    },
+    "variants": {
+      "nodes": [
+        {
+          "title": "Default Title",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Title",
+              "value": "Default Title"
+            }
+          ]
+        }
+      ]
+    },
+    "metafields": {
+      "nodes": [
+        {
+          "namespace": "shopify",
+          "key": "material",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1886387765597\",\"gid://shopify/Metaobject/1886387929437\"]"
+        },
+        {
+          "namespace": "mc-facebook",
+          "key": "google_product_category",
+          "type": "string",
+          "value": "567"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "data",
+          "type": "json",
+          "value": "{\"reviews\":[],\"hasPre\":false,\"hasNext\":false,\"reviewSummary\":{\"id\":\"Rw3EHMERV9zXD620QCYC\",\"shopId\":\"a7r3ctOx65BF4bo09V9f\",\"productId\":16492630081885,\"createdAt\":\"2026-09-02T13:07:58.024Z\",\"five_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"four_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"three_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"two_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"one_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0}}}"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "review_avg",
+          "type": "single_line_text_field",
+          "value": "0.0"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "review_count",
+          "type": "number_integer",
+          "value": "0"
+        },
+        {
+          "namespace": "reviews",
+          "key": "rating_count",
+          "type": "number_integer",
+          "value": "0"
+        },
+        {
+          "namespace": "custom",
+          "key": "landing_images",
+          "type": "list.file_reference",
+          "value": "[\"gid://shopify/MediaImage/77027762504029\",\"gid://shopify/MediaImage/77027762274653\",\"gid://shopify/MediaImage/77027762471261\",\"gid://shopify/MediaImage/77027762241885\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "skin-care-features",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1892901585245\",\"gid://shopify/Metaobject/1892901650781\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "cosmetic-function",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1892901814621\",\"gid://shopify/Metaobject/1894483788125\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "skin-care-effect",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1892901618013\",\"gid://shopify/Metaobject/1894483657053\",\"gid://shopify/Metaobject/1894483722589\",\"gid://shopify/Metaobject/1892901683549\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "package-type",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1894483689821\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "dispenser-type",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1894483820893\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "product-form",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1894483755357\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "texture",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1894483919197\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "suitable-for-skin-type",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1894483853661\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "active-ingredient",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1894483886429\"]"
+        }
+      ]
+    },
+    "featuredMedia": {
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0043_Vostara_Retinol_SeruRetinol_Serumm.jpg?v=1788439994",
+        "altText": "",
+        "width": 1080,
+        "height": 1080
+      }
+    },
+    "media": {
+      "nodes": [
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0043_Vostara_Retinol_SeruRetinol_Serumm.jpg?v=1788439994",
+            "altText": "",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_-_Copy_0030_Vostara_Retinol_SeruRetinol_Serumm_cf557eb5-6442-496b-b254-9c6d8c44c002.jpg?v=1788354478",
+            "altText": "",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/733adbe83578b16b84a02706c0067167.jpg?v=1788354478",
+            "altText": "",
+            "width": 1254,
+            "height": 1254
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/O1CN01g7rEoQ20ZJIkKKbuL__2221043946863-0-cib.jpg?v=1788354478",
+            "altText": "",
+            "width": 800,
+            "height": 800
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/O1CN01bNAySI20ZJIl81HxT__2221043946863-0-cib.jpg?v=1788354478",
+            "altText": "",
+            "width": 800,
+            "height": 800
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/O1CN01x8zh6c20ZJIjWAdnd__2221043946863-0-cib.jpg?v=1788354478",
+            "altText": "",
+            "width": 800,
+            "height": 800
+          }
+        }
+      ]
+    }
+  }
+}

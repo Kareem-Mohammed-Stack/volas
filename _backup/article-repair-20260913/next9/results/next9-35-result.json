@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010530058589",
+      "title": "What the Charger Listing Does Not Specify",
+      "handle": "what-4-in-1-charger-listing-omits",
+      "isPublished": true,
+      "tags": [
+        "4-in-1",
+        "buying checklist",
+        "charger specifications",
+        "default variant",
+        "foldable",
+        "honest listing",
+        "missing charger watts",
+        "product guide",
+        "Volas charger",
+        "wireless"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0005_bdef614e-0b4f-44f4-ba3e-e381fa82b7f1.jpg?v=1789318840",
+        "altText": "Black charging stand with a phone, a watch and a white earbud case"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

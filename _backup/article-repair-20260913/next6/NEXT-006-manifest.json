@@ -1,0 +1,366 @@
+{
+  "batch_id": "NEXT-006",
+  "country": "United Kingdom",
+  "language": "English",
+  "currency": "GBP",
+  "research_date": "2026-09-13",
+  "blocked": [
+    {
+      "handle": "sollora-hair-washing-brush-and-shampoo-comb",
+      "title": "Volas Neakasa P1 Pro Pet Grooming Clipper",
+      "reason": "Shopify title uses a third-party brand. Handle is a hair-washing brush, not a clipper. Do not name that brand in tags or body."
+    }
+  ],
+  "articles": [
+    {
+      "file": "next6-01.json",
+      "title": "Spray or Pour on the Volas Glass Oil Dispenser",
+      "handle": "spray-or-pour-oil-dispenser",
+      "product": "sollora-glass-oil-dispenser-bottle",
+      "slot": "4"
+    },
+    {
+      "file": "next6-02.json",
+      "title": "What Leak-Resistant Means on This Oil Bottle",
+      "handle": "leak-resistant-oil-dispenser-listing",
+      "product": "sollora-glass-oil-dispenser-bottle",
+      "slot": "5"
+    },
+    {
+      "file": "next6-03.json",
+      "title": "One-Handed Use on the Volas Oil Dispenser",
+      "handle": "one-handed-oil-dispenser",
+      "product": "sollora-glass-oil-dispenser-bottle",
+      "slot": "6"
+    },
+    {
+      "file": "next6-04.json",
+      "title": "Healthier Cooking Wording on the Oil Dispenser",
+      "handle": "healthier-cooking-oil-dispenser-wording",
+      "product": "sollora-glass-oil-dispenser-bottle",
+      "slot": "7"
+    },
+    {
+      "file": "next6-05.json",
+      "title": "What the Oil Dispenser Listing Does Not Specify",
+      "handle": "what-oil-dispenser-listing-omits",
+      "product": "sollora-glass-oil-dispenser-bottle",
+      "slot": "8"
+    },
+    {
+      "file": "next6-06.json",
+      "title": "How to Use the Volas Glass Oil Dispenser",
+      "handle": "how-to-use-glass-oil-dispenser",
+      "product": "sollora-glass-oil-dispenser-bottle",
+      "slot": "9"
+    },
+    {
+      "file": "next6-07.json",
+      "title": "Controlled Dispensing on the Volas Oil Bottle",
+      "handle": "glass-oil-dispenser-controlled-pour",
+      "product": "sollora-glass-oil-dispenser-bottle",
+      "slot": "10"
+    },
+    {
+      "file": "next6-08.json",
+      "title": "What the Volas LED Desk Lamp Listing Says",
+      "handle": "what-led-desk-lamp-listing-says",
+      "product": "sollora-led-desk-lamp",
+      "slot": "1"
+    },
+    {
+      "file": "next6-09.json",
+      "title": "What the LED Desk Lamp Photo Shows",
+      "handle": "what-led-desk-lamp-photos-show",
+      "product": "sollora-led-desk-lamp",
+      "slot": "2"
+    },
+    {
+      "file": "next6-10.json",
+      "title": "What Magnetic Floating Means on This Lamp",
+      "handle": "what-magnetic-floating-lamp-means",
+      "product": "sollora-led-desk-lamp",
+      "slot": "3"
+    },
+    {
+      "file": "next6-11.json",
+      "title": "15W Wireless Charging on the Volas Desk Lamp",
+      "handle": "15w-wireless-charging-desk-lamp",
+      "product": "sollora-led-desk-lamp",
+      "slot": "4"
+    },
+    {
+      "file": "next6-12.json",
+      "title": "Hand Gesture Operation on the Volas Lamp",
+      "handle": "hand-gesture-led-desk-lamp",
+      "product": "sollora-led-desk-lamp",
+      "slot": "5"
+    },
+    {
+      "file": "next6-13.json",
+      "title": "RGB Ambient Glow on the Volas Desk Lamp",
+      "handle": "rgb-ambient-glow-desk-lamp",
+      "product": "sollora-led-desk-lamp",
+      "slot": "6"
+    },
+    {
+      "file": "next6-14.json",
+      "title": "Home, Office and Desk Use on the Lamp Listing",
+      "handle": "led-desk-lamp-home-office",
+      "product": "sollora-led-desk-lamp",
+      "slot": "7"
+    },
+    {
+      "file": "next6-15.json",
+      "title": "Who the Volas LED Desk Lamp Is For",
+      "handle": "who-the-led-desk-lamp-is-for",
+      "product": "sollora-led-desk-lamp",
+      "slot": "8"
+    },
+    {
+      "file": "next6-16.json",
+      "title": "What the Desk Lamp Listing Does Not Specify",
+      "handle": "what-led-desk-lamp-listing-omits",
+      "product": "sollora-led-desk-lamp",
+      "slot": "9"
+    },
+    {
+      "file": "next6-17.json",
+      "title": "Using the Volas LED Desk Lamp Day to Day",
+      "handle": "using-led-desk-lamp-day-to-day",
+      "product": "sollora-led-desk-lamp",
+      "slot": "10"
+    },
+    {
+      "file": "next6-18.json",
+      "title": "What the Animal Night Light Listing Says",
+      "handle": "what-animal-night-light-listing-says",
+      "product": "sollora-animal-shape-rechargeable-night-light",
+      "slot": "1"
+    },
+    {
+      "file": "next6-19.json",
+      "title": "What the Animal Night Light Photo Shows",
+      "handle": "what-animal-night-light-photos-show",
+      "product": "sollora-animal-shape-rechargeable-night-light",
+      "slot": "2"
+    },
+    {
+      "file": "next6-20.json",
+      "title": "USB Rechargeable Use on the Animal Night Light",
+      "handle": "usb-rechargeable-animal-night-light",
+      "product": "sollora-animal-shape-rechargeable-night-light",
+      "slot": "3"
+    },
+    {
+      "file": "next6-21.json",
+      "title": "Three Brightness Modes on the Night Light",
+      "handle": "animal-night-light-brightness-modes",
+      "product": "sollora-animal-shape-rechargeable-night-light",
+      "slot": "4"
+    },
+    {
+      "file": "next6-22.json",
+      "title": "Eye-Safe Wording on the Volas Night Light",
+      "handle": "animal-night-light-eye-safe-wording",
+      "product": "sollora-animal-shape-rechargeable-night-light",
+      "slot": "5"
+    },
+    {
+      "file": "next6-23.json",
+      "title": "Bedrooms, Nurseries and Kids' Rooms on the Listing",
+      "handle": "animal-night-light-for-bedrooms",
+      "product": "sollora-animal-shape-rechargeable-night-light",
+      "slot": "6"
+    },
+    {
+      "file": "next6-24.json",
+      "title": "Who the Animal Night Light Is For",
+      "handle": "who-the-animal-night-light-is-for",
+      "product": "sollora-animal-shape-rechargeable-night-light",
+      "slot": "7"
+    },
+    {
+      "file": "next6-25.json",
+      "title": "What the Night Light Listing Does Not Specify",
+      "handle": "what-animal-night-light-listing-omits",
+      "product": "sollora-animal-shape-rechargeable-night-light",
+      "slot": "8"
+    },
+    {
+      "file": "next6-26.json",
+      "title": "Animal-Inspired Design on This Night Light",
+      "handle": "animal-inspired-night-light-design",
+      "product": "sollora-animal-shape-rechargeable-night-light",
+      "slot": "9"
+    },
+    {
+      "file": "next6-27.json",
+      "title": "How to Use the Volas Animal Night Light",
+      "handle": "how-to-use-animal-night-light",
+      "product": "sollora-animal-shape-rechargeable-night-light",
+      "slot": "10"
+    },
+    {
+      "file": "next6-28.json",
+      "title": "What the Starry Sky Night Light Listing Says",
+      "handle": "what-starry-sky-night-light-listing-says",
+      "product": "sollorarotating-starry-sky-projection-night-light",
+      "slot": "1"
+    },
+    {
+      "file": "next6-29.json",
+      "title": "What the Starry Sky Photos Show",
+      "handle": "what-starry-sky-night-light-photos-show",
+      "product": "sollorarotating-starry-sky-projection-night-light",
+      "slot": "2"
+    },
+    {
+      "file": "next6-30.json",
+      "title": "Rotating Themes on the Starry Sky Light",
+      "handle": "rotating-starry-sky-themes",
+      "product": "sollorarotating-starry-sky-projection-night-light",
+      "slot": "3"
+    },
+    {
+      "file": "next6-31.json",
+      "title": "USB Power on the Starry Sky Night Light",
+      "handle": "usb-starry-sky-night-light",
+      "product": "sollorarotating-starry-sky-projection-night-light",
+      "slot": "4"
+    },
+    {
+      "file": "next6-32.json",
+      "title": "Adjustable Brightness on the Star Projector",
+      "handle": "starry-sky-adjustable-brightness",
+      "product": "sollorarotating-starry-sky-projection-night-light",
+      "slot": "5"
+    },
+    {
+      "file": "next6-33.json",
+      "title": "Bedroom and Décor Use on the Starry Listing",
+      "handle": "starry-sky-light-for-bedrooms",
+      "product": "sollorarotating-starry-sky-projection-night-light",
+      "slot": "6"
+    },
+    {
+      "file": "next6-34.json",
+      "title": "Who the Starry Sky Night Light Is For",
+      "handle": "who-the-starry-sky-night-light-is-for",
+      "product": "sollorarotating-starry-sky-projection-night-light",
+      "slot": "7"
+    },
+    {
+      "file": "next6-35.json",
+      "title": "What the Starry Sky Listing Does Not Specify",
+      "handle": "what-starry-sky-listing-omits",
+      "product": "sollorarotating-starry-sky-projection-night-light",
+      "slot": "8"
+    },
+    {
+      "file": "next6-36.json",
+      "title": "How to Start the Volas Starry Sky Light",
+      "handle": "how-to-start-starry-sky-night-light",
+      "product": "sollorarotating-starry-sky-projection-night-light",
+      "slot": "9"
+    },
+    {
+      "file": "next6-37.json",
+      "title": "Projection Versus the Still Photo",
+      "handle": "starry-sky-projection-versus-photo",
+      "product": "sollorarotating-starry-sky-projection-night-light",
+      "slot": "10"
+    },
+    {
+      "file": "next6-38.json",
+      "title": "What the Heating Ankle Protector Listing Says",
+      "handle": "what-heating-ankle-protector-listing-says",
+      "product": "sollora-electric-heating-ankle-protector-with-vibration-massage-and-graphene-technology",
+      "slot": "1"
+    },
+    {
+      "file": "next6-39.json",
+      "title": "What the Ankle Protector Photo Shows",
+      "handle": "what-ankle-protector-photos-show",
+      "product": "sollora-electric-heating-ankle-protector-with-vibration-massage-and-graphene-technology",
+      "slot": "2"
+    },
+    {
+      "file": "next6-40.json",
+      "title": "Graphene Heat Wording on This Wrap",
+      "handle": "graphene-heat-ankle-wrap-listing",
+      "product": "sollora-electric-heating-ankle-protector-with-vibration-massage-and-graphene-technology",
+      "slot": "3"
+    },
+    {
+      "file": "next6-41.json",
+      "title": "Vibration on the Volas Ankle Wrap",
+      "handle": "vibration-massage-ankle-wrap",
+      "product": "sollora-electric-heating-ankle-protector-with-vibration-massage-and-graphene-technology",
+      "slot": "4"
+    },
+    {
+      "file": "next6-42.json",
+      "title": "Temperature Settings on the Ankle Protector",
+      "handle": "ankle-wrap-temperature-settings",
+      "product": "sollora-electric-heating-ankle-protector-with-vibration-massage-and-graphene-technology",
+      "slot": "5"
+    },
+    {
+      "file": "next6-43.json",
+      "title": "Ankle Title Versus Multiple Body Areas",
+      "handle": "ankle-wrap-multiple-body-areas",
+      "product": "sollora-electric-heating-ankle-protector-with-vibration-massage-and-graphene-technology",
+      "slot": "6"
+    },
+    {
+      "file": "next6-44.json",
+      "title": "Lightweight Wear on the Volas Wrap",
+      "handle": "lightweight-heating-ankle-wrap",
+      "product": "sollora-electric-heating-ankle-protector-with-vibration-massage-and-graphene-technology",
+      "slot": "7"
+    },
+    {
+      "file": "next6-45.json",
+      "title": "Who the Heating Ankle Wrap Is For",
+      "handle": "who-the-heating-ankle-wrap-is-for",
+      "product": "sollora-electric-heating-ankle-protector-with-vibration-massage-and-graphene-technology",
+      "slot": "8"
+    },
+    {
+      "file": "next6-46.json",
+      "title": "What the Ankle Wrap Listing Does Not Specify",
+      "handle": "what-ankle-wrap-listing-omits",
+      "product": "sollora-electric-heating-ankle-protector-with-vibration-massage-and-graphene-technology",
+      "slot": "9"
+    },
+    {
+      "file": "next6-47.json",
+      "title": "This Wrap Is Not Listed as Treatment",
+      "handle": "heating-ankle-wrap-not-a-treatment",
+      "product": "sollora-electric-heating-ankle-protector-with-vibration-massage-and-graphene-technology",
+      "slot": "10"
+    },
+    {
+      "file": "next6-48.json",
+      "title": "What the LED Nail Lamp Listing Says",
+      "handle": "what-led-nail-lamp-listing-says",
+      "product": "sollora-led-nail-lamp-with-red-light-technology",
+      "slot": "1"
+    },
+    {
+      "file": "next6-49.json",
+      "title": "What the Nail Lamp Photo Shows",
+      "handle": "what-led-nail-lamp-photos-show",
+      "product": "sollora-led-nail-lamp-with-red-light-technology",
+      "slot": "2"
+    },
+    {
+      "file": "next6-50.json",
+      "title": "Who the Volas LED Nail Lamp Is For",
+      "handle": "who-the-led-nail-lamp-is-for",
+      "product": "sollora-led-nail-lamp-with-red-light-technology",
+      "slot": "3"
+    }
+  ]
+}

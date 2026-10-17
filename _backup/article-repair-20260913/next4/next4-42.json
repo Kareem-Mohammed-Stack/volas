@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "Using the Volas Hand Massager as a Portable Device",
+    "handle": "portable-hand-massager-travel",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "The listing says compact and portable for travel. Charge details are not published.",
+    "tags": [
+      "portable hand massager",
+      "travel massager",
+      "Volas hand massager",
+      "Electrics",
+      "compact design",
+      "buying guide",
+      "default variant",
+      "how-to",
+      "listed travel",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0063_Vostara_Hand_Massager_with_Heating_and_Air_Wave_Technology.jpg?v=1788444217",
+      "altText": "Cream dome-shaped hand massager with three buttons on the top"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/sollora-hand-massager-with-heating-and-air-wave-technology\">Volas Hand Massager with Heating and Air Wave Technology</a> listing includes a compact and portable design for travel.</p>\n<p>The first photo is a small cream dome. No bag, battery hour or charger type is listed. Charge it using any in-box cable before you pack it.</p>\n<p>Open the <a href=\"https://www.volas.net/products/sollora-hand-massager-with-heating-and-air-wave-technology\">Volas hand massager</a> in Electrics.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492628509021"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "sollora-hand-massager-with-heating-and-air-wave-technology"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "5"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "portable hand massager"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-004"
+      }
+    ]
+  }
+}

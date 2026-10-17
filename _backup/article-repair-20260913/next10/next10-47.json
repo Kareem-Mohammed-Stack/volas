@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "Stylish Storage Wording on the Basket",
+    "handle": "handwoven-basket-stylish-storage-wording",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "Stylish storage for any room is listing copy. Colour options are not published.",
+    "tags": [
+      "stylish storage basket",
+      "any room basket listing",
+      "Volas storage basket",
+      "Best sellers",
+      "honest listing",
+      "buying guide",
+      "default variant",
+      "listed look",
+      "two-tone",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0000s_0008_db6d6d2c456b4520cd2735f1bb750bb5.jpg?v=1788454099",
+      "altText": "Two-tone woven basket with handles and a striped lining"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/handwoven-storage-basket-with-removable-compartments\">Volas Handwoven Storage Basket with Removable Compartments</a> listing includes stylish storage for any room.</p>\n<p>Stylish is listing copy. There is one default variant, not a colour picker. The first photo is cream and grey.</p>\n<p>Look at the <a href=\"https://www.volas.net/products/handwoven-storage-basket-with-removable-compartments\">Volas basket images</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492633850205"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "handwoven-storage-basket-with-removable-compartments"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "10"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "stylish woven storage basket"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-010"
+      }
+    ]
+  }
+}

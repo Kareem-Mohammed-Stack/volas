@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "What Sports Modes Are Listed on the Volas Smart Ring",
+    "handle": "smart-ring-sports-modes",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "The listing says diverse sports modes for active everyday use. It does not name those modes.",
+    "tags": [
+      "smart ring sports modes",
+      "activity tracker ring",
+      "Volas Smart Ring",
+      "everyday sports",
+      "wearable fitness",
+      "Electrics",
+      "wellness ring",
+      "Black or Gold",
+      "listed features",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0011_Gemini_Generated_Image_lgrmadlgrmadlgrm.jpg?v=1788446100",
+      "altText": "Black and metallic smart rings standing on a studio podium"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/smart-ring\">Volas Smart Ring</a> listing includes diverse sports modes for active everyday use.</p>\n<p>The modes themselves are not named. Do not assume running, cycling or gym presets. The ring is still the same Black or Gold wearable with the other listed bullets.</p>\n<p>Open the <a href=\"https://www.volas.net/products/smart-ring\">Volas Smart Ring page</a> if you can shop without a mode list.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492627263837"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "smart-ring"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "7"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "smart ring sports modes"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-002"
+      }
+    ]
+  }
+}

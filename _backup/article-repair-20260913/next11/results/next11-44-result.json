@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010601034077",
+      "title": "Cats and Small Dogs on the Bed Listing",
+      "handle": "round-pet-bed-cats-and-small-dogs",
+      "isPublished": true,
+      "tags": [
+        "buying guide",
+        "cat plush bed",
+        "Color option",
+        "honest listing",
+        "listed pets",
+        "Pets",
+        "product guide",
+        "round bed",
+        "small dog pet bed",
+        "Volas pet bed"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0042_Vostara_Round_Fluffy_Plush_Pet_Bed_f065ab88-9562-47fd-8fe2-1ebbf74e9615.jpg?v=1789383531",
+        "altText": "Round grey plush pet bed with a cat lying in it"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

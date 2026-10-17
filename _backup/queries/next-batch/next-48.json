@@ -1,0 +1,68 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "How to Use a Pet Chew Toy With a Food Dispenser",
+    "handle": "how-to-use-pet-chew-toy-food-dispenser",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "Add treats to the Volas chew toy food dispenser, offer the Red or Green toy, and stay with interactive play. This guide does not claim dental or anxiety results.",
+    "tags": [
+      "Volas Pet Chew Toy with Food Dispenser",
+      "Food dispenser toy",
+      "How to use",
+      "Interactive pet toy",
+      "Treat toy",
+      "Red or Green",
+      "Pets",
+      "Volas",
+      "How-to guide",
+      "Bite-resistant toy",
+      "Dog toy"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0053_Vostara_Pet_Chew_Toy_with_Food_Dispenser.jpg?v=1788446308",
+      "altText": "Pet chew toy with a food dispenser from the Volas listing"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/pet-chew-toy-with-food-dispenser\">Volas Pet Chew Toy with Food Dispenser</a> is listed as a treat-dispensing, bite-resistant, interactive toy. It is in the Pets collection. Colors are Red and Green.</p>\n<p>This guide covers filling and offering the toy. It does not use the dental-health or anxiety bullets as proven results.</p>\n<h2>How to use it</h2>\n<ol>\n<li>Choose Red or Green.</li>\n<li>Add treats or kibble the dispenser can hold. The listing does not name a treat size.</li>\n<li>Offer the toy for interactive play.</li>\n<li>Watch your pet. The page does not replace supervision.</li>\n</ol>\n<h2>What the listing confirms</h2>\n<ul>\n<li>Fun treat dispensing toy</li>\n<li>Durable bite-resistant material, without a material name or hardness rating</li>\n<li>Interactive and easy to use</li>\n</ul>\n<p>If a treat does not fit or does not come out, try a different listed household treat size. Do not force the toy.</p>\n<p>See the <a href=\"https://www.volas.net/products/pet-chew-toy-with-food-dispenser\">Volas pet chew toy options</a> and the <a href=\"https://www.volas.net/collections/pets\">Pets</a> collection.</p>\n<h2>FAQ</h2>\n<h3>Is it only for dogs?</h3>\n<p>The title says pet chew toy. It does not name a species or weight range.</p>\n<h3>Does it clean teeth?</h3>\n<p>This article does not use that claim. The verified use is treat dispensing and interactive chew play.</p>\n<h2>Conclusion</h2>\n<p>Fill the dispenser, offer the toy, and supervise play. That is how to use the <a href=\"https://www.volas.net/products/pet-chew-toy-with-food-dispenser\">Volas Pet Chew Toy with Food Dispenser</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492627034461"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "pet-chew-toy-with-food-dispenser"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "1"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "how to use a pet chew toy with a food dispenser"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-001"
+      }
+    ]
+  }
+}

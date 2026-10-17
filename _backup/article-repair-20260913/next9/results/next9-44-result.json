@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010530517341",
+      "title": "Who the Fabric Storage Box Is For",
+      "handle": "who-the-fabric-storage-box-is-for",
+      "isPublished": true,
+      "tags": [
+        "Best sellers",
+        "buying guide",
+        "default variant",
+        "dual lid",
+        "fabric box",
+        "foldable",
+        "honest listing",
+        "product guide",
+        "Volas storage box",
+        "who needs a storage box"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0000s_0013_800x800_fc99a199-03e9-4ccf-933b-91a8aa3e20b6.jpg?v=1789318882",
+        "altText": "Two stacked grey fabric boxes with lids and handles"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

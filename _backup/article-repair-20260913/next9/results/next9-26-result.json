@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010529665373",
+      "title": "How to Use the Jellyfish Night Light",
+      "handle": "how-to-use-jellyfish-night-light",
+      "isPublished": true,
+      "tags": [
+        "buying guide",
+        "default variant",
+        "Electrics",
+        "how to use jellyfish lamp",
+        "how-to",
+        "product guide",
+        "remote",
+        "start USB jellyfish light",
+        "USB",
+        "Volas jellyfish light"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0044_Vostara_Remote_Control_Color_Changing_Jellyfish_USB_Night_Light_8e8fbb8b-bc75-41d6-a61a-625614ce2153.jpg?v=1789318801",
+        "altText": "Tall clear cylinder lamp with jellyfish figures and a black base"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

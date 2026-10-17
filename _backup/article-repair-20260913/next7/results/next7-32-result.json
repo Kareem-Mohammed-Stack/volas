@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010525045085",
+      "title": "Red, Blue and Black on the TV Backlight",
+      "handle": "tv-backlight-red-blue-black",
+      "isPublished": true,
+      "tags": [
+        "buying guide",
+        "Electrics",
+        "honest photo",
+        "LED reel",
+        "listed Color",
+        "New Arrivals",
+        "product guide",
+        "Red Blue Black strip",
+        "TV backlight Color",
+        "Volas TV light"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0006_Gemini_Generated_Image_jo1jgdjo1jgdjo1j_8e3f36c0-3b5f-4e64-93b7-23281513d747.jpg?v=1789316625",
+        "altText": "LED strip reel, USB cable, clip sensor and a black box labelled immersion TV backlight"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

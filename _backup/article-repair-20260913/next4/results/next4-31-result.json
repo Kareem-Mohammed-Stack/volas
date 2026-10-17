@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010517705053",
+      "title": "Adjustable Straps on the Volas Posture Corrector",
+      "handle": "posture-corrector-adjustable-straps",
+      "isPublished": true,
+      "tags": [
+        "adjustable posture strap",
+        "buying guide",
+        "daily wear",
+        "default variant",
+        "how-to",
+        "listed straps",
+        "product guide",
+        "secure fit listing",
+        "Volas posture corrector",
+        "X-back"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0012_4fb08ce2-f52a-4bfc-9510-42967d14fba1.jpg?v=1789313974",
+        "altText": "Pink X-shaped back strap with a small round control at the crossing"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

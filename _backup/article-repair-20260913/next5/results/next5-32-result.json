@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010520326493",
+      "title": "Acupressure Points on the Volas Lumbar Plate",
+      "handle": "lumbar-plate-acupressure-points",
+      "isPublished": true,
+      "tags": [
+        "acupressure lumbar",
+        "air bag plate",
+        "Best sellers",
+        "buying guide",
+        "Gray Blue",
+        "honest listing",
+        "listed points",
+        "nubbed back plate",
+        "product guide",
+        "Volas lumbar"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/115009e8-ca3b-400c-bdb9-08117c0cc9ba_a1db3d95-824a-4b5c-b865-8f327a45480a.jpg?v=1789314997",
+        "altText": "White arched back plate with a raised centre and small nubs on the surface"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

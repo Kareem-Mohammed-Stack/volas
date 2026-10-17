@@ -1,0 +1,45 @@
+query RepairArticles {
+  blog(id: "gid://shopify/Blog/134276481373") {
+    id
+    handle
+    title
+    articles(first: 250) {
+      nodes {
+        id
+        title
+        handle
+        author {
+          name
+        }
+        isPublished
+        publishedAt
+        summary
+        tags
+        body
+        image {
+          url
+          altText
+        }
+        metafields(first: 20) {
+          nodes {
+            namespace
+            key
+            value
+          }
+        }
+      }
+    }
+  }
+  shop {
+    name
+    currencyCode
+    primaryDomain {
+      url
+      host
+    }
+    billingAddress {
+      country
+      countryCodeV2
+    }
+  }
+}

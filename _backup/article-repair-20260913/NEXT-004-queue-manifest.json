@@ -1,0 +1,21 @@
+{
+  "batch_id": "NEXT-004",
+  "command": "NEXT",
+  "research_date": "2026-09-13",
+  "already_live_before_batch": 153,
+  "remaining_before_batch": 647,
+  "blocked": [
+    {
+      "handle": "sollora-rainbow-teenie-stress-relief-ball",
+      "reason": "First product image shows third-party branded packaging. Not used to fill the 50."
+    }
+  ],
+  "plan": [
+    {"handle": "sollora-ems-foot-massage-pad-with-pulse-technology", "slots": [4, 5, 6, 7, 8, 9, 10], "status": "resume"},
+    {"handle": "sollora-infant-anti-fall-head-protection-pillow", "slots": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10], "status": "new", "note": "Title says infant; listing says toddlers learning to walk. Photo is a turtle wearable. Not a sleep pillow. No fall guarantee."},
+    {"handle": "sollora-three-layer-slow-feeding-pet-bowl", "slots": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10], "status": "new", "note": "Title says three-layer bowl; first photo is a flat puzzle tray."},
+    {"handle": "sollora-posture-corrector", "slots": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10], "status": "new"},
+    {"handle": "sollora-hand-massager-with-heating-and-air-wave-technology", "slots": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10], "status": "new"},
+    {"handle": "sollora-mini-usb-rechargeable-portable-juicer-cup", "slots": [1, 2, 3], "status": "fill-to-50"}
+  ]
+}

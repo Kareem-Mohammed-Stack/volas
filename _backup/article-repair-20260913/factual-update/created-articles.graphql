@@ -1,0 +1,9 @@
+query Created($ids: [ID!]!) {
+  nodes(ids: $ids) {
+    ... on Article {
+      id
+      handle
+      metafields(first: 15) { nodes { namespace key value } }
+    }
+  }
+}

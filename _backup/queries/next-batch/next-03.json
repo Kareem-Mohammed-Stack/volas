@@ -1,0 +1,68 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "How to Unpack, Smooth, and Store a Mattress Topper",
+    "handle": "how-to-unpack-and-store-mattress-topper",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "Open the Volas Mattress Topper, let the quilted surface flatten on the matching mattress size, then fold it only when you need to store it.",
+    "tags": [
+      "Volas Mattress Topper",
+      "Mattress toppers",
+      "Unpack a topper",
+      "Store a topper",
+      "Quilted surface",
+      "Bedroom setup",
+      "Keep your mattress",
+      "How-to guide",
+      "Home",
+      "Volas",
+      "Bedding care"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Untitleddesign_30.png?v=1786969586",
+      "altText": "Mattress topper laid flat so the quilted surface can smooth out"
+    },
+    "body": "<p>The written <a href=\"https://www.volas.net/products/bamboo-mattress-topper\">Volas Mattress Topper</a> listing does not include wash steps, so this guide stays with what you can do after delivery: unpack, flatten, and store.</p>\n<p>Use the size you ordered. The options are Twin, Twin XL, Full, Queen, King, and California King, in White or Black.</p>\n<h2>Unpack on the mattress you already have</h2>\n<ol>\n<li>Clear the duvet, pillows, and fitted sheet.</li>\n<li>Open the package on the matching mattress, not on a smaller surface.</li>\n<li>Unfold the topper so the quilted side faces up.</li>\n</ol>\n<p>If the topper arrived folded, give it time to look even before you judge the corners. The listing does not state a required wait time.</p>\n<h2>Smooth the quilted surface</h2>\n<p>Work from the center toward the edges with your hands. Line up each side with the mattress. Do not pull a smaller size to cover a larger mattress.</p>\n<h2>Store it only when you need the mattress bare again</h2>\n<p>The listing does not describe a storage bag or fold pattern. If you take the topper off, fold it loosely, keep White and Black toppers separate if you own both, and store it clean and dry. Do not invent a machine-wash routine here.</p>\n<ul>\n<li>Fold along existing creases if they are already there.</li>\n<li>Keep it away from sharp bed-frame edges.</li>\n<li>Put it back on the same listed size when you need the extra layer again.</li>\n</ul>\n<p>When you are ready to use it again, <a href=\"https://www.volas.net/products/bamboo-mattress-topper\">return to the Volas Mattress Topper page</a> only if you need another size or color. One correctly sized topper is enough for one mattress.</p>\n<h2>FAQ</h2>\n<h3>Can I wash it in a machine?</h3>\n<p>The listing does not say. This article does not add a wash method.</p>\n<h3>What if it still looks folded?</h3>\n<p>Leave it flat on the matching mattress and smooth it again. Do not stretch it to a different size.</p>\n<h2>Conclusion</h2>\n<p>Unpack on the correct mattress, smooth the quilted surface, and store it folded only when the bed needs to be bare. Use the <a href=\"https://www.volas.net/products/bamboo-mattress-topper\">Volas Mattress Topper</a> in the size you already matched.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16426739499357"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "bamboo-mattress-topper"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "6"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "how to unpack and store a mattress topper"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-001"
+      }
+    ]
+  }
+}

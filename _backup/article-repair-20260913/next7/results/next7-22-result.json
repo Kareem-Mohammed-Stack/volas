@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010524717405",
+      "title": "Using the Brush While You Shampoo",
+      "handle": "hair-washing-brush-during-shampooing",
+      "isPublished": true,
+      "tags": [
+        "Best sellers",
+        "buying guide",
+        "default variant",
+        "how-to",
+        "listed use",
+        "product guide",
+        "scalp cleansing brush",
+        "shampoo time brush",
+        "silicone",
+        "Volas shampoo brush"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0022_watermarked_img_4800252094613985457_0ad771b0-092e-40eb-bd70-c8bd0f0aff11.jpg?v=1789316577",
+        "altText": "Three round silicone scalp brushes in yellow, beige and dark green"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010524553565",
+      "title": "Voice Prompt in the Cleaning Brush Title",
+      "handle": "cleaning-brush-voice-prompt-title",
+      "isPublished": true,
+      "tags": [
+        "buying guide",
+        "cordless scrubber",
+        "default variant",
+        "Electrics",
+        "honest listing",
+        "listed title",
+        "product guide",
+        "title versus listing",
+        "voice prompt brush",
+        "Volas cleaning brush"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0014_dfbfb886-105c-4288-b976-8d35f7e88421.jpg?v=1789316553",
+        "altText": "White electric cleaning brush with pole attachments and a row of brush heads"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

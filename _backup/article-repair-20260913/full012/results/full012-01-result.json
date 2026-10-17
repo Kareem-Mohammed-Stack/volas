@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010602312029",
+      "title": "Earth to Saturn Design Options on the Necklace",
+      "handle": "solar-system-necklace-design-options",
+      "isPublished": true,
+      "tags": [
+        "accessories",
+        "buying guide",
+        "Earth Moon Sun",
+        "honest listing",
+        "Jupiter pendant option",
+        "listed Design",
+        "necklace Design options",
+        "planet globe",
+        "product guide",
+        "Volas necklace"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0010_Gemini_Generated_Image_r8rnl6r8rnl6r8rn_4d21e11d-42ed-4edc-88b2-bcc7a9b478eb.jpg?v=1789384143",
+        "altText": "Round glass planet pendant on a silver chain"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

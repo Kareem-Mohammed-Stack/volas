@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "Who the Silicone Ice Mould Is For",
+    "handle": "who-the-silicone-ice-mold-is-for",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "It may suit someone who wants the listed cylinder mould and can accept a missing cube count.",
+    "tags": [
+      "who needs an ice mould",
+      "Volas ice mould",
+      "buying guide",
+      "silicone",
+      "default variant",
+      "honest listing",
+      "cylindrical",
+      "BPA-free listing",
+      "freezer",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0041_Vostara_Silicone_Ice_Cube_Mold.jpg?v=1788431623",
+      "altText": "Mint cylindrical silicone ice mould with inner compartments"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/vostara-silicone-ice-cube-mold\">Volas Silicone Ice Cube Mold</a> may suit you if you want the listed silicone cylinder and the mint photo looks like it will fit your freezer.</p>\n<p>It is a weaker fit if you need a published cube count or a centimetre size.</p>\n<p>Read the <a href=\"https://www.volas.net/products/vostara-silicone-ice-cube-mold\">Volas mould listing</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492634767709"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "vostara-silicone-ice-cube-mold"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "7"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "who a silicone ice mould is for"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "FULL-012"
+      }
+    ]
+  }
+}

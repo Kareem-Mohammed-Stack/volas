@@ -1,0 +1,33 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010506695005",
+      "title": "How a Mattress Topper Works With the Bedding You Already Own",
+      "handle": "mattress-topper-with-existing-bedding",
+      "isPublished": true,
+      "tags": [
+        "Bedding layers",
+        "Bedroom shoppers",
+        "Existing bedding",
+        "Fitted sheet setup",
+        "Home",
+        "How-to guide",
+        "Keep your mattress",
+        "Mattress toppers",
+        "Sleep setup",
+        "Volas",
+        "Volas Mattress Topper"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Untitleddesign_32.png?v=1789307707",
+        "altText": "Quilted mattress topper layered on a bed before the sheets go back on"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

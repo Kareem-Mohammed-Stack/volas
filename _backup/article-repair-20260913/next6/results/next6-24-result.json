@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010522259805",
+      "title": "Who the Animal Night Light Is For",
+      "handle": "who-the-animal-night-light-is-for",
+      "isPublished": true,
+      "tags": [
+        "buying guide",
+        "default variant",
+        "dog-shaped light",
+        "Electrics",
+        "honest listing",
+        "New Arrivals",
+        "product guide",
+        "USB lamp",
+        "Volas night light",
+        "who needs a night light"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0071_Vostara_Animal_Shape_Rechargeable_Night_Light_32ec3e05-e06b-4054-a167-eb572433dbbe.jpg?v=1789315762",
+        "altText": "Cream dog-shaped night light lying down with closed eyes"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "What One-Touch Operation Means on the Volas Foot Pad",
+    "handle": "what-one-touch-foot-pad-means",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "The listing says easy one-touch operation. It does not name the programmes behind that button.",
+    "tags": [
+      "one-touch foot pad",
+      "EMS foot pad",
+      "Volas foot pad",
+      "easy operation",
+      "pulse pad",
+      "buying guide",
+      "default variant",
+      "listed controls",
+      "home foot pad",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0068_Vostara_Ankle_Balance_Board.jpg?v=1788444448",
+      "altText": "Black square foot pad with two outlined foot shapes and a top button"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/sollora-ems-foot-massage-pad-with-pulse-technology\">Volas EMS Foot Massage Pad with Pulse Technology</a> listing ends with easy one-touch operation.</p>\n<p>The first photo shows a small control at the top of the black pad. The page does not name modes, a timer or a remote. Use any booklet in the box for the button. One-touch is listing copy, not a published programme list.</p>\n<p>See the <a href=\"https://www.volas.net/products/sollora-ems-foot-massage-pad-with-pulse-technology\">Volas EMS foot pad</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492628083037"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "sollora-ems-foot-massage-pad-with-pulse-technology"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "4"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "one-touch EMS foot pad"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-004"
+      }
+    ]
+  }
+}

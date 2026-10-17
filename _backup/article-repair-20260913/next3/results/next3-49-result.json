@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010515804509",
+      "title": "What the Volas Foot Pad Photos Show",
+      "handle": "what-ems-foot-pad-photos-show",
+      "isPublished": true,
+      "tags": [
+        "buying visual",
+        "default variant",
+        "EMS pad",
+        "foot pad photo",
+        "honest photo",
+        "one-touch button",
+        "product guide",
+        "square foot mat",
+        "Volas foot pad",
+        "what the pad looks like"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0068_Vostara_Ankle_Balance_Board_403b727e-ae31-4b3e-af45-3b947fd9d975.jpg?v=1789313026",
+        "altText": "Black square foot pad with two outlined foot shapes and a top button"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

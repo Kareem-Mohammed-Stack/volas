@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010514100573",
+      "title": "Carrying the Volas Compact Retro Camera",
+      "handle": "carrying-volas-compact-retro-camera",
+      "isPublished": true,
+      "tags": [
+        "carry a compact camera",
+        "default variant",
+        "Electrics",
+        "everyday camera",
+        "how-to",
+        "lightweight retro camera",
+        "product guide",
+        "travel camera",
+        "Volas camera",
+        "wrist strap photo"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0000s_0001_copy_dbd8a100-d56f-4e15-b3b8-1af0d438a217.jpg?v=1789312561",
+        "altText": "Yellow and black compact camera with a box, strap and paper on a studio stand"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010526912861",
+      "title": "What the Ankle Balance Board Listing Says",
+      "handle": "what-ankle-balance-board-listing-says",
+      "isPublished": true,
+      "tags": [
+        "ankle balance board",
+        "buying guide",
+        "default variant",
+        "Electrics",
+        "folding balance board",
+        "honest listing",
+        "listed balance",
+        "not a treatment",
+        "product guide",
+        "Volas board"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0000s_0016_92beaa5e-badb-455f-a03b-5640481461ea_1.jpg?v=1789317502",
+        "altText": "Folding light-wood board with two black rectangular pads"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

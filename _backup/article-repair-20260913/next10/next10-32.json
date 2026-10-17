@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "Easy Install on the Sink Basket",
+    "handle": "how-easy-to-install-sink-basket",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "The listing says easy to install, empty and clean. Tools are not listed.",
+    "tags": [
+      "easy install sink basket",
+      "empty kitchen drain cup",
+      "Volas sink basket",
+      "listed install",
+      "buying guide",
+      "default variant",
+      "how-to",
+      "hanging cup",
+      "kitchen",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0000s_0015_95e81bcd-4e58-4ea7-b4b1-856da682f294_jpeg.jpg?v=1788454098",
+      "altText": "Olive hanging cup with a long hook for a sink rim"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/hanging-sink-drain-basket-for-kitchen-use\">Volas Hanging Sink Drain Basket for Kitchen Use</a> listing includes easy to install, empty and clean.</p>\n<p>Easy is listing copy. Hang the hook on the rim. Lift the cup to empty it. No screws are in the first photo.</p>\n<p>See the <a href=\"https://www.volas.net/products/hanging-sink-drain-basket-for-kitchen-use\">Volas basket details</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492633031005"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "hanging-sink-drain-basket-for-kitchen-use"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "5"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "easy install hanging sink basket"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-010"
+      }
+    ]
+  }
+}

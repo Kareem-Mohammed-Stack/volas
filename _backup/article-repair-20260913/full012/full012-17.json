@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "Generous Capacity Wording on the Ice Mould",
+    "handle": "silicone-ice-mold-generous-capacity",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "Generous capacity for making multiple ice cubes is listing copy. A litre figure is not published.",
+    "tags": [
+      "generous ice mould",
+      "multiple ice cubes listing",
+      "Volas ice mould",
+      "honest listing",
+      "buying guide",
+      "default variant",
+      "listed capacity",
+      "silicone",
+      "cylindrical",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0041_Vostara_Silicone_Ice_Cube_Mold.jpg?v=1788431623",
+      "altText": "Mint cylindrical silicone ice mould with inner compartments"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/vostara-silicone-ice-cube-mold\">Volas Silicone Ice Cube Mold</a> listing says generous capacity for making multiple ice cubes.</p>\n<p>Generous is listing copy. Count pockets on the photo. This article will not invent a litre volume.</p>\n<p>Look at the <a href=\"https://www.volas.net/products/vostara-silicone-ice-cube-mold\">Volas mould images</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492634767709"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "vostara-silicone-ice-cube-mold"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "10"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "large capacity ice mould"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "FULL-012"
+      }
+    ]
+  }
+}

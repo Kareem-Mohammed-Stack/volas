@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "Ocean-Themed Play on the Volas Fishing Game Listing",
+    "handle": "ocean-themed-fishing-game",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "The listing says a colourful ocean-themed educational playset. The tub photo shows sea drawings.",
+    "tags": [
+      "ocean fishing game",
+      "colourful playset",
+      "Volas fishing game",
+      "listed theme",
+      "buying guide",
+      "default variant",
+      "kids game",
+      "educational listing",
+      "product guide",
+      "tub photo"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0002_bf01b366-bd6e-45be-bafe-ed927868211f.jpg?v=1788444053",
+      "altText": "Round blue tub with a white handle labelled fishing game"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/sollora-wooden-magnetic-fishing-game-for-kids\">Volas Wooden Magnetic Fishing Game for Kids</a> listing includes a colorful ocean-themed educational playset.</p>\n<p>Educational is listing copy. The first photo shows sea animals printed on a blue tub. Colourful does not add a colour picker; there is one default variant.</p>\n<p>Read the <a href=\"https://www.volas.net/products/sollora-wooden-magnetic-fishing-game-for-kids\">Volas fishing game details</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492628738397"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "sollora-wooden-magnetic-fishing-game-for-kids"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "7"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "ocean fishing playset"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-005"
+      }
+    ]
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "What 4-in-1 Means on This Charger",
+    "handle": "what-4-in-1-charger-means",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "The title says 4-in-1. The listing does not name the four pads. The photo shows several points.",
+    "tags": [
+      "4-in-1 charging station",
+      "multi pad charger",
+      "Volas charger",
+      "listed kit",
+      "buying guide",
+      "default variant",
+      "wireless stand",
+      "honest listing",
+      "foldable",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0005_ca43889c-7b98-44ae-aef1-1194c3789765.jpg?v=1788438514",
+      "altText": "Black charging stand with a phone, a watch and a white earbud case"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/universal-4-in-1-wireless-fast-charger\">Volas Universal 4-in-1 Wireless Fast Charger</a> title says 4-in-1. The written listing says all-in-one and multiple devices.</p>\n<p>This article will not invent the four jobs. Count pads on the photos. Foldable storage is a separate listing line.</p>\n<p>Read the <a href=\"https://www.volas.net/products/universal-4-in-1-wireless-fast-charger\">Volas charger listing</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492631949661"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "universal-4-in-1-wireless-fast-charger"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "3"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "4-in-1 charging station"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-009"
+      }
+    ]
+  }
+}

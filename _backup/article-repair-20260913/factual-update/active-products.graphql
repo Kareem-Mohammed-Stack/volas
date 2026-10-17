@@ -1,0 +1,6 @@
+query Products($cursor: String) {
+  products(first: 50, after: $cursor, query: "status:active") {
+    pageInfo { hasNextPage endCursor }
+    nodes { id handle title }
+  }
+}

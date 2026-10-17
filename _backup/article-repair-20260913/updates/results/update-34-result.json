@@ -1,0 +1,31 @@
+{
+  "articleUpdate": {
+    "article": {
+      "id": "gid://shopify/Article/1010507972957",
+      "title": "How to Place the Vitality MagicPro 2.0 on Your Neck",
+      "handle": "how-to-place-magicpro-neck-device",
+      "isPublished": true,
+      "tags": [
+        "even fit",
+        "home neck device",
+        "MagicPro contacts",
+        "neck massager position",
+        "padded nodes",
+        "place neck massager",
+        "setup guide",
+        "U-shaped fit",
+        "Volas Vitality",
+        "wearable placement"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0003_Gemini_Generated_Image_swqmcfswqmcfswqm_d8886d74-8483-4dc9-b27b-6c46216d8246.jpg?v=1789309830",
+        "altText": "White U-shaped wearable neck device with padded contacts and side buttons"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides"
+      }
+    },
+    "userErrors": []
+  }
+}

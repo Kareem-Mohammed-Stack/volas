@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "What the Balance Board Photo Shows",
+    "handle": "what-ankle-balance-board-photos-show",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "The first photo is a hinged light-wood board with two black rectangular pads.",
+    "tags": [
+      "balance board photo",
+      "what the board looks like",
+      "Volas board",
+      "Electrics",
+      "folding board",
+      "buying visual",
+      "default variant",
+      "two pads",
+      "honest photo",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0000s_0016_92beaa5e-badb-455f-a03b-5640481461ea_1.jpg?v=1788454099",
+      "altText": "Folding light-wood board with two black rectangular pads"
+    },
+    "body": "<p>The first <a href=\"https://www.volas.net/products/ankle-balance-board\">Volas Ankle Balance Board</a> photo shows two wood panels joined in the middle, each with a dark pad.</p>\n<p>That is not a classic circular wobble board. There is one default variant. Use that photo for shape. A rocker edge is not clear in this still.</p>\n<p>Look at the <a href=\"https://www.volas.net/products/ankle-balance-board\">Volas board images</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492630442333"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "ankle-balance-board"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "2"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "folding balance board photo"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-008"
+      }
+    ]
+  }
+}

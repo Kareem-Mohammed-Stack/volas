@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "One-Handed Use on the Volas Oil Dispenser",
+    "handle": "one-handed-oil-dispenser",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "The listing says convenient one-handed operation. The first photo includes a small side handle.",
+    "tags": [
+      "one-handed oil bottle",
+      "oil dispenser handle",
+      "Volas oil bottle",
+      "Best sellers",
+      "listed use",
+      "buying guide",
+      "default variant",
+      "glass spray",
+      "kitchen bottle",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0020_Gemini_Generated_Image_zbo9clzbo9clzbo9.jpg?v=1788443737",
+      "altText": "Clear glass bottle with a cream spray cap and a small handle"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/sollora-glass-oil-dispenser-bottle\">Volas Glass Oil Dispenser Bottle</a> listing says convenient one-handed operation.</p>\n<p>The first photo shows a small handle on the cream cap. One-handed is listing copy for that grip, not a promise for every bottle size of oil. Practise the spray over a plate first.</p>\n<p>Open the <a href=\"https://www.volas.net/products/sollora-glass-oil-dispenser-bottle\">Volas oil dispenser page</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492628935005"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "sollora-glass-oil-dispenser-bottle"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "6"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "one-handed oil dispenser"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-006"
+      }
+    ]
+  }
+}

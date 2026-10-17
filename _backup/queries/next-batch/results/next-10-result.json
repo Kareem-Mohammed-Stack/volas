@@ -1,0 +1,33 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010507120989",
+      "title": "How to Choose Blue or White PVC Shoe Covers",
+      "handle": "how-to-choose-shoe-cover-color",
+      "isPublished": true,
+      "tags": [
+        "Blue shoe covers",
+        "Buying guide",
+        "Footwear",
+        "Outdoor gear",
+        "PVC",
+        "Shoe cover colors",
+        "Travel",
+        "Volas",
+        "Volas Waterproof Non-Slip PVC Shoe Covers",
+        "Waterproof",
+        "White shoe covers"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/hhhh_9ac6965a-4376-4e06-98ee-c7e3d6b7a580.webp?v=1789307931",
+        "altText": "Blue and white waterproof PVC shoe cover color options"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

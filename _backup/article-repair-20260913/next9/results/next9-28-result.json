@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010529763677",
+      "title": "What the 4-in-1 Charger Listing Says",
+      "handle": "what-4-in-1-charger-listing-says",
+      "isPublished": true,
+      "tags": [
+        "4-in-1 wireless charger",
+        "buying guide",
+        "default variant",
+        "fast charger listing",
+        "foldable charging stand",
+        "listed safety",
+        "multiple devices",
+        "product guide",
+        "Volas charger",
+        "wireless station"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0005_ca43889c-7b98-44ae-aef1-1194c3789765.jpg?v=1789318810",
+        "altText": "Black charging stand with a phone, a watch and a white earbud case"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "How to Pack the Volas Jewellery Box",
+    "handle": "how-to-pack-jewelry-storage-box",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "Use the listed slots for earrings and rings, then zip the case. A packing map is not published.",
+    "tags": [
+      "how to pack jewellery box",
+      "fill jewellery case",
+      "Volas jewellery box",
+      "accessories",
+      "how-to",
+      "default variant",
+      "buying guide",
+      "earring holes",
+      "travel",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0013_Gemini_Generated_Image_7rpisl7rpisl7rpi.jpg?v=1788439103",
+      "altText": "Open black jewellery case with a cream lining, earring holes and ring slots"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/portable-dual-layer-jewelry-storage-box\">Volas Portable Dual Layer Jewelry Storage Box</a> is listed as organised jewellery storage. One default variant is listed.</p>\n<p>Put earrings in the lid holes and rings on the rolls. Close the zip before you travel. The jewellery in the first photo is not included.</p>\n<p>Open the <a href=\"https://www.volas.net/products/portable-dual-layer-jewelry-storage-box\">Volas jewellery box</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492630966621"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "portable-dual-layer-jewelry-storage-box"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "9"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "how to pack a jewellery box"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-009"
+      }
+    ]
+  }
+}

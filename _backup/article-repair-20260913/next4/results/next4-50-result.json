@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010518425949",
+      "title": "Who the Volas Portable Juicer Cup Is For",
+      "handle": "who-the-portable-juicer-cup-is-for",
+      "isPublished": true,
+      "tags": [
+        "400ml cup",
+        "buying guide",
+        "default variant",
+        "listed RPM",
+        "personal blender",
+        "portable blender cup",
+        "product guide",
+        "USB rechargeable",
+        "Volas juicer",
+        "who needs a juicer cup"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0057_Vostara_Mini_USB_Rechargeable_Portable_Juicer_Cup_8ebe84a3-8327-4ac6-8409-c834dd9520d5.jpg?v=1789314060",
+        "altText": "Portable bottle blender with a cream base, loop lid and orange drink"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

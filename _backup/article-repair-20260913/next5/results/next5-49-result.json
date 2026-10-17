@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010520883549",
+      "title": "What the Oil Dispenser Photos Show",
+      "handle": "what-oil-dispenser-photos-show",
+      "isPublished": true,
+      "tags": [
+        "Best sellers",
+        "buying visual",
+        "cream cap",
+        "default variant",
+        "glass spray bottle",
+        "kitchen bottle",
+        "oil dispenser photo",
+        "product guide",
+        "Volas oil bottle",
+        "what the bottle looks like"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0020_Gemini_Generated_Image_zbo9clzbo9clzbo9_1c4df67b-f8eb-44f8-92e9-e8f880d34f9a.jpg?v=1789315077",
+        "altText": "Clear glass bottle with a cream spray cap and a small handle"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

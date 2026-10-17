@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010511511901",
+      "title": "Where to Place the Volas Suction Lick Pad",
+      "handle": "where-to-place-suction-lick-pad",
+      "isPublished": true,
+      "tags": [
+        "how-to",
+        "mealtime pad",
+        "Pets collection",
+        "place a lick mat",
+        "silicone suction",
+        "slow feeder setup",
+        "smooth surface",
+        "suction feeder",
+        "treat enrichment",
+        "Volas lick pad"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0040_Vostara_Silicone_Pet_Licking_Slow_Feeder_Pad_30fbc36c-1433-4ee0-8a27-09ef7db5262f.jpg?v=1789310764",
+        "altText": "Blue square silicone lick pad with textured sections on a studio stand"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "16 Colour Effects on the Jellyfish Lamp",
+    "handle": "jellyfish-lamp-16-colour-effects",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "The listing says 16 colourful lighting effects. Colour names are not published.",
+    "tags": [
+      "16 colour jellyfish lamp",
+      "colour changing lamp",
+      "Volas jellyfish light",
+      "Electrics",
+      "listed colours",
+      "buying guide",
+      "default variant",
+      "USB lamp",
+      "honest listing",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0044_Vostara_Remote_Control_Color_Changing_Jellyfish_USB_Night_Light.jpg?v=1788438857",
+      "altText": "Tall clear cylinder lamp with jellyfish figures and a black base"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/remote-control-color-changing-jellyfish-usb-night-light\">Volas Remote Control Color Changing Jellyfish USB Night Light</a> listing includes 16 colourful lighting effects to choose from.</p>\n<p>16 is the count on the page. The first photo is blue water with mixed jellyfish colours. This article will not name the 16 modes.</p>\n<p>Read the <a href=\"https://www.volas.net/products/remote-control-color-changing-jellyfish-usb-night-light\">Volas lamp listing</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492631392605"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "remote-control-color-changing-jellyfish-usb-night-light"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "3"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "16 colour jellyfish lamp"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-009"
+      }
+    ]
+  }
+}

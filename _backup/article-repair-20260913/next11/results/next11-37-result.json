@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010600706397",
+      "title": "Cozy Secure Fit Wording on the Carrier",
+      "handle": "pet-carrier-cozy-secure-fit-wording",
+      "isPublished": true,
+      "tags": [
+        "buying guide",
+        "cozy pet carrier",
+        "default variant",
+        "honest listing",
+        "listed fit",
+        "Pets",
+        "product guide",
+        "secure dog carrier listing",
+        "small dog",
+        "Volas pet carrier"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0054_Vostara_pet_Carrier_Backpack_for_Small_Dogs_c900800e-da1d-4454-8a67-22f2e2e846ef.jpg?v=1789383457",
+        "altText": "Cream and brown front-carry pet bag with a bear pocket and leg holes"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "articleUpdate": {
+    "article": {
+      "id": "gid://shopify/Article/1010508333405",
+      "title": "How the Volas USB Rechargeable Mini Fan Is Meant to Be Used",
+      "handle": "how-usb-rechargeable-mini-fans-work",
+      "isPublished": true,
+      "tags": [
+        "bladeless USB",
+        "charge a mini fan",
+        "Electrics",
+        "everyday portable fan",
+        "how USB fans work",
+        "low-energy fan",
+        "personal cooling",
+        "travel charging",
+        "USB rechargeable fan",
+        "Volas mini fan"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0070_Vostara_Portable_USB_Rechargeable_Bladeless_Mini_Fan_50192816-d653-44c9-8316-aaad7d318f4a.jpg?v=1789309880",
+        "altText": "Compact round bladeless mini fan with a carry clip on a studio stand"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides"
+      }
+    },
+    "userErrors": []
+  }
+}

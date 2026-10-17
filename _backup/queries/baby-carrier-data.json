@@ -1,0 +1,73 @@
+{
+  "product": {
+    "id": "gid://shopify/Product/16492635291997",
+    "title": "Volas Lightweight Breathable Baby Carrier",
+    "handle": "vostara-lightweight-breathable-baby-carrier",
+    "status": "ACTIVE",
+    "publishedAt": "2026-09-02T13:08:52Z",
+    "onlineStoreUrl": "https://www.volas.net/products/vostara-lightweight-breathable-baby-carrier",
+    "description": "Lightweight Design for Easy Everyday Use Sun Protection for Outdoor Activities Wind-Resistant Cover for Added Protection Helps Shield Baby from Direct Sunlight Suitable for Use in Different Seasons",
+    "options": [
+      {
+        "name": "Title",
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "collections": {
+      "nodes": []
+    },
+    "variants": {
+      "nodes": [
+        {
+          "title": "Default Title"
+        }
+      ]
+    },
+    "featuredMedia": {
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0017_Gemini_Generated_Image_knfvvfknfvvfknfv.jpg?v=1788431587",
+        "altText": "",
+        "width": 1080,
+        "height": 1080
+      }
+    },
+    "media": {
+      "nodes": [
+        {
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0017_Gemini_Generated_Image_knfvvfknfvvfknfv.jpg?v=1788431587",
+            "altText": "",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_-_Copy_0051_Gemini_Generated_Image_knfvvfknfvvfknfv.jpg?v=1788354536",
+            "altText": "",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/66_9fdf7694-f6b7-46ca-9bb7-9d6fa4a567a7.webp?v=1788354535",
+            "altText": "",
+            "width": 800,
+            "height": 800
+          }
+        },
+        {
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/66666_7e18f9ab-2378-48c4-bf34-70868e239f75.webp?v=1788354535",
+            "altText": "",
+            "width": 800,
+            "height": 800
+          }
+        }
+      ]
+    }
+  }
+}

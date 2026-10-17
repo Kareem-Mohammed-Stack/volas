@@ -1,0 +1,33 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010508202333",
+      "title": "What the Vitality MagicPro 2.0 Photos Show Before You Buy",
+      "handle": "what-magicpro-2-0-photos-show",
+      "isPublished": true,
+      "tags": [
+        "Buying guide",
+        "Electrics",
+        "Home comfort",
+        "MagicPro",
+        "Neck device details",
+        "Product photos",
+        "U-shaped wearable",
+        "Visual guide",
+        "Volas",
+        "Volas Vitality MagicPro 2.0",
+        "What you get"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0003_Gemini_Generated_Image_swqmcfswqmcfswqm_205e5367-8edd-4fe3-ac4d-b7ec7eada4bd.jpg?v=1789308084",
+        "altText": "Studio photo of the white Vitality MagicPro 2.0 wearable neck device"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

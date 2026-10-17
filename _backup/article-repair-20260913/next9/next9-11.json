@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "The Rabbit-Ear Hood on This Coat",
+    "handle": "girls-coat-rabbit-ear-hood",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "The listing says a cute rabbit ear hooded design. The first photo shows two cream ears on the hood.",
+    "tags": [
+      "rabbit ear hood",
+      "bunny hood coat",
+      "Volas kids coat",
+      "Best sellers",
+      "listed hood",
+      "buying guide",
+      "Color option",
+      "faux fur",
+      "toddler coat",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0064_Vostara_Girls_Faux_Fur_Hooded_Coat.jpg?v=1788439011",
+      "altText": "Purple faux-fur toddler coat with a cream bunny-ear hood"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/girls-faux-fur-hooded-coat\">Volas Girls Faux Fur Hooded Coat</a> listing includes a cute rabbit ear hooded design.</p>\n<p>Cute is listing copy. The first photo ears look sewn to the hood. A chin tie is visible. This article will not invent a detachable hood.</p>\n<p>Open the <a href=\"https://www.volas.net/products/girls-faux-fur-hooded-coat\">Volas coat listing</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492631064925"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "girls-faux-fur-hooded-coat"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "4"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "rabbit ear hooded coat"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-009"
+      }
+    ]
+  }
+}

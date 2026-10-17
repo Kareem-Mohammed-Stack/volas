@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010511872349",
+      "title": "Carrying the Volas Woven Crossbody Hands-Free",
+      "handle": "carrying-woven-crossbody-hands-free",
+      "isPublished": true,
+      "tags": [
+        "accessories",
+        "convenient bag",
+        "crossbody everyday",
+        "four colours",
+        "hands-free bag",
+        "how-to",
+        "lightweight carry",
+        "Volas woven bag",
+        "wear across body",
+        "woven bag"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0062_Vostara_Handmade_Woven_Crossbody_Bag_b226068a-f54e-42a0-835c-bb79e49801f1.jpg?v=1789310855",
+        "altText": "Small black crocheted handbag with a top handle on a studio stand"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

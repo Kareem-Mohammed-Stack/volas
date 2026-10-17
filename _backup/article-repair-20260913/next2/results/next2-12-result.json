@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010510922077",
+      "title": "The Volas Smart Ring’s Listed 7–9 Day Battery",
+      "handle": "smart-ring-battery-life",
+      "isPublished": true,
+      "tags": [
+        "7 day battery ring",
+        "battery claim",
+        "Black or Gold",
+        "Electrics",
+        "everyday tracker",
+        "product guide",
+        "rechargeable ring",
+        "smart ring battery",
+        "Volas Smart Ring",
+        "wearable battery life"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0011_Gemini_Generated_Image_lgrmadlgrmadlgrm_2f8147db-9f19-4dc7-9d6e-99372dd25d72.jpg?v=1789310698",
+        "altText": "Black and metallic smart rings standing on a studio podium"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

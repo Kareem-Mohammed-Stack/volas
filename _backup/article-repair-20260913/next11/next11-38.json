@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "What the Round Pet Bed Listing Says",
+    "handle": "what-round-pet-bed-listing-says",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "The listing says ultra-soft plush, a round nesting shape, a non-slip bottom, various sizes and colours, and use for cats and small dogs.",
+    "tags": [
+      "round plush pet bed",
+      "fluffy cat bed",
+      "Volas pet bed",
+      "Pets",
+      "Color option",
+      "buying guide",
+      "listed plush",
+      "non-slip bed",
+      "small dog bed",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0042_Vostara_Round_Fluffy_Plush_Pet_Bed.jpg?v=1788432185",
+      "altText": "Round grey plush pet bed with a cat lying in it"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/vostara-round-fluffy-plush-pet-bed\">Volas Round Fluffy Plush Pet Bed</a> listing says an ultra-soft plush surface, a round nesting shape, a non-slip bottom, availability in various sizes and colours, and use for cats and small dogs. It is in Pets.</p>\n<p>The Color option lists Gray, Brown, Beige and Green. The first photo is a grey round bed with a cat in it. The cat is styling.</p>\n<p>See the <a href=\"https://www.volas.net/products/vostara-round-fluffy-plush-pet-bed\">Volas pet bed page</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492634440029"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "vostara-round-fluffy-plush-pet-bed"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "1"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "round fluffy plush pet bed"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-011"
+      }
+    ]
+  }
+}

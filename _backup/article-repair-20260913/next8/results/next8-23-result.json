@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010527076701",
+      "title": "Electrics Collection on a Wood Board",
+      "handle": "ankle-board-in-electrics",
+      "isPublished": true,
+      "tags": [
+        "buying guide",
+        "collection versus photo",
+        "default variant",
+        "Electrics board",
+        "folding board",
+        "honest listing",
+        "listed collection",
+        "product guide",
+        "Volas board",
+        "wood board"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0000s_0016_1_0e6aa353-9b57-45c8-aedb-183fd55ca930.jpg?v=1789317525",
+        "altText": "Folding light-wood board with two black rectangular pads"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

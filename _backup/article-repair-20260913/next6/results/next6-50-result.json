@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010523341149",
+      "title": "Who the Volas LED Nail Lamp Is For",
+      "handle": "who-the-led-nail-lamp-is-for",
+      "isPublished": true,
+      "tags": [
+        "66 LEDs",
+        "buying guide",
+        "default variant",
+        "Electrics",
+        "gel lamp",
+        "honest listing",
+        "product guide",
+        "timer lamp",
+        "Volas nail lamp",
+        "who needs a nail lamp"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0059_Vostara_LED_Nail_Lamp_with_Red_Light_Technology_4df19982-29cf-4beb-bbcf-bf2e2b2b8a63.jpg?v=1789315880",
+        "altText": "Pink dome nail lamp with a digital display and lights under the rim"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

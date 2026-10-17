@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "What the Cleaning Brush Photos Show",
+    "handle": "what-electric-cleaning-brush-photos-show",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "The first photo is a handheld brush, two pole versions, a display that reads 100 and a column of heads.",
+    "tags": [
+      "cleaning brush photo",
+      "what the scrubber looks like",
+      "Volas cleaning brush",
+      "Electrics",
+      "brush heads",
+      "buying visual",
+      "default variant",
+      "extendable pole",
+      "honest photo",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0014_4aebf55f-0ef1-4716-840d-94cbb6e8c618.jpg?v=1788443229",
+      "altText": "White electric cleaning brush with pole attachments and a row of brush heads"
+    },
+    "body": "<p>The first <a href=\"https://www.volas.net/products/sollora-multifunctional-wireless-electric-cleaning-brush-with-voice-prompt\">Volas Multifunctional Wireless Electric Cleaning Brush with Voice Prompt</a> photo shows a short white handle with a round brush, two longer poles and many spare heads.</p>\n<p>A callout display reads 100. This article will not invent that figure as a battery percent. There is one default variant. Count heads on the page, not from this still.</p>\n<p>Look at the <a href=\"https://www.volas.net/products/sollora-multifunctional-wireless-electric-cleaning-brush-with-voice-prompt\">Volas brush images</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492629557597"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "sollora-multifunctional-wireless-electric-cleaning-brush-with-voice-prompt"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "2"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "electric scrubber product photo"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-007"
+      }
+    ]
+  }
+}

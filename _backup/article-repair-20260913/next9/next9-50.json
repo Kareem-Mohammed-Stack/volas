@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "Who the Solar Garden Light Is For",
+    "handle": "who-the-solar-garden-light-is-for",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "It may suit someone who wants the listed hanging lantern and can accept a missing runtime.",
+    "tags": [
+      "who needs a solar lantern",
+      "Volas garden light",
+      "buying guide",
+      "solar powered",
+      "default variant",
+      "honest listing",
+      "weatherproof listing",
+      "hanging light",
+      "garden patio",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0039_Vostara_Solar_Powered_Outdoor_Garden_Hanging_Light.jpg?v=1788438318",
+      "altText": "Copper hanging lantern with cut-out flowers and a thin handle"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/solar-powered-outdoor-garden-hanging-light\">Volas Solar Powered Outdoor Garden Hanging Light</a> may suit you if you want the listed solar lantern and the copper photo looks like the style you want.</p>\n<p>It is a weaker fit if you need a published hang height, a lumen figure or hours after sunset. Weatherproof is listing copy, not an IP score.</p>\n<p>Open the <a href=\"https://www.volas.net/products/solar-powered-outdoor-garden-hanging-light\">Volas solar light</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492632244573"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "solar-powered-outdoor-garden-hanging-light"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "3"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "who a solar hanging lantern is for"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-009"
+      }
+    ]
+  }
+}

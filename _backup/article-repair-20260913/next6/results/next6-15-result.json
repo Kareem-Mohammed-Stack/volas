@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010521964893",
+      "title": "Who the Volas LED Desk Lamp Is For",
+      "handle": "who-the-led-desk-lamp-is-for",
+      "isPublished": true,
+      "tags": [
+        "15W charging",
+        "buying guide",
+        "default variant",
+        "Electrics",
+        "honest listing",
+        "magnetic lamp",
+        "product guide",
+        "RGB lamp",
+        "Volas desk lamp",
+        "who needs a desk lamp"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0000s_0005_Gemini_Generated_Image_utwjiutwjiutwjiu_dd3a6949-a2ef-455f-98ca-e5fe91602ba6.jpg?v=1789315721",
+        "altText": "Dark spiral stand with a glowing blue sphere between two discs"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

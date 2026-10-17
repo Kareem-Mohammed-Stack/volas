@@ -1,0 +1,33 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010507940189",
+      "title": "What a Wearable Neck Comfort Device Is For at Home",
+      "handle": "what-a-neck-comfort-device-is-for",
+      "isPublished": true,
+      "tags": [
+        "Buying guide",
+        "Everyday use",
+        "Home comfort device",
+        "MagicPro",
+        "Neck comfort",
+        "Product guide",
+        "Relaxation at home",
+        "U-shaped device",
+        "Volas",
+        "Volas Vitality MagicPro 2.0",
+        "Wearable neck device"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/07b7a31a-0cf0-4f73-b37d-29360335639e.webp?v=1789308050",
+        "altText": "Wearable neck comfort device shown as a home-use product"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

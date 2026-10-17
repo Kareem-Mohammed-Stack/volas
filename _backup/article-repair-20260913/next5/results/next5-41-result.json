@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010520621405",
+      "title": "What Acrylic Construction Means on This Board",
+      "handle": "what-acrylic-drawing-board-means",
+      "isPublished": true,
+      "tags": [
+        "acrylic drawing board",
+        "buying guide",
+        "default variant",
+        "kids art",
+        "lightweight board",
+        "listed material",
+        "luminous board",
+        "product guide",
+        "sturdy listing",
+        "Volas drawing board"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0000s_0004_62403707-579e-4af9-beab-40cebff182f3.jpg?v=1789315039",
+        "altText": "Dark square drawing board with a mermaid scene and a fan of marker pens"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

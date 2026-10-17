@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010519867741",
+      "title": "What Magnetic Fishing Means on This Listing",
+      "handle": "what-magnetic-fishing-game-means",
+      "isPublished": true,
+      "tags": [
+        "buying guide",
+        "default variant",
+        "honest listing",
+        "kids game",
+        "listed magnets",
+        "magnetic fishing toy",
+        "magnetic playset",
+        "ocean theme",
+        "product guide",
+        "Volas fishing game"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0002_56752f30-cfb0-4fc8-9e6b-2e7ff3eddea5.jpg?v=1789314942",
+        "altText": "Round blue tub with a white handle labelled fishing game"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

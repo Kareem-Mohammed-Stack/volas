@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "Home, Office and Desk Use on the Lamp Listing",
+    "handle": "led-desk-lamp-home-office",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "The listing says it is great for home, office and desk setup. Room size is not published.",
+    "tags": [
+      "home office lamp",
+      "desk setup lamp",
+      "Volas desk lamp",
+      "Electrics",
+      "listed rooms",
+      "buying guide",
+      "default variant",
+      "LED lamp",
+      "RGB glow",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0000s_0005_Gemini_Generated_Image_utwjiutwjiutwjiu.jpg?v=1788454099",
+      "altText": "Dark spiral stand with a glowing blue sphere between two discs"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/sollora-led-desk-lamp\">Volas LED Desk Lamp</a> listing says it is great for home, office and desk setup.</p>\n<p>Those are rooms on the page, not a brightness test. The first photo is a compact stand on a podium. Judge whether it fits your desk from that image plus the other photos.</p>\n<p>Open the <a href=\"https://www.volas.net/products/sollora-led-desk-lamp\">Volas lamp in Electrics</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492629000541"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "sollora-led-desk-lamp"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "7"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "desk lamp for home office"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-006"
+      }
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010521669981",
+      "title": "How to Use the Volas Glass Oil Dispenser",
+      "handle": "how-to-use-glass-oil-dispenser",
+      "isPublished": true,
+      "tags": [
+        "Best sellers",
+        "buying guide",
+        "default variant",
+        "fill oil spray bottle",
+        "glass kitchen",
+        "how to use oil dispenser",
+        "how-to",
+        "listed spray",
+        "product guide",
+        "Volas oil bottle"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0020_Gemini_Generated_Image_zbo9clzbo9clzbo9_77987302-adaf-4d44-b9f3-f7603f1f0180.jpg?v=1789315680",
+        "altText": "Clear glass bottle with a cream spray cap and a small handle"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

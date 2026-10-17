@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "How to Use the Volas Bluetooth Karaoke Speaker",
+    "handle": "how-to-use-bluetooth-karaoke-speaker",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "Pair the listed Bluetooth speaker, use the included wireless microphone, and treat IPX7 as the written water rating.",
+    "tags": [
+      "karaoke speaker",
+      "how to use a karaoke speaker",
+      "Volas karaoke",
+      "Bluetooth speaker",
+      "wireless microphone",
+      "Electrics",
+      "IPX7 speaker",
+      "portable karaoke",
+      "buying guide",
+      "rechargeable speaker"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0048_d27a10ca-ecd9-402a-b515-d6fcd676abfe.jpg?v=1788445589",
+      "altText": "Small cream speaker with a tan handle beside a matching microphone"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/sollora-portable-bluetooth-karaoke-speaker-with-microphone\">Volas Portable Bluetooth Karaoke Speaker with Microphone</a> is listed with 360° surround sound, a wireless karaoke microphone included, IPX7 waterproof and durable design, Bluetooth, FM radio and TF card compatibility, plus a portable rechargeable battery with LED lighting. There is one default variant.</p>\n<p>The page does not name a pairing code or an app. Use the in-box steps to charge and connect. IPX7 is the written rating; the page does not say you can submerge it for a set time.</p>\n<p>See the <a href=\"https://www.volas.net/products/sollora-portable-bluetooth-karaoke-speaker-with-microphone\">Volas karaoke speaker</a> in Electrics.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492627853661"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "sollora-portable-bluetooth-karaoke-speaker-with-microphone"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "1"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "how to use a karaoke speaker"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-003"
+      }
+    ]
+  }
+}

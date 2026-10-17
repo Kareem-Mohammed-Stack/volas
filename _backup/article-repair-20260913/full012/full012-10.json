@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "Flexible Silicone on the Ice Mould",
+    "handle": "silicone-ice-mold-flexible-silicone",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "Flexible silicone for quick ice removal is listing copy. A silicone grade is not published.",
+    "tags": [
+      "flexible ice mould",
+      "quick release ice tray",
+      "Volas ice mould",
+      "listed silicone",
+      "buying guide",
+      "default variant",
+      "honest listing",
+      "how-to",
+      "mint mould",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0041_Vostara_Silicone_Ice_Cube_Mold.jpg?v=1788431623",
+      "altText": "Mint cylindrical silicone ice mould with inner compartments"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/vostara-silicone-ice-cube-mold\">Volas Silicone Ice Cube Mold</a> listing includes flexible silicone for quick ice removal.</p>\n<p>Quick is listing copy. Twist the mould as any booklet shows after the ice is frozen. No grade name is published.</p>\n<p>Read the <a href=\"https://www.volas.net/products/vostara-silicone-ice-cube-mold\">Volas mould listing</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492634767709"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "vostara-silicone-ice-cube-mold"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "3"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "flexible silicone ice mould"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "FULL-012"
+      }
+    ]
+  }
+}

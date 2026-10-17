@@ -1,0 +1,1441 @@
+{
+  "blog": {
+    "handle": "product-guides",
+    "articles": {
+      "pageInfo": {
+        "hasNextPage": false,
+        "endCursor": "eyJsYXN0X2lkIjoxMDEwNjAzMzkzMzczLCJsYXN0X3ZhbHVlIjoiMTAxMDYwMzM5MzM3MyJ9"
+      },
+      "nodes": [
+        {
+          "id": "gid://shopify/Article/1010601230685",
+          "title": "Who the Solar System Necklace Is For",
+          "handle": "who-the-solar-system-necklace-is-for",
+          "tags": [
+            "accessories",
+            "buying guide",
+            "Design option",
+            "everyday pendant",
+            "glass globe",
+            "honest listing",
+            "product guide",
+            "space fans listing",
+            "Volas necklace",
+            "who needs a planet necklace"
+          ],
+          "metafields": {
+            "nodes": [
+              {
+                "namespace": "custom",
+                "key": "content_system",
+                "value": "volas-product-guides"
+              },
+              {
+                "namespace": "custom",
+                "key": "related_product_id",
+                "value": "gid://shopify/Product/16492634603869"
+              },
+              {
+                "namespace": "custom",
+                "key": "related_product_handle",
+                "value": "vostara-solar-system-pendant-necklace"
+              },
+              {
+                "namespace": "custom",
+                "key": "article_slot",
+                "value": "3"
+              },
+              {
+                "namespace": "custom",
+                "key": "primary_keyword",
+                "value": "who a planet pendant necklace is for"
+              },
+              {
+                "namespace": "custom",
+                "key": "batch_id",
+                "value": "NEXT-011"
+              }
+            ]
+          }
+        },
+        {
+          "id": "gid://shopify/Article/1010602312029",
+          "title": "Earth to Saturn Design Options on the Necklace",
+          "handle": "solar-system-necklace-design-options",
+          "tags": [
+            "accessories",
+            "buying guide",
+            "Earth Moon Sun",
+            "honest listing",
+            "Jupiter pendant option",
+            "listed Design",
+            "necklace Design options",
+            "planet globe",
+            "product guide",
+            "Volas necklace"
+          ],
+          "metafields": {
+            "nodes": [
+              {
+                "namespace": "custom",
+                "key": "content_system",
+                "value": "volas-product-guides"
+              },
+              {
+                "namespace": "custom",
+                "key": "related_product_id",
+                "value": "gid://shopify/Product/16492634603869"
+              },
+              {
+                "namespace": "custom",
+                "key": "related_product_handle",
+                "value": "vostara-solar-system-pendant-necklace"
+              },
+              {
+                "namespace": "custom",
+                "key": "article_slot",
+                "value": "4"
+              },
+              {
+                "namespace": "custom",
+                "key": "primary_keyword",
+                "value": "planet pendant design options"
+              },
+              {
+                "namespace": "custom",
+                "key": "batch_id",
+                "value": "FULL-012"
+              }
+            ]
+          }
+        },
+        {
+          "id": "gid://shopify/Article/1010602344797",
+          "title": "Glass Globe Wording on the Planet Pendant",
+          "handle": "solar-system-necklace-glass-globe",
+          "tags": [
+            "accessories",
+            "buying guide",
+            "Design option",
+            "glass globe pendant",
+            "honest listing",
+            "listed glass",
+            "product guide",
+            "silver chain",
+            "transparent planet necklace",
+            "Volas necklace"
+          ],
+          "metafields": {
+            "nodes": [
+              {
+                "namespace": "custom",
+                "key": "content_system",
+                "value": "volas-product-guides"
+              },
+              {
+                "namespace": "custom",
+                "key": "related_product_id",
+                "value": "gid://shopify/Product/16492634603869"
+              },
+              {
+                "namespace": "custom",
+                "key": "related_product_handle",
+                "value": "vostara-solar-system-pendant-necklace"
+              },
+              {
+                "namespace": "custom",
+                "key": "article_slot",
+                "value": "5"
+              },
+              {
+                "namespace": "custom",
+                "key": "primary_keyword",
+                "value": "glass globe planet pendant"
+              },
+              {
+                "namespace": "custom",
+                "key": "batch_id",
+                "value": "FULL-012"
+              }
+            ]
+          }
+        },
+        {
+          "id": "gid://shopify/Article/1010602377565",
+          "title": "Electroplated Metal Setting on the Necklace",
+          "handle": "solar-system-necklace-metal-setting",
+          "tags": [
+            "accessories",
+            "buying guide",
+            "Design option",
+            "electroplated pendant",
+            "glass globe",
+            "honest listing",
+            "listed metal",
+            "metal alloy necklace",
+            "product guide",
+            "Volas necklace"
+          ],
+          "metafields": {
+            "nodes": [
+              {
+                "namespace": "custom",
+                "key": "content_system",
+                "value": "volas-product-guides"
+              },
+              {
+                "namespace": "custom",
+                "key": "related_product_id",
+                "value": "gid://shopify/Product/16492634603869"
+              },
+              {
+                "namespace": "custom",
+                "key": "related_product_handle",
+                "value": "vostara-solar-system-pendant-necklace"
+              },
+              {
+                "namespace": "custom",
+                "key": "article_slot",
+                "value": "6"
+              },
+              {
+                "namespace": "custom",
+                "key": "primary_keyword",
+                "value": "electroplated planet pendant"
+              },
+              {
+                "namespace": "custom",
+                "key": "batch_id",
+                "value": "FULL-012"
+              }
+            ]
+          }
+        },
+        {
+          "id": "gid://shopify/Article/1010602410333",
+          "title": "Lightweight Everyday Wear on the Necklace",
+          "handle": "solar-system-necklace-everyday-wear",
+          "tags": [
+            "accessories",
+            "buying guide",
+            "Design option",
+            "everyday planet pendant",
+            "glass globe",
+            "honest listing",
+            "lightweight necklace",
+            "listed weight wording",
+            "product guide",
+            "Volas necklace"
+          ],
+          "metafields": {
+            "nodes": [
+              {
+                "namespace": "custom",
+                "key": "content_system",
+                "value": "volas-product-guides"
+              },
+              {
+                "namespace": "custom",
+                "key": "related_product_id",
+                "value": "gid://shopify/Product/16492634603869"
+              },
+              {
+                "namespace": "custom",
+                "key": "related_product_handle",
+                "value": "vostara-solar-system-pendant-necklace"
+              },
+              {
+                "namespace": "custom",
+                "key": "article_slot",
+                "value": "7"
+              },
+              {
+                "namespace": "custom",
+                "key": "primary_keyword",
+                "value": "lightweight planet necklace"
+              },
+              {
+                "namespace": "custom",
+                "key": "batch_id",
+                "value": "FULL-012"
+              }
+            ]
+          }
+        },
+        {
+          "id": "gid://shopify/Article/1010602475869",
+          "title": "What the Necklace Listing Does Not Specify",
+          "handle": "what-solar-system-necklace-listing-omits",
+          "tags": [
+            "accessories",
+            "buying checklist",
+            "Design option",
+            "glass globe",
+            "honest listing",
+            "listed metal",
+            "missing chain length",
+            "necklace specifications",
+            "product guide",
+            "Volas necklace"
+          ],
+          "metafields": {
+            "nodes": [
+              {
+                "namespace": "custom",
+                "key": "content_system",
+                "value": "volas-product-guides"
+              },
+              {
+                "namespace": "custom",
+                "key": "related_product_id",
+                "value": "gid://shopify/Product/16492634603869"
+              },
+              {
+                "namespace": "custom",
+                "key": "related_product_handle",
+                "value": "vostara-solar-system-pendant-necklace"
+              },
+              {
+                "namespace": "custom",
+                "key": "article_slot",
+                "value": "8"
+              },
+              {
+                "namespace": "custom",
+                "key": "primary_keyword",
+                "value": "planet necklace specifications"
+              },
+              {
+                "namespace": "custom",
+                "key": "batch_id",
+                "value": "FULL-012"
+              }
+            ]
+          }
+        },
+        {
+          "id": "gid://shopify/Article/1010602508637",
+          "title": "How to Choose a Planet Pendant Design",
+          "handle": "how-to-choose-solar-system-necklace-design",
+          "tags": [
+            "accessories",
+            "buying guide",
+            "choose planet necklace",
+            "Design Jupiter necklace",
+            "glass globe",
+            "honest photo",
+            "how-to",
+            "listed Design",
+            "product guide",
+            "Volas necklace"
+          ],
+          "metafields": {
+            "nodes": [
+              {
+                "namespace": "custom",
+                "key": "content_system",
+                "value": "volas-product-guides"
+              },
+              {
+                "namespace": "custom",
+                "key": "related_product_id",
+                "value": "gid://shopify/Product/16492634603869"
+              },
+              {
+                "namespace": "custom",
+                "key": "related_product_handle",
+                "value": "vostara-solar-system-pendant-necklace"
+              },
+              {
+                "namespace": "custom",
+                "key": "article_slot",
+                "value": "9"
+              },
+              {
+                "namespace": "custom",
+                "key": "primary_keyword",
+                "value": "choose planet pendant design"
+              },
+              {
+                "namespace": "custom",
+                "key": "batch_id",
+                "value": "FULL-012"
+              }
+            ]
+          }
+        },
+        {
+          "id": "gid://shopify/Article/1010602541405",
+          "title": "Astronomy Gift Wording on the Necklace",
+          "handle": "solar-system-necklace-gift-wording",
+          "tags": [
+            "accessories",
+            "astronomy necklace listing",
+            "buying guide",
+            "Design option",
+            "gift wording",
+            "glass globe",
+            "honest listing",
+            "product guide",
+            "space fans pendant",
+            "Volas necklace"
+          ],
+          "metafields": {
+            "nodes": [
+              {
+                "namespace": "custom",
+                "key": "content_system",
+                "value": "volas-product-guides"
+              },
+              {
+                "namespace": "custom",
+                "key": "related_product_id",
+                "value": "gid://shopify/Product/16492634603869"
+              },
+              {
+                "namespace": "custom",
+                "key": "related_product_handle",
+                "value": "vostara-solar-system-pendant-necklace"
+              },
+              {
+                "namespace": "custom",
+                "key": "article_slot",
+                "value": "10"
+              },
+              {
+                "namespace": "custom",
+                "key": "primary_keyword",
+                "value": "astronomy gift planet necklace"
+              },
+              {
+                "namespace": "custom",
+                "key": "batch_id",
+                "value": "FULL-012"
+              }
+            ]
+          }
+        },
+        {
+          "id": "gid://shopify/Article/1010602574173",
+          "title": "What the Silicone Ice Mould Listing Says",
+          "handle": "what-silicone-ice-mold-listing-says",
+          "tags": [
+            "BPA-free listing",
+            "buying guide",
+            "chilled drinks",
+            "compact ice maker",
+            "cylindrical ice tray",
+            "default variant",
+            "listed silicone",
+            "product guide",
+            "silicone ice mould",
+            "Volas ice mould"
+          ],
+          "metafields": {
+            "nodes": [
+              {
+                "namespace": "custom",
+                "key": "content_system",
+                "value": "volas-product-guides"
+              },
+              {
+                "namespace": "custom",
+                "key": "related_product_id",
+                "value": "gid://shopify/Product/16492634767709"
+              },
+              {
+                "namespace": "custom",
+                "key": "related_product_handle",
+                "value": "vostara-silicone-ice-cube-mold"
+              },
+              {
+                "namespace": "custom",
+                "key": "article_slot",
+                "value": "1"
+              },
+              {
+                "namespace": "custom",
+                "key": "primary_keyword",
+                "value": "silicone ice cube mold"
+              },
+              {
+                "namespace": "custom",
+                "key": "batch_id",
+                "value": "FULL-012"
+              }
+            ]
+          }
+        },
+        {
+          "id": "gid://shopify/Article/1010602606941",
+          "title": "What the Ice Mould Photo Shows",
+          "handle": "what-silicone-ice-mold-photos-show",
+          "tags": [
+            "buying visual",
+            "default variant",
+            "honest photo",
+            "ice mould photo",
+            "inner compartments",
+            "mint cylinder",
+            "product guide",
+            "silicone",
+            "Volas ice mould",
+            "what the mould looks like"
+          ],
+          "metafields": {
+            "nodes": [
+              {
+                "namespace": "custom",
+                "key": "content_system",
+                "value": "volas-product-guides"
+              },
+              {
+                "namespace": "custom",
+                "key": "related_product_id",
+                "value": "gid://shopify/Product/16492634767709"
+              },
+              {
+                "namespace": "custom",
+                "key": "related_product_handle",
+                "value": "vostara-silicone-ice-cube-mold"
+              },
+              {
+                "namespace": "custom",
+                "key": "article_slot",
+                "value": "2"
+              },
+              {
+                "namespace": "custom",
+                "key": "primary_keyword",
+                "value": "ice cube mold product photo"
+              },
+              {
+                "namespace": "custom",
+                "key": "batch_id",
+                "value": "FULL-012"
+              }
+            ]
+          }
+        },
+        {
+          "id": "gid://shopify/Article/1010602639709",
+          "title": "Flexible Silicone on the Ice Mould",
+          "handle": "silicone-ice-mold-flexible-silicone",
+          "tags": [
+            "buying guide",
+            "default variant",
+            "flexible ice mould",
+            "honest listing",
+            "how-to",
+            "listed silicone",
+            "mint mould",
+            "product guide",
+            "quick release ice tray",
+            "Volas ice mould"
+          ],
+          "metafields": {
+            "nodes": [
+              {
+                "namespace": "custom",
+                "key": "content_system",
+                "value": "volas-product-guides"
+              },
+              {
+                "namespace": "custom",
+                "key": "related_product_id",
+                "value": "gid://shopify/Product/16492634767709"
+              },
+              {
+                "namespace": "custom",
+                "key": "related_product_handle",
+                "value": "vostara-silicone-ice-cube-mold"
+              },
+              {
+                "namespace": "custom",
+                "key": "article_slot",
+                "value": "3"
+              },
+              {
+                "namespace": "custom",
+                "key": "primary_keyword",
+                "value": "flexible silicone ice mould"
+              },
+              {
+                "namespace": "custom",
+                "key": "batch_id",
+                "value": "FULL-012"
+              }
+            ]
+          }
+        },
+        {
+          "id": "gid://shopify/Article/1010602672477",
+          "title": "Food-Safe BPA-Free Wording on the Mould",
+          "handle": "silicone-ice-mold-bpa-free-wording",
+          "tags": [
+            "BPA-free ice mould",
+            "buying guide",
+            "default variant",
+            "food-safe silicone mould",
+            "honest listing",
+            "kitchen",
+            "listed safety",
+            "product guide",
+            "silicone",
+            "Volas ice mould"
+          ],
+          "metafields": {
+            "nodes": [
+              {
+                "namespace": "custom",
+                "key": "content_system",
+                "value": "volas-product-guides"
+              },
+              {
+                "namespace": "custom",
+                "key": "related_product_id",
+                "value": "gid://shopify/Product/16492634767709"
+              },
+              {
+                "namespace": "custom",
+                "key": "related_product_handle",
+                "value": "vostara-silicone-ice-cube-mold"
+              },
+              {
+                "namespace": "custom",
+                "key": "article_slot",
+                "value": "4"
+              },
+              {
+                "namespace": "custom",
+                "key": "primary_keyword",
+                "value": "BPA free silicone ice mould"
+              },
+              {
+                "namespace": "custom",
+                "key": "batch_id",
+                "value": "FULL-012"
+              }
+            ]
+          }
+        },
+        {
+          "id": "gid://shopify/Article/1010602705245",
+          "title": "Compact Cylindrical Design on the Ice Mould",
+          "handle": "silicone-ice-mold-cylindrical-design",
+          "tags": [
+            "buying guide",
+            "compact ice tray",
+            "cylindrical ice mould",
+            "default variant",
+            "freezer storage",
+            "honest listing",
+            "listed shape",
+            "product guide",
+            "silicone",
+            "Volas ice mould"
+          ],
+          "metafields": {
+            "nodes": [
+              {
+                "namespace": "custom",
+                "key": "content_system",
+                "value": "volas-product-guides"
+              },
+              {
+                "namespace": "custom",
+                "key": "related_product_id",
+                "value": "gid://shopify/Product/16492634767709"
+              },
+              {
+                "namespace": "custom",
+                "key": "related_product_handle",
+                "value": "vostara-silicone-ice-cube-mold"
+              },
+              {
+                "namespace": "custom",
+                "key": "article_slot",
+                "value": "5"
+              },
+              {
+                "namespace": "custom",
+                "key": "primary_keyword",
+                "value": "compact cylindrical ice mold"
+              },
+              {
+                "namespace": "custom",
+                "key": "batch_id",
+                "value": "FULL-012"
+              }
+            ]
+          }
+        },
+        {
+          "id": "gid://shopify/Article/1010602770781",
+          "title": "Drinks and Cocktails Wording on the Mould",
+          "handle": "silicone-ice-mold-drinks-and-cocktails",
+          "tags": [
+            "buying guide",
+            "chilled drinks",
+            "cocktail ice listing",
+            "default variant",
+            "drinks ice mould",
+            "honest listing",
+            "listed uses",
+            "product guide",
+            "silicone",
+            "Volas ice mould"
+          ],
+          "metafields": {
+            "nodes": [
+              {
+                "namespace": "custom",
+                "key": "content_system",
+                "value": "volas-product-guides"
+              },
+              {
+                "namespace": "custom",
+                "key": "related_product_id",
+                "value": "gid://shopify/Product/16492634767709"
+              },
+              {
+                "namespace": "custom",
+                "key": "related_product_handle",
+                "value": "vostara-silicone-ice-cube-mold"
+              },
+              {
+                "namespace": "custom",
+                "key": "article_slot",
+                "value": "6"
+              },
+              {
+                "namespace": "custom",
+                "key": "primary_keyword",
+                "value": "ice mould for drinks"
+              },
+              {
+                "namespace": "custom",
+                "key": "batch_id",
+                "value": "FULL-012"
+              }
+            ]
+          }
+        },
+        {
+          "id": "gid://shopify/Article/1010602803549",
+          "title": "Who the Silicone Ice Mould Is For",
+          "handle": "who-the-silicone-ice-mold-is-for",
+          "tags": [
+            "BPA-free listing",
+            "buying guide",
+            "cylindrical",
+            "default variant",
+            "freezer",
+            "honest listing",
+            "product guide",
+            "silicone",
+            "Volas ice mould",
+            "who needs an ice mould"
+          ],
+          "metafields": {
+            "nodes": [
+              {
+                "namespace": "custom",
+                "key": "content_system",
+                "value": "volas-product-guides"
+              },
+              {
+                "namespace": "custom",
+                "key": "related_product_id",
+                "value": "gid://shopify/Product/16492634767709"
+              },
+              {
+                "namespace": "custom",
+                "key": "related_product_handle",
+                "value": "vostara-silicone-ice-cube-mold"
+              },
+              {
+                "namespace": "custom",
+                "key": "article_slot",
+                "value": "7"
+              },
+              {
+                "namespace": "custom",
+                "key": "primary_keyword",
+                "value": "who a silicone ice mould is for"
+              },
+              {
+                "namespace": "custom",
+                "key": "batch_id",
+                "value": "FULL-012"
+              }
+            ]
+          }
+        },
+        {
+          "id": "gid://shopify/Article/1010602869085",
+          "title": "What the Ice Mould Listing Does Not Specify",
+          "handle": "what-silicone-ice-mold-listing-omits",
+          "tags": [
+            "BPA-free listing",
+            "buying checklist",
+            "cylindrical",
+            "default variant",
+            "honest listing",
+            "ice mould specifications",
+            "missing cube count",
+            "product guide",
+            "silicone",
+            "Volas ice mould"
+          ],
+          "metafields": {
+            "nodes": [
+              {
+                "namespace": "custom",
+                "key": "content_system",
+                "value": "volas-product-guides"
+              },
+              {
+                "namespace": "custom",
+                "key": "related_product_id",
+                "value": "gid://shopify/Product/16492634767709"
+              },
+              {
+                "namespace": "custom",
+                "key": "related_product_handle",
+                "value": "vostara-silicone-ice-cube-mold"
+              },
+              {
+                "namespace": "custom",
+                "key": "article_slot",
+                "value": "8"
+              },
+              {
+                "namespace": "custom",
+                "key": "primary_keyword",
+                "value": "silicone ice mould specifications"
+              },
+              {
+                "namespace": "custom",
+                "key": "batch_id",
+                "value": "FULL-012"
+              }
+            ]
+          }
+        },
+        {
+          "id": "gid://shopify/Article/1010602934621",
+          "title": "How to Use the Volas Ice Mould",
+          "handle": "how-to-use-silicone-ice-mold",
+          "tags": [
+            "buying guide",
+            "cylindrical",
+            "default variant",
+            "fill silicone ice tray",
+            "flexible silicone",
+            "freezer",
+            "how to use ice mould",
+            "how-to",
+            "product guide",
+            "Volas ice mould"
+          ],
+          "metafields": {
+            "nodes": [
+              {
+                "namespace": "custom",
+                "key": "content_system",
+                "value": "volas-product-guides"
+              },
+              {
+                "namespace": "custom",
+                "key": "related_product_id",
+                "value": "gid://shopify/Product/16492634767709"
+              },
+              {
+                "namespace": "custom",
+                "key": "related_product_handle",
+                "value": "vostara-silicone-ice-cube-mold"
+              },
+              {
+                "namespace": "custom",
+                "key": "article_slot",
+                "value": "9"
+              },
+              {
+                "namespace": "custom",
+                "key": "primary_keyword",
+                "value": "how to use a silicone ice mould"
+              },
+              {
+                "namespace": "custom",
+                "key": "batch_id",
+                "value": "FULL-012"
+              }
+            ]
+          }
+        },
+        {
+          "id": "gid://shopify/Article/1010602967389",
+          "title": "Generous Capacity Wording on the Ice Mould",
+          "handle": "silicone-ice-mold-generous-capacity",
+          "tags": [
+            "buying guide",
+            "cylindrical",
+            "default variant",
+            "generous ice mould",
+            "honest listing",
+            "listed capacity",
+            "multiple ice cubes listing",
+            "product guide",
+            "silicone",
+            "Volas ice mould"
+          ],
+          "metafields": {
+            "nodes": [
+              {
+                "namespace": "custom",
+                "key": "content_system",
+                "value": "volas-product-guides"
+              },
+              {
+                "namespace": "custom",
+                "key": "related_product_id",
+                "value": "gid://shopify/Product/16492634767709"
+              },
+              {
+                "namespace": "custom",
+                "key": "related_product_handle",
+                "value": "vostara-silicone-ice-cube-mold"
+              },
+              {
+                "namespace": "custom",
+                "key": "article_slot",
+                "value": "10"
+              },
+              {
+                "namespace": "custom",
+                "key": "primary_keyword",
+                "value": "large capacity ice mould"
+              },
+              {
+                "namespace": "custom",
+                "key": "batch_id",
+                "value": "FULL-012"
+              }
+            ]
+          }
+        },
+        {
+          "id": "gid://shopify/Article/1010603000157",
+          "title": "What the Wireless Straightening Comb Listing Says",
+          "handle": "what-wireless-straightening-comb-listing-says",
+          "tags": [
+            "3 heat settings",
+            "buying guide",
+            "ceramic heating listing",
+            "Color option",
+            "cordless heated brush",
+            "listed LCD",
+            "negative ion listing",
+            "product guide",
+            "Volas hair comb",
+            "wireless straightening comb"
+          ],
+          "metafields": {
+            "nodes": [
+              {
+                "namespace": "custom",
+                "key": "content_system",
+                "value": "volas-product-guides"
+              },
+              {
+                "namespace": "custom",
+                "key": "related_product_id",
+                "value": "gid://shopify/Product/16492634964317"
+              },
+              {
+                "namespace": "custom",
+                "key": "related_product_handle",
+                "value": "vostara-wireless-hair-straightening-comb-with-negative-ion-technology-1"
+              },
+              {
+                "namespace": "custom",
+                "key": "article_slot",
+                "value": "1"
+              },
+              {
+                "namespace": "custom",
+                "key": "primary_keyword",
+                "value": "wireless hair straightening comb"
+              },
+              {
+                "namespace": "custom",
+                "key": "batch_id",
+                "value": "FULL-012"
+              }
+            ]
+          }
+        },
+        {
+          "id": "gid://shopify/Article/1010603032925",
+          "title": "What the Straightening Comb Photo Shows",
+          "handle": "what-wireless-straightening-comb-photos-show",
+          "tags": [
+            "black heated brush",
+            "buying visual",
+            "Color Black",
+            "comb photo",
+            "cordless",
+            "honest photo",
+            "LCD display",
+            "product guide",
+            "Volas hair comb",
+            "what the heated brush looks like"
+          ],
+          "metafields": {
+            "nodes": [
+              {
+                "namespace": "custom",
+                "key": "content_system",
+                "value": "volas-product-guides"
+              },
+              {
+                "namespace": "custom",
+                "key": "related_product_id",
+                "value": "gid://shopify/Product/16492634964317"
+              },
+              {
+                "namespace": "custom",
+                "key": "related_product_handle",
+                "value": "vostara-wireless-hair-straightening-comb-with-negative-ion-technology-1"
+              },
+              {
+                "namespace": "custom",
+                "key": "article_slot",
+                "value": "2"
+              },
+              {
+                "namespace": "custom",
+                "key": "primary_keyword",
+                "value": "heated brush product photo"
+              },
+              {
+                "namespace": "custom",
+                "key": "batch_id",
+                "value": "FULL-012"
+              }
+            ]
+          }
+        },
+        {
+          "id": "gid://shopify/Article/1010603065693",
+          "title": "Black and White Colour Options on the Comb",
+          "handle": "wireless-straightening-comb-color-options",
+          "tags": [
+            "Black White heated brush",
+            "buying guide",
+            "comb Color options",
+            "cordless",
+            "honest photo",
+            "LCD",
+            "listed Color",
+            "product guide",
+            "Volas hair comb",
+            "wireless"
+          ],
+          "metafields": {
+            "nodes": [
+              {
+                "namespace": "custom",
+                "key": "content_system",
+                "value": "volas-product-guides"
+              },
+              {
+                "namespace": "custom",
+                "key": "related_product_id",
+                "value": "gid://shopify/Product/16492634964317"
+              },
+              {
+                "namespace": "custom",
+                "key": "related_product_handle",
+                "value": "vostara-wireless-hair-straightening-comb-with-negative-ion-technology-1"
+              },
+              {
+                "namespace": "custom",
+                "key": "article_slot",
+                "value": "3"
+              },
+              {
+                "namespace": "custom",
+                "key": "primary_keyword",
+                "value": "straightening comb colour options"
+              },
+              {
+                "namespace": "custom",
+                "key": "batch_id",
+                "value": "FULL-012"
+              }
+            ]
+          }
+        },
+        {
+          "id": "gid://shopify/Article/1010603098461",
+          "title": "Cordless Rechargeable Use on the Comb",
+          "handle": "cordless-rechargeable-straightening-comb",
+          "tags": [
+            "buying guide",
+            "Color option",
+            "cordless hair comb",
+            "honest listing",
+            "LCD",
+            "listed cordless",
+            "product guide",
+            "rechargeable heated brush",
+            "Volas hair comb",
+            "wireless"
+          ],
+          "metafields": {
+            "nodes": [
+              {
+                "namespace": "custom",
+                "key": "content_system",
+                "value": "volas-product-guides"
+              },
+              {
+                "namespace": "custom",
+                "key": "related_product_id",
+                "value": "gid://shopify/Product/16492634964317"
+              },
+              {
+                "namespace": "custom",
+                "key": "related_product_handle",
+                "value": "vostara-wireless-hair-straightening-comb-with-negative-ion-technology-1"
+              },
+              {
+                "namespace": "custom",
+                "key": "article_slot",
+                "value": "4"
+              },
+              {
+                "namespace": "custom",
+                "key": "primary_keyword",
+                "value": "cordless rechargeable hair comb"
+              },
+              {
+                "namespace": "custom",
+                "key": "batch_id",
+                "value": "FULL-012"
+              }
+            ]
+          }
+        },
+        {
+          "id": "gid://shopify/Article/1010603131229",
+          "title": "Ceramic Heating Wording on the Comb",
+          "handle": "straightening-comb-ceramic-heating-wording",
+          "tags": [
+            "buying guide",
+            "ceramic heated comb",
+            "Color option",
+            "cordless",
+            "honest listing",
+            "listed ceramic",
+            "not a result",
+            "product guide",
+            "smooth results listing",
+            "Volas hair comb"
+          ],
+          "metafields": {
+            "nodes": [
+              {
+                "namespace": "custom",
+                "key": "content_system",
+                "value": "volas-product-guides"
+              },
+              {
+                "namespace": "custom",
+                "key": "related_product_id",
+                "value": "gid://shopify/Product/16492634964317"
+              },
+              {
+                "namespace": "custom",
+                "key": "related_product_handle",
+                "value": "vostara-wireless-hair-straightening-comb-with-negative-ion-technology-1"
+              },
+              {
+                "namespace": "custom",
+                "key": "article_slot",
+                "value": "5"
+              },
+              {
+                "namespace": "custom",
+                "key": "primary_keyword",
+                "value": "ceramic heated straightening comb"
+              },
+              {
+                "namespace": "custom",
+                "key": "batch_id",
+                "value": "FULL-012"
+              }
+            ]
+          }
+        },
+        {
+          "id": "gid://shopify/Article/1010603163997",
+          "title": "Negative Ion and Frizz Wording on the Comb",
+          "handle": "straightening-comb-negative-ion-wording",
+          "tags": [
+            "buying guide",
+            "Color option",
+            "cordless",
+            "honest listing",
+            "listed ions",
+            "negative ion comb listing",
+            "not a result",
+            "product guide",
+            "tame frizz wording",
+            "Volas hair comb"
+          ],
+          "metafields": {
+            "nodes": [
+              {
+                "namespace": "custom",
+                "key": "content_system",
+                "value": "volas-product-guides"
+              },
+              {
+                "namespace": "custom",
+                "key": "related_product_id",
+                "value": "gid://shopify/Product/16492634964317"
+              },
+              {
+                "namespace": "custom",
+                "key": "related_product_handle",
+                "value": "vostara-wireless-hair-straightening-comb-with-negative-ion-technology-1"
+              },
+              {
+                "namespace": "custom",
+                "key": "article_slot",
+                "value": "6"
+              },
+              {
+                "namespace": "custom",
+                "key": "primary_keyword",
+                "value": "negative ion straightening comb"
+              },
+              {
+                "namespace": "custom",
+                "key": "batch_id",
+                "value": "FULL-012"
+              }
+            ]
+          }
+        },
+        {
+          "id": "gid://shopify/Article/1010603196765",
+          "title": "Three Heat Settings and the LCD",
+          "handle": "straightening-comb-three-heat-settings",
+          "tags": [
+            "3 heat settings comb",
+            "buying guide",
+            "Color option",
+            "cordless",
+            "honest listing",
+            "how-to",
+            "LCD heated brush",
+            "listed LCD",
+            "product guide",
+            "Volas hair comb"
+          ],
+          "metafields": {
+            "nodes": [
+              {
+                "namespace": "custom",
+                "key": "content_system",
+                "value": "volas-product-guides"
+              },
+              {
+                "namespace": "custom",
+                "key": "related_product_id",
+                "value": "gid://shopify/Product/16492634964317"
+              },
+              {
+                "namespace": "custom",
+                "key": "related_product_handle",
+                "value": "vostara-wireless-hair-straightening-comb-with-negative-ion-technology-1"
+              },
+              {
+                "namespace": "custom",
+                "key": "article_slot",
+                "value": "7"
+              },
+              {
+                "namespace": "custom",
+                "key": "primary_keyword",
+                "value": "3 heat settings hair comb"
+              },
+              {
+                "namespace": "custom",
+                "key": "batch_id",
+                "value": "FULL-012"
+              }
+            ]
+          }
+        },
+        {
+          "id": "gid://shopify/Article/1010603262301",
+          "title": "Straightening and Curling Wording on the Comb",
+          "handle": "straightening-comb-straighten-and-curl",
+          "tags": [
+            "buying guide",
+            "ceramic listing",
+            "Color option",
+            "cordless",
+            "heated styling brush",
+            "honest listing",
+            "listed uses",
+            "product guide",
+            "straighten and curl comb",
+            "Volas hair comb"
+          ],
+          "metafields": {
+            "nodes": [
+              {
+                "namespace": "custom",
+                "key": "content_system",
+                "value": "volas-product-guides"
+              },
+              {
+                "namespace": "custom",
+                "key": "related_product_id",
+                "value": "gid://shopify/Product/16492634964317"
+              },
+              {
+                "namespace": "custom",
+                "key": "related_product_handle",
+                "value": "vostara-wireless-hair-straightening-comb-with-negative-ion-technology-1"
+              },
+              {
+                "namespace": "custom",
+                "key": "article_slot",
+                "value": "8"
+              },
+              {
+                "namespace": "custom",
+                "key": "primary_keyword",
+                "value": "straightening and curling comb"
+              },
+              {
+                "namespace": "custom",
+                "key": "batch_id",
+                "value": "FULL-012"
+              }
+            ]
+          }
+        },
+        {
+          "id": "gid://shopify/Article/1010603327837",
+          "title": "Who the Wireless Comb Is For",
+          "handle": "who-the-wireless-straightening-comb-is-for",
+          "tags": [
+            "3 heat settings",
+            "buying guide",
+            "Color option",
+            "cordless",
+            "honest listing",
+            "LCD",
+            "product guide",
+            "rechargeable",
+            "Volas hair comb",
+            "who needs a heated comb"
+          ],
+          "metafields": {
+            "nodes": [
+              {
+                "namespace": "custom",
+                "key": "content_system",
+                "value": "volas-product-guides"
+              },
+              {
+                "namespace": "custom",
+                "key": "related_product_id",
+                "value": "gid://shopify/Product/16492634964317"
+              },
+              {
+                "namespace": "custom",
+                "key": "related_product_handle",
+                "value": "vostara-wireless-hair-straightening-comb-with-negative-ion-technology-1"
+              },
+              {
+                "namespace": "custom",
+                "key": "article_slot",
+                "value": "9"
+              },
+              {
+                "namespace": "custom",
+                "key": "primary_keyword",
+                "value": "who a cordless heated comb is for"
+              },
+              {
+                "namespace": "custom",
+                "key": "batch_id",
+                "value": "FULL-012"
+              }
+            ]
+          }
+        },
+        {
+          "id": "gid://shopify/Article/1010603393373",
+          "title": "How to Use the Volas Straightening Comb",
+          "handle": "how-to-use-wireless-straightening-comb",
+          "tags": [
+            "3 heat settings",
+            "buying guide",
+            "Color option",
+            "how to use heated comb",
+            "how-to",
+            "LCD",
+            "product guide",
+            "rechargeable",
+            "use cordless straightening brush",
+            "Volas hair comb"
+          ],
+          "metafields": {
+            "nodes": [
+              {
+                "namespace": "custom",
+                "key": "content_system",
+                "value": "volas-product-guides"
+              },
+              {
+                "namespace": "custom",
+                "key": "related_product_id",
+                "value": "gid://shopify/Product/16492634964317"
+              },
+              {
+                "namespace": "custom",
+                "key": "related_product_handle",
+                "value": "vostara-wireless-hair-straightening-comb-with-negative-ion-technology-1"
+              },
+              {
+                "namespace": "custom",
+                "key": "article_slot",
+                "value": "10"
+              },
+              {
+                "namespace": "custom",
+                "key": "primary_keyword",
+                "value": "how to use a cordless heated comb"
+              },
+              {
+                "namespace": "custom",
+                "key": "batch_id",
+                "value": "FULL-012"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,1219 @@
+{
+  "p1": {
+    "id": "gid://shopify/Product/16492634308957",
+    "title": "Volas pet Carrier Backpack for Small Dogs",
+    "handle": "pet-carrier-backpack-for-small-dogps",
+    "status": "ACTIVE",
+    "publishedAt": "2026-09-02T13:08:42Z",
+    "onlineStoreUrl": "https://www.volas.net/products/pet-carrier-backpack-for-small-dogps",
+    "vendor": "Sollora",
+    "productType": "",
+    "tags": [],
+    "description": "Cozy & Secure Pet-Fit Design Airy Mesh Panels for Better Ventilation Padded Adjustable Shoulder Straps Strong Yet Lightweight Build Great for Walks, Trips & Everyday Adventures",
+    "descriptionHtml": "<h3><span> Cozy &amp; Secure Pet-Fit Design</span></h3>\n<h3><span>Airy Mesh Panels for Better Ventilation</span></h3>\n<h3><span>Padded Adjustable Shoulder Straps</span></h3>\n<h3><span>Strong Yet Lightweight Build</span></h3>\n<h3><span>Great for Walks, Trips &amp; Everyday Adventures</span></h3>",
+    "options": [
+      {
+        "name": "Title",
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "collections": {
+      "nodes": [
+        {
+          "title": "Pets",
+          "handle": "pets"
+        }
+      ]
+    },
+    "variants": {
+      "nodes": [
+        {
+          "title": "Default Title",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Title",
+              "value": "Default Title"
+            }
+          ]
+        }
+      ]
+    },
+    "metafields": {
+      "nodes": [
+        {
+          "namespace": "shopify",
+          "key": "material",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1886387831133\",\"gid://shopify/Metaobject/1886387994973\",\"gid://shopify/Metaobject/1702398853469\"]"
+        },
+        {
+          "namespace": "mc-facebook",
+          "key": "google_product_category",
+          "type": "string",
+          "value": "6251"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "data",
+          "type": "json",
+          "value": "{\"reviews\":[],\"hasPre\":false,\"hasNext\":false,\"reviewSummary\":{\"id\":\"z9MWzhOJzgExfnaPoNVO\",\"shopId\":\"a7r3ctOx65BF4bo09V9f\",\"productId\":16492634308957,\"createdAt\":\"2026-09-02T13:08:44.503Z\",\"five_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"four_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"three_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"two_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"one_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0}}}"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "review_avg",
+          "type": "single_line_text_field",
+          "value": "0.0"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "review_count",
+          "type": "number_integer",
+          "value": "0"
+        },
+        {
+          "namespace": "reviews",
+          "key": "rating_count",
+          "type": "number_integer",
+          "value": "0"
+        },
+        {
+          "namespace": "custom",
+          "key": "landing_images",
+          "type": "list.file_reference",
+          "value": "[\"gid://shopify/MediaImage/77028964139357\",\"gid://shopify/MediaImage/77028964303197\",\"gid://shopify/MediaImage/77028964270429\",\"gid://shopify/MediaImage/77028964237661\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "animal-type",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1894485393757\"]"
+        }
+      ]
+    },
+    "featuredMedia": {
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0054_Vostara_pet_Carrier_Backpack_for_Small_Dogs.jpg?v=1788432253",
+        "altText": "",
+        "width": 1080,
+        "height": 1080
+      }
+    },
+    "media": {
+      "nodes": [
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0054_Vostara_pet_Carrier_Backpack_for_Small_Dogs.jpg?v=1788432253",
+            "altText": "",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_-_Copy_0028_Vostara_pet_Carrier_Backpack_for_Small_Dogs.jpg?v=1788354525",
+            "altText": "",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/pppp.webp?v=1788354524",
+            "altText": "",
+            "width": 800,
+            "height": 800
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/p.webp?v=1788354525",
+            "altText": "",
+            "width": 800,
+            "height": 800
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/41fd486e-09e1-4395-8b9a-e53024b112a8_040d5818-c234-4523-a16f-248e18ce5783.webp?v=1788354525",
+            "altText": "",
+            "width": 800,
+            "height": 800
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/268c184e-21fd-4c58-a499-616354ba6965_961255f2-4efa-4aac-8148-b0accc211efc.webp?v=1788354525",
+            "altText": "",
+            "width": 800,
+            "height": 800
+          }
+        }
+      ]
+    }
+  },
+  "p2": {
+    "id": "gid://shopify/Product/16492634440029",
+    "title": "Volas Round Fluffy Plush Pet Bed",
+    "handle": "vostara-round-fluffy-plush-pet-bed",
+    "status": "ACTIVE",
+    "publishedAt": "2026-09-02T13:08:43Z",
+    "onlineStoreUrl": "https://www.volas.net/products/vostara-round-fluffy-plush-pet-bed",
+    "vendor": "Sollora",
+    "productType": "",
+    "tags": [],
+    "description": "Ultra-Soft Plush Surface for Cozy Rest Round Nesting Shape for Comfortable Sleeping Non-Slip Bottom for Better Stability Available in Various Sizes & Colors Ideal for Cats & Small Dogs",
+    "descriptionHtml": "<div class=\"qMYqUG_convSearchResultHighlightRoot\">\n<div class=\"\">\n<section class=\"text-token-text-primary w-full focus:outline-none has-data-writing-block:pointer-events-none [&amp;:has([data-writing-block])&gt;*]:pointer-events-auto R6Vx5W_threadScrollVars scroll-mb-[calc(var(--scroll-root-safe-area-inset-bottom,0px)+var(--thread-response-height))] scroll-mt-[calc(var(--header-height)+min(200px,max(70px,20svh)))]\" dir=\"auto\">\n<div class=\"text-base my-auto mx-auto pb-10 [--thread-content-margin:var(--thread-content-margin-xs,calc(var(--spacing)*4))] @w-sm/main:[--thread-content-margin:var(--thread-content-margin-sm,calc(var(--spacing)*6))] @w-lg/main:[--thread-content-margin:var(--thread-content-margin-lg,calc(var(--spacing)*16))] px-(--thread-content-margin)\">\n<div class=\"[--thread-content-max-width:40rem] @w-lg/main:[--thread-content-max-width:48rem] mx-auto max-w-(--thread-content-max-width) flex-1 group/turn-messages focus-visible:outline-hidden relative flex w-full min-w-0 flex-col agent-turn\">\n<div class=\"flex max-w-full flex-col gap-4 grow\">\n<div dir=\"auto\" class=\"min-h-8 text-message relative flex w-full flex-col items-end gap-2 text-start break-words whitespace-normal outline-none keyboard-focused:focus-ring [.text-message+&amp;]:mt-1\" tabindex=\"0\">\n<div class=\"flex w-full flex-col gap-1 empty:hidden\">\n<div class=\"markdown prose dark:prose-invert wrap-break-word w-full light markdown-new-styling\">\n<ul>\n<li>\n<strong>Ultra-Soft Plush Surface for Cozy Rest</strong><span class=\"PDq2pG_selectionAnchor\"></span>\n</li>\n<li><strong>Round Nesting Shape for Comfortable Sleeping</strong></li>\n<li><strong>Non-Slip Bottom for Better Stability</strong></li>\n<li><strong>Available in Various Sizes &amp; Colors</strong></li>\n<li>\n<strong>Ideal for Cats &amp; Small Dogs</strong><br>\n</li>\n</ul>\n</div>\n</div>\n</div>\n</div>\n<div class=\"mt-3 w-full empty:hidden\">\n<div class=\"text-center\"><br></div>\n</div>\n</div>\n</div>\n</section>\n</div>\n</div>",
+    "options": [
+      {
+        "name": "Color",
+        "values": [
+          "Gray",
+          "Brown",
+          "Beige",
+          "Green"
+        ]
+      }
+    ],
+    "collections": {
+      "nodes": [
+        {
+          "title": "Pets",
+          "handle": "pets"
+        }
+      ]
+    },
+    "variants": {
+      "nodes": [
+        {
+          "title": "Gray",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Color",
+              "value": "Gray"
+            }
+          ]
+        },
+        {
+          "title": "Brown",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Color",
+              "value": "Brown"
+            }
+          ]
+        },
+        {
+          "title": "Beige",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Color",
+              "value": "Beige"
+            }
+          ]
+        },
+        {
+          "title": "Green",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Color",
+              "value": "Green"
+            }
+          ]
+        }
+      ]
+    },
+    "metafields": {
+      "nodes": [
+        {
+          "namespace": "shopify",
+          "key": "material",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1886387962205\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "color-pattern",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1702398886237\",\"gid://shopify/Metaobject/1863532216669\",\"gid://shopify/Metaobject/1886386880861\",\"gid://shopify/Metaobject/1886387077469\"]"
+        },
+        {
+          "namespace": "mc-facebook",
+          "key": "google_product_category",
+          "type": "string",
+          "value": "2"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "data",
+          "type": "json",
+          "value": "{\"reviews\":[],\"hasPre\":false,\"hasNext\":false,\"reviewSummary\":{\"id\":\"mxVAqcOEXe2q3ilmezoP\",\"shopId\":\"a7r3ctOx65BF4bo09V9f\",\"productId\":16492634440029,\"createdAt\":\"2026-09-02T13:08:46.210Z\",\"five_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"four_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"three_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"two_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"one_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0}}}"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "review_avg",
+          "type": "single_line_text_field",
+          "value": "0.0"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "review_count",
+          "type": "number_integer",
+          "value": "0"
+        },
+        {
+          "namespace": "reviews",
+          "key": "rating_count",
+          "type": "number_integer",
+          "value": "0"
+        },
+        {
+          "namespace": "custom",
+          "key": "landing_images",
+          "type": "list.file_reference",
+          "value": "[\"gid://shopify/MediaImage/77027181920605\",\"gid://shopify/MediaImage/77027181855069\",\"gid://shopify/MediaImage/77027181953373\",\"gid://shopify/MediaImage/77027181887837\"]"
+        }
+      ]
+    },
+    "featuredMedia": {
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0042_Vostara_Round_Fluffy_Plush_Pet_Bed.jpg?v=1788432185",
+        "altText": "",
+        "width": 1080,
+        "height": 1080
+      }
+    },
+    "media": {
+      "nodes": [
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0042_Vostara_Round_Fluffy_Plush_Pet_Bed.jpg?v=1788432185",
+            "altText": "",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_-_Copy_0029_Vostara_Round_Fluffy_Plush_Pet_Bed.jpg?v=1788354527",
+            "altText": "",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/0b6c0e55-8210-4efa-9b66-497eefb795f1_55ea204f-0217-4e8a-b820-0f9a45f9c430.webp?v=1788354528",
+            "altText": "",
+            "width": 1200,
+            "height": 1200
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/353a9396-f951-43b5-a45b-af3a4579bd2f_95ab1db0-b547-4b16-9de4-bb62f3e3430d.webp?v=1788354527",
+            "altText": "",
+            "width": 1200,
+            "height": 1200
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/721a3ca3-c272-4d3f-b4a6-a185dff8ce6b_143d7b64-5a64-44a9-9866-c69430b2dede.webp?v=1788354527",
+            "altText": "",
+            "width": 1200,
+            "height": 1200
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/f00b1dc4-ada1-4332-9d09-f012e2f84c26_d32b9fbe-04b0-41ea-af3e-b578eec82531.webp?v=1788354527",
+            "altText": "",
+            "width": 1200,
+            "height": 1200
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/eef647a1-dcb1-478b-b3aa-eec248b326ef_a71bf40a-7f0b-40ad-9182-b38021c46426.webp?v=1788354527",
+            "altText": "",
+            "width": 1200,
+            "height": 1200
+          }
+        }
+      ]
+    }
+  },
+  "p3": {
+    "id": "gid://shopify/Product/16492634603869",
+    "title": "Volas Solar System Pendant Necklace",
+    "handle": "vostara-solar-system-pendant-necklace",
+    "status": "ACTIVE",
+    "publishedAt": "2026-09-02T13:08:45Z",
+    "onlineStoreUrl": "https://www.volas.net/products/vostara-solar-system-pendant-necklace",
+    "vendor": "Sollora",
+    "productType": "",
+    "tags": [],
+    "description": "Stunning Galaxy-Inspired Pendan tTransparent Glass Globe with Intricate Details Strong Electroplated Metal Alloy Setting Lightweight Design for Comfortable Everyday Use A Thoughtful Gift for Astronomy & Space Fans",
+    "descriptionHtml": "<div class=\"relative basis-auto flex-col -mb-(--composer-overlap-px) pb-(--composer-overlap-px) [--composer-overlap-px:28px] grow flex\">\n<div class=\"flex flex-col text-sm\">\n<div class=\"qMYqUG_convSearchResultHighlightRoot\">\n<div class=\"\">\n<section class=\"text-token-text-primary w-full focus:outline-none has-data-writing-block:pointer-events-none [&amp;:has([data-writing-block])&gt;*]:pointer-events-auto R6Vx5W_threadScrollVars scroll-mb-[calc(var(--scroll-root-safe-area-inset-bottom,0px)+var(--thread-response-height))] scroll-mt-[calc(var(--header-height)+min(200px,max(70px,20svh)))]\" dir=\"auto\">\n<div class=\"text-base my-auto mx-auto pb-10 [--thread-content-margin:var(--thread-content-margin-xs,calc(var(--spacing)*4))] @w-sm/main:[--thread-content-margin:var(--thread-content-margin-sm,calc(var(--spacing)*6))] @w-lg/main:[--thread-content-margin:var(--thread-content-margin-lg,calc(var(--spacing)*16))] px-(--thread-content-margin)\">\n<div class=\"[--thread-content-max-width:40rem] @w-lg/main:[--thread-content-max-width:48rem] mx-auto max-w-(--thread-content-max-width) flex-1 group/turn-messages focus-visible:outline-hidden relative flex w-full min-w-0 flex-col agent-turn\">\n<div class=\"flex max-w-full flex-col gap-4 grow\">\n<div dir=\"auto\" class=\"min-h-8 text-message relative flex w-full flex-col items-end gap-2 text-start break-words whitespace-normal outline-none keyboard-focused:focus-ring [.text-message+&amp;]:mt-1\">\n<div class=\"flex w-full flex-col gap-1 empty:hidden\">\n<div class=\"markdown prose dark:prose-invert wrap-break-word w-full light markdown-new-styling\">\n<ul>\n<li>\n<p><strong>Stunning Galaxy-Inspired Pendan</strong></p>\n</li>\n<li>\n<p><strong>t</strong><strong>Transparent Glass Globe with Intricate Details</strong></p>\n</li>\n<li>\n<p><strong>Strong Electroplated Metal Alloy Setting</strong></p>\n</li>\n<li>\n<p><strong>Lightweight Design for Comfortable Everyday Use</strong></p>\n</li>\n<li>\n<p><strong>A Thoughtful Gift for Astronomy &amp; Space Fans</strong><br></p>\n</li>\n</ul>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</section>\n</div>\n</div>\n</div>\n</div>\n<div id=\"thread-bottom-container\" class=\"sticky bottom-0 z-10 group/thread-bottom-container relative isolate w-full basis-auto has-data-has-thread-error:pt-2 has-data-has-thread-error:[box-shadow:var(--sharp-edge-bottom-shadow)] md:border-transparent md:pt-0 dark:border-white/20 md:dark:border-transparent print:hidden content-fade single-line flex flex-col\">\n<div class=\"relative mx-auto h-0\"><br></div>\n<div id=\"thread-bottom\">\n<div class=\"text-base mx-auto [--thread-content-margin:var(--thread-content-margin-xs,calc(var(--spacing)*4))] @w-sm/main:[--thread-content-margin:var(--thread-content-margin-sm,calc(var(--spacing)*6))] @w-lg/main:[--thread-content-margin:var(--thread-content-margin-lg,calc(var(--spacing)*16))] px-(--thread-content-margin)\">\n<div class=\"[--thread-content-max-width:40rem] @w-lg/main:[--thread-content-max-width:48rem] mx-auto max-w-(--thread-content-max-width) flex-1 mb-[var(--thread-component-gap,1rem)]\">\n<div class=\"w-full\">\n<div class=\"pointer-events-auto relative z-1 flex h-(--composer-container-height,100%) max-w-full flex-(--composer-container-flex,1) flex-col\"><form autocomplete=\"off\" class=\"group/composer w-full\">\n<div class=\"hidden\"><br></div>\n</form></div>\n</div>\n</div>\n</div>\n</div>\n</div>",
+    "options": [
+      {
+        "name": "Design",
+        "values": [
+          "Earth",
+          "Moon",
+          "Sun",
+          "Jupiter",
+          "Red Planet",
+          "Orange Planet",
+          "Galaxy",
+          "Saturn",
+          "Blue Planet"
+        ]
+      }
+    ],
+    "collections": {
+      "nodes": [
+        {
+          "title": "accessories",
+          "handle": "accessories"
+        }
+      ]
+    },
+    "variants": {
+      "nodes": [
+        {
+          "title": "Earth",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Design",
+              "value": "Earth"
+            }
+          ]
+        },
+        {
+          "title": "Moon",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Design",
+              "value": "Moon"
+            }
+          ]
+        },
+        {
+          "title": "Sun",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Design",
+              "value": "Sun"
+            }
+          ]
+        },
+        {
+          "title": "Jupiter",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Design",
+              "value": "Jupiter"
+            }
+          ]
+        },
+        {
+          "title": "Red Planet",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Design",
+              "value": "Red Planet"
+            }
+          ]
+        },
+        {
+          "title": "Orange Planet",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Design",
+              "value": "Orange Planet"
+            }
+          ]
+        },
+        {
+          "title": "Galaxy",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Design",
+              "value": "Galaxy"
+            }
+          ]
+        },
+        {
+          "title": "Saturn",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Design",
+              "value": "Saturn"
+            }
+          ]
+        },
+        {
+          "title": "Blue Planet",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Design",
+              "value": "Blue Planet"
+            }
+          ]
+        }
+      ]
+    },
+    "metafields": {
+      "nodes": [
+        {
+          "namespace": "mc-facebook",
+          "key": "google_product_category",
+          "type": "string",
+          "value": "196"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "data",
+          "type": "json",
+          "value": "{\"reviews\":[],\"hasPre\":false,\"hasNext\":false,\"reviewSummary\":{\"id\":\"liOhSbWksDylusZMcqKt\",\"shopId\":\"a7r3ctOx65BF4bo09V9f\",\"productId\":16492634603869,\"createdAt\":\"2026-09-02T13:08:48.070Z\",\"five_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"four_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"three_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"two_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"one_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0}}}"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "review_avg",
+          "type": "single_line_text_field",
+          "value": "0.0"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "review_count",
+          "type": "number_integer",
+          "value": "0"
+        },
+        {
+          "namespace": "reviews",
+          "key": "rating_count",
+          "type": "number_integer",
+          "value": "0"
+        },
+        {
+          "namespace": "custom",
+          "key": "landing_images",
+          "type": "list.file_reference",
+          "value": "[\"gid://shopify/MediaImage/77001037316445\",\"gid://shopify/MediaImage/77001037381981\",\"gid://shopify/MediaImage/77001037447517\",\"gid://shopify/MediaImage/77001037414749\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "color-pattern",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1886387372381\",\"gid://shopify/Metaobject/1886387011933\",\"gid://shopify/Metaobject/1886386946397\",\"gid://shopify/Metaobject/1886387175773\",\"gid://shopify/Metaobject/1886387306845\",\"gid://shopify/Metaobject/1886387044701\",\"gid://shopify/Metaobject/1863532183901\",\"gid://shopify/Metaobject/1886386913629\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "jewelry-type",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1892922720605\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "jewelry-material",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1892922687837\",\"gid://shopify/Metaobject/1892922753373\",\"gid://shopify/Metaobject/1892922786141\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "necklace-design",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1892922655069\"]"
+        }
+      ]
+    },
+    "featuredMedia": {
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0010_Gemini_Generated_Image_r8rnl6r8rnl6r8rn.jpg?v=1788431670",
+        "altText": "",
+        "width": 1080,
+        "height": 1080
+      }
+    },
+    "media": {
+      "nodes": [
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0010_Gemini_Generated_Image_r8rnl6r8rnl6r8rn.jpg?v=1788431670",
+            "altText": "",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_-_Copy_0068_Gemini_Generated_Image_r8rnl6r8rnl6r8rn.jpg?v=1788354529",
+            "altText": "",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/e9a83f60-14a2-4807-9ca1-244dd1e8102c_73983198-69c4-4042-835b-6293a1e07a88.webp?v=1788354528",
+            "altText": "",
+            "width": 800,
+            "height": 800
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/ea37d3b6-b3ca-41aa-8243-89db900e4c6f_6a8a44f1-7985-4ebb-8b40-9c9e17379478.webp?v=1788354528",
+            "altText": "",
+            "width": 800,
+            "height": 800
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/fbe25771-ad31-459b-ac91-be1177fbfbd6_4e536cb7-b359-4c90-93d7-f605fe06621e.webp?v=1788354528",
+            "altText": "",
+            "width": 1200,
+            "height": 1200
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/a0d54f51-884e-4b10-a9b9-49420160bedf_59e342d2-2c34-4363-96f6-78ad3829b462.webp?v=1788354528",
+            "altText": "",
+            "width": 1200,
+            "height": 1200
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/47a00f2e-1752-4466-bdb5-fedb726e3cc7.webp?v=1788354528",
+            "altText": "",
+            "width": 800,
+            "height": 800
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/bf9a1fc5-3a43-42e7-a26d-7ca50eb9be1b_1.webp?v=1788354528",
+            "altText": "",
+            "width": 800,
+            "height": 800
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/89f0a73c-7d0f-4929-a803-075c3cc08132.webp?v=1788354528",
+            "altText": "",
+            "width": 800,
+            "height": 800
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/7b1da2d3-12cc-4a06-b007-2649f90f3444.webp?v=1788354528",
+            "altText": "",
+            "width": 800,
+            "height": 800
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/82493bf5-33a4-4c50-833d-6384e821f80a.webp?v=1788354528",
+            "altText": "",
+            "width": 800,
+            "height": 800
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/691cccf3-3f14-4cc2-b0be-5ff9e63a692d.webp?v=1788354528",
+            "altText": "",
+            "width": 800,
+            "height": 800
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/4fd5534f-b3d4-4627-bef2-959d6f3e6110_8e65572c-0f31-46d3-bf63-78eb4a5cc383.webp?v=1788354528",
+            "altText": "",
+            "width": 800,
+            "height": 800
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/db0da462-52b6-4547-99bb-e12482a5ae2c_4c687441-27e2-4ae5-a467-dfb99ec47445.webp?v=1788354529",
+            "altText": "",
+            "width": 800,
+            "height": 800
+          }
+        }
+      ]
+    }
+  },
+  "p4": {
+    "id": "gid://shopify/Product/16492634767709",
+    "title": "Volas Silicone Ice Cube Mold",
+    "handle": "vostara-silicone-ice-cube-mold",
+    "status": "ACTIVE",
+    "publishedAt": "2026-09-02T13:08:47Z",
+    "onlineStoreUrl": "https://www.volas.net/products/vostara-silicone-ice-cube-mold",
+    "vendor": "Sollora",
+    "productType": "",
+    "tags": [],
+    "description": "Flexible Silicone for Quick Ice Removal Generous Capacity for Making Multiple Ice Cubes Food-Safe & BPA-Free Construction Compact Cylindrical Design for Easy Storage Ideal for Chilled Drinks, Cocktails & More",
+    "descriptionHtml": "<div class=\"\">\n<section class=\"text-token-text-primary w-full focus:outline-none has-data-writing-block:pointer-events-none [&amp;:has([data-writing-block])&gt;*]:pointer-events-auto R6Vx5W_threadScrollVars scroll-mb-[calc(var(--scroll-root-safe-area-inset-bottom,0px)+var(--thread-response-height))] scroll-mt-(--sticky-padding-top)\" dir=\"auto\"></section>\n<br>\n</div>\n<div class=\"\">\n<section class=\"text-token-text-primary w-full focus:outline-none has-data-writing-block:pointer-events-none [&amp;:has([data-writing-block])&gt;*]:pointer-events-auto R6Vx5W_threadScrollVars scroll-mb-[calc(var(--scroll-root-safe-area-inset-bottom,0px)+var(--thread-response-height))] scroll-mt-[calc(var(--header-height)+min(200px,max(70px,20svh)))]\" dir=\"auto\">\n<div class=\"text-base my-auto mx-auto pb-10 [--thread-content-margin:var(--thread-content-margin-xs,calc(var(--spacing)*4))] @w-sm/main:[--thread-content-margin:var(--thread-content-margin-sm,calc(var(--spacing)*6))] @w-lg/main:[--thread-content-margin:var(--thread-content-margin-lg,calc(var(--spacing)*16))] px-(--thread-content-margin)\">\n<div class=\"[--thread-content-max-width:40rem] @w-lg/main:[--thread-content-max-width:48rem] mx-auto max-w-(--thread-content-max-width) flex-1 group/turn-messages focus-visible:outline-hidden relative flex w-full min-w-0 flex-col agent-turn\">\n<div class=\"flex max-w-full flex-col gap-4 grow\">\n<div dir=\"auto\" class=\"min-h-8 text-message relative flex w-full flex-col items-end gap-2 text-start break-words whitespace-normal outline-none keyboard-focused:focus-ring [.text-message+&amp;]:mt-1\" tabindex=\"0\">\n<div class=\"flex w-full flex-col gap-1 empty:hidden\">\n<div class=\"markdown prose dark:prose-invert wrap-break-word w-full light markdown-new-styling\">\n<ul>\n<li>\n<strong>Flexible Silicone for Quick Ice Removal</strong><span class=\"PDq2pG_selectionAnchor\"></span>\n</li>\n<li><strong>Generous Capacity for Making Multiple Ice Cubes</strong></li>\n<li><strong>Food-Safe &amp; BPA-Free Construction</strong></li>\n<li><strong>Compact Cylindrical Design for Easy Storage</strong></li>\n<li>\n<strong>Ideal for Chilled Drinks, Cocktails &amp; More</strong><br>\n</li>\n</ul>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</section>\n</div>",
+    "options": [
+      {
+        "name": "Title",
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "collections": {
+      "nodes": []
+    },
+    "variants": {
+      "nodes": [
+        {
+          "title": "Default Title",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Title",
+              "value": "Default Title"
+            }
+          ]
+        }
+      ]
+    },
+    "metafields": {
+      "nodes": [
+        {
+          "namespace": "shopify",
+          "key": "color-pattern",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1886387077469\",\"gid://shopify/Metaobject/1886386913629\"]"
+        },
+        {
+          "namespace": "mc-facebook",
+          "key": "google_product_category",
+          "type": "string",
+          "value": "4746"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "data",
+          "type": "json",
+          "value": "{\"reviews\":[],\"hasPre\":false,\"hasNext\":false,\"reviewSummary\":{\"id\":\"H1ZeAbH0D5pVrzW3SteQ\",\"shopId\":\"a7r3ctOx65BF4bo09V9f\",\"productId\":16492634767709,\"createdAt\":\"2026-09-02T13:08:50.106Z\",\"five_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"four_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"three_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"two_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"one_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0}}}"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "review_avg",
+          "type": "single_line_text_field",
+          "value": "0.0"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "review_count",
+          "type": "number_integer",
+          "value": "0"
+        },
+        {
+          "namespace": "reviews",
+          "key": "rating_count",
+          "type": "number_integer",
+          "value": "0"
+        },
+        {
+          "namespace": "custom",
+          "key": "landing_images",
+          "type": "list.file_reference",
+          "value": "[\"gid://shopify/MediaImage/77027674030429\",\"gid://shopify/MediaImage/77027673964893\",\"gid://shopify/MediaImage/77027673932125\",\"gid://shopify/MediaImage/77027673997661\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "shape",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1894482411869\"]"
+        }
+      ]
+    },
+    "featuredMedia": {
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0041_Vostara_Silicone_Ice_Cube_Mold.jpg?v=1788431623",
+        "altText": "",
+        "width": 1080,
+        "height": 1080
+      }
+    },
+    "media": {
+      "nodes": [
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0041_Vostara_Silicone_Ice_Cube_Mold.jpg?v=1788431623",
+            "altText": "",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_-_Copy_0042_Vostara_Silicone_Ice_Cube_Mold.jpg?v=1788354530",
+            "altText": "",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/eeeeee.webp?v=1788354530",
+            "altText": "",
+            "width": 800,
+            "height": 800
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/ee_48017987-9839-418a-904f-a5290e5a9c88.webp?v=1788354530",
+            "altText": "",
+            "width": 800,
+            "height": 800
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/eeee_7d0fec0c-8ec5-4100-b90a-72c8accdcd8c.webp?v=1788354530",
+            "altText": "",
+            "width": 790,
+            "height": 790
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/e_e7fe9de3-272a-4887-a36d-19f87fcdc973.webp?v=1788354530",
+            "altText": "",
+            "width": 800,
+            "height": 800
+          }
+        }
+      ]
+    }
+  },
+  "p5": {
+    "id": "gid://shopify/Product/16492634964317",
+    "title": "Volas Wireless Hair Straightening Comb with Negative Ion Technology",
+    "handle": "vostara-wireless-hair-straightening-comb-with-negative-ion-technology-1",
+    "status": "ACTIVE",
+    "publishedAt": "2026-09-02T13:08:49Z",
+    "onlineStoreUrl": "https://www.volas.net/products/vostara-wireless-hair-straightening-comb-with-negative-ion-technology-1",
+    "vendor": "Sollora",
+    "productType": "",
+    "tags": [],
+    "description": "Cordless & Rechargeable Hair Styling Ceramic Heating for Smooth, Consistent Results Negative Ion Technology Helps Tame Frizz 3 Heat Settings with a Clear LCD Display Designed for Both Straightening & Curling Portable Wireless Hair Straightening Comb",
+    "descriptionHtml": "<div class=\"relative basis-auto flex-col -mb-(--composer-overlap-px) pb-(--composer-overlap-px) [--composer-overlap-px:28px] grow flex\">\n<div class=\"flex flex-col text-sm\">\n<div class=\"qMYqUG_convSearchResultHighlightRoot\">\n<div class=\"\">\n<section class=\"text-token-text-primary w-full focus:outline-none has-data-writing-block:pointer-events-none [&amp;:has([data-writing-block])&gt;*]:pointer-events-auto R6Vx5W_threadScrollVars scroll-mb-[calc(var(--scroll-root-safe-area-inset-bottom,0px)+var(--thread-response-height))] scroll-mt-[calc(var(--header-height)+min(200px,max(70px,20svh)))]\" dir=\"auto\">\n<div class=\"text-base my-auto mx-auto pb-10 [--thread-content-margin:var(--thread-content-margin-xs,calc(var(--spacing)*4))] @w-sm/main:[--thread-content-margin:var(--thread-content-margin-sm,calc(var(--spacing)*6))] @w-lg/main:[--thread-content-margin:var(--thread-content-margin-lg,calc(var(--spacing)*16))] px-(--thread-content-margin)\">\n<div class=\"[--thread-content-max-width:40rem] @w-lg/main:[--thread-content-max-width:48rem] mx-auto max-w-(--thread-content-max-width) flex-1 group/turn-messages focus-visible:outline-hidden relative flex w-full min-w-0 flex-col agent-turn\">\n<div class=\"flex max-w-full flex-col gap-4 grow\">\n<div dir=\"auto\" class=\"min-h-8 text-message relative flex w-full flex-col items-end gap-2 text-start break-words whitespace-normal outline-none keyboard-focused:focus-ring [.text-message+&amp;]:mt-1\">\n<div class=\"flex w-full flex-col gap-1 empty:hidden\">\n<div class=\"markdown prose dark:prose-invert wrap-break-word w-full light markdown-new-styling\">\n<ul>\n<li><strong><span>Cordless &amp; Rechargeable Hair Styling</span></strong></li>\n<li><strong><span>Ceramic Heating for Smooth, Consistent Results</span></strong></li>\n<li><strong><span>Negative Ion Technology Helps Tame Frizz</span></strong></li>\n<li><strong><span>3 Heat Settings with a Clear LCD Display</span></strong></li>\n<li><strong><span>Designed for Both Straightening &amp; Curling</span></strong></li>\n<li>\n<strong><span>Portable Wireless Hair Straightening Comb</span></strong><br>\n</li>\n</ul>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</section>\n</div>\n</div>\n</div>\n</div>\n<div id=\"thread-bottom-container\" class=\"sticky bottom-0 z-10 group/thread-bottom-container relative isolate w-full basis-auto has-data-has-thread-error:pt-2 has-data-has-thread-error:[box-shadow:var(--sharp-edge-bottom-shadow)] md:border-transparent md:pt-0 dark:border-white/20 md:dark:border-transparent print:hidden content-fade single-line flex flex-col\">\n<div class=\"relative mx-auto h-0\"><br></div>\n<div id=\"thread-bottom\">\n<div class=\"text-base mx-auto [--thread-content-margin:var(--thread-content-margin-xs,calc(var(--spacing)*4))] @w-sm/main:[--thread-content-margin:var(--thread-content-margin-sm,calc(var(--spacing)*6))] @w-lg/main:[--thread-content-margin:var(--thread-content-margin-lg,calc(var(--spacing)*16))] px-(--thread-content-margin)\">\n<div class=\"[--thread-content-max-width:40rem] @w-lg/main:[--thread-content-max-width:48rem] mx-auto max-w-(--thread-content-max-width) flex-1 mb-[var(--thread-component-gap,1rem)]\">\n<div class=\"w-full\">\n<div class=\"pointer-events-auto relative z-1 flex h-(--composer-container-height,100%) max-w-full flex-(--composer-container-flex,1) flex-col\"><br></div>\n</div>\n</div>\n</div>\n</div>\n</div>",
+    "options": [
+      {
+        "name": "Color",
+        "values": [
+          "Black",
+          "White"
+        ]
+      }
+    ],
+    "collections": {
+      "nodes": []
+    },
+    "variants": {
+      "nodes": [
+        {
+          "title": "Black",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Color",
+              "value": "Black"
+            }
+          ]
+        },
+        {
+          "title": "White",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Color",
+              "value": "White"
+            }
+          ]
+        }
+      ]
+    },
+    "metafields": {
+      "nodes": [
+        {
+          "namespace": "shopify",
+          "key": "material",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1886387929437\",\"gid://shopify/Metaobject/1892902699357\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "color-pattern",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1863532183901\",\"gid://shopify/Metaobject/1863532249437\"]"
+        },
+        {
+          "namespace": "mc-facebook",
+          "key": "google_product_category",
+          "type": "string",
+          "value": "487"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "data",
+          "type": "json",
+          "value": "{\"reviews\":[],\"hasPre\":false,\"hasNext\":false,\"reviewSummary\":{\"id\":\"ldz3PpvGbkupJhyKEyRx\",\"shopId\":\"a7r3ctOx65BF4bo09V9f\",\"productId\":16492634964317,\"createdAt\":\"2026-09-02T13:08:52.025Z\",\"five_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"four_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"three_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"two_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"one_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0}}}"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "review_avg",
+          "type": "single_line_text_field",
+          "value": "0.0"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "review_count",
+          "type": "number_integer",
+          "value": "0"
+        },
+        {
+          "namespace": "reviews",
+          "key": "rating_count",
+          "type": "number_integer",
+          "value": "0"
+        },
+        {
+          "namespace": "custom",
+          "key": "landing_images",
+          "type": "list.file_reference",
+          "value": "[\"gid://shopify/MediaImage/77000711012701\",\"gid://shopify/MediaImage/77000710848861\",\"gid://shopify/MediaImage/77000710717789\",\"gid://shopify/MediaImage/77000711045469\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "bristle-material",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1892902895965\",\"gid://shopify/Metaobject/1892902961501\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "battery-type",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1892902732125\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "heat-settings",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1892902764893\",\"gid://shopify/Metaobject/1892902863197\",\"gid://shopify/Metaobject/1892902928733\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "conditioner-effect",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1892902830429\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "hair-styling-items-included",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1892902797661\"]"
+        }
+      ]
+    },
+    "featuredMedia": {
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0004_d5be04db-c42c-4f96-94a9-fffb9b9214fe.jpg?v=1788431848",
+        "altText": "",
+        "width": 1080,
+        "height": 1080
+      }
+    },
+    "media": {
+      "nodes": [
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0004_d5be04db-c42c-4f96-94a9-fffb9b9214fe.jpg?v=1788431848",
+            "altText": "",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_-_Copy_0004_d5be04db-c42c-4f96-94a9-fffb9b9214fe.jpg?v=1788354532",
+            "altText": "",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/2e1986bc-e28a-4793-a088-3fede3b198f9_37bf63cd-fb9d-428e-9c36-864bdbca8799.webp?v=1788354532",
+            "altText": "",
+            "width": 800,
+            "height": 800
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/3cc6bbc5-4f97-4b3c-a4b8-267b6dcf84b8_107034de-0123-455b-84ae-030edec47348.webp?v=1788354532",
+            "altText": "",
+            "width": 800,
+            "height": 800
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/0e9bb71b-67f6-4e4e-93cd-53a88ab487a1_d5118aa0-975d-48a4-9701-85f38204ba3c.webp?v=1788354532",
+            "altText": "",
+            "width": 800,
+            "height": 800
+          }
+        }
+      ]
+    }
+  },
+  "p6": {
+    "id": "gid://shopify/Product/16492635128157",
+    "title": "Volas Professional Hair Dryer with Negative Ion Technology",
+    "handle": "vostara-professional-hair-dryer-with-negative-ion-technology-1",
+    "status": "ACTIVE",
+    "publishedAt": "2026-09-02T13:08:50Z",
+    "onlineStoreUrl": "https://www.volas.net/products/vostara-professional-hair-dryer-with-negative-ion-technology-1",
+    "vendor": "Sollora",
+    "productType": "",
+    "tags": [],
+    "description": "Fast Drying with Powerful Airflow Negative Ion Technology Helps Reduce Frizz 3 Speed Levels with Hot & Cool Air Settings Built-In Overheat Protection for Added Safety Includes Concentrator & Diffuser Attachments",
+    "descriptionHtml": "<div class=\"relative basis-auto flex-col -mb-(--composer-overlap-px) pb-(--composer-overlap-px) [--composer-overlap-px:28px] grow flex\">\n<div class=\"flex flex-col text-sm\">\n<div class=\"qMYqUG_convSearchResultHighlightRoot\">\n<div class=\"\">\n<section class=\"text-token-text-primary w-full focus:outline-none has-data-writing-block:pointer-events-none [&amp;:has([data-writing-block])&gt;*]:pointer-events-auto R6Vx5W_threadScrollVars scroll-mb-[calc(var(--scroll-root-safe-area-inset-bottom,0px)+var(--thread-response-height))] scroll-mt-[calc(var(--header-height)+min(200px,max(70px,20svh)))]\" dir=\"auto\">\n<div class=\"text-base my-auto mx-auto pb-10 [--thread-content-margin:var(--thread-content-margin-xs,calc(var(--spacing)*4))] @w-sm/main:[--thread-content-margin:var(--thread-content-margin-sm,calc(var(--spacing)*6))] @w-lg/main:[--thread-content-margin:var(--thread-content-margin-lg,calc(var(--spacing)*16))] px-(--thread-content-margin)\">\n<div class=\"[--thread-content-max-width:40rem] @w-lg/main:[--thread-content-max-width:48rem] mx-auto max-w-(--thread-content-max-width) flex-1 group/turn-messages focus-visible:outline-hidden relative flex w-full min-w-0 flex-col agent-turn\">\n<div class=\"flex max-w-full flex-col gap-4 grow\">\n<div dir=\"auto\" class=\"min-h-8 text-message relative flex w-full flex-col items-end gap-2 text-start break-words whitespace-normal outline-none keyboard-focused:focus-ring [.text-message+&amp;]:mt-1\" tabindex=\"0\">\n<div class=\"flex w-full flex-col gap-1 empty:hidden\">\n<div class=\"markdown prose dark:prose-invert wrap-break-word w-full light markdown-new-styling\">\n<ul>\n<li><strong><span>Fast Drying with Powerful Airflow</span></strong></li>\n<li><strong><span>Negative Ion Technology Helps Reduce Frizz</span></strong></li>\n<li><strong><span>3 Speed Levels with Hot &amp; Cool Air Settings</span></strong></li>\n<li><strong><span>Built-In Overheat Protection for Added Safety</span></strong></li>\n<li>\n<strong><span>Includes Concentrator &amp; Diffuser Attachments</span></strong><br>\n</li>\n</ul>\n</div>\n</div>\n</div>\n</div>\n<div class=\"mt-3 w-full empty:hidden\"><br></div>\n</div>\n</div>\n</section>\n</div>\n</div>\n</div>\n</div>\n<div id=\"thread-bottom-container\" class=\"sticky bottom-0 z-10 group/thread-bottom-container relative isolate w-full basis-auto has-data-has-thread-error:pt-2 has-data-has-thread-error:[box-shadow:var(--sharp-edge-bottom-shadow)] md:border-transparent md:pt-0 dark:border-white/20 md:dark:border-transparent print:hidden content-fade single-line flex flex-col\">\n<div class=\"relative mx-auto h-0\"><br></div>\n<div id=\"thread-bottom\">\n<div class=\"text-base mx-auto [--thread-content-margin:var(--thread-content-margin-xs,calc(var(--spacing)*4))] @w-sm/main:[--thread-content-margin:var(--thread-content-margin-sm,calc(var(--spacing)*6))] @w-lg/main:[--thread-content-margin:var(--thread-content-margin-lg,calc(var(--spacing)*16))] px-(--thread-content-margin)\">\n<div class=\"[--thread-content-max-width:40rem] @w-lg/main:[--thread-content-max-width:48rem] mx-auto max-w-(--thread-content-max-width) flex-1 mb-[var(--thread-component-gap,1rem)]\">\n<div class=\"w-full\">\n<div class=\"pointer-events-auto relative z-1 flex h-(--composer-container-height,100%) max-w-full flex-(--composer-container-flex,1) flex-col\"><br></div>\n</div>\n</div>\n</div>\n</div>\n</div>",
+    "options": [
+      {
+        "name": "Title",
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "collections": {
+      "nodes": [
+        {
+          "title": "Electrics",
+          "handle": "electrics"
+        }
+      ]
+    },
+    "variants": {
+      "nodes": [
+        {
+          "title": "Default Title",
+          "availableForSale": true,
+          "selectedOptions": [
+            {
+              "name": "Title",
+              "value": "Default Title"
+            }
+          ]
+        }
+      ]
+    },
+    "metafields": {
+      "nodes": [
+        {
+          "namespace": "shopify",
+          "key": "color-pattern",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1886387044701\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "material",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1886387929437\"]"
+        },
+        {
+          "namespace": "mc-facebook",
+          "key": "google_product_category",
+          "type": "string",
+          "value": "490"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "data",
+          "type": "json",
+          "value": "{\"reviews\":[],\"hasPre\":false,\"hasNext\":false,\"reviewSummary\":{\"id\":\"JzDe1QWvL8LbL3qtJu3t\",\"shopId\":\"a7r3ctOx65BF4bo09V9f\",\"productId\":16492635128157,\"createdAt\":\"2026-09-02T13:08:53.327Z\",\"five_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"four_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"three_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"two_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0},\"one_star\":{\"approved\":0,\"disapproved\":0,\"pending\":0,\"published\":0,\"unpublished\":0}}}"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "review_avg",
+          "type": "single_line_text_field",
+          "value": "0.0"
+        },
+        {
+          "namespace": "air_reviews_product",
+          "key": "review_count",
+          "type": "number_integer",
+          "value": "0"
+        },
+        {
+          "namespace": "reviews",
+          "key": "rating_count",
+          "type": "number_integer",
+          "value": "0"
+        },
+        {
+          "namespace": "custom",
+          "key": "landing_images",
+          "type": "list.file_reference",
+          "value": "[\"gid://shopify/MediaImage/77027704209757\",\"gid://shopify/MediaImage/77027704340829\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "hair-styling-items-included",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1894482968925\",\"gid://shopify/Metaobject/1894483001693\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "heat-settings",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1892902764893\",\"gid://shopify/Metaobject/1892902863197\",\"gid://shopify/Metaobject/1892902928733\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "speed-settings",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1894483034461\"]"
+        },
+        {
+          "namespace": "shopify",
+          "key": "hair-styling-tool-features",
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/1894483067229\",\"gid://shopify/Metaobject/1894483099997\"]"
+        }
+      ]
+    },
+    "featuredMedia": {
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0045_Vostara_Professional_Hair_Dryer_with_Negative_Ion_Technology.jpg?v=1788431878",
+        "altText": "",
+        "width": 1080,
+        "height": 1080
+      }
+    },
+    "media": {
+      "nodes": [
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0045_Vostara_Professional_Hair_Dryer_with_Negative_Ion_Technology.jpg?v=1788431878",
+            "altText": "",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_-_Copy_0032_Vostara_Professional_Hair_Dryer_with_Negative_Ion_Technology.jpg?v=1788354534",
+            "altText": "",
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/FFF111_73ef7c7a-cbf7-4635-9181-de9c67ea3b71.webp?v=1788354533",
+            "altText": "",
+            "width": 1200,
+            "height": 1200
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/JJJJJ_92c21243-94da-4949-a8a8-2cb37ef9fc72.webp?v=1788354534",
+            "altText": "",
+            "width": 1700,
+            "height": 1700
+          }
+        },
+        {
+          "alt": "",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/221_58b66bf4-e7f3-4a70-8f36-eec4b80dcf4d.webp?v=1788354534",
+            "altText": "",
+            "width": 1200,
+            "height": 1200
+          }
+        }
+      ]
+    }
+  }
+}

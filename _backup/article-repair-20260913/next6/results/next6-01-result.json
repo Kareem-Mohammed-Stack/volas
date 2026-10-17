@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010521506141",
+      "title": "Spray or Pour on the Volas Glass Oil Dispenser",
+      "handle": "spray-or-pour-oil-dispenser",
+      "isPublished": true,
+      "tags": [
+        "Best sellers",
+        "buying guide",
+        "default variant",
+        "glass oil dispenser",
+        "kitchen bottle",
+        "listed functions",
+        "oil spray bottle",
+        "product guide",
+        "spray or pour oil",
+        "Volas oil bottle"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0020_Gemini_Generated_Image_zbo9clzbo9clzbo9_80582d69-e047-4d69-a885-cad226636eec.jpg?v=1789315655",
+        "altText": "Clear glass bottle with a cream spray cap and a small handle"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

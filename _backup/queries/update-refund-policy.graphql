@@ -1,0 +1,13 @@
+mutation UpdateRefundPolicy($body: String!) {
+  shopPolicyUpdate(shopPolicy: { type: REFUND_POLICY, body: $body }) {
+    shopPolicy {
+      id
+      title
+      body
+    }
+    userErrors {
+      field
+      message
+    }
+  }
+}

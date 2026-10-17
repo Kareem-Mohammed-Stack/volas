@@ -1,0 +1,369 @@
+{
+  "batch_id": "NEXT-008",
+  "country": "United Kingdom",
+  "language": "English",
+  "currency": "GBP",
+  "research_date": "2026-09-13",
+  "blocked": [
+    {
+      "handle": "nox™-instant-sinus-amp-pressure-relief",
+      "reason": "Title is sinus relief; first photo is earplugs in a case. Unidentifiable plus treatment title."
+    },
+    {
+      "handle": "vitamin",
+      "reason": "Title is generic vitamin; first image is third-party supplement packaging. Do not name that brand."
+    }
+  ],
+  "articles": [
+    {
+      "file": "next8-01.json",
+      "title": "Portable and Lightweight on the Folding Stool",
+      "handle": "portable-lightweight-folding-stool",
+      "product": "medieval-style-rabbit-family-figurine",
+      "slot": "4"
+    },
+    {
+      "file": "next8-02.json",
+      "title": "Adjustable Telescopic Height on the Stool",
+      "handle": "adjustable-telescopic-folding-stool",
+      "product": "medieval-style-rabbit-family-figurine",
+      "slot": "5"
+    },
+    {
+      "file": "next8-03.json",
+      "title": "Sturdy Construction Wording on the Stool",
+      "handle": "sturdy-folding-stool-listing",
+      "product": "medieval-style-rabbit-family-figurine",
+      "slot": "6"
+    },
+    {
+      "file": "next8-04.json",
+      "title": "Indoor and Outdoor Use on the Stool Listing",
+      "handle": "folding-stool-indoor-and-outdoor",
+      "product": "medieval-style-rabbit-family-figurine",
+      "slot": "7"
+    },
+    {
+      "file": "next8-05.json",
+      "title": "Foldable Storage on the Volas Stool",
+      "handle": "foldable-storage-telescopic-stool",
+      "product": "medieval-style-rabbit-family-figurine",
+      "slot": "8"
+    },
+    {
+      "file": "next8-06.json",
+      "title": "What the Folding Stool Listing Does Not Specify",
+      "handle": "what-folding-stool-listing-omits",
+      "product": "medieval-style-rabbit-family-figurine",
+      "slot": "9"
+    },
+    {
+      "file": "next8-07.json",
+      "title": "How to Use the Volas Folding Stool",
+      "handle": "how-to-use-folding-stool",
+      "product": "medieval-style-rabbit-family-figurine",
+      "slot": "10"
+    },
+    {
+      "file": "next8-08.json",
+      "title": "What the Maltose Stress-Toy Set Listing Says",
+      "handle": "what-maltose-stress-toy-listing-says",
+      "product": "piece-maltose-stress-relief-toys-set",
+      "slot": "1"
+    },
+    {
+      "file": "next8-09.json",
+      "title": "What the Maltose Toy Photos Show",
+      "handle": "what-maltose-toy-photos-show",
+      "product": "piece-maltose-stress-relief-toys-set",
+      "slot": "2"
+    },
+    {
+      "file": "next8-10.json",
+      "title": "Eight Toys on the Maltose Set Listing",
+      "handle": "eight-toys-maltose-set",
+      "product": "piece-maltose-stress-relief-toys-set",
+      "slot": "3"
+    },
+    {
+      "file": "next8-11.json",
+      "title": "Sensory Wording on the Maltose Toy Set",
+      "handle": "maltose-set-sensory-wording",
+      "product": "piece-maltose-stress-relief-toys-set",
+      "slot": "4"
+    },
+    {
+      "file": "next8-12.json",
+      "title": "Children, Teens and Adults on the Set",
+      "handle": "maltose-set-for-children-teens-adults",
+      "product": "piece-maltose-stress-relief-toys-set",
+      "slot": "5"
+    },
+    {
+      "file": "next8-13.json",
+      "title": "Safe Materials Wording on the Toy Set",
+      "handle": "maltose-set-safe-materials",
+      "product": "piece-maltose-stress-relief-toys-set",
+      "slot": "6"
+    },
+    {
+      "file": "next8-14.json",
+      "title": "Gift Wording on the Maltose Set",
+      "handle": "maltose-set-gift-wording",
+      "product": "piece-maltose-stress-relief-toys-set",
+      "slot": "7"
+    },
+    {
+      "file": "next8-15.json",
+      "title": "Who the Maltose Toy Set Is For",
+      "handle": "who-the-maltose-toy-set-is-for",
+      "product": "piece-maltose-stress-relief-toys-set",
+      "slot": "8"
+    },
+    {
+      "file": "next8-16.json",
+      "title": "What the Maltose Set Listing Does Not Specify",
+      "handle": "what-maltose-set-listing-omits",
+      "product": "piece-maltose-stress-relief-toys-set",
+      "slot": "9"
+    },
+    {
+      "file": "next8-17.json",
+      "title": "Maltose in the Title Versus the Box",
+      "handle": "maltose-title-versus-squishy-box",
+      "product": "piece-maltose-stress-relief-toys-set",
+      "slot": "10"
+    },
+    {
+      "file": "next8-18.json",
+      "title": "What the Ankle Balance Board Listing Says",
+      "handle": "what-ankle-balance-board-listing-says",
+      "product": "ankle-balance-board",
+      "slot": "1"
+    },
+    {
+      "file": "next8-19.json",
+      "title": "What the Balance Board Photo Shows",
+      "handle": "what-ankle-balance-board-photos-show",
+      "product": "ankle-balance-board",
+      "slot": "2"
+    },
+    {
+      "file": "next8-20.json",
+      "title": "Balance Wording on This Board",
+      "handle": "ankle-board-balance-wording",
+      "product": "ankle-balance-board",
+      "slot": "3"
+    },
+    {
+      "file": "next8-21.json",
+      "title": "This Board Is Not Listed Care Advice",
+      "handle": "ankle-balance-board-not-a-treatment",
+      "product": "ankle-balance-board",
+      "slot": "4"
+    },
+    {
+      "file": "next8-22.json",
+      "title": "Stability and Posture Wording on the Board",
+      "handle": "ankle-board-stability-and-posture",
+      "product": "ankle-balance-board",
+      "slot": "5"
+    },
+    {
+      "file": "next8-23.json",
+      "title": "Electrics Collection on a Wood Board",
+      "handle": "ankle-board-in-electrics",
+      "product": "ankle-balance-board",
+      "slot": "6"
+    },
+    {
+      "file": "next8-24.json",
+      "title": "Who the Ankle Balance Board Is For",
+      "handle": "who-the-ankle-balance-board-is-for",
+      "product": "ankle-balance-board",
+      "slot": "7"
+    },
+    {
+      "file": "next8-25.json",
+      "title": "What the Balance Board Listing Does Not Specify",
+      "handle": "what-ankle-balance-board-listing-omits",
+      "product": "ankle-balance-board",
+      "slot": "8"
+    },
+    {
+      "file": "next8-26.json",
+      "title": "How to Place the Volas Balance Board",
+      "handle": "how-to-place-ankle-balance-board",
+      "product": "ankle-balance-board",
+      "slot": "9"
+    },
+    {
+      "file": "next8-27.json",
+      "title": "Ankle Title Versus the Folding Photo",
+      "handle": "ankle-title-versus-folding-board-photo",
+      "product": "ankle-balance-board",
+      "slot": "10"
+    },
+    {
+      "file": "next8-28.json",
+      "title": "What the TheraWrap Listing Says",
+      "handle": "what-therawrap-listing-says",
+      "product": "therawrap™",
+      "slot": "1"
+    },
+    {
+      "file": "next8-29.json",
+      "title": "What the TheraWrap Photo Shows",
+      "handle": "what-therawrap-photos-show",
+      "product": "therawrap™",
+      "slot": "2"
+    },
+    {
+      "file": "next8-30.json",
+      "title": "Light Therapy Wording on TheraWrap",
+      "handle": "therawrap-light-therapy-wording",
+      "product": "therawrap™",
+      "slot": "3"
+    },
+    {
+      "file": "next8-31.json",
+      "title": "Circulation and Stiffness Wording",
+      "handle": "therawrap-circulation-wording",
+      "product": "therawrap™",
+      "slot": "4"
+    },
+    {
+      "file": "next8-32.json",
+      "title": "Recovery Wording on TheraWrap",
+      "handle": "therawrap-recovery-wording",
+      "product": "therawrap™",
+      "slot": "5"
+    },
+    {
+      "file": "next8-33.json",
+      "title": "Comfortable Daily Use on the Wrap",
+      "handle": "therawrap-daily-use",
+      "product": "therawrap™",
+      "slot": "6"
+    },
+    {
+      "file": "next8-34.json",
+      "title": "Who TheraWrap Is For",
+      "handle": "who-therawrap-is-for",
+      "product": "therawrap™",
+      "slot": "7"
+    },
+    {
+      "file": "next8-35.json",
+      "title": "What the TheraWrap Listing Does Not Specify",
+      "handle": "what-therawrap-listing-omits",
+      "product": "therawrap™",
+      "slot": "8"
+    },
+    {
+      "file": "next8-36.json",
+      "title": "How to Wear the Volas Wrap",
+      "handle": "how-to-wear-therawrap",
+      "product": "therawrap™",
+      "slot": "9"
+    },
+    {
+      "file": "next8-37.json",
+      "title": "Photo Wrap Versus Listed Lights",
+      "handle": "therawrap-photo-versus-listed-lights",
+      "product": "therawrap™",
+      "slot": "10"
+    },
+    {
+      "file": "next8-38.json",
+      "title": "What the USB Star Projection Lamp Listing Says",
+      "handle": "what-usb-star-lamp-listing-says",
+      "product": "usb-star-projection-lamp",
+      "slot": "1"
+    },
+    {
+      "file": "next8-39.json",
+      "title": "What the USB Star Lamp Photo Shows",
+      "handle": "what-usb-star-lamp-photos-show",
+      "product": "usb-star-projection-lamp",
+      "slot": "2"
+    },
+    {
+      "file": "next8-40.json",
+      "title": "Projection Themes on the USB Star Lamp",
+      "handle": "usb-star-lamp-projection-themes",
+      "product": "usb-star-projection-lamp",
+      "slot": "3"
+    },
+    {
+      "file": "next8-41.json",
+      "title": "USB Power on the Star Projection Lamp",
+      "handle": "usb-power-star-projection-lamp",
+      "product": "usb-star-projection-lamp",
+      "slot": "4"
+    },
+    {
+      "file": "next8-42.json",
+      "title": "Gentle Glow Wording on the Star Lamp",
+      "handle": "usb-star-lamp-gentle-glow",
+      "product": "usb-star-projection-lamp",
+      "slot": "5"
+    },
+    {
+      "file": "next8-43.json",
+      "title": "Bedrooms, Parties and Gifts on the Listing",
+      "handle": "usb-star-lamp-for-bedrooms-and-parties",
+      "product": "usb-star-projection-lamp",
+      "slot": "6"
+    },
+    {
+      "file": "next8-44.json",
+      "title": "Who the USB Star Lamp Is For",
+      "handle": "who-the-usb-star-lamp-is-for",
+      "product": "usb-star-projection-lamp",
+      "slot": "7"
+    },
+    {
+      "file": "next8-45.json",
+      "title": "What the USB Star Lamp Listing Does Not Specify",
+      "handle": "what-usb-star-lamp-listing-omits",
+      "product": "usb-star-projection-lamp",
+      "slot": "8"
+    },
+    {
+      "file": "next8-46.json",
+      "title": "How to Start the USB Star Lamp",
+      "handle": "how-to-start-usb-star-lamp",
+      "product": "usb-star-projection-lamp",
+      "slot": "9"
+    },
+    {
+      "file": "next8-47.json",
+      "title": "Projection Versus the Still Photo",
+      "handle": "usb-star-lamp-projection-versus-photo",
+      "product": "usb-star-projection-lamp",
+      "slot": "10"
+    },
+    {
+      "file": "next8-48.json",
+      "title": "What the Jewellery Box Listing Says",
+      "handle": "what-jewelry-box-listing-says",
+      "product": "portable-dual-layer-jewelry-storage-box",
+      "slot": "1"
+    },
+    {
+      "file": "next8-49.json",
+      "title": "What the Jewellery Box Photo Shows",
+      "handle": "what-jewelry-box-photos-show",
+      "product": "portable-dual-layer-jewelry-storage-box",
+      "slot": "2"
+    },
+    {
+      "file": "next8-50.json",
+      "title": "Who the Volas Jewellery Box Is For",
+      "handle": "who-the-jewelry-box-is-for",
+      "product": "portable-dual-layer-jewelry-storage-box",
+      "slot": "3"
+    }
+  ]
+}

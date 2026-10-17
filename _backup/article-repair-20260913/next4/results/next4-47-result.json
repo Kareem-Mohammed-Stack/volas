@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010518327645",
+      "title": "Using the Volas Hand Massager Day to Day",
+      "handle": "using-hand-massager-day-to-day",
+      "isPublished": true,
+      "tags": [
+        "air pressure",
+        "default variant",
+        "Electrics",
+        "everyday hand massager",
+        "how-to",
+        "portable",
+        "product guide",
+        "use a hand massager",
+        "Volas hand massager",
+        "warmth listing"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0063_Vostara_Hand_Massager_with_Heating_and_Air_Wave_Technology_e416f0e7-2677-4d52-a1fb-2693246c93bd.jpg?v=1789314046",
+        "altText": "Cream dome-shaped hand massager with three buttons on the top"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010529993053",
+      "title": "Multiple Devices on the Charger Listing",
+      "handle": "4-in-1-charger-multiple-devices",
+      "isPublished": true,
+      "tags": [
+        "4-in-1",
+        "buying guide",
+        "compatible devices listing",
+        "default variant",
+        "honest listing",
+        "multi device charger",
+        "no brand list",
+        "product guide",
+        "Volas charger",
+        "wireless"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0005_ffafa4d3-259c-487d-9a81-600b09f8bdd3.jpg?v=1789318832",
+        "altText": "Black charging stand with a phone, a watch and a white earbud case"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

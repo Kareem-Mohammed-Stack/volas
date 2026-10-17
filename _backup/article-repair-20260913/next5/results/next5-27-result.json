@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010520129885",
+      "title": "Learning Through Play Is Listing Copy on This Game",
+      "handle": "fishing-game-learning-through-play",
+      "isPublished": true,
+      "tags": [
+        "buying guide",
+        "default variant",
+        "educational playset listing",
+        "honest listing",
+        "kids game",
+        "learning through play",
+        "Montessori wording",
+        "ocean toy",
+        "product guide",
+        "Volas fishing game"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0002_10c7fce6-b371-4a62-9356-2aee6e19e4af.jpg?v=1789314974",
+        "altText": "Round blue tub with a white handle labelled fishing game"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

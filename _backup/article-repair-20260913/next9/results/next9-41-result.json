@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010530353501",
+      "title": "Dual Lid Wording on the Storage Box",
+      "handle": "fabric-box-dual-lid",
+      "isPublished": true,
+      "tags": [
+        "Best sellers",
+        "buying guide",
+        "default variant",
+        "dual lid storage",
+        "dust-proof box listing",
+        "fabric box",
+        "honest listing",
+        "listed lid",
+        "product guide",
+        "Volas storage box"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0000s_0013_800x800_47e4c269-e578-46be-afc6-d35ca906894e.jpg?v=1789318868",
+        "altText": "Two stacked grey fabric boxes with lids and handles"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

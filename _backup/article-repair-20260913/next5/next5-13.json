@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "Who the Volas Fish-Shaped Scraper Is For",
+    "handle": "who-the-fish-scraper-is-for",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "It may suit someone who prepares whole fish and can accept a short listing plus the green fish-shaped photo.",
+    "tags": [
+      "who needs a fish scraper",
+      "Volas scraper",
+      "Best sellers",
+      "New Arrivals",
+      "buying guide",
+      "default variant",
+      "stainless scaler",
+      "kitchen tool",
+      "honest listing",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0066_Vostara_Creative_Fish_Shaped_Scale_Scraper.jpg?v=1788444109",
+      "altText": "Green fish-shaped scraper with a metal blade in a slot on the body"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/sollora-creative-fish-shaped-scale-scraper\">Volas Creative Fish Shaped Scale Scraper</a> may suit you if you want a small scaler and the green fish-shaped photo looks like the tool you expect.</p>\n<p>It is a weaker fit if you need a published length, a spare blade or a dishwasher mark. Those are not on the page.</p>\n<p>Open the <a href=\"https://www.volas.net/products/sollora-creative-fish-shaped-scale-scraper\">Volas scale scraper</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492628672861"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "sollora-creative-fish-shaped-scale-scraper"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "6"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "who a fish scale scraper is for"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-005"
+      }
+    ]
+  }
+}

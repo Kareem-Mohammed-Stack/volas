@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010522390877",
+      "title": "How to Use the Volas Animal Night Light",
+      "handle": "how-to-use-animal-night-light",
+      "isPublished": true,
+      "tags": [
+        "buying guide",
+        "charge animal lamp",
+        "default variant",
+        "Electrics",
+        "how to use night light",
+        "how-to",
+        "New Arrivals",
+        "product guide",
+        "USB lamp",
+        "Volas night light"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0071_Vostara_Animal_Shape_Rechargeable_Night_Light_c95734d3-80c8-4875-9767-46f52ac3c343.jpg?v=1789315776",
+        "altText": "Cream dog-shaped night light lying down with closed eyes"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

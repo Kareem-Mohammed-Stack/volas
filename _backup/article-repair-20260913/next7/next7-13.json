@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "The Extendable Handle on the Cleaning Brush",
+    "handle": "extendable-handle-cleaning-brush",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "The listing says an extendable handle for flexible reach. Open and closed lengths are not published.",
+    "tags": [
+      "extendable cleaning brush",
+      "long handle scrubber",
+      "Volas cleaning brush",
+      "Electrics",
+      "listed handle",
+      "buying guide",
+      "default variant",
+      "floor brush",
+      "honest listing",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0014_4aebf55f-0ef1-4716-840d-94cbb6e8c618.jpg?v=1788443229",
+      "altText": "White electric cleaning brush with pole attachments and a row of brush heads"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/sollora-multifunctional-wireless-electric-cleaning-brush-with-voice-prompt\">Volas Multifunctional Wireless Electric Cleaning Brush with Voice Prompt</a> listing includes an extendable handle for flexible reach.</p>\n<p>The first photo shows two metal poles. No centimetre length is published. Fit the pole as any booklet describes before you clean a floor or a wall.</p>\n<p>Read the <a href=\"https://www.volas.net/products/sollora-multifunctional-wireless-electric-cleaning-brush-with-voice-prompt\">Volas brush page</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492629557597"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "sollora-multifunctional-wireless-electric-cleaning-brush-with-voice-prompt"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "6"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "extendable electric cleaning brush"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-007"
+      }
+    ]
+  }
+}

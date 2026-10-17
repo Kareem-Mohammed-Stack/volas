@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010525110621",
+      "title": "Movie and Gaming Wording on the TV Light",
+      "handle": "tv-backlight-for-movies-and-games",
+      "isPublished": true,
+      "tags": [
+        "buying guide",
+        "cinema listing",
+        "Electrics",
+        "gaming TV backlight",
+        "honest listing",
+        "listed audience",
+        "movie LED strip",
+        "New Arrivals",
+        "product guide",
+        "Volas TV light"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0006_Gemini_Generated_Image_jo1jgdjo1jgdjo1j_91321216-3ed6-402b-aed7-05ee816537a1.jpg?v=1789316634",
+        "altText": "LED strip reel, USB cable, clip sensor and a black box labelled immersion TV backlight"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010507776349",
+      "title": "How to Wear the Vitality MagicPro 2.0 Neck Comfort Device",
+      "handle": "how-to-wear-vitality-magicpro-2-0",
+      "isPublished": true,
+      "tags": [
+        "Electrics",
+        "Everyday comfort",
+        "Home comfort",
+        "How to wear",
+        "How-to guide",
+        "MagicPro",
+        "Neck comfort device",
+        "U-shaped device",
+        "Volas",
+        "Volas Vitality MagicPro 2.0",
+        "Wearable neck massager"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0003_Gemini_Generated_Image_swqmcfswqmcfswqm.jpg?v=1789308037",
+        "altText": "White U-shaped Vitality MagicPro 2.0 neck comfort device on a stand"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

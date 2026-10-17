@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010524848477",
+      "title": "What the Shampoo Brush Listing Does Not Specify",
+      "handle": "what-hair-washing-brush-listing-omits",
+      "isPublished": true,
+      "tags": [
+        "Best sellers",
+        "buying checklist",
+        "default variant",
+        "honest listing",
+        "missing brush size",
+        "product guide",
+        "scalp brush",
+        "shampoo brush specifications",
+        "silicone",
+        "Volas shampoo brush"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0022_watermarked_img_4800252094613985457_e3c3d95e-9cf5-4f39-b395-969cb62d0501.jpg?v=1789316596",
+        "altText": "Three round silicone scalp brushes in yellow, beige and dark green"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

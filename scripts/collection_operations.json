@@ -1,0 +1,256 @@
+{
+  "Electronics": {
+    "addProducts": [
+      {
+        "id": "gid://shopify/Product/16492626772317",
+        "title": "Volas Vitality™ MagicPro 2.0"
+      },
+      {
+        "id": "gid://shopify/Product/16492627788125",
+        "title": "Volas Electric Water Gun with Light Effect"
+      },
+      {
+        "id": "gid://shopify/Product/16492628083037",
+        "title": "Volas EMS Foot Massage Pad with Pulse Technology"
+      },
+      {
+        "id": "gid://shopify/Product/16492628410717",
+        "title": "Volas Posture Corrector"
+      },
+      {
+        "id": "gid://shopify/Product/16492628836701",
+        "title": "Volas Luminous Drawing Board for Kids"
+      },
+      {
+        "id": "gid://shopify/Product/16492628902237",
+        "title": "Volas Pet Spray Massage Comb Cat Steam Comb Hair Comb"
+      },
+      {
+        "id": "gid://shopify/Product/16492629360989",
+        "title": "Volas Electric Heating Ankle Protector with Vibration Massage and Graphene Technology"
+      },
+      {
+        "id": "gid://shopify/Product/16492630671709",
+        "title": "Volas TheraWrap"
+      },
+      {
+        "id": "gid://shopify/Product/16492630835549",
+        "title": "Volas USB Star Projection Lamp"
+      },
+      {
+        "id": "gid://shopify/Product/16492631720285",
+        "title": "Volas Haisstronica 340PCS Solder"
+      },
+      {
+        "id": "gid://shopify/Product/16492631949661",
+        "title": "Volas Universal 4-in-1 Wireless Fast Charger"
+      },
+      {
+        "id": "gid://shopify/Product/16492632244573",
+        "title": "Volas Solar Powered Outdoor Garden Hanging Light"
+      },
+      {
+        "id": "gid://shopify/Product/16492632899933",
+        "title": "Volas TruHear™ | Invisible Behind The Ears Hearing Aids"
+      },
+      {
+        "id": "gid://shopify/Product/16492634145117",
+        "title": "Volas Adjustable Heating Massage Neck Pillow with Memory Foam"
+      },
+      {
+        "id": "gid://shopify/Product/16492634964317",
+        "title": "Volas Wireless Hair Straightening Comb with Negative Ion Technology"
+      }
+    ],
+    "removeProducts": [
+      {
+        "id": "gid://shopify/Product/16492630442333",
+        "title": "Volas Ankle Balance Board"
+      }
+    ]
+  },
+  "Cosmetics": {
+    "addProducts": [
+      {
+        "id": "gid://shopify/Product/16369494425949",
+        "title": "Volas | Ultimate CC Color-Correcting Tinted Serum"
+      },
+      {
+        "id": "gid://shopify/Product/16392758231389",
+        "title": "Volas Step By Step Brightening & Moisturizing Liquid Foundation"
+      },
+      {
+        "id": "gid://shopify/Product/16492633293149",
+        "title": "Volas Sunscreen Moisturizing Cream"
+      },
+      {
+        "id": "gid://shopify/Product/16547711975773",
+        "title": "Volas Westmore Beauty Body Coverage"
+      }
+    ],
+    "removeProducts": []
+  },
+  "Pets": {
+    "addProducts": [
+      {
+        "id": "gid://shopify/Product/16492629066077",
+        "title": "Volas Neakasa P1 Pro Pet Grooming Clipper"
+      }
+    ],
+    "removeProducts": [
+      {
+        "id": "gid://shopify/Product/16492630311261",
+        "title": "Volas Piece Maltose Stress Relief Toys Set"
+      }
+    ]
+  },
+  "accessories": {
+    "addProducts": [
+      {
+        "id": "gid://shopify/Product/16426739499357",
+        "title": "Volas Mattress Topper"
+      },
+      {
+        "id": "gid://shopify/Product/16492626477405",
+        "title": "Volas Waterproof Non-Slip PVC Shoe Covers"
+      },
+      {
+        "id": "gid://shopify/Product/16492626641245",
+        "title": "Volas Breastfeeding"
+      },
+      {
+        "id": "gid://shopify/Product/16492627525981",
+        "title": "Volas Synthetic Hair Ponytail with Claw Clip"
+      },
+      {
+        "id": "gid://shopify/Product/16492627624285",
+        "title": "Volas Medieval Style Rabbit Family Figurine"
+      },
+      {
+        "id": "gid://shopify/Product/16492628148573",
+        "title": "Volas Infant Anti-Fall Head Protection Pillow"
+      },
+      {
+        "id": "gid://shopify/Product/16492628312413",
+        "title": "Volas Rainbow Teenie Stress Relief Ball"
+      },
+      {
+        "id": "gid://shopify/Product/16492628672861",
+        "title": "Volas Creative Fish Shaped Scale Scraper"
+      },
+      {
+        "id": "gid://shopify/Product/16492628738397",
+        "title": "Volas Wooden Magnetic Fishing Game for Kids"
+      },
+      {
+        "id": "gid://shopify/Product/16492628803933",
+        "title": "Volas Inflatable Lumbar Reliever, Adjustable Air Bag Waist Support Plate to Relieve Lumbar Disc and Waist Stretching Artifact Wholesale"
+      },
+      {
+        "id": "gid://shopify/Product/16492628935005",
+        "title": "Volas Glass Oil Dispenser Bottle"
+      },
+      {
+        "id": "gid://shopify/Product/16492629655901",
+        "title": "Volas Hair-washing brush and shampoo comb"
+      },
+      {
+        "id": "gid://shopify/Product/16492629852509",
+        "title": "Volas  Soothing Patting Doll Pillow"
+      },
+      {
+        "id": "gid://shopify/Product/16492629983581",
+        "title": "Volas ClearVision™ Glass Oil Film Remove"
+      },
+      {
+        "id": "gid://shopify/Product/16492630212957",
+        "title": "Volas Portable Adjustable Telescopic Folding Stool"
+      },
+      {
+        "id": "gid://shopify/Product/16492630311261",
+        "title": "Volas Piece Maltose Stress Relief Toys Set"
+      },
+      {
+        "id": "gid://shopify/Product/16492630442333",
+        "title": "Volas Ankle Balance Board"
+      },
+      {
+        "id": "gid://shopify/Product/16492630540637",
+        "title": "Volas Women Retro Striped Vest and Wide-Leg Pants Set"
+      },
+      {
+        "id": "gid://shopify/Product/16492630770013",
+        "title": "Volas NŌX™ — Instant Sinus &amp; Pressure Relief"
+      },
+      {
+        "id": "gid://shopify/Product/16492631064925",
+        "title": "Volas Girls Faux Fur Hooded Coat"
+      },
+      {
+        "id": "gid://shopify/Product/16492631720285",
+        "title": "Volas Haisstronica 340PCS Solder"
+      },
+      {
+        "id": "gid://shopify/Product/16492632047965",
+        "title": "Volas Foldable Fabric Storage Box with Dividers"
+      },
+      {
+        "id": "gid://shopify/Product/16492632408413",
+        "title": "Volas Knee Compression"
+      },
+      {
+        "id": "gid://shopify/Product/16492632572253",
+        "title": "Volas Luminous Magic Beads DIY Educational Craft"
+      },
+      {
+        "id": "gid://shopify/Product/16492632670557",
+        "title": "Volas Posture Corrector for Shoulder and Back Support"
+      },
+      {
+        "id": "gid://shopify/Product/16492632801629",
+        "title": "Volas Orthopedic Insoles for Plantar Fasciitis Relief"
+      },
+      {
+        "id": "gid://shopify/Product/16492633031005",
+        "title": "Volas Hanging Sink Drain Basket for Kitchen Use"
+      },
+      {
+        "id": "gid://shopify/Product/16492633129309",
+        "title": "Volas Rotating Suction Cup Hooks with Adhesive Backing"
+      },
+      {
+        "id": "gid://shopify/Product/16492633850205",
+        "title": "Volas Handwoven Storage Basket with Removable Compartments"
+      },
+      {
+        "id": "gid://shopify/Product/16492633981277",
+        "title": "Volas Aluminum Alloy Folding Pants Hanger"
+      },
+      {
+        "id": "gid://shopify/Product/16492634145117",
+        "title": "Volas Adjustable Heating Massage Neck Pillow with Memory Foam"
+      },
+      {
+        "id": "gid://shopify/Product/16492634767709",
+        "title": "Volas Silicone Ice Cube Mold"
+      },
+      {
+        "id": "gid://shopify/Product/16492635291997",
+        "title": "Volas Lightweight Breathable Baby Carrier"
+      }
+    ],
+    "removeProducts": []
+  },
+  "Best sellers": {
+    "addProducts": [],
+    "removeProducts": []
+  },
+  "New Arrivals": {
+    "addProducts": [],
+    "removeProducts": []
+  },
+  "All Products": {
+    "addProducts": [],
+    "removeProducts": []
+  }
+}

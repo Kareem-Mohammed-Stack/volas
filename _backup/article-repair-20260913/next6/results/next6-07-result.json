@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010521702749",
+      "title": "Controlled Dispensing on the Volas Oil Bottle",
+      "handle": "glass-oil-dispenser-controlled-pour",
+      "isPublished": true,
+      "tags": [
+        "accurate oil spray",
+        "Best sellers",
+        "buying guide",
+        "controlled oil pour",
+        "default variant",
+        "glass dispenser",
+        "kitchen bottle",
+        "listed control",
+        "product guide",
+        "Volas oil bottle"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0020_Gemini_Generated_Image_zbo9clzbo9clzbo9_cf53379e-f7f1-49e2-8b27-55466d7c91d6.jpg?v=1789315685",
+        "altText": "Clear glass bottle with a cream spray cap and a small handle"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "What the Storage Box Photos Show",
+    "handle": "what-fabric-storage-box-photos-show",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "The first photo is two stacked grey fabric boxes with lids and handles. Dividers are not shown.",
+    "tags": [
+      "storage box photo",
+      "what the box looks like",
+      "Volas storage box",
+      "Best sellers",
+      "two boxes in photo",
+      "buying visual",
+      "default variant",
+      "honest photo",
+      "grey fabric",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0000s_0013_44357d59-c922-483e-bcb2-e573b146aac0_800x800_5415bb69-2a33-42ca-ad7b-3490d4384312.jpg?v=1788454099",
+      "altText": "Two stacked grey fabric boxes with lids and handles"
+    },
+    "body": "<p>The first <a href=\"https://www.volas.net/products/foldable-fabric-storage-box-with-dividers\">Volas Foldable Fabric Storage Box with Dividers</a> photo shows two closed grey boxes, one smaller on top of a larger one, each with a handle.</p>\n<p>The page lists a default title only. This article will not invent a two-pack. Check later images for one box open and for dividers.</p>\n<p>Look at the <a href=\"https://www.volas.net/products/foldable-fabric-storage-box-with-dividers\">Volas box images</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492632047965"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "foldable-fabric-storage-box-with-dividers"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "2"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "fabric box product photo"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-009"
+      }
+    ]
+  }
+}

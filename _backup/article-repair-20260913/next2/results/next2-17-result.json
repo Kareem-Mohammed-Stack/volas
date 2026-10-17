@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010511151453",
+      "title": "Wearing the Volas Smart Ring Day to Day",
+      "handle": "wearing-volas-smart-ring-day-to-day",
+      "isPublished": true,
+      "tags": [
+        "5ATM everyday",
+        "7-9 day battery",
+        "Black or Gold",
+        "daily wearable",
+        "Electrics",
+        "everyday smart ring",
+        "how-to",
+        "Volas Smart Ring",
+        "wear a smart ring",
+        "wellness ring"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0011_Gemini_Generated_Image_lgrmadlgrmadlgrm_7a39909b-5b05-48ca-a504-61dc11127422.jpg?v=1789310719",
+        "altText": "Black and metallic smart rings standing on a studio podium"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

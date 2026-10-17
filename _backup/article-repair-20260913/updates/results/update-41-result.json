@@ -1,0 +1,31 @@
+{
+  "articleUpdate": {
+    "article": {
+      "id": "gid://shopify/Article/1010508267869",
+      "title": "How to Use the Volas Bladeless Mini Fan",
+      "handle": "how-to-use-bladeless-mini-fan",
+      "isPublished": true,
+      "tags": [
+        "bladeless mini fan",
+        "Electrics",
+        "how to use a mini fan",
+        "personal cooling",
+        "portable USB fan",
+        "quiet fan",
+        "rechargeable fan",
+        "travel fan",
+        "Volas mini fan",
+        "White Green Pink"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0070_Vostara_Portable_USB_Rechargeable_Bladeless_Mini_Fan_3272db86-40c5-49f0-80cb-8e6a4259bbb5.jpg?v=1789309869",
+        "altText": "Compact round bladeless mini fan with a carry clip on a studio stand"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides"
+      }
+    },
+    "userErrors": []
+  }
+}

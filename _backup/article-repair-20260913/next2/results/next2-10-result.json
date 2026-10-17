@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010510856541",
+      "title": "What the Volas Smart Ring Listing Says It Monitors",
+      "handle": "what-volas-smart-ring-monitors",
+      "isPublished": true,
+      "tags": [
+        "blood oxygen ring",
+        "buying guide",
+        "consumer tracker",
+        "Electrics",
+        "everyday data",
+        "not a medical device",
+        "smart ring heart rate",
+        "Volas Smart Ring",
+        "wearable monitor",
+        "wellness data"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0011_Gemini_Generated_Image_lgrmadlgrmadlgrm_c7200673-63e4-41a1-9543-1511c4932792.jpg?v=1789310689",
+        "altText": "Black and metallic smart rings standing on a studio podium"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

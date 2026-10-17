@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "What the Beads Kit Photo Shows",
+    "handle": "what-luminous-beads-photos-show",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "The first photo is an open purple case with trays of colourful beads and sample figures in front.",
+    "tags": [
+      "beads kit photo",
+      "what the beads look like",
+      "Volas craft beads",
+      "purple bead case",
+      "buying visual",
+      "default variant",
+      "honest photo",
+      "sample figures",
+      "colourful beads",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0016_Gemini_Generated_Image_mkizlrmkizlrmkiz.jpg?v=1788437909",
+      "altText": "Open purple bead case with colourful beads and sample figures"
+    },
+    "body": "<p>The first <a href=\"https://www.volas.net/products/luminous-magic-beads-diy-educational-craft\">Volas Luminous Magic Beads DIY Educational Craft</a> photo shows a three-tray case, many bead colours and small sample figures in front.</p>\n<p>The figures are display pieces. This article will not name them. There is one default variant. A glow is not visible in this still.</p>\n<p>Look at the <a href=\"https://www.volas.net/products/luminous-magic-beads-diy-educational-craft\">Volas beads images</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492632572253"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "luminous-magic-beads-diy-educational-craft"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "2"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "magic beads product photo"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-010"
+      }
+    ]
+  }
+}

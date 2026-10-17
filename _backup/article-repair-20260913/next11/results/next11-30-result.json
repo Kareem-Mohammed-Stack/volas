@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010600345949",
+      "title": "Mesh Ventilation on the Pet Carrier",
+      "handle": "pet-carrier-mesh-ventilation",
+      "isPublished": true,
+      "tags": [
+        "buying guide",
+        "default variant",
+        "honest listing",
+        "listed mesh",
+        "mesh pet carrier",
+        "Pets",
+        "product guide",
+        "small dog",
+        "ventilated dog carrier",
+        "Volas pet carrier"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0054_Vostara_pet_Carrier_Backpack_for_Small_Dogs_e937a176-419b-4fb6-b948-537ee2987d12.jpg?v=1789383391",
+        "altText": "Cream and brown front-carry pet bag with a bear pocket and leg holes"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

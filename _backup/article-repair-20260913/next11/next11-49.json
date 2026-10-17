@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "What the Necklace Photo Shows",
+    "handle": "what-solar-system-necklace-photos-show",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "The first photo is a round glass pendant with banded brown and cream stripes on a silver chain.",
+    "tags": [
+      "necklace photo",
+      "what the pendant looks like",
+      "Volas necklace",
+      "accessories",
+      "planet globe",
+      "buying visual",
+      "Design Jupiter",
+      "honest photo",
+      "silver chain",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0010_Gemini_Generated_Image_r8rnl6r8rnl6r8rn.jpg?v=1788431670",
+      "altText": "Round glass planet pendant on a silver chain"
+    },
+    "body": "<p>The first <a href=\"https://www.volas.net/products/vostara-solar-system-pendant-necklace\">Volas Solar System Pendant Necklace</a> photo shows a domed glass disc, brown and cream bands and a cable chain.</p>\n<p>That look matches the listed Jupiter Design more than Moon or Sun. Confirm the Design picker on the page. Chain length is not published.</p>\n<p>Look at the <a href=\"https://www.volas.net/products/vostara-solar-system-pendant-necklace\">Volas necklace images</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492634603869"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "vostara-solar-system-pendant-necklace"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "2"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "planet pendant product photo"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-011"
+      }
+    ]
+  }
+}

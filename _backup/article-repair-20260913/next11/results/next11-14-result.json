@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010599657821",
+      "title": "Who the Garden Tiller Is For",
+      "handle": "who-the-garden-tiller-is-for",
+      "isPublished": true,
+      "tags": [
+        "buying guide",
+        "cordless",
+        "default variant",
+        "Electrics",
+        "honest listing",
+        "product guide",
+        "rechargeable",
+        "small garden",
+        "Volas garden tiller",
+        "who needs a garden tiller"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0015_Gemini_Generated_Image_y16pfhy16pfhy16p_755e4c33-4d70-4b38-a166-683627d9ba3f.jpg?v=1789383205",
+        "altText": "Three orange cordless garden tools including a tiller head and a long pole"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

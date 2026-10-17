@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010603393373",
+      "title": "How to Use the Volas Straightening Comb",
+      "handle": "how-to-use-wireless-straightening-comb",
+      "isPublished": true,
+      "tags": [
+        "3 heat settings",
+        "buying guide",
+        "Color option",
+        "how to use heated comb",
+        "how-to",
+        "LCD",
+        "product guide",
+        "rechargeable",
+        "use cordless straightening brush",
+        "Volas hair comb"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0004_430cee69-1310-4151-afba-231e2e86d7d4.jpg?v=1789384360",
+        "altText": "Black cordless heated brush with a small display and a purple button"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

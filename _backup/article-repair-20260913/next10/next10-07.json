@@ -1,0 +1,67 @@
+{
+  "article": {
+    "blogId": "gid://shopify/Blog/134276481373",
+    "title": "Solar Power Wording on the Garden Light",
+    "handle": "solar-powered-garden-light-wording",
+    "author": {
+      "name": "Volas Editorial Team"
+    },
+    "isPublished": true,
+    "summary": "Solar-powered outdoor illumination is listing copy. A panel wattage is not published.",
+    "tags": [
+      "solar powered lantern",
+      "outdoor solar illumination",
+      "Volas garden light",
+      "listed solar",
+      "buying guide",
+      "default variant",
+      "honest listing",
+      "hanging light",
+      "garden patio",
+      "product guide"
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/files/Designs_0039_Vostara_Solar_Powered_Outdoor_Garden_Hanging_Light.jpg?v=1788438318",
+      "altText": "Copper hanging lantern with cut-out flowers and a thin handle"
+    },
+    "body": "<p>The <a href=\"https://www.volas.net/products/solar-powered-outdoor-garden-hanging-light\">Volas Solar Powered Outdoor Garden Hanging Light</a> listing says solar-powered outdoor illumination.</p>\n<p>A panel is small on the first photo cap. No watt figure is published. This article will not claim all-night brightness.</p>\n<p>Open the <a href=\"https://www.volas.net/products/solar-powered-outdoor-garden-hanging-light\">Volas lantern page</a>.</p>",
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "content_system",
+        "type": "single_line_text_field",
+        "value": "volas-product-guides"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_id",
+        "type": "single_line_text_field",
+        "value": "gid://shopify/Product/16492632244573"
+      },
+      {
+        "namespace": "custom",
+        "key": "related_product_handle",
+        "type": "single_line_text_field",
+        "value": "solar-powered-outdoor-garden-hanging-light"
+      },
+      {
+        "namespace": "custom",
+        "key": "article_slot",
+        "type": "number_integer",
+        "value": "10"
+      },
+      {
+        "namespace": "custom",
+        "key": "primary_keyword",
+        "type": "single_line_text_field",
+        "value": "solar powered hanging lantern"
+      },
+      {
+        "namespace": "custom",
+        "key": "batch_id",
+        "type": "single_line_text_field",
+        "value": "NEXT-010"
+      }
+    ]
+  }
+}

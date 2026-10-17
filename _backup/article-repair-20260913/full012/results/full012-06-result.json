@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010602508637",
+      "title": "How to Choose a Planet Pendant Design",
+      "handle": "how-to-choose-solar-system-necklace-design",
+      "isPublished": true,
+      "tags": [
+        "accessories",
+        "buying guide",
+        "choose planet necklace",
+        "Design Jupiter necklace",
+        "glass globe",
+        "honest photo",
+        "how-to",
+        "listed Design",
+        "product guide",
+        "Volas necklace"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0010_Gemini_Generated_Image_r8rnl6r8rnl6r8rn_205b8119-f715-4ee7-961b-0f3d473da589.jpg?v=1789384198",
+        "altText": "Round glass planet pendant on a silver chain"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

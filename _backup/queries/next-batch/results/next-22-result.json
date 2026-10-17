@@ -1,0 +1,33 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010507514205",
+      "title": "How to Wash a Machine-Washable Breastfeeding Cover",
+      "handle": "how-to-wash-breastfeeding-cover",
+      "isPublished": true,
+      "tags": [
+        "Beige Black Gray",
+        "Best sellers",
+        "Breastfeeding cover",
+        "Care guide",
+        "How to wash",
+        "Lightweight cover",
+        "Machine washable nursing cover",
+        "Muslin care",
+        "New parents",
+        "Volas",
+        "Volas Breastfeeding"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/O1CN01D7NpOR1zaOdBeh3wW__940256730-0-cib_5f3fc9a0-db25-46ee-9836-586324e1de1d.jpg?v=1789308002",
+        "altText": "Machine-washable breastfeeding cover from the Volas product photos"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

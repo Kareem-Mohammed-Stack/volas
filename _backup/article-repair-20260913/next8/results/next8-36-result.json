@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010527502685",
+      "title": "How to Wear the Volas Wrap",
+      "handle": "how-to-wear-therawrap",
+      "isPublished": true,
+      "tags": [
+        "buying guide",
+        "daily wrap",
+        "default variant",
+        "honest listing",
+        "how to wear TheraWrap",
+        "how-to",
+        "product guide",
+        "put on wrist wrap",
+        "thumb hole",
+        "Volas wrap"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0036_Vostara_TheraWrap_609b3d85-9479-45e5-ab27-d52a98a858ee.jpg?v=1789317584",
+        "altText": "Black fingerless wrist wrap on an open hand"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

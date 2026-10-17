@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010527043933",
+      "title": "Stability and Posture Wording on the Board",
+      "handle": "ankle-board-stability-and-posture",
+      "isPublished": true,
+      "tags": [
+        "buying guide",
+        "default variant",
+        "Electrics",
+        "folding board",
+        "honest listing",
+        "joint support listing",
+        "posture board wording",
+        "product guide",
+        "stability listing",
+        "Volas board"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0000s_0016_1_c6263786-06e2-4bb3-914c-aa840e6c60a3.jpg?v=1789317520",
+        "altText": "Folding light-wood board with two black rectangular pads"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

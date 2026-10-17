@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010522620253",
+      "title": "Who the Starry Sky Night Light Is For",
+      "handle": "who-the-starry-sky-night-light-is-for",
+      "isPublished": true,
+      "tags": [
+        "buying guide",
+        "default variant",
+        "Electrics",
+        "honest listing",
+        "New Arrivals",
+        "product guide",
+        "starry sky",
+        "USB projector",
+        "Volas projector",
+        "who needs a star projector"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0027_Vostara_Rotating_Starry_Sky_Projection_Night_Light_a9a821da-215a-4dd5-b848-7e0cd3c09951.jpg?v=1789315807",
+        "altText": "Two cream round projectors with perforated tops on short legs"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}

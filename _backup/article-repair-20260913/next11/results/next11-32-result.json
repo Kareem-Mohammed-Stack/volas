@@ -1,0 +1,32 @@
+{
+  "articleCreate": {
+    "article": {
+      "id": "gid://shopify/Article/1010600509789",
+      "title": "Small Dogs on the Carrier Title",
+      "handle": "pet-carrier-for-small-dogs",
+      "isPublished": true,
+      "tags": [
+        "buying guide",
+        "default variant",
+        "honest listing",
+        "listed small dogs",
+        "no weight limit",
+        "pet backpack listing",
+        "Pets",
+        "product guide",
+        "small dog carrier bag",
+        "Volas pet carrier"
+      ],
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/1029/9064/3549/articles/Designs_0054_Vostara_pet_Carrier_Backpack_for_Small_Dogs_a96f589e-baaf-49b9-9f0f-160c3023396a.jpg?v=1789383418",
+        "altText": "Cream and brown front-carry pet bag with a bear pocket and leg holes"
+      },
+      "blog": {
+        "id": "gid://shopify/Blog/134276481373",
+        "handle": "product-guides",
+        "title": "Product Guides"
+      }
+    },
+    "userErrors": []
+  }
+}
